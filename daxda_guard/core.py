@@ -25,7 +25,7 @@ def _find_so_path() -> str:
     for candidate in candidates:
         if os.path.exists(candidate):
             return candidate
-    return os.path.join(parent_dir, "libdaxda_core.so")
+    return os.path.join(parent_dir, "libdaxda_core.dylib" if sys.platform == "darwin" else "libdaxda_core.so")
 
 SO_PATH = _find_so_path()
 

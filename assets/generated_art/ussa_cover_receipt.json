@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETED",
+  "job_id": "5fb651ac-6968-41a1-b811-647cc8dcc86c",
+  "prompt": "clean technical aerospace illustration, orbital station above Earth curvature, deep space communication laser beam, crisp blueprint vector linework accents, matte navy and cyan palette, NASA mission patch aesthetic, high detail, sharp focus",
+  "negative_prompt": "blurry, text watermark, low quality, distorted, cluttered",
+  "model_used": "Dreamshaper",
+  "worker_name": "KikiLabs-5050-a76104",
+  "seed": "4142164493",
+  "censored": false,
+  "kudos_cost": 7.0,
+  "elapsed_seconds": 27.46,
+  "image_path": "/Users/user/daxda next gen/DAXDA-NEXTGEN/daxda-next-gen/assets/generated_art/ussa_cover.webp",
+  "image_bytes": 52300,
+  "image_sha256": "eb730e90fec86348b58b6f756d2d37f022caa23d12c7450b3d292e053642c03b",
+  "daxda_guard_risk_score": 0.0,
+  "timestamp_utc": "2026-11-28T21:56:09Z"
+}

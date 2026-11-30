@@ -23,11 +23,21 @@ import numpy as np
 class ClConfig:
     """Represents a single configuration in Cl(16,4) space."""
     indices: Tuple[int, ...]  # 4 unique indices from 0-15
-    hash: str = field(init=False)
+    bitmask: int = field(init=False)
+    _hash_cache: Optional[str] = field(default=None, init=False, repr=False)
     
     def __post_init__(self):
-        self.hash = self._compute_hash()
+        mask = 0
+        for idx in self.indices:
+            mask |= (1 << idx)
+        self.bitmask = mask
     
+    @property
+    def hash(self) -> str:
+        if self._hash_cache is None:
+            self._hash_cache = self._compute_hash()
+        return self._hash_cache
+
     def _compute_hash(self) -> str:
         return hashlib.sha256(str(self.indices).encode()).hexdigest()[:16]
     
@@ -69,6 +79,7 @@ class ClSpace:
         self.k = k
         self._space: Optional[List[ClConfig]] = None
         self._index_map: Optional[Dict[Tuple[int, ...], int]] = None
+        self._bitmask_table: Optional[List[Optional[ClConfig]]] = None
         self._quantized_array: Optional[np.ndarray] = None
         self._quantization_enabled: bool = False
     
@@ -85,14 +96,24 @@ class ClSpace:
         return self._space
     
     def _generate_space(self) -> None:
-        """Generate all configurations in the space."""
+        """Generate all configurations in the space with O(1) 16-bit bitmask lookup."""
         self._space = []
         self._index_map = {}
+        self._bitmask_table = [None] * (1 << self.n)
         
         for combo in itertools.combinations(range(self.n), self.k):
             config = ClConfig(combo)
             self._space.append(config)
             self._index_map[combo] = len(self._space) - 1
+            self._bitmask_table[config.bitmask] = config
+
+    def lookup_by_bitmask(self, mask: int) -> Optional[ClConfig]:
+        """O(1) syndrome lookup directly from a 16-bit sensor/stabilizer bitmask."""
+        if self._bitmask_table is None:
+            self._generate_space()
+        if 0 <= mask < len(self._bitmask_table):
+            return self._bitmask_table[mask]
+        return None
     
     def get_config(self, indices: Tuple[int, ...]) -> Optional[ClConfig]:
         """Get configuration by indices."""
@@ -117,23 +138,39 @@ class ClSpace:
     def get_neighbors(self, config: ClConfig, distance: int = 1) -> List[ClConfig]:
         """
         Find neighboring configurations within given Hamming distance.
-        
-        Args:
-            config: Source configuration
-            distance: Maximum Hamming distance (default 1)
-        
-        Returns:
-            List of neighboring configurations
+        Uses direct bit-swap O(k*(n-k)) lookup for distance == 1 instead of scanning all 1,820 states.
         """
-        neighbors = []
-        for other in self.space:
-            if self.hamming_distance(config, other) <= distance:
-                neighbors.append(other)
-        return neighbors
+        if self._bitmask_table is None:
+            self._generate_space()
+
+        if distance == 0:
+            found = self.lookup_by_bitmask(config.bitmask)
+            return [found] if found is not None else []
+
+        if distance == 1 and self._bitmask_table is not None:
+            mask = config.bitmask
+            tbl = self._bitmask_table
+            neighbors: List[ClConfig] = []
+            self_cfg = tbl[mask]
+            if self_cfg is not None:
+                neighbors.append(self_cfg)
+            active = list(config.indices)
+            inactive = [b for b in range(self.n) if not (mask & (1 << b))]
+            for out_bit in active:
+                cleared = mask ^ (1 << out_bit)
+                for in_bit in inactive:
+                    cand = tbl[cleared | (1 << in_bit)]
+                    if cand is not None:
+                        neighbors.append(cand)
+            return neighbors
+
+        max_xor_bits = 2 * distance
+        m_a = config.bitmask
+        return [other for other in self.space if (m_a ^ other.bitmask).bit_count() <= max_xor_bits]
     
     def hamming_distance(self, a: ClConfig, b: ClConfig) -> int:
-        """Compute Hamming distance between two configurations."""
-        return len(set(a.indices) - set(b.indices))
+        """Compute swap-based Hamming distance via single CPU popcount."""
+        return (a.bitmask ^ b.bitmask).bit_count() >> 1
     
     def get_subspace(self, n: int, k: int) -> 'ClSpace':
         """

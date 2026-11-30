@@ -39,7 +39,9 @@ def main():
     base_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
     input_dir = os.path.join(base_dir, 'docs', 'grand_challenge_suites')
     output_dir = os.path.join(base_dir, 'outputs', 'radio_broadcasts')
-    voice_sample = os.path.join(base_dir, 'my_voice_sample.wav')
+    voice_sample = os.path.join(base_dir, 'assets', 'audio', 'my_voice_sample.wav')
+    if not os.path.exists(voice_sample):
+        voice_sample = os.path.join(base_dir, 'my_voice_sample.wav')
     
     if not os.path.exists(output_dir):
         os.makedirs(output_dir)

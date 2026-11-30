@@ -2,7 +2,7 @@ services:
   da13_head:
     build:
       context: ..
-      dockerfile: Dockerfile.da13
+      dockerfile: docker/Dockerfile.da13
     image: daxda/da13-validator:2.0.0
     container_name: da13-validator-head
     ports:

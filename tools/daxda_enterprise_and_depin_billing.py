@@ -48,6 +48,7 @@ OUTPUTS_DIR = os.path.join(PROJECT_ROOT, "outputs")
 INVOICES_DIR = os.path.join(OUTPUTS_DIR, "invoices")
 SWEEPS_DIR = os.path.join(OUTPUTS_DIR, "sweeps")
 RECEIPTS_PATH = os.path.join(OUTPUTS_DIR, "physical_worker_receipts.jsonl")
+DEFAULT_TREASURY_FA = os.environ.get("STRIPE_TREASURY_FINANCIAL_ACCOUNT_ID", "fa_configured_in_env")
 DB_PATH = os.path.join(OUTPUTS_DIR, "billing_ledger.db")
 
 os.makedirs(INVOICES_DIR, exist_ok=True)
@@ -292,8 +293,8 @@ class EnterpriseAndDePINBillingEngine:
                 stripe_payment_url = inv.hosted_invoice_url
                 logger.info(f"Live Stripe invoice created: {stripe_invoice_id} for ${inv.amount_due / 100:,.2f} USD ({stripe_payment_url})")
             except Exception as e:
-                logger.warning(f"Stripe live invoice call notice: {e}. Finalizing internal B2B invoice.")
-                stripe_invoice_id = f"in_sim_{secrets.token_hex(8)}"
+                logger.error(f"Stripe live invoice creation failed: {e}")
+                raise RuntimeError(f"Stripe live invoice creation failed (simulated fallback disabled): {e}") from e
 
         # Save to SQLite
         with self._get_connection() as conn:
@@ -315,7 +316,7 @@ class EnterpriseAndDePINBillingEngine:
             "invoice_id": invoice_id,
             "issuer": "DAXDA Next Gen Inc.",
             "founder_and_architect": "Nicole Bess",
-            "treasury_payout_fa": "fa_65VdIIXJjwPA5az6ErF16SjLR86BSQ2gmZByo9KWLCi0O0",
+            "treasury_payout_fa": DEFAULT_TREASURY_FA,
             "bill_to": {
                 "tenant_id": tenant_id,
                 "company_name": tenant["company_name"],
@@ -332,7 +333,7 @@ class EnterpriseAndDePINBillingEngine:
             "stripe_invoice_id": stripe_invoice_id,
             "stripe_hosted_url": stripe_payment_url,
             "payment_methods_accepted": [
-                "Corporate ACH Transfer to Stripe Treasury (fa_65VdIIXJjwPA5az6ErF16SjLR86BSQ2gmZByo9KWLCi0O0)",
+                f"Corporate ACH Transfer to Stripe Treasury ({DEFAULT_TREASURY_FA})",
                 "Stripe Hosted Invoice Credit Card / Debit",
                 "Bitcoin (BTC) On-Chain Settlement (bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs)"
             ]
@@ -474,10 +475,22 @@ class EnterpriseAndDePINBillingEngine:
             epoch_hasher.update(r.get("signature_digest", "").encode("utf-8"))
         epoch_merkle_root = epoch_hasher.hexdigest()
 
-        # Compute sweep reward at standard compute settlement rate
-        # Realized DePIN broker payout pool (approx $0.0125 per sealed 2,000-op block)
+        # Compute theoretical block valuation, then strictly verify real external Stripe settlement
         rate_per_block_usd = 0.0125
         epoch_gross_reward_usd = round(blocks_count * rate_per_block_usd, 2)
+
+        live_stripe = self.stripe_bridge.query_live_stripe_balance(max_age_sec=0.0)
+        if not live_stripe.get("verified") or live_stripe.get("available_usd", 0.0) < epoch_gross_reward_usd:
+            return {
+                "status": "REJECTED_UNVERIFIED_EXTERNAL_REVENUE",
+                "blocks_pending": blocks_count,
+                "available_stripe_usd": live_stripe.get("available_usd", 0.0),
+                "pending_stripe_usd": live_stripe.get("pending_usd", 0.0),
+                "message": (
+                    "Epoch sweep aborted: local CPU Merkle blocks do not credit USD unless backed by "
+                    f"verified external Stripe funds (available: ${live_stripe.get('available_usd', 0.0):.2f} USD)."
+                ),
+            }
 
         now_iso = datetime.now(timezone.utc).isoformat()
         sweep_id = f"sweep_ep_{epoch_num}_{int(time.time())}"
@@ -490,11 +503,11 @@ class EnterpriseAndDePINBillingEngine:
                     end_block_index, blocks_swept, physical_ops_swept,
                     merkle_epoch_root, gross_reward_usd, payout_destination,
                     status, timestamp_utc
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'fa_65VdIIXJjwPA5az6ErF16SjLR86BSQ2gmZByo9KWLCi0O0', 'SETTLED', ?);
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'SETTLED', ?);
             """, (
                 sweep_id, epoch_num, broker_network, start_index,
                 end_index, blocks_count, total_ops, epoch_merkle_root,
-                epoch_gross_reward_usd, now_iso
+                epoch_gross_reward_usd, DEFAULT_TREASURY_FA, now_iso
             ))
 
             # Credit founder treasury
@@ -528,7 +541,7 @@ class EnterpriseAndDePINBillingEngine:
             "epoch_merkle_root": epoch_merkle_root,
             "gross_reward_usd": epoch_gross_reward_usd,
             "settlement_currency": "USD",
-            "payout_destination": "fa_65VdIIXJjwPA5az6ErF16SjLR86BSQ2gmZByo9KWLCi0O0 (Stripe Treasury)",
+            "payout_destination": f"{DEFAULT_TREASURY_FA} (Stripe Treasury)",
             "payout_dispatch": payout_res,
             "timestamp_utc": now_iso
         }

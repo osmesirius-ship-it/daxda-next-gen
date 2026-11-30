@@ -36,7 +36,9 @@ def main():
     print("=" * 82)
 
     base_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-    voice_path = os.path.join(base_dir, "my_voice_sample.wav")
+    voice_path = os.path.join(base_dir, "assets", "audio", "my_voice_sample.wav")
+    if not os.path.exists(voice_path):
+        voice_path = os.path.join(base_dir, "my_voice_sample.wav")
     output_dir = os.path.join(base_dir, "outputs", "waveforms")
     os.makedirs(output_dir, exist_ok=True)
 

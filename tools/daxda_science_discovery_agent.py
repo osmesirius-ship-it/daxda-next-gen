@@ -257,12 +257,35 @@ class HelixScienceDiscoveryAgent:
             t_index
         )
 
+    def stop_campaign(self, reason: str = "Stopped by operator; superseded by USSA Space Academy Curriculum (EO 14423)") -> Dict[str, Any]:
+        """Stops the 216-hour MS campaign cleanly and preserves final state & protocol."""
+        now_iso = datetime.now(timezone.utc).isoformat()
+        self.state["campaign_status"] = "STOPPED_ARCHIVED"
+        self.state["stopped_at_utc"] = now_iso
+        self.state["stop_reason"] = reason
+        self.state["last_updated_epoch"] = time.time()
+        self._save_state()
+        self.export_refined_protocol()
+        return self.get_telemetry_summary()
+
     def step(self, hours_increment: float = 0.05) -> Dict[str, Any]:
         """
         Executes a single autonomous refinement step in the 216-hour campaign.
         Advances campaign clock, explores candidate parameter mutations,
         and saves updated Pareto frontier if therapeutic index improves.
         """
+        if str(self.state.get("campaign_status", "")).startswith("STOPPED"):
+            return {
+                "campaign_id": self.campaign_id,
+                "campaign_status": self.state["campaign_status"],
+                "generation": self.state["total_generations_evaluated"],
+                "elapsed_hours": self.state["elapsed_hours"],
+                "remaining_hours": self.state["remaining_hours"],
+                "progress_percent": self.state["progress_percent"],
+                "current_candidate": self.state["current_best_candidate"],
+                "best_candidate": self.state["current_best_candidate"],
+            }
+
         self.state["total_generations_evaluated"] += 1
         gen = self.state["total_generations_evaluated"]
         

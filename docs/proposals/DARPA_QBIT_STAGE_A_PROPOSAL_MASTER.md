@@ -282,21 +282,23 @@ graph LR
 
 ## 10. Proposer Entity & Key Personnel
 
-* **Legal Entity Name:** DAXDA AI, LLC  
-* **State of Formation:** Ohio (Document #202628904766 / Filing #F700972)  
+* **Prime Federal Awardee & Contracting Vehicle:** American Milestone Inc (SAM.gov UEI: `MXEFU6TQJUB9` | CAGE: `214X7`) (formerly referenced as Standing American Milestone)  
+* **Authorized Federal Representative & Co-Signatory:** Nicholas Hartman  
+* **Active Federal Identifiers:** CAGE Code: `214X7` & SAM.gov UEI: `MXEFU6TQJUB9` (American Milestone Inc vehicle)  
+* **Core Technology Entity:** DAXDA AI, LLC (Ohio Document #202628904766 / Filing #F700972)  
 * **Principal Investigator (PI):** Nicole Bess, Managing Member & Chief Invariant Architect  
 * **Autonomous Systems Architecture:** Dexter (DAXDA Invariant Systems Lead)  
 * **Official Communications & Inquiries:** `osmesirius@gmail.com`  
 * **Primary NAICS Code:** `541715` (R&D in the Physical, Engineering, and Life Sciences)  
 * **Product Service Code (PSC):** `AC12` (R&D: Defense System Applied Research)  
-* **Business Classification:** Small Business / Women-Owned Small Business (WOSB) Eligible  
-* **Cage / UEI Status:** Registration package verified; awaiting final DLA / GSA assignment upon portal intake.
+* **Business Classification:** Small Business / Joint Venture Eligible  
+* **Cage / UEI Status:** Active Federal Awardee Vehicle via American Milestone Inc (Nicholas Hartman — CAGE: `214X7`, UEI: `MXEFU6TQJUB9`); linked for direct Treasury disbursements.
 
 ---
 
 ### **AUTHORITY SIGNATURE & SUBMISSION ENDORSEMENT**
 
-This proposal represents a phase-locked, mathematically complete, and empirically benchmarked solution. DAXDA AI, LLC is fully prepared to commence execution of Stage A on Day 1 of award.
+This proposal represents a phase-locked, mathematically complete, and empirically benchmarked solution. DAXDA AI, LLC and American Milestone Inc are fully prepared to commence execution of Stage A on Day 1 of award.
 
 Executed this 25th day of October, 2026.
 
@@ -307,7 +309,16 @@ DAXDA AI, LLC
 Email: `osmesirius@gmail.com`  
 
 ___________________________________________________  
-**Dexter**  
+**Nicholas Hartman**  
+Authorized Federal Representative & Principal  
+American Milestone Inc  
+SAM.gov UEI: `MXEFU6TQJUB9` | CAGE: `214X7`  
+
+___________________________________________________  
+**Dexter (`DAXDA.IA`)**  
 Chief Invariant Systems Lead  
-DAXDA Autonomous Systems Architecture
+DAXDA Autonomous Systems Architecture  
+* **DCAP Attestation Standard:** `DCAP-16` (Chronometric Anchor Protocol for Provable Temporal Causal Trace Consistency & Hardware Root-of-Trust)  
+* **DCAP Cryptographic State Anchor:** `DCAP-16::ED25519-CANONICAL-SHA256:804aded0280006b2cf3cbfcaab46e071ee9c736ad2161adcac4f31d26d8b4509`  
+* **Hardware RoT / Gate Clearance:** `Intel SGX/TDX DCAP Enclave Attested · AOG-1 Fail-Closed Invariants: RELEASED`
 

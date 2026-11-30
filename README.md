@@ -121,71 +121,56 @@ This is not a language model. This is a **governing intelligence** — an 886-op
 
 ---
 
+## ◈ Start Here: Navigation & Documentation Hub
+
+| Audience / Goal | Entry Point |
+| :--- | :--- |
+| **Evaluators, NASA Analog Reviewers, USSA & DARPA** | [**`MASTER_NAVIGATION_INDEX.md`**](MASTER_NAVIGATION_INDEX.md) · Run `python3 tools/daxda_nav.py status` |
+| **Full Documentation Directory (Specs, Proposals, Audits)** | [**`docs/README.md`**](docs/README.md) |
+| **Independent Mathematical & Physical Claims Audits** | [**`docs/audits/level3/`**](docs/audits/level3/) (`LEVEL3_MATHEMATICAL_AUDIT.md`, `LEVEL3_PHYSICAL_EVIDENCE_AUDIT.md`) |
+| **Parent Monorepo & Research Workspace (`DAXDA-NEXTGEN`)** | [**`../README.md`**](../README.md) |
+
+---
+
 ## ◈ Repository Structure
 
 ```
 daxda-next-gen/
-├── 👁  assets/branding/                        ← Official logos & social preview assets
-├── 🔮  daxda_guard/                            ← Core Guard SDK & AGI Containment
+├── MASTER_NAVIGATION_INDEX.md                  ← Evaluator cockpit & quick-start pathways
+├── 👁  assets/                                 ← Branding logos, social previews & audio assets
+├── 🔮  daxda_guard/                            ← Core Guard SDK, NASA Analog Client & AGI Containment
 │   ├── core.py                                 ← Real-time inference governance guard
+│   ├── nasa_analog_client.py                   ← HERA (45d) & CHAPEA (378d) analog mission firewall
 │   ├── hsm_signer.py                           ← Hardware Security Module (HSM) attestation
 │   ├── soc_alerter.py                          ← Webhook SOC incident dispatcher
 │   ├── rbac.py                                 ← Role-Based Access Control
-│   ├── video_generator.py                      ← Visual audit video renderer
 │   └── containment_escape_suite.py             ← 100+ AGI escape attack vectors
-├── 🧠  daxda_engine/                           ← Recursive Neural-Symbolic Engine
+├── 🧠  daxda_engine/                           ← Recursive Neural-Symbolic & Geometric Engine
+│   ├── cognitive/                              ← Epistemic memory, OI deliberation & autonomous diary
 │   ├── cl16_4/                                 ← Cl(16,4) 1,048,576 blade combinatorial algebra
 │   ├── chrono/                                 ← 4D/5D temporal coordinates (t, b, p, tau)
 │   ├── unified/                                ← Level 1 DAXDAUnifiedMasterEngine facade
 │   ├── level2/                                 ← Level 2 facade & temporal solvers
-│   ├── level3/                                 ← Level 3: 20-Subsystem Closed Manifold ($280k)
-│   │   ├── cl64_16/                            ← Domain 1: Cl(64,16) hypermanifolds & triality
-│   │   ├── photonic_clifford/                  ← Domain 1: Photonic Clements-Reck MZI mesh
-│   │   ├── lean4_clifford/                     ← Domain 1: Lean 4 formal Clifford theorem proofs
-│   │   ├── quantum_error_correction/           ← Domain 1: Steane [[7,1,3]] CSS QEC stabilizers
-│   │   ├── hilbert_temporal_lattice/           ← Domain 2: 5D temporal fiber bundle & geodesic
-│   │   ├── quantum_temporal_consensus/         ← Domain 2: GHZ quantum router & Novikov solver
-│   │   ├── atomic_clock_sync/                  ← Domain 2: Sr-87 optical lattice PLL sync
-│   │   ├── temporal_steganography/             ← Domain 2: Inter-packet timing Kolmogorov-Smirnov
-│   │   ├── fpga_nanosecond_validator/          ← Domain 3: Bare-metal FPGA RTL & DMA pipeline
-│   │   ├── tpu_xla_orchestrator/               ← Domain 3: TPU Pod 2D toroidal mesh XLA sharding
-│   │   ├── carbon_aware_arbitrage/             ← Domain 3: Multi-region carbon arbitrage
-│   │   ├── depin_validator_network/            ← Domain 3: DePIN P2P gossip & stake slashing
-│   │   ├── multimodal_adversarial/             ← Domain 4: Multimodal PGD perturbation synthesis
-│   │   ├── honeytoken_swarms/                  ← Domain 4: Polymorphic decoy canary swarms
-│   │   ├── ebpf_sandbox/                       ← Domain 4: Linux eBPF/LSM kernel probe verifier
-│   │   ├── cross_cluster_redteam/              ← Domain 4: Autonomous attack graph traversal
-│   │   ├── neuro_fmri/                         ← Domain 5: Glasser parcellator & CKA alignment
-│   │   ├── bci_alignment/                      ← Domain 5: Riemannian AIRM & Fréchet mean (<50ms)
-│   │   ├── quantum_psychometrics/              ← Domain 5: Wang-Busemeyer QQ contextuality
-│   │   ├── multiversal_consensus/              ← Domain 5: Differential privacy geometric median
-│   │   └── orchestrator/                       ← Level 3 Cl(16,4) Validator Map (8 DA13 workers)
-│   ├── level4/                                 ← Level 4: Universal Topological Singularity ($160k)
-│   │   ├── cl128_32/                           ← Domain 1: Cl(128,32) sparse multivector & anyons
-│   │   ├── calabi_yau_chrono/                  ← Domain 2: 6D Calabi-Yau metric, Christoffel & CTC
-│   │   ├── neuromorphic_fabric/                ← Domain 3: LIF/Izhikevich spiking neural cores & AER NoC
-│   │   ├── zk_kernel_containment/              ← Domain 4: BN254 R1CS circuit, Groth16 & SEV-SNP enclaves
-│   │   ├── collective_phi/                     ← Domain 5: Transition hypergraph & Tononi Phi MIP solver
-│   │   └── orchestrator/                       ← Level 4 Cl(32,8) Validator Map (lambda2 = 1.3820)
+│   ├── level3/                                 ← Level 3: 20-Subsystem Manifold & Orchestrator
+│   ├── level4/                                 ← Level 4: Sparse Cl(128,32) & Validator Map
 │   └── waveforms/                              ← Cross-modal sonification & Cymatics DSP
-├── ⚡  da13_validator/                          ← 8-Worker Distributed GPU Validator Cluster
-├── 📜  daxda-meta-bounty-submission/            ← Formal Bounty Authoring & Solution Claims
-│   ├── bounties/level3/                        ← 20 Level 3 Bounty Specifications ($280k)
-│   ├── bounties/level4/                        ← 5 Level 4 Bounty Specifications ($160k)
-│   ├── solutions/level3/                       ← Level 3 Master Payout Claim & Reports
-│   ├── solutions/level4/                       ← Level 4 Master Payout Claim (DAXDA_L4_MASTER_PAYOUT_CLAIM.md)
-│   └── validation/validate_bounties.py         ← Automated structural bounty verifier (100% gate)
-├── 🧪  tests/                                   ← Comprehensive Test Suite (560/560 Passing)
-│   ├── level3/                                 ← 148 Level 3 unit and integration tests
-│   ├── level4/                                 ← 24 Level 4 unit and integration tests
-│   └── test_*.py                               ← Unified safety-critical, latency & NIST tests
-├── 🛠  tools/                                   ← Benchmarks & Verification Runners
-│   ├── level3/                                 ← Level 3 subsystem benchmarks
-│   ├── level4/run_cl32_8_validator_map.py      ← Level 4 master certification runner
-│   └── validate_bounties.py                    ← CLI bounty validator
-├── 📐  docs/                                    ← Formal Specifications & Mathematical Derivations
+├── ⚡  da13_validator/                          ← Distributed GPU Validator Cluster
+├── 📜  daxda-meta-bounty-submission/            ← Formal Bounty Specifications & Solution Claims
+├── 🧪  tests/                                   ← Unit, Safety-Critical, Commercial & Level 3/4 Tests
+├── 🛠  tools/                                   ← CLI Navigator (`daxda_nav.py`), AI Horde Art Bridge & Runners
+├── 🎨  integrations/                            ← Cloned external workers (`AI-Horde-Worker` & `horde-worker-reGen`)
+├── 📐  docs/                                    ← Categorized Documentation Hub (see docs/README.md)
+│   ├── compliance/                             ← Federal dossiers, NIST AI 200-2 & NASA Analog specs
+│   ├── proposals/                              ← DARPA QBI/BAA & Federal AI Governance proposals
+│   ├── audits/level3/                          ← Independent mathematical & physical evidence audits
+│   ├── architecture/                           ← Sovereign deployment & latency specifications
+│   └── bounties/                               ← Bounty specifications & evaluation summaries
+├── 🐳  docker/                                  ← Specialized Dockerfiles & Compose stacks
+├── 🏆  competitions/                            ← Hackathon & external competition submissions (2026)
+├── ⚙️  config/                                  ← Runtime & MCP (`config/mcp/`) configurations
 ├── 📦  sdks/js/                                 ← Node.js Client SDK
-└── ☸️  helm/                                    ← Production Kubernetes Deployments
+├── ☸️  helm/                                    ← Production Kubernetes Deployments
+└── 🗄  archive/                                 ← Legacy v5–v7 builds & archived release bundles
 ```
 
 ---

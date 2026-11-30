@@ -58,7 +58,9 @@ def main():
 
     # 3. 100 Paradoxes Mathematical Verification Suite
     repo_root = os.path.dirname(PROJECT_ROOT)
-    paradox_script = os.path.join(repo_root, "run_100_paradox_suite.py")
+    paradox_script = os.path.join(repo_root, "scripts", "paradox_suite", "run_100_paradox_suite.py")
+    if not os.path.exists(paradox_script):
+        paradox_script = os.path.join(repo_root, "run_100_paradox_suite.py")
     if not os.path.exists(paradox_script):
         paradox_script = os.path.join(PROJECT_ROOT, "run_100_paradox_suite.py")
 

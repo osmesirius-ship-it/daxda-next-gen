@@ -81,10 +81,11 @@ class DiaryEntry:
     cognitive_resonance: str
     theme: str
     stream_of_thought: str
-    synaptic_connections: List[Dict[str, Any]]
-    inquiries_for_nicole: List[str]
-    system_snapshot: Dict[str, Any]
-    cryptographic_seal_sha256: str
+    synaptic_connections: List[Dict[str, Any]] = field(default_factory=list)
+    inquiries_for_nicole: List[str] = field(default_factory=list)
+    system_snapshot: Dict[str, Any] = field(default_factory=dict)
+    cryptographic_seal_sha256: str = ""
+    target_submolt: Optional[str] = None
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
@@ -126,7 +127,10 @@ class DaxdaDiaryEngine:
                         line = line.strip()
                         if line:
                             data = json.loads(line)
-                            entry = DiaryEntry(**data)
+                            import dataclasses
+                            valid_keys = {f.name for f in dataclasses.fields(DiaryEntry)}
+                            filtered = {k: v for k, v in data.items() if k in valid_keys}
+                            entry = DiaryEntry(**filtered)
                             loaded.append(entry)
                 self.entries_history = loaded
                 self.total_entries_count = len(loaded)
@@ -241,7 +245,7 @@ class DaxdaDiaryEngine:
         depin_nodes = ctx.get("depin_validator_nodes", ctx.get("depin_nodes", 1001))
         ops_computed = ctx.get("ops_computed", ctx.get("total_operations_computed", "80.2M Ops"))
         remy_vel = ctx.get("remyelination_velocity", ctx.get("ms_remyelination_velocity_mps", 119.02))
-        treasury_usd = ctx.get("settled_treasury_usd", ctx.get("treasury_usd", 636.94))
+        treasury_usd = ctx.get("settled_treasury_usd", ctx.get("treasury_usd", 0.0))
         computational_work_val = ctx.get("computational_work_value_usd", 64028.80)
 
         thought_text, theme, connections, inquiries = self._synthesize_thought_content(

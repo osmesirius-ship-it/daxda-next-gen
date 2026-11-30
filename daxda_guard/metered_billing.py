@@ -448,6 +448,38 @@ class MeteredBillingEngine:
             "is_default": bool(is_default)
         }
 
+    def link_federal_partner_destination(
+        self,
+        tenant_id: str = "tenant-daxda-treasury",
+        entity_name: str = "American Milestone Inc",
+        representative: str = "Nicholas Hartman",
+        cage_code: str = "PENDING_INPUT",
+        uei: str = "PENDING_INPUT",
+        settlement_currency: str = "USD",
+        is_default: int = 0
+    ) -> Dict[str, Any]:
+        """
+        Registers American Milestone Inc (Nicholas Hartman) CAGE & UEI federal contracting payout route.
+        Links SAM.gov Treasury EFT disbursement channel in the commercial ledger.
+        """
+        account_id = f"CAGE:{cage_code}|UEI:{uei}"
+        platform_desc = f"{entity_name} / SAM.gov Federal EFT (Rep: {representative})"
+        owner = f"{representative} ({entity_name})"
+        with self._get_connection() as conn:
+            conn.execute(
+                "DELETE FROM payout_destinations WHERE tenant_id = ? AND destination_type = 'FEDERAL_PARTNER_CAGE_UEI';",
+                (tenant_id,)
+            )
+        return self.link_payout_destination(
+            tenant_id=tenant_id,
+            owner_name=owner,
+            destination_type="FEDERAL_PARTNER_CAGE_UEI",
+            account_identifier=account_id,
+            network_or_platform=platform_desc,
+            settlement_currency=settlement_currency,
+            is_default=is_default
+        )
+
     def get_payout_destinations(self, tenant_id: Optional[str] = None) -> List[Dict[str, Any]]:
         with self._get_connection() as conn:
             if tenant_id:

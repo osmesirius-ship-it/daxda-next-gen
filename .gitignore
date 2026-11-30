@@ -37,10 +37,67 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# System
+# System & Local Artifacts
 .DS_Store
 *.swp
 .idea/
 .vscode/
 .env
+.env.*
 .aider*
+*.dylib
+*.wav
+*.zip
+.build/
+apps/**/.build/
+daxda ears/**/.build/
+tools/voice_clone_venv/
+integrations/AI-Horde-Worker/
+integrations/horde-worker-reGen/
+
+# Space Academy Confidential & Proprietary Materials
+docs/curriculum/
+docs/proposals/*USSA*
+docs/proposals/*SPACE_ACADEMY*
+docs/proposals/*SA_CONCEPT*
+docs/proposals/reviews/
+docs/proposals/NICK_AND_DARPA.md
+docs/compliance/DAXDA_CAPITALIZATION_IP_AND_SOVEREIGN_ACQUISITION_SCHEDULE.md
+docs/compliance/FEDERAL_EFT_DISBURSEMENT_AUTHORIZATION_AGREEMENT.md
+tools/daxda_ussa_curriculum_agent.py
+tools/generate_ussa_curriculum_handbooks.py
+tests/test_ussa_curriculum_agent.py
+outputs/scientific_discoveries/*ussa*
+
+# Runtime Daemon & Continuous Financial Logs
+outputs/fleet_daemon.log
+outputs/fleet_cycle_receipts*.jsonl
+outputs/DAXDA_AUTONOMOUS_DIARY.md
+outputs/triad_cold_vault/
+outputs/*.zlib
+
+# SQLite databases & temp files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+outputs/stripe_payout_config.json
+outputs/invoices/
+outputs/sweeps/
+outputs/fleet_telemetry.json
+outputs/fleet_chain_checkpoint.json
+outputs/daxda_fleet_live_dashboard.html
+outputs/fleet_merkle_blocks.jsonl
+outputs/physical_worker_receipts.jsonl
+
+# Large output files and runtime logs (>50MB / GitHub limits)
+outputs/*.jsonl
+outputs/*.log
+outputs/depin_compute_broker_history.jsonl
+outputs/mesa_raw_learnings.md
+outputs/bio_remote_100k_map.json
+outputs/raw_mesa_simulation_state.json
+outputs/dgar.db*
+outputs/*.db*
+outputs/*.sqlite*

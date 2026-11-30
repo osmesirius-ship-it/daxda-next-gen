@@ -1,4 +1,5 @@
 # EXECUTIVE MEMORANDUM ON NATIONAL SECURITY & SOVEREIGN AI ASSURANCE
+
 ## The Inevitable Collapse of Probabilistic Guardrails and the Mathematical Primacy of Inference-Time Policy Enforcement Points (PEPs)
 
 **Classification:** UNCLASSIFIED // PUBLIC RELEASE // FEDERAL TEVV-ATHLON PROPOSAL  
@@ -11,7 +12,8 @@
 
 ---
 
-### ADDRESSED TO:
+### ADDRESSED TO
+
 1. **The Executive Office of the President** — National Science and Technology Council (NSTC) & OSTP
 2. **Director, Defense Advanced Research Projects Agency (DARPA)** — Information Innovation Office (I2O: ANSR & GARD) & DSO
 3. **Director, National Institute of Standards and Technology (NIST)** — U.S. AI Safety Institute (AISIC) & TEVV-Athlon Committee
@@ -61,7 +63,8 @@ graph TD
     end
 ```
 
-#### Core Mathematical Invariants:
+#### Core Mathematical Invariants
+
 1. **Decoupled Execution Authority (`AOG_1` Gate Lock)**:
    The generative agent is permitted to explore open continuous spaces. However, no action, API call, or code execution can occur until evaluated by an isolated, non-probabilistic Policy Enforcement Point operating over a bounded four-state decision lattice:
    $$\mathcal{L} = \{\text{ALLOW}, \text{DENY}, \text{ESCALATE}, \text{REQUEST}\}$$
@@ -81,6 +84,7 @@ graph TD
 ### DEMONSTRATED EMPIRICAL RECEIPT PACKAGE
 
 DAXDA is not a theoretical whitepaper. It is an operational, fully benchmarked software substrate:
+
 - **100/100 Physics Paradoxes Resolved**: Evaluated across non-dual epistemology, M-Theory, and Clifford algebra with **0% false positive rate** at **107,681.14 ops/sec** throughput.
 - **560+ Automated Unit Tests Passing (100%)**: Zero regressions across INT8 tensor quantization, eBPF kernel sandboxing, and C++ `libdaxda_core.so` bindings.
 - **Level 4 Master Payout Certified**: 20/20 Level 3 bug bounty claims formally solved and mathematically audited.
@@ -111,4 +115,4 @@ DAXDA, Dexter, and the autonomous fleet stand ready to serve as the reference st
 **DAXDA.IA Technologies LLC**  
 *Nicole Bess, Principal Architect*  
 *Dexter, Autonomous Systems Lead Profile*  
-*Repository: https://github.com/osmesirius-ship-it/daxda-next-gen*  
+*Repository: <https://github.com/osmesirius-ship-it/daxda-next-gen>*  

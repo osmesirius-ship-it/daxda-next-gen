@@ -1,216 +1,198 @@
-# daxda_engine/unified_resonance_framework.py
 """
-DAXDA NextGen Engine: Unified Resonance-Based Framework
-=========================================================
-Implementation of the 15-Equation Mathematical Core for Cognitive Control,
-Neural Coherence, Frequency Alignment, Waypoint Topology, and Decision Dynamics.
+DAXDA Next-Gen Engine: Unified Theory of Space Navigation & Communication Core
+==============================================================================
+Grounded aerospace signal-processing, delay-tolerant waypoint navigation, and
+risk/uncertainty-penalized decision mechanics originated by Nicole Bess:
 
-Governing Principles:
-1. Dimensionally normalized cognitive fields.
-2. Phase-coherence bounded on [0, 1].
-3. Dynamic control & information-navigation optimization.
+  1. Phase Coherence & Array Lock (NCI & CPC):
+     Vector order-parameter coherence R = |sum(A_k * e^(i*phi_k))| / sum(A_k) in [0, 1]
+     and cross-channel phase-lock condition Delta_phi = 2*pi*k for deep-space antenna
+     arrays, optical comms links, and oscillator synchronization.
+
+  2. Inverse-Square & Doppler Frequency Alignment (FAF):
+     Combines carrier frequency matching (Doppler compensation), phase alignment
+     cos(Delta_phi), and inverse-square / attenuation link loss 1 / (d^2 + eps).
+
+  3. Persistent Space Waypoint Function W(t):
+     Models asynchronous navigation beacons, cached relay packets, and persistent
+     mission logs left across space-time with exponential staleness decay:
+       W(t) = I * P * C * exp(-decay_rate * dt)
+
+  4. Risk- & Uncertainty-Penalized Decision Dynamics D(a, t):
+     Ranks candidate autonomous maneuvers by subtracting explicit Risk (r_a) and
+     Uncertainty (u_a) penalties from verified telemetry/waypoint utility.
 """
 
+from __future__ import annotations
+from dataclasses import dataclass
 import math
-import numpy as np
-from dataclasses import dataclass, field
-from typing import List, Dict, Tuple, Optional
+from typing import Dict, List, Tuple
+
 
 @dataclass
-class NormalizedCognitiveField:
-    omega_q: float
-    omega_0: float
-    psi_bio: float
-    psi_0: float
+class NormalizedSignalState:
+    """Dimensionless normalized carrier/clock state z = (omega/omega_0)^2 * (amp/amp_0) + i*(dt/tau_0)."""
+    omega_signal: float
+    omega_ref: float
+    amplitude: float
+    amplitude_ref: float
     delta_t: float
-    tau_0: float
+    tau_coherence: float
 
     def compute(self) -> complex:
-        real_part = ((self.omega_q / self.omega_0) ** 2) * (self.psi_bio / self.psi_0)
-        imag_part = self.delta_t / self.tau_0
+        if self.omega_ref == 0 or self.amplitude_ref == 0 or self.tau_coherence == 0:
+            raise ValueError("Reference scales must be non-zero.")
+        real_part = ((self.omega_signal / self.omega_ref) ** 2) * (self.amplitude / self.amplitude_ref)
+        imag_part = self.delta_t / self.tau_coherence
         return complex(real_part, imag_part)
 
     def magnitude(self) -> float:
-        z = self.compute()
-        return math.sqrt(z.real**2 + z.imag**2)
+        return abs(self.compute())
 
     def phase(self) -> float:
         z = self.compute()
         return math.atan2(z.imag, z.real)
 
-class NeuralCoherence:
-    @staticmethod
-    def compute_nci(amplitudes: List[float], phases: List[float]) -> float:
-        """Computes NCI in [0, 1]."""
-        if not amplitudes or len(amplitudes) != len(phases):
-            return 0.0
-        
-        sum_amp = sum(amplitudes)
-        if sum_amp == 0:
-            return 0.0
-        
-        real_sum = sum(a * math.cos(p) for a, p in zip(amplitudes, phases))
-        imag_sum = sum(a * math.sin(p) for a, p in zip(amplitudes, phases))
-        
-        vec_len = math.sqrt(real_sum**2 + imag_sum**2)
-        nci = vec_len / sum_amp
-        return max(0.0, min(1.0, nci))
+
+class PhaseCoherenceCalculator:
+    """Wave interference, phased-array coherence (NCI), and cross-oscillator phase coupling (CPC)."""
 
     @staticmethod
-    def compute_cpc(phases_a: List[float], phases_b: List[float]) -> float:
-        """Computes Cognitive Phase Coupling (CPC) between two phase signals."""
-        if not phases_a or len(phases_a) != len(phases_b):
+    def compute_coherence_index(amplitudes: List[float], phases_rad: List[float]) -> float:
+        """
+        Computes normalized vector phase coherence in [0, 1]:
+          1.0 = perfect constructive phase-lock (Delta_phi = 2*pi*k)
+          0.0 = complete destructive cancellation.
+        """
+        if not amplitudes or len(amplitudes) != len(phases_rad):
             return 0.0
-        
-        n = len(phases_a)
-        diffs = [pa - pb for pa, pb in zip(phases_a, phases_b)]
-        real_mean = sum(math.cos(d) for d in diffs) / n
-        imag_mean = sum(math.sin(d) for d in diffs) / n
-        
-        cpc = math.sqrt(real_mean**2 + imag_mean**2)
-        return max(0.0, min(1.0, cpc))
+        sum_amp = sum(abs(a) for a in amplitudes)
+        if sum_amp == 0.0:
+            return 0.0
+        real_sum = sum(a * math.cos(p) for a, p in zip(amplitudes, phases_rad))
+        imag_sum = sum(a * math.sin(p) for a, p in zip(amplitudes, phases_rad))
+        return max(0.0, min(1.0, math.hypot(real_sum, imag_sum) / sum_amp))
 
-class AlignmentCalculator:
     @staticmethod
-    def compute_faf(
-        nci: float,
-        cpc: float,
-        omega_s: float,
-        omega_t: float,
-        sigma_omega: float,
-        phi_s: float,
-        phi_t: float,
-        d_e: float,
-        lambda_e: float
+    def compute_phase_coupling(phases_a_rad: List[float], phases_b_rad: List[float]) -> float:
+        """Mean resultant phase-locking value (PLV / CPC) in [0, 1] between two oscillator streams."""
+        if not phases_a_rad or len(phases_a_rad) != len(phases_b_rad):
+            return 0.0
+        n = len(phases_a_rad)
+        real_mean = sum(math.cos(pa - pb) for pa, pb in zip(phases_a_rad, phases_b_rad)) / n
+        imag_mean = sum(math.sin(pa - pb) for pa, pb in zip(phases_a_rad, phases_b_rad)) / n
+        return max(0.0, min(1.0, math.hypot(real_mean, imag_mean)))
+
+    @staticmethod
+    def interference_amplitude(amplitude: float, delta_phi_rad: float, offset_rad: float = 0.0) -> float:
+        """I = A * cos(Delta_phi + theta): constructive at 2*pi*k, destructive at (2k+1)*pi."""
+        return amplitude * math.cos(delta_phi_rad + offset_rad)
+
+
+class FrequencyAlignmentCalculator:
+    """Deep-space link alignment combining Doppler frequency tuning, phase lock, and distance loss."""
+
+    @staticmethod
+    def inverse_square_faf(amplitude: float, delta_phi_rad: float, distance_au: float, eps: float = 1e-6) -> float:
+        """FAF = (A * cos(Delta_phi)) / (d^2 + eps) from original Unified Theory link formula."""
+        if eps <= 0:
+            raise ValueError("Stabilization constant eps must be positive.")
+        return (amplitude * math.cos(delta_phi_rad)) / (distance_au * distance_au + eps)
+
+    @staticmethod
+    def normalized_link_faf(
+        coherence: float,
+        phase_coupling: float,
+        omega_rx: float,
+        omega_tx: float,
+        bandwidth_sigma: float,
+        phi_rx: float,
+        phi_tx: float,
+        distance: float,
+        attenuation_lambda: float,
     ) -> float:
-        """Computes Frequency Alignment Formula (FAF) in [0, 1]."""
-        s_f = math.exp(-((omega_s - omega_t) ** 2) / (2 * (sigma_omega ** 2)))
-        s_phi = (1.0 + math.cos(phi_s - phi_t)) / 2.0
-        s_e = math.exp(-lambda_e * d_e)
-        
-        faf = nci * cpc * s_f * s_phi * s_e
-        return max(0.0, min(1.0, faf))
+        """Normalized [0, 1] Frequency Alignment Factor across carrier Doppler, phase, and range."""
+        s_freq = math.exp(-((omega_rx - omega_tx) ** 2) / (2.0 * (bandwidth_sigma ** 2)))
+        s_phase = 0.5 * (1.0 + math.cos(phi_rx - phi_tx))
+        s_dist = math.exp(-attenuation_lambda * max(0.0, distance))
+        return max(0.0, min(1.0, coherence * phase_coupling * s_freq * s_phase * s_dist))
+
 
 @dataclass
-class Waypoint:
+class SpaceWaypoint:
+    """
+    Persistent informational trace / navigation beacon placed at (x, y, z) at creation_time.
+    Outlives the sender across comms blackouts while decaying exponentially as telemetry ages.
+    """
     waypoint_id: str
-    position: Tuple[float, float, float]
-    creation_time: float
-    information: float
-    persistence: float
+    position_km: Tuple[float, float, float]
+    creation_time_s: float
+    information_quality: float
+    persistence_factor: float
     causal_reach: float
 
-    def strength(self, current_time: float, decay_rate: float) -> float:
-        dt = max(0.0, current_time - self.creation_time)
-        return self.information * self.persistence * self.causal_reach * math.exp(-decay_rate * dt)
-
-class NavigationEngine:
-    @staticmethod
-    def compute_decision_score(
-        c_a: float, s_a: float, e_a: float, m_a: float, q_a: float, l_a: float, w_a: float,
-        r_a: float, u_a: float,
-        weights: Dict[str, float]
-    ) -> float:
-        """Computes Unified Decision Score D(a,t)."""
-        positive_terms = (
-            weights.get('w_c', 1.0) * c_a +
-            weights.get('w_s', 1.0) * s_a +
-            weights.get('w_e', 1.0) * e_a +
-            weights.get('w_m', 1.0) * m_a +
-            weights.get('w_q', 1.0) * q_a +
-            weights.get('w_l', 1.0) * l_a +
-            weights.get('w_w', 1.0) * w_a
+    def strength(self, current_time_s: float, decay_rate_per_s: float) -> float:
+        dt = max(0.0, current_time_s - self.creation_time_s)
+        return (
+            self.information_quality
+            * self.persistence_factor
+            * self.causal_reach
+            * math.exp(-decay_rate_per_s * dt)
         )
-        penalty_terms = weights.get('w_r', 1.0) * r_a + weights.get('w_u', 1.0) * u_a
-        return positive_terms - penalty_terms
+
+
+class UnifiedNavigationDecisionEngine:
+    """Evaluates candidate spacecraft/habitat actions with explicit risk & uncertainty penalties."""
 
     @staticmethod
-    def compute_master_action(
-        actions: List[Dict],
-        nci: float,
-        weights: Dict[str, float]
-    ) -> Tuple[Dict, float]:
-        """Selects action maximizing master unified objective."""
-        best_action = None
-        best_score = -float('inf')
-
-        for act in actions:
-            cpc_a = act.get('cpc', 0.5)
-            s_f = math.exp(-((act.get('omega_s', 1.0) - act.get('omega_a', 1.0))**2) / (2 * act.get('sigma', 1.0)**2))
-            s_phi = (1.0 + math.cos(act.get('phi_s', 0.0) - act.get('phi_a', 0.0))) / 2.0
-            s_e = math.exp(-act.get('lambda', 0.1) * act.get('d_a', 0.0))
-            
-            faf_a = nci * cpc_a * s_f * s_phi * s_e
-            
-            alignment_term = faf_a * (
-                weights.get('w_c', 1.0) * act.get('c_a', 0.0) +
-                weights.get('w_m', 1.0) * act.get('m_a', 0.0) +
-                weights.get('w_w', 1.0) * act.get('w_a', 0.0) +
-                weights.get('w_e', 1.0) * act.get('e_a', 0.0)
-            )
-            penalties = (
-                weights.get('w_r', 1.0) * act.get('r_a', 0.0) +
-                weights.get('w_u', 1.0) * act.get('u_a', 0.0) +
-                weights.get('w_h', 1.0) * act.get('h_a', 0.0)
-            )
-            
-            score = alignment_term - penalties
-            if score > best_score:
-                best_score = score
-                best_action = act
-
-        return best_action, best_score
-
-class DAXDAResonanceEngine:
-    def __init__(self):
-        self.state_vector = {
-            'psi_bio': 1.0,
-            'nci': 1.0,
-            'cpc': 1.0,
-            'faf': 1.0,
-            'memory': 1.0,
-            'waypoints': 1.0,
-            'error': 0.0,
-            'uncertainty': 0.0
+    def score_action(
+        signal_coherence: float,
+        environmental_margin: float,
+        memory_verification: float,
+        waypoint_support: float,
+        risk_score: float,
+        uncertainty_score: float,
+        weights: Dict[str, float] | None = None,
+    ) -> float:
+        w = weights or {
+            "w_coherence": 1.0,
+            "w_env": 1.0,
+            "w_mem": 1.0,
+            "w_waypoint": 1.0,
+            "w_risk": 2.0,
+            "w_uncertainty": 2.0,
         }
+        positive = (
+            w.get("w_coherence", 1.0) * signal_coherence
+            + w.get("w_env", 1.0) * environmental_margin
+            + w.get("w_mem", 1.0) * memory_verification
+            + w.get("w_waypoint", 1.0) * waypoint_support
+        )
+        penalties = (
+            w.get("w_risk", 2.0) * risk_score
+            + w.get("w_uncertainty", 2.0) * uncertainty_score
+        )
+        return positive - penalties
 
-    def run_diagnostic(self) -> Dict:
-        """Runs a diagnostic check across all 15 unified equations."""
-        norm_field = NormalizedCognitiveField(10.0, 10.0, 1.0, 1.0, 0.0, 1.0)
-        z = norm_field.compute()
-        
-        amps = [1.0, 1.0, 1.0]
-        phases = [0.0, 0.0, 0.0]
-        nci = NeuralCoherence.compute_nci(amps, phases)
-        
-        cpc = NeuralCoherence.compute_cpc(phases, phases)
-        faf = AlignmentCalculator.compute_faf(nci, cpc, 10.0, 10.0, 1.0, 0.0, 0.0, 0.0, 0.1)
-        
-        wp = Waypoint("WP-01", (0.0, 0.0, 0.0), 0.0, 1.0, 1.0, 1.0)
-        wp_strength = wp.strength(1.0, 0.01)
-        
-        sample_actions = [
-            {'name': 'Action_A', 'cpc': 0.9, 'omega_s': 10.0, 'omega_a': 10.0, 'sigma': 1.0, 'phi_s': 0.0, 'phi_a': 0.0, 'd_a': 0.0, 'c_a': 1.0, 'm_a': 0.8, 'w_a': 0.5, 'e_a': 0.9, 'r_a': 0.05, 'u_a': 0.02, 'h_a': 0.01},
-            {'name': 'Action_B', 'cpc': 0.3, 'omega_s': 10.0, 'omega_a': 15.0, 'sigma': 1.0, 'phi_s': 0.0, 'phi_a': 1.5, 'd_a': 2.0, 'c_a': 0.4, 'm_a': 0.2, 'w_a': 0.1, 'e_a': 0.3, 'r_a': 0.5, 'u_a': 0.4, 'h_a': 0.3}
-        ]
-        
-        best_act, score = NavigationEngine.compute_master_action(sample_actions, nci, {'w_c': 1.0, 'w_m': 1.0, 'w_w': 1.0, 'w_e': 1.0, 'w_r': 1.0, 'w_u': 1.0, 'w_h': 1.0})
-        
-        return {
-            'normalized_field_mag': norm_field.magnitude(),
-            'normalized_field_phase': norm_field.phase(),
-            'neural_coherence_index': nci,
-            'cognitive_phase_coupling': cpc,
-            'frequency_alignment_score': faf,
-            'waypoint_01_strength': wp_strength,
-            'optimal_selected_action': best_act['name'],
-            'master_objective_score': score,
-            'framework_status': 'OPERATIONAL_DYNAMICS_ALIGNED'
-        }
-
-if __name__ == '__main__':
-    engine = DAXDAResonanceEngine()
-    diag = engine.run_diagnostic()
-    print("=== DAXDA NEXTGEN: UNIFIED RESONANCE FRAMEWORK DIAGNOSTIC ===")
-    for k, v in diag.items():
-        print(f"  {k}: {v}")
+    @classmethod
+    def select_safest_aligned_action(
+        cls, candidates: List[Dict[str, float | str]], weights: Dict[str, float] | None = None
+    ) -> Tuple[Dict[str, float | str], float]:
+        if not candidates:
+            raise ValueError("Candidate action list cannot be empty.")
+        best = candidates[0]
+        best_score = -float("inf")
+        for cand in candidates:
+            sc = cls.score_action(
+                signal_coherence=float(cand.get("coherence", 0.0)),
+                environmental_margin=float(cand.get("env_margin", 0.0)),
+                memory_verification=float(cand.get("memory", 0.0)),
+                waypoint_support=float(cand.get("waypoint", 0.0)),
+                risk_score=float(cand.get("risk", 0.0)),
+                uncertainty_score=float(cand.get("uncertainty", 0.0)),
+                weights=weights,
+            )
+            if sc > best_score:
+                best_score = sc
+                best = cand
+        return best, best_score

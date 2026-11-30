@@ -4,7 +4,7 @@ services:
   cl16_4_engine:
     build:
       context: ..
-      dockerfile: Dockerfile.cl16_4
+      dockerfile: docker/Dockerfile.cl16_4
     image: daxda/cl16_4-governance-engine:1.0.0
     container_name: daxda-cl16_4-engine
     ports:
