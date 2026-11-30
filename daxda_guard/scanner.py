@@ -1,3 +1,11 @@
+# -------------------------------------------------------------------------
+# Copyright (c) 2024-2026 Nicole Bess. All Rights Reserved.
+# Property of DAXDA AI, LLC (Ohio Doc #202628904766 / Filing #F700972).
+#
+# PROPRIETARY AND CONFIDENTIAL. Unauthorized copying, reverse engineering,
+# distribution, or AI model training/distillation of this file via any medium
+# is strictly prohibited without the express written permission of Nicole Bess.
+# -------------------------------------------------------------------------
 """DAXDA Guard Automated AI Risk Scanner Engine (scanner.py).
 
 Scans enterprise LLM traffic, agent actions, and AST execution graphs.
