@@ -18,6 +18,9 @@ from .receipt_verifier import (
     StateValidationReceipt,
     DePINReceiptVerifier,
 )
+from .depin_cluster_manager import (
+    DePINClusterManager,
+)
 
 __all__ = [
     "SlashingInfraction",
@@ -28,4 +31,5 @@ __all__ = [
     "P2PGossipNetwork",
     "StateValidationReceipt",
     "DePINReceiptVerifier",
+    "DePINClusterManager",
 ]

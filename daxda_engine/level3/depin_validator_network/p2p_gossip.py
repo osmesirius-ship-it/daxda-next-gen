@@ -7,6 +7,7 @@ tracking message propagation latency, fanout, and peer reputation scoring.
 from dataclasses import dataclass
 from typing import Dict, List, Optional, Set, Tuple
 import hashlib
+import math
 import time
 
 
@@ -26,8 +27,9 @@ class P2PGossipNetwork:
     Simulates peer-to-peer epidemic gossip message dissemination.
     """
 
-    def __init__(self, fanout: int = 4):
+    def __init__(self, fanout: int = 4, max_ttl_hops: int = 6):
         self.fanout = fanout
+        self.max_ttl_hops = max_ttl_hops
         self.nodes: Set[str] = set()
         self.neighbors: Dict[str, Set[str]] = {}
         self.seen_messages: Dict[str, Set[str]] = {}  # node_id -> set of message_ids
@@ -47,6 +49,12 @@ class P2PGossipNetwork:
         self.neighbors[node_a].add(node_b)
         self.neighbors[node_b].add(node_a)
 
+    def auto_tune_parameters(self) -> None:
+        """Dynamically tunes fanout and max_ttl_hops based on mesh size."""
+        n = max(2, len(self.nodes))
+        self.fanout = max(4, math.ceil(math.log2(n)))
+        self.max_ttl_hops = max(6, math.ceil(math.log(n, max(2, self.fanout))) + 4)
+
     def broadcast_message(
         self,
         origin_node_id: str,
@@ -64,6 +72,7 @@ class P2PGossipNetwork:
             sender_id=origin_node_id,
             payload=payload,
             hop_count=0,
+            max_ttl_hops=self.max_ttl_hops,
         )
 
         frontier = [(origin_node_id, 0)]
