@@ -93,10 +93,13 @@ python3 -m pytest tests/ -v
 - **Claimant**: `@osmesirius-ship-it`
 - **Supported Payment Currencies**: USD (Cash App / Bank Wire / ACH), USDT (BEP-20 / TRC-20)
 - **Designated Disbursement Channels**:
-  - **Initial Ticket #1605 ($51,840.00 USD)**:
-    - **Cash App**: `$HereThereOnward` (or USDT BEP-20)
-  - **Remaining Unredeemed Balance ($413,160.00 USD)**:
-    - **Disbursement Method**: Institutional Bank Wire / ACH Direct Deposit to Cash App account (Sutton Bank)
-    - **Wiring & Routing Information**: Transmitted directly to Treasury Administrators via secure private channel upon authorization
+  - **Primary — Stripe Treasury (Bank Wire / ACH Direct Deposit)**:
+    - **Receiving Institution**: Fifth Third Bank US (Stripe Treasury)
+    - **Stripe Financial Account ID**: `fa_65VdIIXJjwPA5az6ErF16SjLR86BSQ2gmZByo9KWLCi0O0`
+    - **Account Holder**: Nicole Bess / DAXDA AI, LLC
+    - **Account Number**: `****4400` (USD — ABA ACH / Domestic Wire)
+    - **Full Routing & Account Credentials**: Transmitted directly to Treasury Administrators via secure private channel upon disbursement authorization
+  - **Alternate — Commercial Fallback**:
+    - **Cash App**: `$HereThereOnward` (or USDT BEP-20 / TRC-20)
   - **Settlement Point of Contact**: Available via verified registered claimant profile
 
