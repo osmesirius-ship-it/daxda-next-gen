@@ -43,6 +43,7 @@ except ImportError:
     stripe = None
 from daxda_guard.metered_billing import get_billing_engine, PRICE_PER_INFERENCE_CALL_USD
 from tools.daxda_stripe_payout_sync import DaxdaStripeDockerBridge
+from tools.daxda_treasury_custodian import IndependentTreasuryCustodian
 
 logger = logging.getLogger("daxda.enterprise_depin")
 logging.basicConfig(level=logging.INFO, format="[%(asctime)s] [%(levelname)s] %(message)s")
@@ -63,6 +64,7 @@ class EnterpriseAndDePINBillingEngine:
         self.db_path = db_path
         self.billing_engine = get_billing_engine()
         self.stripe_bridge = DaxdaStripeDockerBridge()
+        self.custodian = IndependentTreasuryCustodian()
         env_file = os.path.join(PROJECT_ROOT, ".env")
         if os.path.exists(env_file):
             with open(env_file, "r", encoding="utf-8") as f:
@@ -488,6 +490,7 @@ class EnterpriseAndDePINBillingEngine:
         max_blocks: Optional[int] = None,
         sweep_to_stripe_fa: bool = True,
         rollover_to_hardware_pool: bool = False,
+        operator_proposal_only: bool = True,
     ) -> Dict[str, Any]:
         """
         Gathers un-swept sealed Merkle blocks from the physical Docker Xeon worker,
@@ -532,10 +535,41 @@ class EnterpriseAndDePINBillingEngine:
             epoch_hasher.update(r.get("signature_digest", "").encode("utf-8"))
         epoch_merkle_root = epoch_hasher.hexdigest()
 
-        # Compute theoretical block valuation, then strictly verify real external Stripe settlement
+        # Compute theoretical block valuation
         rate_per_block_usd = 0.0125
         epoch_gross_reward_usd = round(blocks_count * rate_per_block_usd, 2)
 
+        # Separation of Authority: in proposal-only mode (default), the AI operator
+        # CANNOT credit treasury balances or dispatch payouts directly. It emits a
+        # Merkle-sealed proposal to the Independent Treasury Custodian queue.
+        if operator_proposal_only:
+            target_account_id = "tenant-daxda-treasury"
+            with self._get_connection() as conn:
+                policy = conn.execute(
+                    "SELECT * FROM depin_rollover_policy WHERE policy_id = 'active' AND remaining_batches > 0;"
+                ).fetchone()
+            if rollover_to_hardware_pool:
+                target_account_id = "tenant-hardware-expansion-pool"
+            elif policy:
+                target_account_id = policy["target_tenant_id"]
+
+            return self.custodian.submit_proposal(
+                submitted_by_operator="Dexter (DAXDA AI Operator)",
+                proposal_type="DEPIN_EPOCH_SWEEP_SETTLEMENT",
+                target_account_id=target_account_id,
+                proposed_amount_usd=epoch_gross_reward_usd,
+                merkle_proof_root=epoch_merkle_root,
+                metadata={
+                    "epoch_number": epoch_num,
+                    "broker_network": broker_network,
+                    "start_block_index": start_index,
+                    "end_block_index": end_index,
+                    "blocks_swept": blocks_count,
+                    "physical_ops_executed": total_ops,
+                },
+            )
+
+        # Direct settlement path (explicitly opted out of proposal-only mode)
         live_stripe = self.stripe_bridge.query_live_stripe_balance(max_age_sec=0.0)
         if not live_stripe.get("verified") or live_stripe.get("available_usd", 0.0) < epoch_gross_reward_usd:
             return {
