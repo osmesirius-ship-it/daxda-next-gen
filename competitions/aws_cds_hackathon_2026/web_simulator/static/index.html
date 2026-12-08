@@ -1,149 +1,227 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DAXDA AmbientCDS — AWS Communication Developer Services & Bedrock Simulator</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAXDA AI — Verified Compute & Reasoning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="chat.css" />
 </head>
 <body>
-  <div class="app-layout">
-    <!-- Master Header -->
-    <header class="master-header">
-      <div class="brand">
-        <span class="logo">🛡️</span>
-        <div class="brand-text">
-          <h1>DAXDA AmbientCDS</h1>
-          <p>AWS Communication Developer Services (EUM SMS &bull; RCS &bull; WhatsApp &bull; SES) &bull; Bedrock AgentCore</p>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <div class="brand-row">
+          <div class="brand-mark">D</div>
+          <span class="brand-name">DAXDA AI</span>
+          <button class="icon-btn mobile-only" id="btn-close-sidebar" aria-label="Close sidebar">✕</button>
+        </div>
+        <button class="new-chat-btn" id="btn-new-chat">
+          <span class="plus-icon">+</span>
+          <span>New chat</span>
+        </button>
+      </div>
+
+      <div class="sidebar-section-label">Recents</div>
+      <nav class="chat-history" id="chat-history" aria-label="Chat history"></nav>
+
+      <div class="sidebar-footer">
+        <div class="credit-widget">
+          <div class="credit-header">
+            <span class="status-dot" id="conn-dot"></span>
+            <span id="conn-label">Free Preview</span>
+          </div>
+          <div class="credit-sub" id="credit-sub">5 demo prompts remaining</div>
+          <button class="upgrade-btn" id="btn-open-pricing">Buy Compute Credits</button>
+        </div>
+
+        <div class="sidebar-links">
+          <button class="sidebar-link-btn" id="btn-open-api">⚙ API Key &amp; Endpoint</button>
+          <a class="sidebar-link-btn" href="simulator.html">↗ AmbientCDS Simulator</a>
         </div>
       </div>
-      <div class="header-actions">
-        <button class="btn btn-primary" id="btn-full-flow">⚡ Run Full Omnichannel Journey</button>
-        <button class="btn btn-secondary" id="btn-reset">🔄 Reset State</button>
-      </div>
-    </header>
+    </aside>
 
-    <!-- Patient Context Bar -->
-    <div class="patient-bar">
-      <div class="patient-item"><strong>Patient:</strong> <span id="pat-name">Alex Morgan</span></div>
-      <div class="patient-item"><strong>Medication:</strong> <span id="pat-med">Metformin HCL 500mg</span></div>
-      <div class="patient-item"><strong>Phone:</strong> <span id="pat-phone">+1 (614) 555-0144</span></div>
-      <div class="patient-item"><strong>Email:</strong> <span id="pat-email">alex.morgan@example.com</span></div>
-      <div class="patient-item"><strong>Active Channel:</strong> <span class="badge" id="pat-channel">SMS</span></div>
-      <div class="patient-item"><strong>Status:</strong> <span class="badge badge-accent" id="pat-status">Ready</span></div>
+    <!-- Main Chat Area -->
+    <div class="main-pane">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-only" id="btn-open-sidebar" aria-label="Open sidebar">☰</button>
+          <div class="model-picker">
+            <select id="model-select" aria-label="Select DAXDA model">
+              <option value="daxda-cl16-4" data-credits="1">DAXDA Cl(16,4) Verified · 1 credit</option>
+              <option value="daxda-deep-reasoning" data-credits="25">DAXDA Deep Reasoning · 25 credits</option>
+              <option value="daxda-audit" data-credits="1">DAXDA Security &amp; Audit · 1 credit</option>
+            </select>
+          </div>
+          <span class="invariant-pill" title="Nicole Protocol Cl(16,4) Fail-Closed Gate">● Cl(16,4) Gate Active</span>
+        </div>
+
+        <div class="topbar-right">
+          <button class="topbar-cta" id="btn-topbar-pricing">Get Credits ($10+)</button>
+        </div>
+      </header>
+
+      <main class="chat-viewport" id="chat-viewport">
+        <!-- Empty / Welcome State -->
+        <section class="welcome-screen" id="welcome-screen">
+          <div class="welcome-badge">DAXDA.AI · VERIFIED COMPUTE</div>
+          <h1>What can I help you build or verify?</h1>
+          <p class="welcome-sub">
+            Deterministic Clifford <code>Cl(16,4)</code> reasoning and metered compute—pay only for what you use via Stripe.
+          </p>
+
+          <div class="starter-grid">
+            <button class="starter-card" data-prompt="Explain how DAXDA's Cl(16,4) fail-closed containment gate prevents prompt injection.">
+              <div class="starter-title">Cl(16,4) Containment Gate</div>
+              <div class="starter-desc">How geometric invariants block unauthorized agent execution</div>
+            </button>
+            <button class="starter-card" data-prompt="Compare the $10, $50, and $250 DAXDA compute credit plans and what each covers.">
+              <div class="starter-title">Compute Credit Plans</div>
+              <div class="starter-desc">Compare 12,500 credits, 65,000 credits, and Dedicated Xeon</div>
+            </button>
+            <button class="starter-card" data-prompt="Audit this system prompt for data exfiltration and jailbreak risks.">
+              <div class="starter-title">Audit an Agent Prompt</div>
+              <div class="starter-desc">Run a fail-closed security check on agent instructions</div>
+            </button>
+            <button class="starter-card" data-prompt="Design an AWS Lambda + Stripe webhook architecture for automatic API key issuance.">
+              <div class="starter-title">AWS + Stripe Architecture</div>
+              <div class="starter-desc">Plan metered API billing and automatic credit fulfillment</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- Active Message Thread -->
+        <section class="message-list hidden" id="message-list" aria-live="polite"></section>
+      </main>
+
+      <!-- Composer -->
+      <div class="composer-wrap">
+        <form class="composer-box" id="composer-form">
+          <textarea
+            id="prompt-input"
+            rows="1"
+            placeholder="Message DAXDA AI..."
+            autocomplete="off"
+          ></textarea>
+          <div class="composer-actions">
+            <span class="composer-hint">Enter to send · Shift+Enter for new line</span>
+            <button type="submit" class="send-btn" id="btn-send" aria-label="Send message">↑</button>
+          </div>
+        </form>
+        <div class="composer-footnote">
+          Payments processed securely via Stripe (<code>daxda.ai</code>). Connect an API key or buy credits anytime.
+        </div>
+      </div>
     </div>
-
-    <!-- 4-Channel Grid -->
-    <main class="channels-grid">
-      <!-- 1. SMS Phone -->
-      <section class="device-card">
-        <div class="device-header">
-          <span class="icon">💬</span>
-          <div class="device-title">
-            <h3>AWS EUM SMS</h3>
-            <span>Step 1: Proactive Adherence Prompt</span>
-          </div>
-          <button class="btn-micro" id="btn-step1">Send SMS</button>
-        </div>
-        <div class="phone-screen sms-screen">
-          <div class="chat-header">AWS End User Messaging</div>
-          <div class="messages-container" id="sms-feed">
-            <div class="chat-placeholder">Awaiting outbound SMS trigger...</div>
-          </div>
-          <div class="quick-input-bar">
-            <button class="chip-btn" id="sms-reply-1">Reply "1" (Schedule)</button>
-            <button class="chip-btn" id="sms-reply-2">Reply "2" (Consult)</button>
-          </div>
-        </div>
-      </section>
-
-      <!-- 2. RCS Phone -->
-      <section class="device-card">
-        <div class="device-header">
-          <span class="icon">✨</span>
-          <div class="device-title">
-            <h3>AWS EUM RCS</h3>
-            <span>Step 2: Rich Card & Action Chips</span>
-          </div>
-          <button class="btn-micro" id="btn-step2">Upgrade to RCS</button>
-        </div>
-        <div class="phone-screen rcs-screen">
-          <div class="chat-header">RCS Verified Agent: DAXDA Care</div>
-          <div class="messages-container" id="rcs-feed">
-            <div class="chat-placeholder">Awaiting RCS rich card escalation...</div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 3. WhatsApp Phone (Meta Cloud API) -->
-      <section class="device-card">
-        <div class="device-header">
-          <span class="icon">📱</span>
-          <div class="device-title">
-            <h3>AWS EUM WhatsApp</h3>
-            <span>Step 3: Bedrock Conversational AI</span>
-          </div>
-          <button class="btn-micro" id="btn-step3">Open WhatsApp</button>
-        </div>
-        <div class="phone-screen whatsapp-screen">
-          <div class="wa-header">
-            <span class="wa-avatar">💊</span>
-            <div class="wa-meta">
-              <strong>DAXDA Care AI ✔️</strong>
-              <span>Verified Business Account</span>
-            </div>
-          </div>
-          <div class="messages-container" id="wa-feed">
-            <div class="chat-placeholder">Awaiting WhatsApp consultation...</div>
-          </div>
-          <div class="chat-input-row">
-            <input type="text" id="wa-input" placeholder="Ask Bedrock AgentCore...">
-            <button id="wa-send">➤</button>
-          </div>
-        </div>
-      </section>
-
-      <!-- 4. SES Email Client -->
-      <section class="device-card">
-        <div class="device-header">
-          <span class="icon">✉️</span>
-          <div class="device-title">
-            <h3>Amazon SES</h3>
-            <span>Step 4: Clinical Summary & Fast-Pass</span>
-          </div>
-          <button class="btn-micro" id="btn-step4">Dispatch SES</button>
-        </div>
-        <div class="desktop-screen email-screen">
-          <div class="email-client-header">Inbox (alex.morgan@example.com)</div>
-          <div class="email-feed" id="email-feed">
-            <div class="chat-placeholder">Awaiting Amazon SES confirmation dispatch...</div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- Bottom Telemetry Console -->
-    <footer class="telemetry-bar">
-      <div class="telemetry-col">
-        <h4>🧠 Amazon Bedrock AgentCore Trace</h4>
-        <div class="log-box" id="bedrock-logs">
-          <div>[Bedrock AgentCore] Initialized with model: anthropic.claude-3-5-sonnet-20241022-v2:0</div>
-          <div>[Action Groups] Registered: pharmacy_inventory_lookup, schedule_pickup_slot, check_drug_interactions</div>
-        </div>
-      </div>
-      <div class="telemetry-col">
-        <h4>⚖️ DAXDA HIPAA Sentinel PEP (Fail-Closed Governance)</h4>
-        <div class="log-box" id="governance-logs">
-          <div>[DAXDA Sentinel] Regulatory PEP Active: HIPAA_HITECH_SEC_164</div>
-          <div>[PHI Redaction] Automated SSN & Payment Card masking operational.</div>
-        </div>
-      </div>
-    </footer>
   </div>
 
-  <script src="app.js"></script>
+  <!-- Pricing & Compute Credits Modal -->
+  <div class="modal-backdrop hidden" id="pricing-modal" role="dialog" aria-modal="true" aria-labelledby="pricing-title">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="pricing-title">Buy DAXDA Compute Credits</h2>
+          <p class="modal-sub">Instant card checkout via Stripe. Funds settle directly to DAXDA AI, LLC.</p>
+        </div>
+        <button class="icon-btn" data-close="pricing-modal" aria-label="Close pricing">✕</button>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="plan-card">
+          <div class="plan-tier">Starter</div>
+          <div class="plan-price">$10<span> one-time</span></div>
+          <div class="plan-credits">12,500 Compute Credits</div>
+          <ul class="plan-features">
+            <li>12,500 standard queries (1 credit each)</li>
+            <li>500 Deep Reasoning turns (25 credits each)</li>
+            <li>Cl(16,4) Merkle proofs · no subscription</li>
+          </ul>
+          <a
+            class="plan-btn"
+            href="https://buy.stripe.com/aFacN6ckFgrb5SVbWP5wI00"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Checkout with Stripe — $10</a>
+        </div>
+
+        <div class="plan-card plan-featured">
+          <div class="plan-badge">Most Popular</div>
+          <div class="plan-tier">Pro Pack</div>
+          <div class="plan-price">$50<span> one-time</span></div>
+          <div class="plan-credits">65,000 Compute Credits</div>
+          <ul class="plan-features">
+            <li>65,000 standard queries (1 credit each)</li>
+            <li>2,600 Deep Reasoning turns (25 credits each)</li>
+            <li>+4% bonus credits · priority evaluation</li>
+          </ul>
+          <a
+            class="plan-btn plan-btn-primary"
+            href="https://buy.stripe.com/aFa4gA0BXej3chjaSL5wI01"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Checkout with Stripe — $50</a>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-tier">Dedicated Xeon</div>
+          <div class="plan-price">$250<span> / week</span></div>
+          <div class="plan-credits">20-Thread Xeon W-2150B</div>
+          <ul class="plan-features">
+            <li>Dedicated 64GB DDR4 ECC substrate</li>
+            <li>Priority Cl(16,4) matrix execution</li>
+            <li>Direct enterprise SLA &amp; support</li>
+          </ul>
+          <a
+            class="plan-btn"
+            href="https://buy.stripe.com/3cI7sM98t0sd6WZ2mf5wI02"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Reserve via Stripe — $250</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- API Key & Endpoint Modal -->
+  <div class="modal-backdrop hidden" id="api-modal" role="dialog" aria-modal="true" aria-labelledby="api-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="api-title">Connect DAXDA API Key</h2>
+          <p class="modal-sub">Already purchased credits? Enter your API key and backend endpoint below.</p>
+        </div>
+        <button class="icon-btn" data-close="api-modal" aria-label="Close API settings">✕</button>
+      </div>
+
+      <form id="api-form" class="api-form">
+        <label class="field-label" for="api-endpoint-input">Chat API Endpoint URL</label>
+        <input
+          id="api-endpoint-input"
+          type="url"
+          class="text-input"
+          placeholder="https://your-api-id.execute-api.us-east-1.amazonaws.com/chat"
+        />
+
+        <label class="field-label" for="api-key-input">DAXDA API Key</label>
+        <input
+          id="api-key-input"
+          type="password"
+          class="text-input"
+          placeholder="dax_live_..."
+        />
+
+        <div class="api-form-actions">
+          <button type="button" class="btn-ghost" id="btn-clear-api">Disconnect</button>
+          <button type="submit" class="plan-btn plan-btn-primary">Save Connection</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="chat.js"></script>
 </body>
 </html>
