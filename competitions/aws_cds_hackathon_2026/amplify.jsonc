@@ -1,0 +1,9 @@
+{
+  // AWS Amplify Gen 3 configuration for DAXDA AmbientCDS static web simulator
+  "name": "daxda-next-gen",
+  "deploy": {
+    "install": "true",
+    "build": "true",
+    "output_directory": "web_simulator/static"
+  }
+}
