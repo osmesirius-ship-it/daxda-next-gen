@@ -3,7 +3,7 @@
   "name": "daxda-next-gen",
   "deploy": {
     "install": "true",
-    "build": "true",
-    "output_directory": "web_simulator/static"
+    "build": "mkdir -p dist && cp -r web_simulator/static/* dist/",
+    "output_directory": "dist"
   }
 }
