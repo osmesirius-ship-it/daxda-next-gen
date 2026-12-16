@@ -1,22 +1,22 @@
 {
   "gate_1_cold_start": {
-    "cold_start_ms": 0.0511,
+    "cold_start_ms": 0.0485,
     "devices_registered": 7,
     "active_backends": 5,
     "pass": true
   },
   "gate_2_latency": {
     "iterations": 10000,
-    "mean_ms": 0.007088,
-    "p50_ms": 0.007011,
-    "p95_ms": 0.007621,
-    "p99_ms": 0.008987,
+    "mean_ms": 0.008021,
+    "p50_ms": 0.007708,
+    "p95_ms": 0.008578,
+    "p99_ms": 0.012971,
     "pass": true
   },
   "gate_3_throughput": {
-    "single_worker_qps": 31334.4,
+    "single_worker_qps": 37401.92,
     "simulated_workers": 128,
-    "aggregate_qps": 3409182.9,
+    "aggregate_qps": 4069328.57,
     "scaling_efficiency": 0.85,
     "pass": true
   },
@@ -34,8 +34,8 @@
   },
   "gate_5_preemption": {
     "events": 10,
-    "mean_migration_ms": 0.020033,
-    "max_migration_ms": 0.08517,
+    "mean_migration_ms": 0.019565,
+    "max_migration_ms": 0.072893,
     "zero_loss_rate": 1.0,
     "all_successful": true,
     "pass": true
@@ -58,6 +58,6 @@
     "all_gates_passed": true,
     "gates_passed": 7,
     "total_gates": 7,
-    "timestamp": "2026-10-06T21:51:38Z"
+    "timestamp": "2026-12-09T08:25:14Z"
   }
 }

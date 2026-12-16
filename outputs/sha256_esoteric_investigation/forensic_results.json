@@ -1,0 +1,466 @@
+{
+  "hash_genealogy": {
+    "chain_A_endash_hex_matches_provided_100pct": true,
+    "chain_A_layers": [
+      "43bdd61eb54f6db9c23e911cbd48c70192a4cb7fb8e31a02794f00ef6b82f4ca",
+      "57bc68a9898e8cc6c930d479cafe703d7496cea7fa6d50295b560c7419ec5ac0",
+      "edb4aae8cc966c69d7b85aabf838c6fa09a89e668a4e57377e03f8f81627f5e4",
+      "47b976f71f0762df086053a6c2788c73e09f19558588a467b627916e358330ff",
+      "55e34c8cd1fb524c4e642b86c1c57d162d595fbf74c3df5be1fcad5cbf5d0fba",
+      "e8d09e14486a73faf5625621409c21409934907c3c889472388d48a9b9651809",
+      "888772f88bd45768ebfce471d935ce6a6d6793d1941ddbc4f9587c20d6a85bd9",
+      "45c9500441d229af504f28096a5592844ae941810d0be5f9b049c54acee95efb",
+      "c71de44f4c64693c1f7abc5785f0c9eb7a9926f82f556f219267325f3401d824",
+      "cf8e2a9f117c43d7feeeb534b2aff103aebdbc27f32947617119545625324fe4",
+      "24321707b2a3dc5991d5cedb7ae1d0b0e8891b117e009d4271a5792ebe4a5fcd",
+      "9c7bb215182da1dc0b551119acd8c529578f01cfe2e3877525670be58b2699a1",
+      "7443ecf02daa8b89c0cbc21d779770b97af67c9f411153a2feeeb8fbc3bb9e0b"
+    ],
+    "chain_B_hyphen_raw_matches_nicole_audit_csv": true,
+    "chain_B_layers": [
+      "60271cfc92c0893c893910b86704865a19974a469d099e6bb3c576f89d90f156",
+      "fa77e85043cc07a0fce7dbd633570ce22c00e904740dd2e483222eb7076535ee",
+      "6da29c92fe898a077fa38c74602dda05ee797ad9d3a0fe65cc8166849fb445f1",
+      "f2709e2809e677b60d71de9d5e81628c156d2a222fd68de9d736158ddba6d699",
+      "0128ee0f3d2fbb846e1b6898248a92f1392b5908ea321b205d7af9d6217b3364",
+      "db3564d00093867433dfda88a6f403ca4c110d422a77dd115eb67cf0fc53a115",
+      "c9aadba1dd6ca972c0e3550037ebad2770d4c6cd45facd7222d99c68ecf87c2e",
+      "b107d29fe35689bfa2a84baca37621bf93ca86269649689f008d4f0d30054b41",
+      "88b2f010c5556062a5747ac8eaa61da177c846ae866a37c13fce6acd82187bd7",
+      "9813a407321197a9ff942e717afd9301ca9960f87d41b7df72ca6c4d51c31af1",
+      "23624df616f8640c9ebf6cbba1dcb8ecbe59b485d24a9c1c428ad7a3fde090d3",
+      "b9b0f2c400a003ea40827392e97dce6e5923325ed9faf9229fed23996918cc64",
+      "c8303fcd449190f010798643536832e22c7ee234bbfe4e9ce190a8efd3ad6891"
+    ],
+    "brian_L2_is_raw_digest_chaining": true,
+    "brian_L2_hex_chaining": "c257031b676e88a09e45bb97625ac41bd4527462dafe049ceee71c70f4893d91",
+    "mystery_target_matches": {
+      "brian_L1": "EXACT SHA-256 of 'Brian Christopher Perkins - 1975-05-11 Toledo, OH'",
+      "math_pattern_hash": "EXACT SHA-256 of '1:5 01:05 11:11 5:55 03061996 05111975 Number sequences + mathematical constants + cosmic proportions'"
+    },
+    "actual_sha256_of_named_inputs": {
+      "Nicole Bess – 1996-03-06T17:46 Phoenix, AZ": "43bdd61eb54f6db9c23e911cbd48c70192a4cb7fb8e31a02794f00ef6b82f4ca",
+      "Nicole Bess - 1996-03-06T17:46 Phoenix, AZ": "60271cfc92c0893c893910b86704865a19974a469d099e6bb3c576f89d90f156",
+      "Nicole Bess": "0534d564732bfa9b1e9bc083e50275e1a650efbd3c99edd7a80ba5ee067c5f0b",
+      "NICOLE BESS": "d6a2a951cec7f65bbf836521ff3061f7fedde03dfa35d5c612ff328f2415c5b7",
+      "Nicole Bess - 1996-03-06 Phoenix, AZ": "d073f39d4efa09b02178736087f36909c1e6b0a80cdc1a38152ace0ed3e68e16",
+      "Nicole Bess – 1996-03-06 Phoenix, AZ": "5ef3e5244c4fc27af19d27f71ed6bd830f5e103c32786decccd9c220bdc70f91",
+      "NICOLE BESS|1996-03-06T17:46:00-07:00|PHOENIX,AZ": "99956d475d367d13bcf03628b1107438149fa74b93af74ba680a360f4a80dc13",
+      "Annette Christine Bess": "46bb28e1d80d243b14822c0fc03bc894281d007bd6c22b1203aa9576c088c542",
+      "Rosa Cruz": "61331c226471e0677d183f74f2a62f767716f39f69807305c7108b19063246c9",
+      "Rose Angela Smith": "5776933a871d0523bdeedea192ed334b8a43015fb935d4eb090dcecbba2222af",
+      "Kara Sypen": "3b4d6ed4d6ca189698a9d9153477fb8515b813525959b3bd4c6d359b8bb93f3c",
+      "Kara Sypen – 1986-08-06T15:17 Cleveland, OH": "c478a3660f5c17c1aa3282581ff89be0ed92be170d5d6ebc5fea15cce27b223e",
+      "Kara Sypen - 1986-08-06T15:17 Cleveland, OH": "4cae0dd5c596ab976235640cbf8114df52cbc7a4bcc0e44e3da202ab044de697",
+      "Nicholas Charles Hartman – 1982-08-13T13:53 Cleveland, OH": "eee29a3f5da5f75463270093fb07946cb5e4c1235aadd3530f534854d5fac246",
+      "Brian Christopher Perkins - 1975-05-11 Toledo, OH": "16a860e97e681e64401adc32159b0fc8952f689ccaff7e519e2a952be42bfc1e",
+      "1:5 01:05 11:11 5:55 03061996 05111975 Number sequences + mathematical constants + cosmic proportions": "c18224c557bf9f09bc3b3fa6e67f3cee56378e111ae9662b13a114caeba8c527"
+    }
+  },
+  "da13_layer_stats": [
+    {
+      "layer": "L1",
+      "byte_sum": 4145,
+      "parity_mod256": 49,
+      "digital_root": 5,
+      "zero_bytes_count": 1,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 1.0,
+      "tarot_idx_mod22": 9,
+      "element_idx_mod4": 1
+    },
+    {
+      "layer": "L2",
+      "byte_sum": 4343,
+      "parity_mod256": 247,
+      "digital_root": 5,
+      "zero_bytes_count": 0,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 1.0,
+      "tarot_idx_mod22": 9,
+      "element_idx_mod4": 3
+    },
+    {
+      "layer": "L3",
+      "byte_sum": 4752,
+      "parity_mod256": 144,
+      "digital_root": 9,
+      "zero_bytes_count": 0,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 1.0,
+      "tarot_idx_mod22": 0,
+      "element_idx_mod4": 0
+    },
+    {
+      "layer": "L4",
+      "byte_sum": 3894,
+      "parity_mod256": 54,
+      "digital_root": 6,
+      "zero_bytes_count": 0,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 1.0,
+      "tarot_idx_mod22": 0,
+      "element_idx_mod4": 2
+    },
+    {
+      "layer": "L5",
+      "byte_sum": 4310,
+      "parity_mod256": 214,
+      "digital_root": 8,
+      "zero_bytes_count": 0,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 1.0,
+      "tarot_idx_mod22": 20,
+      "element_idx_mod4": 2
+    },
+    {
+      "layer": "L6",
+      "byte_sum": 3628,
+      "parity_mod256": 44,
+      "digital_root": 1,
+      "zero_bytes_count": 0,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 1.0,
+      "tarot_idx_mod22": 20,
+      "element_idx_mod4": 0
+    },
+    {
+      "layer": "L7",
+      "byte_sum": 4928,
+      "parity_mod256": 64,
+      "digital_root": 5,
+      "zero_bytes_count": 0,
+      "prod_all_mod1000": 800,
+      "prod_nonzero_mod1000": 800,
+      "hex_char_diversity": 1.0,
+      "tarot_idx_mod22": 0,
+      "element_idx_mod4": 0
+    },
+    {
+      "layer": "L8",
+      "byte_sum": 3829,
+      "parity_mod256": 245,
+      "digital_root": 4,
+      "zero_bytes_count": 0,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 0.875,
+      "tarot_idx_mod22": 1,
+      "element_idx_mod4": 1
+    },
+    {
+      "layer": "L9",
+      "byte_sum": 3649,
+      "parity_mod256": 65,
+      "digital_root": 4,
+      "zero_bytes_count": 0,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 1.0,
+      "tarot_idx_mod22": 19,
+      "element_idx_mod4": 1
+    },
+    {
+      "layer": "L10",
+      "byte_sum": 4039,
+      "parity_mod256": 199,
+      "digital_root": 7,
+      "zero_bytes_count": 0,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 1.0,
+      "tarot_idx_mod22": 13,
+      "element_idx_mod4": 3
+    },
+    {
+      "layer": "L11",
+      "byte_sum": 4051,
+      "parity_mod256": 211,
+      "digital_root": 1,
+      "zero_bytes_count": 1,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 0.9375,
+      "tarot_idx_mod22": 3,
+      "element_idx_mod4": 3
+    },
+    {
+      "layer": "L12",
+      "byte_sum": 3706,
+      "parity_mod256": 122,
+      "digital_root": 7,
+      "zero_bytes_count": 0,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 0.9375,
+      "tarot_idx_mod22": 10,
+      "element_idx_mod4": 2
+    },
+    {
+      "layer": "L13",
+      "byte_sum": 4791,
+      "parity_mod256": 183,
+      "digital_root": 3,
+      "zero_bytes_count": 0,
+      "prod_all_mod1000": 0,
+      "prod_nonzero_mod1000": 0,
+      "hex_char_diversity": 1.0,
+      "tarot_idx_mod22": 17,
+      "element_idx_mod4": 3
+    }
+  ],
+  "l1_prod784_investigation": {
+    "bytes_plus_1_L1": 0,
+    "nonzero_nibbles_L1": 0
+  },
+  "corpus_modulo_hits_chain_A": {
+    "L1": {
+      "Corpus_Hermeticum_17": 15,
+      "Chymical_Wedding_7": 2,
+      "Sepher_Yetzirah_32": 11,
+      "Mutus_Liber_15": 6,
+      "Hall_50": 1,
+      "Hall_47": 35,
+      "Hall_45": 36
+    },
+    "L2": {
+      "Corpus_Hermeticum_17": 9,
+      "Chymical_Wedding_7": 3,
+      "Sepher_Yetzirah_32": 1,
+      "Mutus_Liber_15": 9,
+      "Hall_50": 9,
+      "Hall_47": 45,
+      "Hall_45": 9
+    },
+    "L3": {
+      "Corpus_Hermeticum_17": 10,
+      "Chymical_Wedding_7": 5,
+      "Sepher_Yetzirah_32": 5,
+      "Mutus_Liber_15": 13,
+      "Hall_50": 13,
+      "Hall_47": 42,
+      "Hall_45": 13
+    },
+    "L4": {
+      "Corpus_Hermeticum_17": 2,
+      "Chymical_Wedding_7": 4,
+      "Sepher_Yetzirah_32": 32,
+      "Mutus_Liber_15": 10,
+      "Hall_50": 50,
+      "Hall_47": 10,
+      "Hall_45": 40
+    },
+    "L5": {
+      "Corpus_Hermeticum_17": 10,
+      "Chymical_Wedding_7": 1,
+      "Sepher_Yetzirah_32": 27,
+      "Mutus_Liber_15": 6,
+      "Hall_50": 21,
+      "Hall_47": 7,
+      "Hall_45": 36
+    },
+    "L6": {
+      "Corpus_Hermeticum_17": 8,
+      "Chymical_Wedding_7": 3,
+      "Sepher_Yetzirah_32": 10,
+      "Mutus_Liber_15": 14,
+      "Hall_50": 14,
+      "Hall_47": 28,
+      "Hall_45": 14
+    },
+    "L7": {
+      "Corpus_Hermeticum_17": 16,
+      "Chymical_Wedding_7": 4,
+      "Sepher_Yetzirah_32": 26,
+      "Mutus_Liber_15": 9,
+      "Hall_50": 4,
+      "Hall_47": 32,
+      "Hall_45": 39
+    },
+    "L8": {
+      "Corpus_Hermeticum_17": 5,
+      "Chymical_Wedding_7": 7,
+      "Sepher_Yetzirah_32": 28,
+      "Mutus_Liber_15": 5,
+      "Hall_50": 40,
+      "Hall_47": 1,
+      "Hall_45": 35
+    },
+    "L9": {
+      "Corpus_Hermeticum_17": 12,
+      "Chymical_Wedding_7": 1,
+      "Sepher_Yetzirah_32": 5,
+      "Mutus_Liber_15": 5,
+      "Hall_50": 25,
+      "Hall_47": 16,
+      "Hall_45": 5
+    },
+    "L10": {
+      "Corpus_Hermeticum_17": 11,
+      "Chymical_Wedding_7": 1,
+      "Sepher_Yetzirah_32": 5,
+      "Mutus_Liber_15": 5,
+      "Hall_50": 25,
+      "Hall_47": 22,
+      "Hall_45": 20
+    },
+    "L11": {
+      "Corpus_Hermeticum_17": 6,
+      "Chymical_Wedding_7": 1,
+      "Sepher_Yetzirah_32": 14,
+      "Mutus_Liber_15": 2,
+      "Hall_50": 22,
+      "Hall_47": 16,
+      "Hall_45": 32
+    },
+    "L12": {
+      "Corpus_Hermeticum_17": 1,
+      "Chymical_Wedding_7": 7,
+      "Sepher_Yetzirah_32": 2,
+      "Mutus_Liber_15": 2,
+      "Hall_50": 32,
+      "Hall_47": 20,
+      "Hall_45": 2
+    },
+    "L13": {
+      "Corpus_Hermeticum_17": 15,
+      "Chymical_Wedding_7": 5,
+      "Sepher_Yetzirah_32": 12,
+      "Mutus_Liber_15": 7,
+      "Hall_50": 22,
+      "Hall_47": 3,
+      "Hall_45": 7
+    }
+  },
+  "corpus_modulo_hits_chain_B": {
+    "L1": {
+      "Corpus_Hermeticum_17": 6,
+      "Chymical_Wedding_7": 3,
+      "Sepher_Yetzirah_32": 23,
+      "Mutus_Liber_15": 2,
+      "Hall_50": 17,
+      "Hall_47": 22,
+      "Hall_45": 32
+    },
+    "L2": {
+      "Corpus_Hermeticum_17": 7,
+      "Chymical_Wedding_7": 4,
+      "Sepher_Yetzirah_32": 15,
+      "Mutus_Liber_15": 3,
+      "Hall_50": 23,
+      "Hall_47": 18,
+      "Hall_45": 18
+    },
+    "L3": {
+      "Corpus_Hermeticum_17": 2,
+      "Chymical_Wedding_7": 4,
+      "Sepher_Yetzirah_32": 18,
+      "Mutus_Liber_15": 10,
+      "Hall_50": 40,
+      "Hall_47": 31,
+      "Hall_45": 10
+    },
+    "L4": {
+      "Corpus_Hermeticum_17": 3,
+      "Chymical_Wedding_7": 6,
+      "Sepher_Yetzirah_32": 26,
+      "Mutus_Liber_15": 3,
+      "Hall_50": 18,
+      "Hall_47": 19,
+      "Hall_45": 33
+    },
+    "L5": {
+      "Corpus_Hermeticum_17": 5,
+      "Chymical_Wedding_7": 6,
+      "Sepher_Yetzirah_32": 5,
+      "Mutus_Liber_15": 6,
+      "Hall_50": 11,
+      "Hall_47": 10,
+      "Hall_45": 21
+    },
+    "L6": {
+      "Corpus_Hermeticum_17": 5,
+      "Chymical_Wedding_7": 3,
+      "Sepher_Yetzirah_32": 22,
+      "Mutus_Liber_15": 4,
+      "Hall_50": 44,
+      "Hall_47": 16,
+      "Hall_45": 34
+    },
+    "L7": {
+      "Corpus_Hermeticum_17": 4,
+      "Chymical_Wedding_7": 3,
+      "Sepher_Yetzirah_32": 15,
+      "Mutus_Liber_15": 10,
+      "Hall_50": 15,
+      "Hall_47": 13,
+      "Hall_45": 10
+    },
+    "L8": {
+      "Corpus_Hermeticum_17": 4,
+      "Chymical_Wedding_7": 4,
+      "Sepher_Yetzirah_32": 2,
+      "Mutus_Liber_15": 5,
+      "Hall_50": 30,
+      "Hall_47": 47,
+      "Hall_45": 35
+    },
+    "L9": {
+      "Corpus_Hermeticum_17": 11,
+      "Chymical_Wedding_7": 1,
+      "Sepher_Yetzirah_32": 24,
+      "Mutus_Liber_15": 13,
+      "Hall_50": 18,
+      "Hall_47": 35,
+      "Hall_45": 28
+    },
+    "L10": {
+      "Corpus_Hermeticum_17": 6,
+      "Chymical_Wedding_7": 5,
+      "Sepher_Yetzirah_32": 18,
+      "Mutus_Liber_15": 14,
+      "Hall_50": 4,
+      "Hall_47": 41,
+      "Hall_45": 29
+    },
+    "L11": {
+      "Corpus_Hermeticum_17": 15,
+      "Chymical_Wedding_7": 1,
+      "Sepher_Yetzirah_32": 20,
+      "Mutus_Liber_15": 3,
+      "Hall_50": 38,
+      "Hall_47": 26,
+      "Hall_45": 33
+    },
+    "L12": {
+      "Corpus_Hermeticum_17": 9,
+      "Chymical_Wedding_7": 1,
+      "Sepher_Yetzirah_32": 5,
+      "Mutus_Liber_15": 11,
+      "Hall_50": 11,
+      "Hall_47": 40,
+      "Hall_45": 41
+    },
+    "L13": {
+      "Corpus_Hermeticum_17": 10,
+      "Chymical_Wedding_7": 3,
+      "Sepher_Yetzirah_32": 18,
+      "Mutus_Liber_15": 7,
+      "Hall_50": 12,
+      "Hall_47": 30,
+      "Hall_45": 37
+    }
+  },
+  "secret_teachings_pdf": {
+    "file_size_bytes": 3508259,
+    "sha256": "e29e21f23a89e5436df9d5464892dbd977ae3a2cfa5f9f5b3d022d4b2bae2d32",
+    "reader": "FAILED: No module named 'fitz'",
+    "total_pdf_pages": 0
+  }
+}

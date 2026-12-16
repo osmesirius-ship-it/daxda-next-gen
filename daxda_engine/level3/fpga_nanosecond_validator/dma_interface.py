@@ -1,3 +1,10 @@
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 r"""
 PCIe Gen4 x16 Direct Memory Access (DMA) Descriptor Interface.
 Models ring buffer DMA descriptors, high-bandwidth burst transfers (up to 31.5 GB/s),

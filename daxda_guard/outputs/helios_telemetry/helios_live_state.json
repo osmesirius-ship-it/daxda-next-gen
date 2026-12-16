@@ -1,24 +1,24 @@
 {
   "imf": {
-    "timestamp": "2026-11-29T02:55:00",
-    "bt": 4.22,
-    "bx": -0.32,
-    "by": 1.52,
-    "bz": -3.93,
+    "timestamp": "2026-12-05T20:47:00",
+    "bt": 6.83,
+    "bx": 0.49,
+    "by": -3.29,
+    "bz": -5.96,
     "reconnection_active": true,
-    "reconnection_energy_index": 1.979
+    "reconnection_energy_index": 2.472
   },
   "solar_wind": {
-    "timestamp": "2026-11-29T02:56:00",
-    "speed_km_s": 503.5,
-    "density_p_cm3": 2.48,
-    "temp_k": 96329.0,
-    "dynamic_pressure_npa": 1.052
+    "timestamp": "2026-12-05T20:47:00",
+    "speed_km_s": 414.8,
+    "density_p_cm3": 0.43,
+    "temp_k": 67735.0,
+    "dynamic_pressure_npa": 0.124
   },
   "solar_flare": {
-    "timestamp": "2026-11-30T02:54:00Z",
-    "xray_flux": 5.688237365575333e-07,
-    "flare_tier": "B5.7",
+    "timestamp": "2026-12-06T20:45:00Z",
+    "xray_flux": 5.643352096740273e-07,
+    "flare_tier": "B5.6",
     "threat_level": "QUIET_SOLAR_BACKGROUND"
   },
   "geomagnetic": {
@@ -27,21 +27,21 @@
     "description": "Planetary geomagnetic index Kp=1.0 (Quiet Geomagnetic Conditions)"
   },
   "clifford_manifold": {
-    "grade_0_scalar": 7.0859,
+    "grade_0_scalar": 18.5616,
     "grade_1_vector": [
-      503.5,
+      414.8,
       0.0,
       0.0
     ],
     "grade_2_bivector": [
-      -0.32,
-      1.52,
-      -3.93
+      0.49,
+      -3.29,
+      -5.96
     ],
-    "grade_3_trivector": 0.1073,
-    "manifold_anomaly_norm": 2.323
+    "grade_3_trivector": 0.206,
+    "manifold_anomaly_norm": 2.582
   },
-  "updated_at": "2026-11-30T02:57:55Z",
+  "updated_at": "2026-12-06T20:48:38Z",
   "imagery": {
     "sdo_171": {
       "status": "OK",

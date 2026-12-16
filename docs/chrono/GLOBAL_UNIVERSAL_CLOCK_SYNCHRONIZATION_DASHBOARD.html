@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DAXDA 6-Continent Universal Optical Clock Synchronization Dashboard</title>
+  <style>
+:root {
+  --brand-light: #0284c7;
+  --brand-dark: #38bdf8;
+  --accent: var(--brand-light);
+  --surface: #f8fafc;
+  --card: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #cbd5e1;
+  --kpi-bg: #f1f5f9;
+
+  @media (prefers-color-scheme: dark) {
+    --accent: var(--brand-dark);
+    --surface: #070c17;
+    --card: #111827;
+    --ink: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --kpi-bg: #0f172a;
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --accent: light-dark(var(--brand-light), var(--brand-dark));
+  }
+
+  color-scheme: light dark;
+  accent-color: var(--accent);
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background: var(--surface);
+  color: var(--ink);
+  line-height: 1.58;
+}
+.wrap { max-width: 1080px; margin: 24px auto 56px; padding: 0 22px; }
+
+.hero {
+  color-scheme: only dark;
+  background: linear-gradient(135deg, #050b16 0%, #0f172a 60%, #172554 100%);
+  color: #f8fafc;
+  accent-color: var(--accent);
+  border: 1.5px solid #334155;
+  border-radius: 18px;
+  padding: 28px 32px;
+  margin-bottom: 22px;
+}
+.hero h1 { margin: 8px 0 10px; font-size: 1.95rem; color: #ffffff; line-height: 1.18; }
+.pill {
+  display: inline-block; padding: 4px 11px; border-radius: 999px;
+  font-size: 0.74rem; font-weight: 800; text-transform: uppercase;
+  background: #0c2b48; color: #7dd3fc; border: 1px solid #0284c7; margin-right: 6px;
+}
+
+.kpi-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 14px; margin: 18px 0 24px;
+}
+.kpi-card {
+  background: var(--card); border: 1.5px solid var(--border);
+  border-radius: 14px; padding: 16px 18px;
+}
+.kpi-val { font-size: 1.65rem; font-weight: 900; color: var(--accent); margin: 4px 0; }
+.kpi-lbl { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+
+.panel {
+  background: var(--card); border: 1.5px solid var(--border);
+  border-radius: 16px; padding: 22px 26px; margin-bottom: 24px;
+}
+
+.table-wrapper {
+  overflow: auto; max-inline-size: 100%; container-type: inline-size;
+  border: 1px solid var(--border); border-radius: 12px; margin-top: 12px;
+}
+table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.85rem; }
+thead { position: sticky; inset-block-start: 0; z-index: 1; background: var(--card); }
+th, td { text-align: left; padding: 9px 11px; border-bottom: 1px solid var(--border); }
+tbody th { position: sticky; inset-inline-start: 0; background: var(--card); }
+
+@container (width < 600px) {
+  table, thead, tbody, tr, th, td { display: block; }
+  thead { display: none; }
+  tr { margin-block-end: 1rem; border: 1px solid var(--border); }
+  tbody th { position: sticky; inset-block-start: 0; z-index: 2; }
+  td:nth-child(2)::before { content: var(--label-2) ": "; font-weight: 700; }
+  td:nth-child(3)::before { content: var(--label-3) ": "; font-weight: 700; }
+  td:nth-child(4)::before { content: var(--label-4) ": "; font-weight: 700; }
+  td:nth-child(5)::before { content: var(--label-5) ": "; font-weight: 700; }
+  td:nth-child(6)::before { content: var(--label-6) ": "; font-weight: 700; }
+}
+
+@page { size: letter; margin: 0.52in; }
+@media print {
+  body { background: #ffffff !important; color: #0f172a !important; }
+  .wrap { max-width: 100%; margin: 0; padding: 0; }
+  .hero, svg { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .table-wrapper { overflow: visible !important; }
+  thead, tbody th { position: static !important; }
+}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <span class="pill">Live Simulation Complete</span>
+      <span class="pill">6 Continents + LEO 1,550 nm Laser Ring</span>
+      <span class="pill">BFT Spoof Quarantine Verified</span>
+      <h1>Global Continental Universal Clock Synchronization (`DAXDA-UTC-REALTIME`)</h1>
+      <p style="color:#cbd5e1;margin:0 0 10px;">
+        24-hour (`288` epochs) planetary metrology run locking North America (`NIST`), South America (`ONRJ`), Europe (`PTB`), Africa (`NMISA`), Asia (`NICT`), and Oceania (`NMIA`) onto a single relativistic geoid coordinate clock (`TT / W_0`) using optical lattice clocks, crystal frequency combs, Sagnac/tidal compensation, and DAXDA BFT consensus.
+      </p>
+      <div style="font-size:0.82rem;color:#94a3b8;">
+        <strong>Campaign SHA-256 Receipt:</strong> <code>acd968c51786a020239d179de20cebfedc266e022c3f4826b9cbf8edfc2553d5</code>
+      </div>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-lbl">DAXDA 6-Continent Lock (RMS)</div>
+        <div class="kpi-val">0.628 fs</div>
+        <div style="font-size:0.83rem;color:var(--muted);">Peak: 3.06 fs (`10⁻¹⁵ s` scale!)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-lbl">Precision Gain vs Legacy GNSS</div>
+        <div class="kpi-val">3,255,884x</div>
+        <div style="font-size:0.83rem;color:var(--muted);">Legacy GPS RMS: 2044.3 ps</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-lbl">+42 ns Spoof Attack Quarantined</div>
+        <div class="kpi-val">25/25</div>
+        <div style="font-size:0.83rem;color:var(--muted);">0.00 ns global clock pull (vs +7.0 ns GNSS!)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-lbl">Phase Coherence &amp; Chrono Certs</div>
+        <div class="kpi-val">R = 1.000000</div>
+        <div style="font-size:0.83rem;color:var(--muted);">46/46 HMAC-SHA256 APPROVED</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 style="margin-top:0;">1. Planetary Optical Link Topology &amp; Final T+24h Femtosecond Lock</h2>
+      <svg viewBox="0 0 960 390" role="img" aria-label="6-Continent Optical Clock Synchronization Topology" style="width:100%;height:auto;display:block;border-radius:14px;background:#060b16;margin:14px 0 20px;">
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <line x1="121.7" y1="54" x2="121.7" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="193.3" y1="54" x2="193.3" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="265.0" y1="54" x2="265.0" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="336.7" y1="54" x2="336.7" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="408.3" y1="54" x2="408.3" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="480.0" y1="54" x2="480.0" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="551.7" y1="54" x2="551.7" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="623.3" y1="54" x2="623.3" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="695.0" y1="54" x2="695.0" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="766.7" y1="54" x2="766.7" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="838.3" y1="54" x2="838.3" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="910.0" y1="54" x2="910.0" y2="354" stroke="#1e293b" stroke-width="1"/><line x1="50" y1="304.0" x2="910" y2="304.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/><line x1="50" y1="254.0" x2="910" y2="254.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/><line x1="50" y1="204.0" x2="910" y2="204.0" stroke="#334155" stroke-width="1"/><line x1="50" y1="154.0" x2="910" y2="154.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/><line x1="50" y1="104.0" x2="910" y2="104.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/>
+    
+      <polygon points="140,95 275,90 295,155 245,195 210,185 155,140" fill="#172554" opacity="0.55" stroke="#1d4ed8" stroke-width="0.8"/>
+      <polygon points="265,205 345,220 365,275 315,335 285,295" fill="#172554" opacity="0.55" stroke="#1d4ed8" stroke-width="0.8"/>
+      <polygon points="465,95 565,88 575,148 475,152" fill="#172554" opacity="0.55" stroke="#1d4ed8" stroke-width="0.8"/>
+      <polygon points="475,165 575,168 590,235 545,295 495,255" fill="#172554" opacity="0.55" stroke="#1d4ed8" stroke-width="0.8"/>
+      <polygon points="580,92 805,95 825,185 695,205 595,165" fill="#172554" opacity="0.55" stroke="#1d4ed8" stroke-width="0.8"/>
+      <polygon points="755,248 865,248 875,305 775,310" fill="#172554" opacity="0.55" stroke="#1d4ed8" stroke-width="0.8"/>
+    
+    <line x1="228.5" y1="137.3" x2="376.7" y2="242.2" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 3" opacity="0.72"/><line x1="228.5" y1="137.3" x2="505.0" y2="116.8" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 3" opacity="0.72"/><line x1="505.0" y1="116.8" x2="547.6" y2="246.9" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 3" opacity="0.72"/><line x1="505.0" y1="116.8" x2="813.2" y2="144.5" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 3" opacity="0.72"/><line x1="813.2" y1="144.5" x2="841.1" y2="260.3" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 3" opacity="0.72"/><line x1="228.5" y1="137.3" x2="813.2" y2="144.5" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 3" opacity="0.72"/><line x1="547.6" y1="246.9" x2="841.1" y2="260.3" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 3" opacity="0.72"/><line x1="90" y1="38.0" x2="870" y2="38.0" stroke="#fde047" stroke-width="2.2"/><text x="480.0" y="23" fill="#fde047" font-size="11" font-weight="800" text-anchor="middle">LEO 1,550 nm InP/InGaAs TWO-WAY OPTICAL LASER RELAY RING (O-TWTFT · Sagnac &amp; Geoid Compensated)</text><line x1="228.5" y1="137.3" x2="228.5" y2="38.0" stroke="#fde047" stroke-width="1.1" stroke-dasharray="2 3" opacity="0.7"/><circle cx="228.5" cy="38.0" r="4" fill="#fde047"/><line x1="376.7" y1="242.2" x2="376.7" y2="38.0" stroke="#fde047" stroke-width="1.1" stroke-dasharray="2 3" opacity="0.7"/><circle cx="376.7" cy="38.0" r="4" fill="#fde047"/><line x1="505.0" y1="116.8" x2="505.0" y2="38.0" stroke="#fde047" stroke-width="1.1" stroke-dasharray="2 3" opacity="0.7"/><circle cx="505.0" cy="38.0" r="4" fill="#fde047"/><line x1="547.6" y1="246.9" x2="547.6" y2="38.0" stroke="#fde047" stroke-width="1.1" stroke-dasharray="2 3" opacity="0.7"/><circle cx="547.6" cy="38.0" r="4" fill="#fde047"/><line x1="813.2" y1="144.5" x2="813.2" y2="38.0" stroke="#fde047" stroke-width="1.1" stroke-dasharray="2 3" opacity="0.7"/><circle cx="813.2" cy="38.0" r="4" fill="#fde047"/><line x1="841.1" y1="260.3" x2="841.1" y2="38.0" stroke="#fde047" stroke-width="1.1" stroke-dasharray="2 3" opacity="0.7"/><circle cx="841.1" cy="38.0" r="4" fill="#fde047"/>
+    
+          <circle cx="228.5" cy="137.3" r="11" fill="#38bdf8" opacity="0.24"/>
+          <circle cx="228.5" cy="137.3" r="6" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
+          <rect x="170.5" y="147.3" width="116" height="32" rx="6" fill="#090f1d" stroke="#38bdf8" stroke-width="1.1" opacity="0.93"/>
+          <text x="228.5" y="160.3" fill="#f8fafc" font-size="9.6" font-weight="800" text-anchor="middle">NAM-NIST (1655m)</text>
+          <text x="228.5" y="172.3" fill="#38bdf8" font-size="8.8" font-weight="700" text-anchor="middle">Lock: -0.27 fs</text>
+        
+          <circle cx="376.7" cy="242.2" r="11" fill="#34d399" opacity="0.24"/>
+          <circle cx="376.7" cy="242.2" r="6" fill="#34d399" stroke="#ffffff" stroke-width="1.5"/>
+          <rect x="318.7" y="252.2" width="116" height="32" rx="6" fill="#090f1d" stroke="#34d399" stroke-width="1.1" opacity="0.93"/>
+          <text x="376.7" y="265.2" fill="#f8fafc" font-size="9.6" font-weight="800" text-anchor="middle">SAM-ONRJ (33m)</text>
+          <text x="376.7" y="277.2" fill="#34d399" font-size="8.8" font-weight="700" text-anchor="middle">Lock: -0.55 fs</text>
+        
+          <circle cx="505.0" cy="116.8" r="11" fill="#a78bfa" opacity="0.24"/>
+          <circle cx="505.0" cy="116.8" r="6" fill="#a78bfa" stroke="#ffffff" stroke-width="1.5"/>
+          <rect x="447.0" y="126.8" width="116" height="32" rx="6" fill="#090f1d" stroke="#a78bfa" stroke-width="1.1" opacity="0.93"/>
+          <text x="505.0" y="139.8" fill="#f8fafc" font-size="9.6" font-weight="800" text-anchor="middle">EUR-PTB (79m)</text>
+          <text x="505.0" y="151.8" fill="#a78bfa" font-size="8.8" font-weight="700" text-anchor="middle">Lock: +0.81 fs</text>
+        
+          <circle cx="547.6" cy="246.9" r="11" fill="#fbbf24" opacity="0.24"/>
+          <circle cx="547.6" cy="246.9" r="6" fill="#fbbf24" stroke="#ffffff" stroke-width="1.5"/>
+          <rect x="489.6" y="256.9" width="116" height="32" rx="6" fill="#090f1d" stroke="#fbbf24" stroke-width="1.1" opacity="0.93"/>
+          <text x="547.6" y="269.9" fill="#f8fafc" font-size="9.6" font-weight="800" text-anchor="middle">AFR-NMISA (1410m)</text>
+          <text x="547.6" y="281.9" fill="#fbbf24" font-size="8.8" font-weight="700" text-anchor="middle">Lock: -0.24 fs</text>
+        
+          <circle cx="813.2" cy="144.5" r="11" fill="#f472b6" opacity="0.24"/>
+          <circle cx="813.2" cy="144.5" r="6" fill="#f472b6" stroke="#ffffff" stroke-width="1.5"/>
+          <rect x="755.2" y="154.5" width="116" height="32" rx="6" fill="#090f1d" stroke="#f472b6" stroke-width="1.1" opacity="0.93"/>
+          <text x="813.2" y="167.5" fill="#f8fafc" font-size="9.6" font-weight="800" text-anchor="middle">ASI-NICT (75m)</text>
+          <text x="813.2" y="179.5" fill="#f472b6" font-size="8.8" font-weight="700" text-anchor="middle">Lock: -0.33 fs</text>
+        
+          <circle cx="841.1" cy="260.3" r="11" fill="#fb923c" opacity="0.24"/>
+          <circle cx="841.1" cy="260.3" r="6" fill="#fb923c" stroke="#ffffff" stroke-width="1.5"/>
+          <rect x="783.1" y="270.3" width="116" height="32" rx="6" fill="#090f1d" stroke="#fb923c" stroke-width="1.1" opacity="0.93"/>
+          <text x="841.1" y="283.3" fill="#f8fafc" font-size="9.6" font-weight="800" text-anchor="middle">OCE-NMIA (98m)</text>
+          <text x="841.1" y="295.3" fill="#fb923c" font-size="8.8" font-weight="700" text-anchor="middle">Lock: +0.09 fs</text>
+        
+  </g>
+</svg>
+      <svg viewBox="0 0 960 310" role="img" aria-label="24-hour logarithmic clock synchronization comparison" style="width:100%;height:auto;display:block;border-radius:14px;background:#070d19;margin:14px 0 20px;">
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="480.0" y="22" fill="#e2e8f0" font-size="12" font-weight="800" text-anchor="middle">24-HOUR CONTINENTAL SYNCHRONIZATION ERROR (LOGARITHMIC SCALE: 1 FEMTOSECOND TO 100 NANOSECONDS)</text>
+    <line x1="84" y1="252.6" x2="926" y2="252.6" stroke="#1e293b" stroke-width="1"/><text x="74" y="256.6" fill="#94a3b8" font-size="10" text-anchor="end">1 fs</text><line x1="84" y1="198.9" x2="926" y2="198.9" stroke="#1e293b" stroke-width="1"/><text x="74" y="202.9" fill="#94a3b8" font-size="10" text-anchor="end">100 fs</text><line x1="84" y1="172.1" x2="926" y2="172.1" stroke="#1e293b" stroke-width="1"/><text x="74" y="176.1" fill="#94a3b8" font-size="10" text-anchor="end">1 ps</text><line x1="84" y1="118.5" x2="926" y2="118.5" stroke="#1e293b" stroke-width="1"/><text x="74" y="122.5" fill="#94a3b8" font-size="10" text-anchor="end">100 ps</text><line x1="84" y1="91.6" x2="926" y2="91.6" stroke="#1e293b" stroke-width="1"/><text x="74" y="95.6" fill="#94a3b8" font-size="10" text-anchor="end">1 ns</text><line x1="84" y1="64.8" x2="926" y2="64.8" stroke="#1e293b" stroke-width="1"/><text x="74" y="68.8" fill="#94a3b8" font-size="10" text-anchor="end">10 ns</text><line x1="84.0" y1="38" x2="84.0" y2="266" stroke="#1e293b" stroke-width="1"/><text x="84.0" y="284" fill="#94a3b8" font-size="10" text-anchor="middle">T+00h</text><line x1="224.3" y1="38" x2="224.3" y2="266" stroke="#1e293b" stroke-width="1"/><text x="224.3" y="284" fill="#94a3b8" font-size="10" text-anchor="middle">T+04h</text><line x1="364.7" y1="38" x2="364.7" y2="266" stroke="#1e293b" stroke-width="1"/><text x="364.7" y="284" fill="#94a3b8" font-size="10" text-anchor="middle">T+08h</text><line x1="505.0" y1="38" x2="505.0" y2="266" stroke="#1e293b" stroke-width="1"/><text x="505.0" y="284" fill="#94a3b8" font-size="10" text-anchor="middle">T+12h</text><line x1="645.3" y1="38" x2="645.3" y2="266" stroke="#1e293b" stroke-width="1"/><text x="645.3" y="284" fill="#94a3b8" font-size="10" text-anchor="middle">T+16h</text><line x1="785.7" y1="38" x2="785.7" y2="266" stroke="#1e293b" stroke-width="1"/><text x="785.7" y="284" fill="#94a3b8" font-size="10" text-anchor="middle">T+20h</text><line x1="926.0" y1="38" x2="926.0" y2="266" stroke="#1e293b" stroke-width="1"/><text x="926.0" y="284" fill="#94a3b8" font-size="10" text-anchor="middle">T+24h</text>
+    
+      <rect x="575.2" y="38" width="70.09999999999991" height="228" fill="#ef4444" opacity="0.16"/>
+      <text x="610.25" y="52" fill="#fca5a5" font-size="9.5" font-weight="800" text-anchor="middle">+42 ns EUR-PTB Spoof Attack</text>
+    
+    <polyline fill="none" stroke="#f43f5e" stroke-width="2.3" points="86.9,125.8 89.9,117.8 92.8,113.1 95.7,109.7 98.6,107.1 101.5,105.0 104.5,103.2 107.4,101.6 110.3,100.3 113.2,99.0 116.2,97.9 119.1,96.9 122.0,96.0 124.9,95.1 127.9,94.3 130.8,93.6 133.7,92.8 136.6,92.2 139.5,91.6 142.5,91.0 145.4,90.4 148.3,89.8 151.3,89.3 154.2,88.8 157.1,88.4 160.0,87.9 162.9,87.5 165.8,87.0 168.8,86.6 171.7,86.2 174.6,85.8 177.6,85.5 180.5,85.1 183.4,84.8 186.3,84.4 189.2,84.1 192.2,83.8 195.1,83.5 198.0,83.2 200.9,82.9 203.9,82.6 206.8,82.3 209.7,82.0 212.7,81.8 215.6,81.5 218.5,81.3 221.4,81.0 224.3,80.8 227.2,80.5 230.2,80.3 233.1,80.1 236.0,79.8 239.0,79.6 241.9,79.4 244.8,79.2 247.7,79.0 250.6,78.8 253.6,78.6 256.5,78.4 259.4,78.2 262.3,78.0 265.3,77.8 268.2,77.6 271.1,77.4 274.0,77.2 277.0,77.0 279.9,76.9 282.8,76.7 285.7,76.5 288.6,76.4 291.6,76.2 294.5,76.0 297.4,75.9 300.4,75.7 303.3,75.6 306.2,75.4 309.1,75.3 312.0,75.1 315.0,75.0 317.9,74.8 320.8,74.7 323.7,74.5 326.7,74.4 329.6,74.2 332.5,74.1 335.4,74.0 338.4,73.8 341.3,73.7 344.2,73.6 347.1,73.4 350.0,73.3 353.0,73.2 355.9,73.1 358.8,72.9 361.8,72.8 364.7,72.7 367.6,72.6 370.5,72.4 373.4,72.3 376.3,72.2 379.3,72.1 382.2,72.0 385.1,71.9 388.1,71.7 391.0,71.6 393.9,71.5 396.8,71.4 399.8,71.3 402.7,71.2 405.6,71.1 408.5,71.0 411.4,70.9 414.4,70.8 417.3,70.7 420.2,70.6 423.2,70.5 426.1,70.4 429.0,70.3 431.9,70.2 434.8,70.1 437.7,70.0 440.7,69.9 443.6,69.8 446.5,69.7 449.5,69.6 452.4,69.5 455.3,69.4 458.2,69.3 461.1,69.2 464.1,69.1 467.0,69.1 469.9,69.0 472.8,68.9 475.8,68.8 478.7,68.7 481.6,68.6 484.5,68.5 487.5,68.5 490.4,68.4 493.3,68.3 496.2,68.2 499.1,68.1 502.1,68.0 505.0,68.0 507.9,67.9 510.9,67.8 513.8,67.7 516.7,67.6 519.6,67.6 522.5,67.5 525.5,67.4 528.4,67.3 531.3,67.3 534.2,67.2 537.2,67.1 540.1,67.0 543.0,66.9 545.9,66.9 548.9,66.8 551.8,66.7 554.7,66.7 557.6,66.6 560.5,66.5 563.5,66.4 566.4,66.4 569.3,66.3 572.3,66.2 575.2,66.2 578.1,66.1 581.0,66.0 583.9,66.0 586.8,65.9 589.8,65.8 592.7,65.8 595.6,65.7 598.6,65.6 601.5,65.6 604.4,65.5 607.3,65.4 610.2,65.4 613.2,65.3 616.1,65.2 619.0,65.2 621.9,65.1 624.9,65.0 627.8,65.0 630.7,64.9 633.7,64.9 636.6,64.8 639.5,64.7 642.4,64.7 645.3,64.6 648.2,64.5 651.2,64.5 654.1,64.4 657.0,64.4 660.0,64.3 662.9,64.2 665.8,64.2 668.7,64.1 671.6,64.1 674.6,64.0 677.5,64.0 680.4,63.9 683.3,63.8 686.3,63.8 689.2,63.7 692.1,63.7 695.0,63.6 698.0,63.6 700.9,63.5 703.8,63.5 706.7,63.4 709.6,63.3 712.6,63.3 715.5,63.2 718.4,63.2 721.4,63.1 724.3,63.1 727.2,63.0 730.1,63.0 733.0,62.9 736.0,62.9 738.9,62.8 741.8,62.8 744.7,62.7 747.7,62.7 750.6,62.6 753.5,62.6 756.4,62.5 759.4,62.5 762.3,62.4 765.2,62.4 768.1,62.3 771.0,62.3 774.0,62.2 776.9,62.2 779.8,62.1 782.8,62.1 785.7,62.0 788.6,62.0 791.5,61.9 794.4,61.9 797.3,61.8 800.3,61.8 803.2,61.7 806.1,61.7 809.1,61.6 812.0,61.6 814.9,61.5 817.8,61.5 820.8,61.4 823.7,61.4 826.6,61.3 829.5,61.3 832.4,61.3 835.4,61.2 838.3,61.2 841.2,61.1 844.2,61.1 847.1,61.0 850.0,61.0 852.9,60.9 855.8,60.9 858.7,60.9 861.7,60.8 864.6,60.8 867.5,60.7 870.5,60.7 873.4,60.6 876.3,60.6 879.2,60.5 882.1,60.5 885.1,60.5 888.0,60.4 890.9,60.4 893.8,60.3 896.8,60.3 899.7,60.3 902.6,60.2 905.5,60.2 908.5,60.1 911.4,60.1 914.3,60.0 917.2,60.0 920.1,60.0 923.1,59.9 926.0,59.9"/>
+    <polyline fill="none" stroke="#fbbf24" stroke-width="2.0" points="86.9,98.7 89.9,95.9 92.8,95.8 95.7,102.1 98.6,98.4 101.5,99.8 104.5,101.3 107.4,97.2 110.3,96.9 113.2,96.5 116.2,93.2 119.1,107.1 122.0,103.5 124.9,96.1 127.9,100.6 130.8,101.1 133.7,94.7 136.6,91.8 139.5,100.8 142.5,99.2 145.4,95.4 148.3,95.9 151.3,92.7 154.2,103.2 157.1,112.9 160.0,94.0 162.9,95.1 165.8,103.0 168.8,94.1 171.7,100.6 174.6,100.1 177.6,95.7 180.5,94.1 183.4,96.8 186.3,96.2 189.2,97.6 192.2,98.1 195.1,97.3 198.0,93.1 200.9,95.6 203.9,101.3 206.8,99.7 209.7,94.0 212.7,96.2 215.6,93.8 218.5,97.6 221.4,95.3 224.3,102.2 227.2,95.4 230.2,90.7 233.1,100.7 236.0,96.1 239.0,104.3 241.9,96.8 244.8,92.1 247.7,99.5 250.6,96.7 253.6,97.2 256.5,102.7 259.4,96.2 262.3,102.2 265.3,93.0 268.2,99.7 271.1,98.1 274.0,94.6 277.0,90.3 279.9,94.1 282.8,98.3 285.7,100.8 288.6,98.8 291.6,96.7 294.5,99.3 297.4,98.5 300.4,94.1 303.3,101.5 306.2,99.5 309.1,91.5 312.0,102.0 315.0,98.5 317.9,96.5 320.8,101.1 323.7,93.7 326.7,97.4 329.6,103.1 332.5,98.0 335.4,97.5 338.4,98.8 341.3,98.0 344.2,92.5 347.1,99.2 350.0,99.8 353.0,98.3 355.9,94.1 358.8,93.4 361.8,97.9 364.7,95.1 367.6,94.1 370.5,98.3 373.4,95.9 376.3,98.2 379.3,95.1 382.2,104.7 385.1,93.8 388.1,99.1 391.0,93.8 393.9,99.7 396.8,95.0 399.8,90.1 402.7,93.5 405.6,93.9 408.5,102.2 411.4,100.3 414.4,95.0 417.3,100.6 420.2,93.8 423.2,96.9 426.1,98.6 429.0,94.2 431.9,95.5 434.8,97.0 437.7,97.6 440.7,98.3 443.6,98.4 446.5,95.5 449.5,97.1 452.4,95.6 455.3,96.9 458.2,98.2 461.1,95.9 464.1,91.7 467.0,110.0 469.9,99.2 472.8,96.1 475.8,102.5 478.7,96.7 481.6,98.1 484.5,94.2 487.5,97.8 490.4,103.0 493.3,107.0 496.2,98.5 499.1,97.2 502.1,102.6 505.0,96.4 507.9,102.8 510.9,94.2 513.8,102.2 516.7,98.6 519.6,96.0 522.5,102.4 525.5,101.1 528.4,101.0 531.3,97.9 534.2,96.5 537.2,94.9 540.1,94.4 543.0,95.4 545.9,93.1 548.9,98.8 551.8,92.7 554.7,94.2 557.6,100.4 560.5,95.9 563.5,97.5 566.4,96.0 569.3,96.9 572.3,92.5 575.2,58.5 578.1,58.6 581.0,58.6 583.9,58.7 586.8,58.7 589.8,58.7 592.7,58.7 595.6,58.5 598.6,58.7 601.5,58.6 604.4,58.6 607.3,58.5 610.2,58.7 613.2,58.3 616.1,58.5 619.0,58.3 621.9,58.7 624.9,58.5 627.8,58.6 630.7,58.7 633.7,58.8 636.6,58.6 639.5,58.6 642.4,58.7 645.3,58.4 648.2,100.7 651.2,99.3 654.1,101.7 657.0,97.5 660.0,105.2 662.9,103.7 665.8,97.0 668.7,95.7 671.6,95.6 674.6,99.0 677.5,100.9 680.4,98.0 683.3,101.2 686.3,99.5 689.2,105.9 692.1,102.8 695.0,102.5 698.0,101.2 700.9,94.8 703.8,97.6 706.7,97.5 709.6,94.4 712.6,99.2 715.5,94.7 718.4,93.7 721.4,94.9 724.3,96.4 727.2,100.9 730.1,101.5 733.0,94.2 736.0,101.8 738.9,98.1 741.8,97.7 744.7,108.1 747.7,106.3 750.6,108.0 753.5,100.2 756.4,114.2 759.4,95.8 762.3,98.3 765.2,106.1 768.1,94.2 771.0,96.8 774.0,97.4 776.9,100.8 779.8,99.5 782.8,95.4 785.7,95.6 788.6,99.4 791.5,92.5 794.4,94.5 797.3,97.5 800.3,93.3 803.2,97.6 806.1,95.0 809.1,98.6 812.0,97.7 814.9,98.1 817.8,95.1 820.8,92.3 823.7,98.7 826.6,98.6 829.5,98.0 832.4,97.9 835.4,100.8 838.3,98.8 841.2,98.4 844.2,101.0 847.1,97.2 850.0,92.4 852.9,101.9 855.8,102.1 858.7,95.2 861.7,93.8 864.6,99.8 867.5,90.5 870.5,95.5 873.4,98.5 876.3,100.7 879.2,96.2 882.1,100.7 885.1,93.2 888.0,99.4 890.9,95.8 893.8,94.4 896.8,95.3 899.7,97.1 902.6,107.5 905.5,94.1 908.5,92.5 911.4,100.2 914.3,101.1 917.2,95.7 920.1,98.8 923.1,98.2 926.0,94.8"/>
+    <polyline fill="none" stroke="#34d399" stroke-width="2.5" points="86.9,264.5 89.9,261.5 92.8,264.6 95.7,258.8 98.6,264.8 101.5,258.6 104.5,262.5 107.4,264.8 110.3,260.0 113.2,260.5 116.2,260.7 119.1,263.3 122.0,259.4 124.9,263.8 127.9,261.3 130.8,261.7 133.7,258.4 136.6,261.6 139.5,259.5 142.5,263.2 145.4,260.4 148.3,255.6 151.3,258.7 154.2,262.9 157.1,264.3 160.0,263.2 162.9,264.8 165.8,264.8 168.8,264.8 171.7,261.5 174.6,262.5 177.6,260.4 180.5,259.9 183.4,262.7 186.3,259.4 189.2,264.0 192.2,262.3 195.1,262.6 198.0,258.4 200.9,257.5 203.9,263.1 206.8,261.9 209.7,264.8 212.7,261.6 215.6,264.8 218.5,263.0 221.4,264.8 224.3,259.5 227.2,254.5 230.2,262.8 233.1,264.8 236.0,260.2 239.0,264.8 241.9,264.8 244.8,262.6 247.7,263.7 250.6,263.4 253.6,260.0 256.5,264.8 259.4,259.7 262.3,259.2 265.3,259.4 268.2,259.0 271.1,264.8 274.0,260.4 277.0,262.0 279.9,258.9 282.8,257.6 285.7,259.1 288.6,256.3 291.6,263.0 294.5,264.8 297.4,259.0 300.4,260.9 303.3,256.9 306.2,258.0 309.1,256.5 312.0,259.7 315.0,264.8 317.9,262.3 320.8,255.8 323.7,261.3 326.7,263.6 329.6,256.1 332.5,259.0 335.4,264.8 338.4,262.4 341.3,264.8 344.2,263.6 347.1,263.3 350.0,264.8 353.0,256.3 355.9,264.8 358.8,260.4 361.8,261.8 364.7,255.3 367.6,264.8 370.5,262.2 373.4,261.7 376.3,261.5 379.3,264.1 382.2,261.2 385.1,258.5 388.1,260.1 391.0,264.7 393.9,261.0 396.8,257.6 399.8,263.3 402.7,258.1 405.6,260.0 408.5,260.3 411.4,264.8 414.4,259.4 417.3,257.8 420.2,264.8 423.2,256.5 426.1,264.8 429.0,263.1 431.9,257.0 434.8,264.2 437.7,263.3 440.7,260.9 443.6,264.8 446.5,264.8 449.5,264.4 452.4,255.6 455.3,257.2 458.2,260.3 461.1,259.6 464.1,255.5 467.0,258.6 469.9,264.8 472.8,260.4 475.8,261.4 478.7,260.4 481.6,259.8 484.5,258.2 487.5,261.3 490.4,254.2 493.3,262.7 496.2,261.6 499.1,261.8 502.1,260.3 505.0,259.4 507.9,257.9 510.9,258.0 513.8,261.9 516.7,253.5 519.6,264.4 522.5,257.4 525.5,263.2 528.4,260.4 531.3,255.1 534.2,259.7 537.2,260.4 540.1,255.8 543.0,255.7 545.9,256.6 548.9,264.8 551.8,261.6 554.7,264.8 557.6,264.8 560.5,260.8 563.5,256.2 566.4,262.7 569.3,264.8 572.3,258.6 575.2,256.2 578.1,250.9 581.0,244.3 583.9,245.0 586.8,245.1 589.8,245.9 592.7,244.7 595.6,244.5 598.6,245.1 601.5,246.5 604.4,247.5 607.3,249.0 610.2,245.9 613.2,243.3 616.1,244.0 619.0,245.8 621.9,244.6 624.9,244.8 627.8,242.9 630.7,242.5 633.7,239.9 636.6,239.6 639.5,241.9 642.4,241.7 645.3,242.5 648.2,262.4 651.2,259.7 654.1,264.3 657.0,256.2 660.0,260.5 662.9,264.8 665.8,256.6 668.7,261.5 671.6,255.7 674.6,263.3 677.5,256.5 680.4,258.1 683.3,264.8 686.3,259.0 689.2,256.2 692.1,261.0 695.0,264.8 698.0,262.9 700.9,254.6 703.8,261.0 706.7,260.1 709.6,263.3 712.6,263.9 715.5,257.8 718.4,262.6 721.4,264.8 724.3,258.1 727.2,264.8 730.1,263.0 733.0,264.8 736.0,262.6 738.9,264.8 741.8,258.9 744.7,264.8 747.7,262.2 750.6,264.8 753.5,262.6 756.4,256.3 759.4,264.8 762.3,261.5 765.2,261.4 768.1,264.4 771.0,254.3 774.0,257.3 776.9,258.6 779.8,262.8 782.8,263.6 785.7,259.6 788.6,256.9 791.5,257.8 794.4,258.8 797.3,263.9 800.3,260.9 803.2,260.7 806.1,264.8 809.1,264.8 812.0,264.8 814.9,256.7 817.8,259.4 820.8,260.4 823.7,258.4 826.6,255.9 829.5,257.4 832.4,261.7 835.4,264.8 838.3,255.3 841.2,259.7 844.2,258.1 847.1,257.9 850.0,257.3 852.9,263.9 855.8,256.8 858.7,262.0 861.7,258.5 864.6,262.6 867.5,258.0 870.5,264.8 873.4,256.8 876.3,264.0 879.2,264.8 882.1,253.7 885.1,256.8 888.0,259.2 890.9,259.8 893.8,258.0 896.8,264.8 899.7,261.0 902.6,258.6 905.5,256.4 908.5,258.6 911.4,264.1 914.3,257.8 917.2,260.8 920.1,261.7 923.1,264.8 926.0,261.9"/>
+
+    <!-- Legend -->
+    <rect x="94" y="46" width="445" height="54" rx="8" fill="#0f172a" stroke="#334155" opacity="0.92"/>
+    <line x1="106" y1="60" x2="132" y2="60" stroke="#f43f5e" stroke-width="2.5"/>
+    <text x="139" y="63" fill="#fda4af" font-size="10" font-weight="700">Uncorrected Continental Clocks (Einstein Altitude Drift → 15.54 ns/day)</text>
+    <line x1="106" y1="75" x2="132" y2="75" stroke="#fbbf24" stroke-width="2.5"/>
+    <text x="139" y="78" fill="#fde68a" font-size="10" font-weight="700">Legacy GNSS Microwave (~650 ps jitter; spikes to 17.2 ns under spoof!)</text>
+    <line x1="106" y1="90" x2="132" y2="90" stroke="#34d399" stroke-width="2.5"/>
+    <text x="139" y="93" fill="#6ee7b7" font-size="10" font-weight="700">DAXDA 5-Layer Universal Optical Lock (~1.1 fs RMS; 100% Spoof Quarantine!)</text>
+  </g>
+</svg>
+    </section>
+
+    <section class="panel">
+      <h2 style="margin-top:0;">2. All 6 Continental Master Clock Hubs — Einstein Redshift vs. DAXDA Lock</h2>
+      <div tabindex="0" role="region" aria-labelledby="nodes-cap" class="table-wrapper">
+        <table style="--label-2:'Institute'; --label-3:'Geoid Elev'; --label-4:'Hardware'; --label-5:'Uncorrected 24h'; --label-6:'DAXDA Locked';">
+          <caption id="nodes-cap" style="text-align:left;padding:10px 12px;font-weight:800;">Continental Optical Standards &amp; 24-Hour Relativistic Drift Comparison</caption>
+          <thead>
+            <tr>
+              <th>Node &amp; Continent</th>
+              <th>Metrology Institute</th>
+              <th>Elevation</th>
+              <th>Optical Clock &amp; Crystal Stack</th>
+              <th>Uncorrected 24h Drift</th>
+              <th>DAXDA Locked (T+24h)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th>NAM-NIST · North America</th><td>NIST (Boulder, USA)</td><td>1655.0 m</td><td>87Sr / 171Yb Optical Lattice + Ti:Sapphire Comb</td><td>+15.5946 ns</td><td><strong style="color:#10b981;">-0.274 fs</strong></td></tr><tr><th>SAM-ONRJ · South America</th><td>ONRJ (Rio de Janeiro, Brazil)</td><td>33.0 m</td><td>171Yb Optical Lattice + TFLN Electro-Optic Comb</td><td>+0.3106 ns</td><td><strong style="color:#10b981;">-0.554 fs</strong></td></tr><tr><th>EUR-PTB · Europe</th><td>PTB / SYRTE (Braunschweig, Germany)</td><td>79.0 m</td><td>87Sr Optical Lattice + Cryogenic Sapphire Flywheel</td><td>+0.7452 ns</td><td><strong style="color:#10b981;">+0.810 fs</strong></td></tr><tr><th>AFR-NMISA · Africa</th><td>NMISA (Pretoria, South Africa)</td><td>1410.0 m</td><td>171Yb+ / 87Sr Optical Standard + SC-QuartzPLL</td><td>+13.2702 ns</td><td><strong style="color:#10b981;">-0.241 fs</strong></td></tr><tr><th>ASI-NICT · Asia</th><td>NICT / RIKEN (Tokyo, Japan)</td><td>75.0 m</td><td>87Sr Cryogenic Optical Lattice + PPLN 1550 nm Link</td><td>+0.7064 ns</td><td><strong style="color:#10b981;">-0.330 fs</strong></td></tr><tr><th>OCE-NMIA · Oceania</th><td>NMIA (Sydney, Australia)</td><td>98.0 m</td><td>171Yb Optical Lattice + Stabilized Subsea/LEO Link</td><td>+0.9229 ns</td><td><strong style="color:#10b981;">+0.090 fs</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 style="margin-top:0;">3. Exact ECEF Earth-Rotation Sagnac Asymmetry Matrix (via 1,000 km LEO Laser Relay)</h2>
+        <p style="color:var(--muted);margin-top:4px;font-size:0.9rem;">
+        Notice the strict antisymmetry (<code>Δt_AB = -Δt_BA</code>) up to <strong>±35+ nanoseconds</strong> (35,000,000+ femtoseconds!) across a 1,000 km LEO relay caused by Earth's rotation while the <code>1,550 nm</code> laser pulse is in flight! Subtracting this analytical Sagnac matrix in Layer 2 prevents systematic east-west continental clock skew.
+      </p>
+      <div tabindex="0" role="region" aria-labelledby="sagnac-cap" class="table-wrapper">
+        <table style="--label-2:'SAM-ONRJ'; --label-3:'EUR-PTB'; --label-4:'AFR-NMISA'; --label-5:'ASI-NICT'; --label-6:'OCE-NMIA';">
+          <caption id="sagnac-cap" style="text-align:left;padding:10px 12px;font-weight:800;">Pairwise Transcontinental Sagnac Delay (Nanoseconds)</caption>
+          <thead>
+            <tr><th>TX / RX</th><th>NAM-NIST</th><th>SAM-ONRJ</th><th>EUR-PTB</th><th>AFR-NMISA</th><th>ASI-NICT</th><th>OCE-NMIA</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>NAM-NIST</th><td><code>+0.00 ns</code></td><td><code>+32.42 ns</code></td><td><code>+20.10 ns</code></td><td><code>+54.62 ns</code></td><td><code>-29.01 ns</code></td><td><code>-47.66 ns</code></td></tr><tr><th>SAM-ONRJ</th><td><code>-32.42 ns</code></td><td><code>+0.00 ns</code></td><td><code>+24.25 ns</code></td><td><code>+35.59 ns</code></td><td><code>-11.99 ns</code></td><td><code>-15.01 ns</code></td></tr><tr><th>EUR-PTB</th><td><code>-20.10 ns</code></td><td><code>-24.25 ns</code></td><td><code>+0.00 ns</code></td><td><code>+8.39 ns</code></td><td><code>+19.57 ns</code></td><td><code>+42.70 ns</code></td></tr><tr><th>AFR-NMISA</th><td><code>-54.62 ns</code></td><td><code>-35.59 ns</code></td><td><code>-8.39 ns</code></td><td><code>+0.00 ns</code></td><td><code>+53.10 ns</code></td><td><code>+37.33 ns</code></td></tr><tr><th>ASI-NICT</th><td><code>+29.01 ns</code></td><td><code>+11.99 ns</code></td><td><code>-19.57 ns</code></td><td><code>-53.10 ns</code></td><td><code>+0.00 ns</code></td><td><code>+6.38 ns</code></td></tr><tr><th>OCE-NMIA</th><td><code>+47.66 ns</code></td><td><code>+15.01 ns</code></td><td><code>-42.70 ns</code></td><td><code>-37.33 ns</code></td><td><code>-6.38 ns</code></td><td><code>+0.00 ns</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

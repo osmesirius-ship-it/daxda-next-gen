@@ -1,3 +1,6 @@
 fastapi==0.103.1
 uvicorn==0.23.2
 pydantic==2.3.0
+pqcrypto>=0.4.0
+dilithium-py>=1.4.0
+kyber-py>=1.2.0

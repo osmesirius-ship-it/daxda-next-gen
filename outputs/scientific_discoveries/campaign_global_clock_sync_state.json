@@ -1,0 +1,2224 @@
+{
+  "campaign_id": "CAMPAIGN-GLOBAL-6CONTINENT-CLOCK-SYNC-V1",
+  "reference_timescale": "DAXDA-UTC-REALTIME (Geoid Equipotential Terrestrial Time TT, W_0)",
+  "continents_synchronized": 6,
+  "epochs_simulated": 288,
+  "simulated_duration_hours": 24.0,
+  "summary_metrics": {
+    "final_24h_uncorrected_continental_spread_ns": 15.284,
+    "mean_legacy_gnss_rms_ps": 2044.3,
+    "peak_legacy_gnss_spoof_contamination_ns": 7.585,
+    "mean_daxda_optical_rms_fs": 0.628,
+    "max_daxda_optical_rms_fs": 3.06,
+    "ensemble_24h_quantum_projection_walk_rms_fs": 2.461,
+    "improvement_vs_legacy_gnss_factor": 3255884.0,
+    "improvement_vs_uncorrected_24h_factor": 24342290.2,
+    "mean_phase_coherence_R": 1.0,
+    "spoof_epochs_detected_and_quarantined": 25,
+    "chrono_certificates_issued": 46,
+    "chrono_certificates_approved": 46
+  },
+  "continental_nodes": [
+    {
+      "node_id": "NAM-NIST",
+      "continent": "North America",
+      "institute": "NIST",
+      "city_country": "Boulder, USA",
+      "lat_deg": 39.995,
+      "lon_deg": -105.262,
+      "geoid_height_m": 1655.0,
+      "clock_species": "87Sr / 171Yb Optical Lattice + Ti:Sapphire Comb",
+      "sigma_y_1s": 4.8e-17,
+      "gravitational_redshift_df_f": 1.8048e-13,
+      "uncorrected_drift_ns_per_day": 15.5933,
+      "final_uncorrected_offset_ns": 15.5946,
+      "final_daxda_locked_offset_fs": -0.274,
+      "accent_hex": "#38bdf8"
+    },
+    {
+      "node_id": "SAM-ONRJ",
+      "continent": "South America",
+      "institute": "ONRJ",
+      "city_country": "Rio de Janeiro, Brazil",
+      "lat_deg": -22.895,
+      "lon_deg": -43.224,
+      "geoid_height_m": 33.0,
+      "clock_species": "171Yb Optical Lattice + TFLN Electro-Optic Comb",
+      "sigma_y_1s": 7.2e-17,
+      "gravitational_redshift_df_f": 3.5954e-15,
+      "uncorrected_drift_ns_per_day": 0.3106,
+      "final_uncorrected_offset_ns": 0.3106,
+      "final_daxda_locked_offset_fs": -0.554,
+      "accent_hex": "#34d399"
+    },
+    {
+      "node_id": "EUR-PTB",
+      "continent": "Europe",
+      "institute": "PTB / SYRTE",
+      "city_country": "Braunschweig, Germany",
+      "lat_deg": 52.292,
+      "lon_deg": 10.46,
+      "geoid_height_m": 79.0,
+      "clock_species": "87Sr Optical Lattice + Cryogenic Sapphire Flywheel",
+      "sigma_y_1s": 4.5e-17,
+      "gravitational_redshift_df_f": 8.6352e-15,
+      "uncorrected_drift_ns_per_day": 0.7461,
+      "final_uncorrected_offset_ns": 0.7452,
+      "final_daxda_locked_offset_fs": 0.81,
+      "accent_hex": "#a78bfa"
+    },
+    {
+      "node_id": "AFR-NMISA",
+      "continent": "Africa",
+      "institute": "NMISA",
+      "city_country": "Pretoria, South Africa",
+      "lat_deg": -25.748,
+      "lon_deg": 28.281,
+      "geoid_height_m": 1410.0,
+      "clock_species": "171Yb+ / 87Sr Optical Standard + SC-QuartzPLL",
+      "sigma_y_1s": 7.8e-17,
+      "gravitational_redshift_df_f": 1.536e-13,
+      "uncorrected_drift_ns_per_day": 13.2713,
+      "final_uncorrected_offset_ns": 13.2702,
+      "final_daxda_locked_offset_fs": -0.241,
+      "accent_hex": "#fbbf24"
+    },
+    {
+      "node_id": "ASI-NICT",
+      "continent": "Asia",
+      "institute": "NICT / RIKEN",
+      "city_country": "Tokyo, Japan",
+      "lat_deg": 35.706,
+      "lon_deg": 139.489,
+      "geoid_height_m": 75.0,
+      "clock_species": "87Sr Cryogenic Optical Lattice + PPLN 1550 nm Link",
+      "sigma_y_1s": 4.6e-17,
+      "gravitational_redshift_df_f": 8.1792e-15,
+      "uncorrected_drift_ns_per_day": 0.7067,
+      "final_uncorrected_offset_ns": 0.7064,
+      "final_daxda_locked_offset_fs": -0.33,
+      "accent_hex": "#f472b6"
+    },
+    {
+      "node_id": "OCE-NMIA",
+      "continent": "Oceania",
+      "institute": "NMIA",
+      "city_country": "Sydney, Australia",
+      "lat_deg": -33.781,
+      "lon_deg": 151.151,
+      "geoid_height_m": 98.0,
+      "clock_species": "171Yb Optical Lattice + Stabilized Subsea/LEO Link",
+      "sigma_y_1s": 6.5e-17,
+      "gravitational_redshift_df_f": 1.0692e-14,
+      "uncorrected_drift_ns_per_day": 0.9238,
+      "final_uncorrected_offset_ns": 0.9229,
+      "final_daxda_locked_offset_fs": 0.09,
+      "accent_hex": "#fb923c"
+    }
+  ],
+  "sagnac_asymmetry_matrix_ns": {
+    "NAM-NIST": {
+      "NAM-NIST": 0.0,
+      "SAM-ONRJ": 32.417,
+      "EUR-PTB": 20.096,
+      "AFR-NMISA": 54.617,
+      "ASI-NICT": -29.012,
+      "OCE-NMIA": -47.663
+    },
+    "SAM-ONRJ": {
+      "NAM-NIST": -32.417,
+      "SAM-ONRJ": 0.0,
+      "EUR-PTB": 24.248,
+      "AFR-NMISA": 35.585,
+      "ASI-NICT": -11.988,
+      "OCE-NMIA": -15.006
+    },
+    "EUR-PTB": {
+      "NAM-NIST": -20.096,
+      "SAM-ONRJ": -24.248,
+      "EUR-PTB": 0.0,
+      "AFR-NMISA": 8.394,
+      "ASI-NICT": 19.575,
+      "OCE-NMIA": 42.699
+    },
+    "AFR-NMISA": {
+      "NAM-NIST": -54.617,
+      "SAM-ONRJ": -35.585,
+      "EUR-PTB": -8.394,
+      "AFR-NMISA": 0.0,
+      "ASI-NICT": 53.101,
+      "OCE-NMIA": 37.333
+    },
+    "ASI-NICT": {
+      "NAM-NIST": 29.012,
+      "SAM-ONRJ": 11.988,
+      "EUR-PTB": -19.575,
+      "AFR-NMISA": -53.101,
+      "ASI-NICT": 0.0,
+      "OCE-NMIA": 6.379
+    },
+    "OCE-NMIA": {
+      "NAM-NIST": 47.663,
+      "SAM-ONRJ": 15.006,
+      "EUR-PTB": -42.699,
+      "AFR-NMISA": -37.333,
+      "ASI-NICT": -6.379,
+      "OCE-NMIA": 0.0
+    }
+  },
+  "timeline_sampled": [
+    {
+      "epoch": 1,
+      "hour": 0.083,
+      "uncorrected_spread_ns": 0.0531,
+      "legacy_gnss_rms_ps": 545.789,
+      "legacy_gnss_global_bias_ps": 119.161,
+      "daxda_rms_fs": 0.3599,
+      "daxda_abs_tt_walk_fs": 0.6795,
+      "daxda_peak_to_peak_fs": 1.1433,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.117,
+        "SAM-ONRJ": -0.452,
+        "EUR-PTB": -0.146,
+        "AFR-NMISA": 0.17,
+        "ASI-NICT": -0.176,
+        "OCE-NMIA": 0.691
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 0.0541,
+        "SAM-ONRJ": 0.0011,
+        "EUR-PTB": 0.0026,
+        "AFR-NMISA": 0.0461,
+        "ASI-NICT": 0.0025,
+        "OCE-NMIA": 0.0032
+      }
+    },
+    {
+      "epoch": 6,
+      "hour": 0.5,
+      "uncorrected_spread_ns": 0.3184,
+      "legacy_gnss_rms_ps": 495.673,
+      "legacy_gnss_global_bias_ps": 64.704,
+      "daxda_rms_fs": 0.5958,
+      "daxda_abs_tt_walk_fs": 0.7159,
+      "daxda_peak_to_peak_fs": 1.6758,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.908,
+        "SAM-ONRJ": -0.768,
+        "EUR-PTB": -0.309,
+        "AFR-NMISA": -0.752,
+        "ASI-NICT": 0.153,
+        "OCE-NMIA": -0.176
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 0.3249,
+        "SAM-ONRJ": 0.0065,
+        "EUR-PTB": 0.0155,
+        "AFR-NMISA": 0.2765,
+        "ASI-NICT": 0.0147,
+        "OCE-NMIA": 0.0193
+      }
+    },
+    {
+      "epoch": 12,
+      "hour": 1.0,
+      "uncorrected_spread_ns": 0.6367,
+      "legacy_gnss_rms_ps": 264.776,
+      "legacy_gnss_global_bias_ps": 32.227,
+      "daxda_rms_fs": 0.3973,
+      "daxda_abs_tt_walk_fs": 1.615,
+      "daxda_peak_to_peak_fs": 1.2389,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.081,
+        "SAM-ONRJ": -0.255,
+        "EUR-PTB": 0.762,
+        "AFR-NMISA": -0.231,
+        "ASI-NICT": -0.477,
+        "OCE-NMIA": -0.12
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 0.6497,
+        "SAM-ONRJ": 0.013,
+        "EUR-PTB": 0.0311,
+        "AFR-NMISA": 0.5529,
+        "ASI-NICT": 0.0295,
+        "OCE-NMIA": 0.0385
+      }
+    },
+    {
+      "epoch": 18,
+      "hour": 1.5,
+      "uncorrected_spread_ns": 0.9551,
+      "legacy_gnss_rms_ps": 983.742,
+      "legacy_gnss_global_bias_ps": 315.952,
+      "daxda_rms_fs": 0.4628,
+      "daxda_abs_tt_walk_fs": 1.453,
+      "daxda_peak_to_peak_fs": 1.2533,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.198,
+        "SAM-ONRJ": -0.447,
+        "EUR-PTB": 0.13,
+        "AFR-NMISA": 0.646,
+        "ASI-NICT": -0.607,
+        "OCE-NMIA": 0.493
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 0.9746,
+        "SAM-ONRJ": 0.0195,
+        "EUR-PTB": 0.0466,
+        "AFR-NMISA": 0.8294,
+        "ASI-NICT": 0.0442,
+        "OCE-NMIA": 0.0578
+      }
+    },
+    {
+      "epoch": 24,
+      "hour": 2.0,
+      "uncorrected_spread_ns": 1.2735,
+      "legacy_gnss_rms_ps": 370.853,
+      "legacy_gnss_global_bias_ps": 72.917,
+      "daxda_rms_fs": 0.4115,
+      "daxda_abs_tt_walk_fs": 0.4094,
+      "daxda_peak_to_peak_fs": 1.2935,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.225,
+        "SAM-ONRJ": 0.073,
+        "EUR-PTB": 0.62,
+        "AFR-NMISA": -0.243,
+        "ASI-NICT": -0.674,
+        "OCE-NMIA": -0.251
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 1.2994,
+        "SAM-ONRJ": 0.026,
+        "EUR-PTB": 0.0622,
+        "AFR-NMISA": 1.1059,
+        "ASI-NICT": 0.0589,
+        "OCE-NMIA": 0.077
+      }
+    },
+    {
+      "epoch": 30,
+      "hour": 2.5,
+      "uncorrected_spread_ns": 1.5918,
+      "legacy_gnss_rms_ps": 461.809,
+      "legacy_gnss_global_bias_ps": 60.293,
+      "daxda_rms_fs": 0.4651,
+      "daxda_abs_tt_walk_fs": 0.9072,
+      "daxda_peak_to_peak_fs": 1.4625,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.192,
+        "SAM-ONRJ": 0.407,
+        "EUR-PTB": -0.153,
+        "AFR-NMISA": -0.718,
+        "ASI-NICT": 0.047,
+        "OCE-NMIA": 0.745
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 1.6243,
+        "SAM-ONRJ": 0.0325,
+        "EUR-PTB": 0.0777,
+        "AFR-NMISA": 1.3823,
+        "ASI-NICT": 0.0737,
+        "OCE-NMIA": 0.0963
+      }
+    },
+    {
+      "epoch": 36,
+      "hour": 3.0,
+      "uncorrected_spread_ns": 1.9102,
+      "legacy_gnss_rms_ps": 600.218,
+      "legacy_gnss_global_bias_ps": 163.121,
+      "daxda_rms_fs": 0.376,
+      "daxda_abs_tt_walk_fs": 1.6174,
+      "daxda_peak_to_peak_fs": 1.1458,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.14,
+        "SAM-ONRJ": 0.087,
+        "EUR-PTB": -0.332,
+        "AFR-NMISA": 0.813,
+        "ASI-NICT": 0.011,
+        "OCE-NMIA": -0.221
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 1.9492,
+        "SAM-ONRJ": 0.039,
+        "EUR-PTB": 0.0932,
+        "AFR-NMISA": 1.6587,
+        "ASI-NICT": 0.0884,
+        "OCE-NMIA": 0.1155
+      }
+    },
+    {
+      "epoch": 42,
+      "hour": 3.5,
+      "uncorrected_spread_ns": 2.2285,
+      "legacy_gnss_rms_ps": 501.892,
+      "legacy_gnss_global_bias_ps": 319.829,
+      "daxda_rms_fs": 0.4496,
+      "daxda_abs_tt_walk_fs": 1.948,
+      "daxda_peak_to_peak_fs": 1.2125,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.129,
+        "SAM-ONRJ": 0.168,
+        "EUR-PTB": -0.352,
+        "AFR-NMISA": 0.861,
+        "ASI-NICT": -0.337,
+        "OCE-NMIA": 0.437
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 2.274,
+        "SAM-ONRJ": 0.0455,
+        "EUR-PTB": 0.1087,
+        "AFR-NMISA": 1.9352,
+        "ASI-NICT": 0.1032,
+        "OCE-NMIA": 0.1348
+      }
+    },
+    {
+      "epoch": 48,
+      "hour": 4.0,
+      "uncorrected_spread_ns": 2.5469,
+      "legacy_gnss_rms_ps": 404.402,
+      "legacy_gnss_global_bias_ps": 63.964,
+      "daxda_rms_fs": 0.5512,
+      "daxda_abs_tt_walk_fs": 1.6479,
+      "daxda_peak_to_peak_fs": 1.5958,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.31,
+        "SAM-ONRJ": 0.156,
+        "EUR-PTB": -0.369,
+        "AFR-NMISA": 1.227,
+        "ASI-NICT": 0.06,
+        "OCE-NMIA": 0.238
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 2.5989,
+        "SAM-ONRJ": 0.052,
+        "EUR-PTB": 0.1242,
+        "AFR-NMISA": 2.2116,
+        "ASI-NICT": 0.1179,
+        "OCE-NMIA": 0.1541
+      }
+    },
+    {
+      "epoch": 54,
+      "hour": 4.5,
+      "uncorrected_spread_ns": 2.8653,
+      "legacy_gnss_rms_ps": 644.405,
+      "legacy_gnss_global_bias_ps": 236.978,
+      "daxda_rms_fs": 0.3211,
+      "daxda_abs_tt_walk_fs": 1.2973,
+      "daxda_peak_to_peak_fs": 1.0318,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.016,
+        "SAM-ONRJ": 0.072,
+        "EUR-PTB": -0.438,
+        "AFR-NMISA": -0.214,
+        "ASI-NICT": 0.594,
+        "OCE-NMIA": -0.152
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 2.9238,
+        "SAM-ONRJ": 0.0585,
+        "EUR-PTB": 0.1397,
+        "AFR-NMISA": 2.488,
+        "ASI-NICT": 0.1327,
+        "OCE-NMIA": 0.1733
+      }
+    },
+    {
+      "epoch": 60,
+      "hour": 5.0,
+      "uncorrected_spread_ns": 3.1837,
+      "legacy_gnss_rms_ps": 678.962,
+      "legacy_gnss_global_bias_ps": 496.365,
+      "daxda_rms_fs": 0.5433,
+      "daxda_abs_tt_walk_fs": 1.9888,
+      "daxda_peak_to_peak_fs": 1.8137,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.949,
+        "SAM-ONRJ": 0.23,
+        "EUR-PTB": -0.865,
+        "AFR-NMISA": -0.109,
+        "ASI-NICT": 0.088,
+        "OCE-NMIA": -0.224
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 3.2487,
+        "SAM-ONRJ": 0.065,
+        "EUR-PTB": 0.1553,
+        "AFR-NMISA": 2.7644,
+        "ASI-NICT": 0.1474,
+        "OCE-NMIA": 0.1925
+      }
+    },
+    {
+      "epoch": 66,
+      "hour": 5.5,
+      "uncorrected_spread_ns": 3.5021,
+      "legacy_gnss_rms_ps": 1124.658,
+      "legacy_gnss_global_bias_ps": 679.242,
+      "daxda_rms_fs": 0.4454,
+      "daxda_abs_tt_walk_fs": 2.3445,
+      "daxda_peak_to_peak_fs": 1.2923,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.145,
+        "SAM-ONRJ": -0.207,
+        "EUR-PTB": -0.238,
+        "AFR-NMISA": 0.838,
+        "ASI-NICT": 0.402,
+        "OCE-NMIA": -0.454
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 3.5736,
+        "SAM-ONRJ": 0.0715,
+        "EUR-PTB": 0.1708,
+        "AFR-NMISA": 3.0408,
+        "ASI-NICT": 0.1621,
+        "OCE-NMIA": 0.2118
+      }
+    },
+    {
+      "epoch": 72,
+      "hour": 6.0,
+      "uncorrected_spread_ns": 3.8205,
+      "legacy_gnss_rms_ps": 517.964,
+      "legacy_gnss_global_bias_ps": 21.706,
+      "daxda_rms_fs": 0.3418,
+      "daxda_abs_tt_walk_fs": 2.4502,
+      "daxda_peak_to_peak_fs": 1.0811,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.091,
+        "SAM-ONRJ": -0.161,
+        "EUR-PTB": -0.02,
+        "AFR-NMISA": -0.722,
+        "ASI-NICT": 0.359,
+        "OCE-NMIA": 0.125
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 3.8985,
+        "SAM-ONRJ": 0.078,
+        "EUR-PTB": 0.1863,
+        "AFR-NMISA": 3.3173,
+        "ASI-NICT": 0.1769,
+        "OCE-NMIA": 0.231
+      }
+    },
+    {
+      "epoch": 78,
+      "hour": 6.5,
+      "uncorrected_spread_ns": 4.139,
+      "legacy_gnss_rms_ps": 410.557,
+      "legacy_gnss_global_bias_ps": 231.164,
+      "daxda_rms_fs": 0.5432,
+      "daxda_abs_tt_walk_fs": 3.3392,
+      "daxda_peak_to_peak_fs": 1.6567,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.268,
+        "SAM-ONRJ": -0.184,
+        "EUR-PTB": 0.182,
+        "AFR-NMISA": -0.519,
+        "ASI-NICT": -0.258,
+        "OCE-NMIA": 1.138
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 4.2234,
+        "SAM-ONRJ": 0.0844,
+        "EUR-PTB": 0.2018,
+        "AFR-NMISA": 3.5937,
+        "ASI-NICT": 0.1916,
+        "OCE-NMIA": 0.2502
+      }
+    },
+    {
+      "epoch": 84,
+      "hour": 7.0,
+      "uncorrected_spread_ns": 4.4574,
+      "legacy_gnss_rms_ps": 374.285,
+      "legacy_gnss_global_bias_ps": 23.682,
+      "daxda_rms_fs": 0.7422,
+      "daxda_abs_tt_walk_fs": 3.4985,
+      "daxda_peak_to_peak_fs": 2.0655,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.852,
+        "SAM-ONRJ": 0.317,
+        "EUR-PTB": 1.214,
+        "AFR-NMISA": 0.615,
+        "ASI-NICT": -0.789,
+        "OCE-NMIA": -0.08
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 4.5483,
+        "SAM-ONRJ": 0.0909,
+        "EUR-PTB": 0.2173,
+        "AFR-NMISA": 3.8702,
+        "ASI-NICT": 0.2063,
+        "OCE-NMIA": 0.2694
+      }
+    },
+    {
+      "epoch": 90,
+      "hour": 7.5,
+      "uncorrected_spread_ns": 4.7759,
+      "legacy_gnss_rms_ps": 523.457,
+      "legacy_gnss_global_bias_ps": 104.904,
+      "daxda_rms_fs": 0.3978,
+      "daxda_abs_tt_walk_fs": 3.6942,
+      "daxda_peak_to_peak_fs": 1.081,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.528,
+        "SAM-ONRJ": -0.035,
+        "EUR-PTB": -0.267,
+        "AFR-NMISA": 0.404,
+        "ASI-NICT": 0.36,
+        "OCE-NMIA": 0.553
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 4.8733,
+        "SAM-ONRJ": 0.0973,
+        "EUR-PTB": 0.2328,
+        "AFR-NMISA": 4.1466,
+        "ASI-NICT": 0.221,
+        "OCE-NMIA": 0.2886
+      }
+    },
+    {
+      "epoch": 96,
+      "hour": 8.0,
+      "uncorrected_spread_ns": 5.0944,
+      "legacy_gnss_rms_ps": 743.632,
+      "legacy_gnss_global_bias_ps": 3.098,
+      "daxda_rms_fs": 0.7919,
+      "daxda_abs_tt_walk_fs": 3.1907,
+      "daxda_peak_to_peak_fs": 2.1155,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.531,
+        "SAM-ONRJ": -1.101,
+        "EUR-PTB": 1.014,
+        "AFR-NMISA": -0.603,
+        "ASI-NICT": -0.349,
+        "OCE-NMIA": 0.869
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 5.1982,
+        "SAM-ONRJ": 0.1038,
+        "EUR-PTB": 0.2483,
+        "AFR-NMISA": 4.4231,
+        "ASI-NICT": 0.2357,
+        "OCE-NMIA": 0.3078
+      }
+    },
+    {
+      "epoch": 102,
+      "hour": 8.5,
+      "uncorrected_spread_ns": 5.4129,
+      "legacy_gnss_rms_ps": 326.279,
+      "legacy_gnss_global_bias_ps": 131.894,
+      "daxda_rms_fs": 0.4778,
+      "daxda_abs_tt_walk_fs": 1.6923,
+      "daxda_peak_to_peak_fs": 1.5598,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.62,
+        "SAM-ONRJ": -0.94,
+        "EUR-PTB": 0.111,
+        "AFR-NMISA": -0.19,
+        "ASI-NICT": -0.145,
+        "OCE-NMIA": -0.181
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 5.5231,
+        "SAM-ONRJ": 0.1102,
+        "EUR-PTB": 0.2638,
+        "AFR-NMISA": 4.6996,
+        "ASI-NICT": 0.2504,
+        "OCE-NMIA": 0.327
+      }
+    },
+    {
+      "epoch": 108,
+      "hour": 9.0,
+      "uncorrected_spread_ns": 5.7313,
+      "legacy_gnss_rms_ps": 1143.723,
+      "legacy_gnss_global_bias_ps": 158.489,
+      "daxda_rms_fs": 0.3975,
+      "daxda_abs_tt_walk_fs": 2.394,
+      "daxda_peak_to_peak_fs": 1.2997,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.08,
+        "SAM-ONRJ": -0.166,
+        "EUR-PTB": 0.07,
+        "AFR-NMISA": -0.812,
+        "ASI-NICT": 0.107,
+        "OCE-NMIA": 0.487
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 5.848,
+        "SAM-ONRJ": 0.1166,
+        "EUR-PTB": 0.2794,
+        "AFR-NMISA": 4.9761,
+        "ASI-NICT": 0.265,
+        "OCE-NMIA": 0.3462
+      }
+    },
+    {
+      "epoch": 114,
+      "hour": 9.5,
+      "uncorrected_spread_ns": 6.0498,
+      "legacy_gnss_rms_ps": 464.807,
+      "legacy_gnss_global_bias_ps": 285.848,
+      "daxda_rms_fs": 0.6391,
+      "daxda_abs_tt_walk_fs": 3.2852,
+      "daxda_peak_to_peak_fs": 1.9313,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.332,
+        "SAM-ONRJ": 0.496,
+        "EUR-PTB": 0.05,
+        "AFR-NMISA": -1.435,
+        "ASI-NICT": 0.029,
+        "OCE-NMIA": -0.179
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 6.1729,
+        "SAM-ONRJ": 0.1231,
+        "EUR-PTB": 0.2949,
+        "AFR-NMISA": 5.2526,
+        "ASI-NICT": 0.2797,
+        "OCE-NMIA": 0.3654
+      }
+    },
+    {
+      "epoch": 120,
+      "hour": 10.0,
+      "uncorrected_spread_ns": 6.3683,
+      "legacy_gnss_rms_ps": 629.092,
+      "legacy_gnss_global_bias_ps": 250.763,
+      "daxda_rms_fs": 0.3684,
+      "daxda_abs_tt_walk_fs": 2.0939,
+      "daxda_peak_to_peak_fs": 0.946,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.319,
+        "SAM-ONRJ": 0.627,
+        "EUR-PTB": -0.238,
+        "AFR-NMISA": -0.113,
+        "ASI-NICT": 0.078,
+        "OCE-NMIA": 0.494
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 6.4978,
+        "SAM-ONRJ": 0.1295,
+        "EUR-PTB": 0.3104,
+        "AFR-NMISA": 5.5291,
+        "ASI-NICT": 0.2944,
+        "OCE-NMIA": 0.3846
+      }
+    },
+    {
+      "epoch": 126,
+      "hour": 10.5,
+      "uncorrected_spread_ns": 6.6867,
+      "legacy_gnss_rms_ps": 713.621,
+      "legacy_gnss_global_bias_ps": 340.892,
+      "daxda_rms_fs": 0.7715,
+      "daxda_abs_tt_walk_fs": 2.1111,
+      "daxda_peak_to_peak_fs": 1.9348,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.256,
+        "SAM-ONRJ": 0.947,
+        "EUR-PTB": -0.85,
+        "AFR-NMISA": -0.932,
+        "ASI-NICT": 1.003,
+        "OCE-NMIA": 0.113
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 6.8227,
+        "SAM-ONRJ": 0.1359,
+        "EUR-PTB": 0.326,
+        "AFR-NMISA": 5.8056,
+        "ASI-NICT": 0.3091,
+        "OCE-NMIA": 0.4038
+      }
+    },
+    {
+      "epoch": 132,
+      "hour": 11.0,
+      "uncorrected_spread_ns": 7.0052,
+      "legacy_gnss_rms_ps": 521.339,
+      "legacy_gnss_global_bias_ps": 46.977,
+      "daxda_rms_fs": 0.3039,
+      "daxda_abs_tt_walk_fs": 1.9631,
+      "daxda_peak_to_peak_fs": 0.8237,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.276,
+        "SAM-ONRJ": -0.2,
+        "EUR-PTB": -0.185,
+        "AFR-NMISA": 0.547,
+        "ASI-NICT": 0.221,
+        "OCE-NMIA": 0.235
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 7.1475,
+        "SAM-ONRJ": 0.1424,
+        "EUR-PTB": 0.3415,
+        "AFR-NMISA": 6.0821,
+        "ASI-NICT": 0.3238,
+        "OCE-NMIA": 0.423
+      }
+    },
+    {
+      "epoch": 138,
+      "hour": 11.5,
+      "uncorrected_spread_ns": 7.3236,
+      "legacy_gnss_rms_ps": 588.982,
+      "legacy_gnss_global_bias_ps": 186.32,
+      "daxda_rms_fs": 0.4735,
+      "daxda_abs_tt_walk_fs": 2.1332,
+      "daxda_peak_to_peak_fs": 1.4144,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.026,
+        "SAM-ONRJ": 0.479,
+        "EUR-PTB": -0.05,
+        "AFR-NMISA": -0.184,
+        "ASI-NICT": -0.509,
+        "OCE-NMIA": 0.905
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 7.4724,
+        "SAM-ONRJ": 0.1488,
+        "EUR-PTB": 0.3571,
+        "AFR-NMISA": 6.3586,
+        "ASI-NICT": 0.3385,
+        "OCE-NMIA": 0.4422
+      }
+    },
+    {
+      "epoch": 144,
+      "hour": 12.0,
+      "uncorrected_spread_ns": 7.642,
+      "legacy_gnss_rms_ps": 662.427,
+      "legacy_gnss_global_bias_ps": 35.459,
+      "daxda_rms_fs": 0.5592,
+      "daxda_abs_tt_walk_fs": 3.685,
+      "daxda_peak_to_peak_fs": 1.5369,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.381,
+        "SAM-ONRJ": -0.151,
+        "EUR-PTB": -0.111,
+        "AFR-NMISA": -1.044,
+        "ASI-NICT": 0.493,
+        "OCE-NMIA": -0.603
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 7.7973,
+        "SAM-ONRJ": 0.1553,
+        "EUR-PTB": 0.3726,
+        "AFR-NMISA": 6.6351,
+        "ASI-NICT": 0.3532,
+        "OCE-NMIA": 0.4615
+      }
+    },
+    {
+      "epoch": 150,
+      "hour": 12.5,
+      "uncorrected_spread_ns": 7.9604,
+      "legacy_gnss_rms_ps": 395.961,
+      "legacy_gnss_global_bias_ps": 6.948,
+      "daxda_rms_fs": 0.6607,
+      "daxda_abs_tt_walk_fs": 3.341,
+      "daxda_peak_to_peak_fs": 1.6953,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.716,
+        "SAM-ONRJ": 0.869,
+        "EUR-PTB": 0.419,
+        "AFR-NMISA": -0.529,
+        "ASI-NICT": 0.463,
+        "OCE-NMIA": -0.826
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 8.1221,
+        "SAM-ONRJ": 0.1618,
+        "EUR-PTB": 0.3882,
+        "AFR-NMISA": 6.9116,
+        "ASI-NICT": 0.3679,
+        "OCE-NMIA": 0.4807
+      }
+    },
+    {
+      "epoch": 156,
+      "hour": 13.0,
+      "uncorrected_spread_ns": 8.2788,
+      "legacy_gnss_rms_ps": 788.039,
+      "legacy_gnss_global_bias_ps": 417.226,
+      "daxda_rms_fs": 0.7583,
+      "daxda_abs_tt_walk_fs": 2.5665,
+      "daxda_peak_to_peak_fs": 1.8001,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.927,
+        "SAM-ONRJ": 0.717,
+        "EUR-PTB": -0.705,
+        "AFR-NMISA": 0.04,
+        "ASI-NICT": -0.873,
+        "OCE-NMIA": 0.903
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 8.447,
+        "SAM-ONRJ": 0.1682,
+        "EUR-PTB": 0.4037,
+        "AFR-NMISA": 7.1881,
+        "ASI-NICT": 0.3827,
+        "OCE-NMIA": 0.4999
+      }
+    },
+    {
+      "epoch": 162,
+      "hour": 13.5,
+      "uncorrected_spread_ns": 8.5971,
+      "legacy_gnss_rms_ps": 472.001,
+      "legacy_gnss_global_bias_ps": 125.187,
+      "daxda_rms_fs": 0.3144,
+      "daxda_abs_tt_walk_fs": 3.3239,
+      "daxda_peak_to_peak_fs": 0.9109,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.094,
+        "SAM-ONRJ": -0.57,
+        "EUR-PTB": 0.028,
+        "AFR-NMISA": -0.142,
+        "ASI-NICT": 0.341,
+        "OCE-NMIA": -0.35
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 8.7719,
+        "SAM-ONRJ": 0.1747,
+        "EUR-PTB": 0.4192,
+        "AFR-NMISA": 7.4645,
+        "ASI-NICT": 0.3974,
+        "OCE-NMIA": 0.5192
+      }
+    },
+    {
+      "epoch": 168,
+      "hour": 14.0,
+      "uncorrected_spread_ns": 8.9155,
+      "legacy_gnss_rms_ps": 17152.32,
+      "legacy_gnss_global_bias_ps": 7041.632,
+      "daxda_rms_fs": 0.7364,
+      "daxda_abs_tt_walk_fs": 5.0279,
+      "daxda_peak_to_peak_fs": 2.1213,
+      "phase_coherence_R": 1.0,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.662,
+        "SAM-ONRJ": 1.005,
+        "EUR-PTB": -1.116,
+        "AFR-NMISA": -0.316,
+        "ASI-NICT": -0.032,
+        "OCE-NMIA": 0.678
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.0967,
+        "SAM-ONRJ": 0.1812,
+        "EUR-PTB": 0.4348,
+        "AFR-NMISA": 7.741,
+        "ASI-NICT": 0.4121,
+        "OCE-NMIA": 0.5385
+      }
+    },
+    {
+      "epoch": 169,
+      "hour": 14.083,
+      "uncorrected_spread_ns": 8.9685,
+      "legacy_gnss_rms_ps": 17133.567,
+      "legacy_gnss_global_bias_ps": 6747.202,
+      "daxda_rms_fs": 1.1569,
+      "daxda_abs_tt_walk_fs": 5.2482,
+      "daxda_peak_to_peak_fs": 2.9016,
+      "phase_coherence_R": 1.0,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.556,
+        "SAM-ONRJ": 0.321,
+        "EUR-PTB": -2.346,
+        "AFR-NMISA": -1.348,
+        "ASI-NICT": 0.096,
+        "OCE-NMIA": -0.538
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.1509,
+        "SAM-ONRJ": 0.1823,
+        "EUR-PTB": 0.4374,
+        "AFR-NMISA": 7.7871,
+        "ASI-NICT": 0.4146,
+        "OCE-NMIA": 0.5417
+      }
+    },
+    {
+      "epoch": 170,
+      "hour": 14.167,
+      "uncorrected_spread_ns": 9.0216,
+      "legacy_gnss_rms_ps": 17059.362,
+      "legacy_gnss_global_bias_ps": 6853.783,
+      "daxda_rms_fs": 2.0375,
+      "daxda_abs_tt_walk_fs": 4.7417,
+      "daxda_peak_to_peak_fs": 5.5804,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.349,
+        "SAM-ONRJ": -0.525,
+        "EUR-PTB": -4.889,
+        "AFR-NMISA": 0.691,
+        "ASI-NICT": -0.194,
+        "OCE-NMIA": -0.305
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.205,
+        "SAM-ONRJ": 0.1834,
+        "EUR-PTB": 0.44,
+        "AFR-NMISA": 7.8331,
+        "ASI-NICT": 0.4171,
+        "OCE-NMIA": 0.5449
+      }
+    },
+    {
+      "epoch": 171,
+      "hour": 14.25,
+      "uncorrected_spread_ns": 9.0747,
+      "legacy_gnss_rms_ps": 16928.672,
+      "legacy_gnss_global_bias_ps": 6858.611,
+      "daxda_rms_fs": 1.9227,
+      "daxda_abs_tt_walk_fs": 4.4406,
+      "daxda_peak_to_peak_fs": 5.0481,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.245,
+        "SAM-ONRJ": -0.331,
+        "EUR-PTB": -4.674,
+        "AFR-NMISA": 0.07,
+        "ASI-NICT": 0.148,
+        "OCE-NMIA": 0.374
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.2591,
+        "SAM-ONRJ": 0.1845,
+        "EUR-PTB": 0.4425,
+        "AFR-NMISA": 7.8792,
+        "ASI-NICT": 0.4195,
+        "OCE-NMIA": 0.5481
+      }
+    },
+    {
+      "epoch": 172,
+      "hour": 14.333,
+      "uncorrected_spread_ns": 9.1277,
+      "legacy_gnss_rms_ps": 16907.976,
+      "legacy_gnss_global_bias_ps": 7008.975,
+      "daxda_rms_fs": 1.905,
+      "daxda_abs_tt_walk_fs": 4.8747,
+      "daxda_peak_to_peak_fs": 5.4397,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 1.254,
+        "SAM-ONRJ": -0.851,
+        "EUR-PTB": -4.186,
+        "AFR-NMISA": -0.793,
+        "ASI-NICT": 0.048,
+        "OCE-NMIA": -1.152
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.3133,
+        "SAM-ONRJ": 0.1856,
+        "EUR-PTB": 0.4451,
+        "AFR-NMISA": 7.9253,
+        "ASI-NICT": 0.422,
+        "OCE-NMIA": 0.5513
+      }
+    },
+    {
+      "epoch": 173,
+      "hour": 14.417,
+      "uncorrected_spread_ns": 9.1808,
+      "legacy_gnss_rms_ps": 16945.992,
+      "legacy_gnss_global_bias_ps": 6790.322,
+      "daxda_rms_fs": 1.7714,
+      "daxda_abs_tt_walk_fs": 4.5341,
+      "daxda_peak_to_peak_fs": 5.0849,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.725,
+        "SAM-ONRJ": 0.25,
+        "EUR-PTB": -4.039,
+        "AFR-NMISA": -0.077,
+        "ASI-NICT": 1.046,
+        "OCE-NMIA": -0.909
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.3674,
+        "SAM-ONRJ": 0.1867,
+        "EUR-PTB": 0.4477,
+        "AFR-NMISA": 7.9714,
+        "ASI-NICT": 0.4244,
+        "OCE-NMIA": 0.5545
+      }
+    },
+    {
+      "epoch": 174,
+      "hour": 14.5,
+      "uncorrected_spread_ns": 9.2338,
+      "legacy_gnss_rms_ps": 16928.766,
+      "legacy_gnss_global_bias_ps": 7202.691,
+      "daxda_rms_fs": 1.9614,
+      "daxda_abs_tt_walk_fs": 4.6275,
+      "daxda_peak_to_peak_fs": 5.1899,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.288,
+        "SAM-ONRJ": 0.442,
+        "EUR-PTB": -4.748,
+        "AFR-NMISA": -0.194,
+        "ASI-NICT": -0.448,
+        "OCE-NMIA": 0.141
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.4216,
+        "SAM-ONRJ": 0.1877,
+        "EUR-PTB": 0.4503,
+        "AFR-NMISA": 8.0174,
+        "ASI-NICT": 0.4269,
+        "OCE-NMIA": 0.5577
+      }
+    },
+    {
+      "epoch": 175,
+      "hour": 14.583,
+      "uncorrected_spread_ns": 9.2869,
+      "legacy_gnss_rms_ps": 17236.14,
+      "legacy_gnss_global_bias_ps": 7584.643,
+      "daxda_rms_fs": 1.9978,
+      "daxda_abs_tt_walk_fs": 4.5347,
+      "daxda_peak_to_peak_fs": 5.4165,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.378,
+        "SAM-ONRJ": -0.258,
+        "EUR-PTB": -4.808,
+        "AFR-NMISA": 0.608,
+        "ASI-NICT": -0.009,
+        "OCE-NMIA": 0.499
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.4757,
+        "SAM-ONRJ": 0.1888,
+        "EUR-PTB": 0.4529,
+        "AFR-NMISA": 8.0635,
+        "ASI-NICT": 0.4293,
+        "OCE-NMIA": 0.5609
+      }
+    },
+    {
+      "epoch": 176,
+      "hour": 14.667,
+      "uncorrected_spread_ns": 9.34,
+      "legacy_gnss_rms_ps": 16900.973,
+      "legacy_gnss_global_bias_ps": 6565.168,
+      "daxda_rms_fs": 1.9048,
+      "daxda_abs_tt_walk_fs": 4.4697,
+      "daxda_peak_to_peak_fs": 5.0789,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.103,
+        "SAM-ONRJ": 0.458,
+        "EUR-PTB": -4.621,
+        "AFR-NMISA": 0.136,
+        "ASI-NICT": -0.293,
+        "OCE-NMIA": 0.305
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.5299,
+        "SAM-ONRJ": 0.1899,
+        "EUR-PTB": 0.4555,
+        "AFR-NMISA": 8.1096,
+        "ASI-NICT": 0.4318,
+        "OCE-NMIA": 0.5641
+      }
+    },
+    {
+      "epoch": 177,
+      "hour": 14.75,
+      "uncorrected_spread_ns": 9.393,
+      "legacy_gnss_rms_ps": 17067.997,
+      "legacy_gnss_global_bias_ps": 6927.679,
+      "daxda_rms_fs": 1.6886,
+      "daxda_abs_tt_walk_fs": 4.8013,
+      "daxda_peak_to_peak_fs": 4.4552,
+      "phase_coherence_R": 1.0,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.35,
+        "SAM-ONRJ": -0.212,
+        "EUR-PTB": -4.105,
+        "AFR-NMISA": 0.05,
+        "ASI-NICT": -0.119,
+        "OCE-NMIA": -0.266
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.584,
+        "SAM-ONRJ": 0.191,
+        "EUR-PTB": 0.4581,
+        "AFR-NMISA": 8.1556,
+        "ASI-NICT": 0.4343,
+        "OCE-NMIA": 0.5674
+      }
+    },
+    {
+      "epoch": 178,
+      "hour": 14.833,
+      "uncorrected_spread_ns": 9.4461,
+      "legacy_gnss_rms_ps": 17121.199,
+      "legacy_gnss_global_bias_ps": 7294.409,
+      "daxda_rms_fs": 1.5413,
+      "daxda_abs_tt_walk_fs": 4.5137,
+      "daxda_peak_to_peak_fs": 4.2835,
+      "phase_coherence_R": 1.0,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.055,
+        "SAM-ONRJ": -0.018,
+        "EUR-PTB": -3.661,
+        "AFR-NMISA": 0.623,
+        "ASI-NICT": 0.171,
+        "OCE-NMIA": -0.658
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.6381,
+        "SAM-ONRJ": 0.1921,
+        "EUR-PTB": 0.4607,
+        "AFR-NMISA": 8.2017,
+        "ASI-NICT": 0.4367,
+        "OCE-NMIA": 0.5706
+      }
+    },
+    {
+      "epoch": 179,
+      "hour": 14.917,
+      "uncorrected_spread_ns": 9.4991,
+      "legacy_gnss_rms_ps": 17250.825,
+      "legacy_gnss_global_bias_ps": 6908.085,
+      "daxda_rms_fs": 1.3628,
+      "daxda_abs_tt_walk_fs": 4.3727,
+      "daxda_peak_to_peak_fs": 3.6064,
+      "phase_coherence_R": 1.0,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.38,
+        "SAM-ONRJ": 0.115,
+        "EUR-PTB": -3.227,
+        "AFR-NMISA": -0.076,
+        "ASI-NICT": 0.008,
+        "OCE-NMIA": -0.755
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.6923,
+        "SAM-ONRJ": 0.1932,
+        "EUR-PTB": 0.4632,
+        "AFR-NMISA": 8.2478,
+        "ASI-NICT": 0.4392,
+        "OCE-NMIA": 0.5738
+      }
+    },
+    {
+      "epoch": 180,
+      "hour": 15.0,
+      "uncorrected_spread_ns": 9.5522,
+      "legacy_gnss_rms_ps": 16969.777,
+      "legacy_gnss_global_bias_ps": 6817.358,
+      "daxda_rms_fs": 1.7717,
+      "daxda_abs_tt_walk_fs": 3.9686,
+      "daxda_peak_to_peak_fs": 4.8479,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.336,
+        "SAM-ONRJ": -0.649,
+        "EUR-PTB": -4.193,
+        "AFR-NMISA": 0.655,
+        "ASI-NICT": -0.002,
+        "OCE-NMIA": -0.539
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.7464,
+        "SAM-ONRJ": 0.1942,
+        "EUR-PTB": 0.4658,
+        "AFR-NMISA": 8.2939,
+        "ASI-NICT": 0.4416,
+        "OCE-NMIA": 0.577
+      }
+    },
+    {
+      "epoch": 181,
+      "hour": 15.083,
+      "uncorrected_spread_ns": 9.6052,
+      "legacy_gnss_rms_ps": 17440.202,
+      "legacy_gnss_global_bias_ps": 7017.716,
+      "daxda_rms_fs": 2.2242,
+      "daxda_abs_tt_walk_fs": 3.7914,
+      "daxda_peak_to_peak_fs": 6.2237,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.937,
+        "SAM-ONRJ": -0.492,
+        "EUR-PTB": -5.286,
+        "AFR-NMISA": 0.14,
+        "ASI-NICT": -0.369,
+        "OCE-NMIA": -0.678
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.8006,
+        "SAM-ONRJ": 0.1953,
+        "EUR-PTB": 0.4684,
+        "AFR-NMISA": 8.3399,
+        "ASI-NICT": 0.4441,
+        "OCE-NMIA": 0.5802
+      }
+    },
+    {
+      "epoch": 182,
+      "hour": 15.167,
+      "uncorrected_spread_ns": 9.6583,
+      "legacy_gnss_rms_ps": 17242.222,
+      "legacy_gnss_global_bias_ps": 6890.278,
+      "daxda_rms_fs": 2.0931,
+      "daxda_abs_tt_walk_fs": 3.4283,
+      "daxda_peak_to_peak_fs": 5.7061,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.025,
+        "SAM-ONRJ": 0.172,
+        "EUR-PTB": -5.069,
+        "AFR-NMISA": 0.637,
+        "ASI-NICT": -0.374,
+        "OCE-NMIA": 0.119
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.8547,
+        "SAM-ONRJ": 0.1964,
+        "EUR-PTB": 0.471,
+        "AFR-NMISA": 8.386,
+        "ASI-NICT": 0.4466,
+        "OCE-NMIA": 0.5834
+      }
+    },
+    {
+      "epoch": 183,
+      "hour": 15.25,
+      "uncorrected_spread_ns": 9.7114,
+      "legacy_gnss_rms_ps": 17469.73,
+      "legacy_gnss_global_bias_ps": 6999.141,
+      "daxda_rms_fs": 1.7886,
+      "daxda_abs_tt_walk_fs": 3.0818,
+      "daxda_peak_to_peak_fs": 4.5622,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.147,
+        "SAM-ONRJ": 0.162,
+        "EUR-PTB": -4.358,
+        "AFR-NMISA": -0.265,
+        "ASI-NICT": -0.211,
+        "OCE-NMIA": 0.204
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.9089,
+        "SAM-ONRJ": 0.1975,
+        "EUR-PTB": 0.4736,
+        "AFR-NMISA": 8.4321,
+        "ASI-NICT": 0.449,
+        "OCE-NMIA": 0.5866
+      }
+    },
+    {
+      "epoch": 184,
+      "hour": 15.333,
+      "uncorrected_spread_ns": 9.7644,
+      "legacy_gnss_rms_ps": 16848.12,
+      "legacy_gnss_global_bias_ps": 6524.968,
+      "daxda_rms_fs": 1.9782,
+      "daxda_abs_tt_walk_fs": 2.8935,
+      "daxda_peak_to_peak_fs": 5.3519,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.782,
+        "SAM-ONRJ": 0.643,
+        "EUR-PTB": -4.709,
+        "AFR-NMISA": 0.418,
+        "ASI-NICT": 0.326,
+        "OCE-NMIA": -0.031
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 9.963,
+        "SAM-ONRJ": 0.1986,
+        "EUR-PTB": 0.4762,
+        "AFR-NMISA": 8.4781,
+        "ASI-NICT": 0.4515,
+        "OCE-NMIA": 0.5898
+      }
+    },
+    {
+      "epoch": 185,
+      "hour": 15.417,
+      "uncorrected_spread_ns": 9.8175,
+      "legacy_gnss_rms_ps": 17224.822,
+      "legacy_gnss_global_bias_ps": 7379.187,
+      "daxda_rms_fs": 1.9503,
+      "daxda_abs_tt_walk_fs": 2.8733,
+      "daxda_peak_to_peak_fs": 5.0961,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.198,
+        "SAM-ONRJ": 0.201,
+        "EUR-PTB": -4.756,
+        "AFR-NMISA": -0.027,
+        "ASI-NICT": -0.061,
+        "OCE-NMIA": 0.34
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 10.0172,
+        "SAM-ONRJ": 0.1997,
+        "EUR-PTB": 0.4788,
+        "AFR-NMISA": 8.5242,
+        "ASI-NICT": 0.4539,
+        "OCE-NMIA": 0.593
+      }
+    },
+    {
+      "epoch": 186,
+      "hour": 15.5,
+      "uncorrected_spread_ns": 9.8705,
+      "legacy_gnss_rms_ps": 17081.723,
+      "legacy_gnss_global_bias_ps": 7268.936,
+      "daxda_rms_fs": 2.3039,
+      "daxda_abs_tt_walk_fs": 3.0206,
+      "daxda_peak_to_peak_fs": 5.9316,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.194,
+        "SAM-ONRJ": -0.793,
+        "EUR-PTB": -5.558,
+        "AFR-NMISA": -0.13,
+        "ASI-NICT": 0.374,
+        "OCE-NMIA": -0.366
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 10.0713,
+        "SAM-ONRJ": 0.2008,
+        "EUR-PTB": 0.4814,
+        "AFR-NMISA": 8.5703,
+        "ASI-NICT": 0.4564,
+        "OCE-NMIA": 0.5962
+      }
+    },
+    {
+      "epoch": 187,
+      "hour": 15.583,
+      "uncorrected_spread_ns": 9.9236,
+      "legacy_gnss_rms_ps": 16975.636,
+      "legacy_gnss_global_bias_ps": 7146.024,
+      "daxda_rms_fs": 2.3785,
+      "daxda_abs_tt_walk_fs": 3.118,
+      "daxda_peak_to_peak_fs": 6.4166,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.462,
+        "SAM-ONRJ": -0.427,
+        "EUR-PTB": -5.716,
+        "AFR-NMISA": 0.394,
+        "ASI-NICT": 0.7,
+        "OCE-NMIA": -0.476
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 10.1254,
+        "SAM-ONRJ": 0.2018,
+        "EUR-PTB": 0.4839,
+        "AFR-NMISA": 8.6164,
+        "ASI-NICT": 0.4588,
+        "OCE-NMIA": 0.5995
+      }
+    },
+    {
+      "epoch": 188,
+      "hour": 15.667,
+      "uncorrected_spread_ns": 9.9767,
+      "legacy_gnss_rms_ps": 16748.268,
+      "legacy_gnss_global_bias_ps": 6564.658,
+      "daxda_rms_fs": 2.9651,
+      "daxda_abs_tt_walk_fs": 3.3337,
+      "daxda_peak_to_peak_fs": 7.6655,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.73,
+        "SAM-ONRJ": 0.499,
+        "EUR-PTB": -7.164,
+        "AFR-NMISA": -0.546,
+        "ASI-NICT": 0.501,
+        "OCE-NMIA": 0.31
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 10.1796,
+        "SAM-ONRJ": 0.2029,
+        "EUR-PTB": 0.4865,
+        "AFR-NMISA": 8.6624,
+        "ASI-NICT": 0.4613,
+        "OCE-NMIA": 0.6027
+      }
+    },
+    {
+      "epoch": 189,
+      "hour": 15.75,
+      "uncorrected_spread_ns": 10.0297,
+      "legacy_gnss_rms_ps": 17124.918,
+      "legacy_gnss_global_bias_ps": 7360.89,
+      "daxda_rms_fs": 3.0603,
+      "daxda_abs_tt_walk_fs": 3.7931,
+      "daxda_peak_to_peak_fs": 7.734,
+      "phase_coherence_R": 0.99999998,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.296,
+        "SAM-ONRJ": 0.034,
+        "EUR-PTB": -7.438,
+        "AFR-NMISA": -0.846,
+        "ASI-NICT": -0.109,
+        "OCE-NMIA": 0.234
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 10.2337,
+        "SAM-ONRJ": 0.204,
+        "EUR-PTB": 0.4891,
+        "AFR-NMISA": 8.7085,
+        "ASI-NICT": 0.4638,
+        "OCE-NMIA": 0.6059
+      }
+    },
+    {
+      "epoch": 190,
+      "hour": 15.833,
+      "uncorrected_spread_ns": 10.0828,
+      "legacy_gnss_rms_ps": 17100.21,
+      "legacy_gnss_global_bias_ps": 7116.864,
+      "daxda_rms_fs": 2.5036,
+      "daxda_abs_tt_walk_fs": 3.5185,
+      "daxda_peak_to_peak_fs": 6.5645,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.144,
+        "SAM-ONRJ": 0.455,
+        "EUR-PTB": -6.11,
+        "AFR-NMISA": -0.19,
+        "ASI-NICT": 0.067,
+        "OCE-NMIA": -0.11
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 10.2879,
+        "SAM-ONRJ": 0.2051,
+        "EUR-PTB": 0.4917,
+        "AFR-NMISA": 8.7546,
+        "ASI-NICT": 0.4662,
+        "OCE-NMIA": 0.6091
+      }
+    },
+    {
+      "epoch": 191,
+      "hour": 15.917,
+      "uncorrected_spread_ns": 10.1358,
+      "legacy_gnss_rms_ps": 16876.726,
+      "legacy_gnss_global_bias_ps": 6916.268,
+      "daxda_rms_fs": 2.5446,
+      "daxda_abs_tt_walk_fs": 3.3078,
+      "daxda_peak_to_peak_fs": 6.9588,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.315,
+        "SAM-ONRJ": 0.878,
+        "EUR-PTB": -6.081,
+        "AFR-NMISA": 0.44,
+        "ASI-NICT": -0.572,
+        "OCE-NMIA": 0.697
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 10.342,
+        "SAM-ONRJ": 0.2062,
+        "EUR-PTB": 0.4943,
+        "AFR-NMISA": 8.8007,
+        "ASI-NICT": 0.4687,
+        "OCE-NMIA": 0.6123
+      }
+    },
+    {
+      "epoch": 192,
+      "hour": 16.0,
+      "uncorrected_spread_ns": 10.1889,
+      "legacy_gnss_rms_ps": 17428.551,
+      "legacy_gnss_global_bias_ps": 7039.259,
+      "daxda_rms_fs": 2.3809,
+      "daxda_abs_tt_walk_fs": 3.5551,
+      "daxda_peak_to_peak_fs": 6.3633,
+      "phase_coherence_R": 0.99999999,
+      "spoof_active": true,
+      "quarantined_nodes": [
+        "EUR-PTB"
+      ],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.268,
+        "SAM-ONRJ": -0.255,
+        "EUR-PTB": -5.79,
+        "AFR-NMISA": 0.129,
+        "ASI-NICT": 0.018,
+        "OCE-NMIA": 0.573
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 10.3962,
+        "SAM-ONRJ": 0.2073,
+        "EUR-PTB": 0.4969,
+        "AFR-NMISA": 8.8467,
+        "ASI-NICT": 0.4711,
+        "OCE-NMIA": 0.6155
+      }
+    },
+    {
+      "epoch": 198,
+      "hour": 16.5,
+      "uncorrected_spread_ns": 10.5073,
+      "legacy_gnss_rms_ps": 354.951,
+      "legacy_gnss_global_bias_ps": 147.894,
+      "daxda_rms_fs": 0.2295,
+      "daxda_abs_tt_walk_fs": 3.4113,
+      "daxda_peak_to_peak_fs": 0.5787,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.268,
+        "SAM-ONRJ": 0.233,
+        "EUR-PTB": 0.084,
+        "AFR-NMISA": 0.184,
+        "ASI-NICT": 0.172,
+        "OCE-NMIA": -0.345
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 10.7211,
+        "SAM-ONRJ": 0.2138,
+        "EUR-PTB": 0.5124,
+        "AFR-NMISA": 9.1231,
+        "ASI-NICT": 0.4859,
+        "OCE-NMIA": 0.6347
+      }
+    },
+    {
+      "epoch": 204,
+      "hour": 17.0,
+      "uncorrected_spread_ns": 10.8257,
+      "legacy_gnss_rms_ps": 579.186,
+      "legacy_gnss_global_bias_ps": 103.526,
+      "daxda_rms_fs": 0.6239,
+      "daxda_abs_tt_walk_fs": 2.4001,
+      "daxda_peak_to_peak_fs": 1.5796,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.661,
+        "SAM-ONRJ": 0.919,
+        "EUR-PTB": 0.513,
+        "AFR-NMISA": 0.616,
+        "ASI-NICT": -0.613,
+        "OCE-NMIA": 0.189
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 11.0459,
+        "SAM-ONRJ": 0.2203,
+        "EUR-PTB": 0.5279,
+        "AFR-NMISA": 9.3996,
+        "ASI-NICT": 0.5006,
+        "OCE-NMIA": 0.654
+      }
+    },
+    {
+      "epoch": 210,
+      "hour": 17.5,
+      "uncorrected_spread_ns": 11.1441,
+      "legacy_gnss_rms_ps": 438.792,
+      "legacy_gnss_global_bias_ps": 176.651,
+      "daxda_rms_fs": 0.4122,
+      "daxda_abs_tt_walk_fs": 1.4383,
+      "daxda_peak_to_peak_fs": 1.2616,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.545,
+        "SAM-ONRJ": -0.425,
+        "EUR-PTB": 0.009,
+        "AFR-NMISA": 0.166,
+        "ASI-NICT": -0.035,
+        "OCE-NMIA": -0.717
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 11.3708,
+        "SAM-ONRJ": 0.2268,
+        "EUR-PTB": 0.5434,
+        "AFR-NMISA": 9.676,
+        "ASI-NICT": 0.5154,
+        "OCE-NMIA": 0.6732
+      }
+    },
+    {
+      "epoch": 216,
+      "hour": 18.0,
+      "uncorrected_spread_ns": 11.4625,
+      "legacy_gnss_rms_ps": 768.583,
+      "legacy_gnss_global_bias_ps": 533.349,
+      "daxda_rms_fs": 0.6368,
+      "daxda_abs_tt_walk_fs": 1.4159,
+      "daxda_peak_to_peak_fs": 1.9696,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.343,
+        "SAM-ONRJ": 1.311,
+        "EUR-PTB": -0.228,
+        "AFR-NMISA": 0.312,
+        "ASI-NICT": -0.659,
+        "OCE-NMIA": -0.121
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 11.6957,
+        "SAM-ONRJ": 0.2333,
+        "EUR-PTB": 0.5589,
+        "AFR-NMISA": 9.9524,
+        "ASI-NICT": 0.5301,
+        "OCE-NMIA": 0.6924
+      }
+    },
+    {
+      "epoch": 222,
+      "hour": 18.5,
+      "uncorrected_spread_ns": 11.7809,
+      "legacy_gnss_rms_ps": 805.785,
+      "legacy_gnss_global_bias_ps": 144.517,
+      "daxda_rms_fs": 0.2687,
+      "daxda_abs_tt_walk_fs": 2.9684,
+      "daxda_peak_to_peak_fs": 0.7263,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.014,
+        "SAM-ONRJ": 0.533,
+        "EUR-PTB": -0.193,
+        "AFR-NMISA": -0.185,
+        "ASI-NICT": -0.073,
+        "OCE-NMIA": 0.267
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 12.0207,
+        "SAM-ONRJ": 0.2397,
+        "EUR-PTB": 0.5744,
+        "AFR-NMISA": 10.2288,
+        "ASI-NICT": 0.5448,
+        "OCE-NMIA": 0.7117
+      }
+    },
+    {
+      "epoch": 228,
+      "hour": 19.0,
+      "uncorrected_spread_ns": 12.0994,
+      "legacy_gnss_rms_ps": 244.937,
+      "legacy_gnss_global_bias_ps": 52.693,
+      "daxda_rms_fs": 0.3509,
+      "daxda_abs_tt_walk_fs": 2.7542,
+      "daxda_peak_to_peak_fs": 1.1197,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.502,
+        "SAM-ONRJ": -0.147,
+        "EUR-PTB": 0.057,
+        "AFR-NMISA": 0.05,
+        "ASI-NICT": -0.618,
+        "OCE-NMIA": 0.279
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 12.3456,
+        "SAM-ONRJ": 0.2462,
+        "EUR-PTB": 0.5899,
+        "AFR-NMISA": 10.5053,
+        "ASI-NICT": 0.5595,
+        "OCE-NMIA": 0.7309
+      }
+    },
+    {
+      "epoch": 234,
+      "hour": 19.5,
+      "uncorrected_spread_ns": 12.4178,
+      "legacy_gnss_rms_ps": 805.833,
+      "legacy_gnss_global_bias_ps": 1.965,
+      "daxda_rms_fs": 0.3643,
+      "daxda_abs_tt_walk_fs": 2.9018,
+      "daxda_peak_to_peak_fs": 1.0003,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.396,
+        "SAM-ONRJ": -0.393,
+        "EUR-PTB": -0.255,
+        "AFR-NMISA": -0.084,
+        "ASI-NICT": -0.212,
+        "OCE-NMIA": 0.607
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 12.6705,
+        "SAM-ONRJ": 0.2527,
+        "EUR-PTB": 0.6054,
+        "AFR-NMISA": 10.7818,
+        "ASI-NICT": 0.5742,
+        "OCE-NMIA": 0.7501
+      }
+    },
+    {
+      "epoch": 240,
+      "hour": 20.0,
+      "uncorrected_spread_ns": 12.7363,
+      "legacy_gnss_rms_ps": 711.986,
+      "legacy_gnss_global_bias_ps": 22.547,
+      "daxda_rms_fs": 0.5473,
+      "daxda_abs_tt_walk_fs": 3.0109,
+      "daxda_peak_to_peak_fs": 1.7041,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.053,
+        "SAM-ONRJ": 0.43,
+        "EUR-PTB": -0.585,
+        "AFR-NMISA": 1.119,
+        "ASI-NICT": 0.053,
+        "OCE-NMIA": -0.11
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 12.9954,
+        "SAM-ONRJ": 0.2591,
+        "EUR-PTB": 0.6209,
+        "AFR-NMISA": 11.0582,
+        "ASI-NICT": 0.5889,
+        "OCE-NMIA": 0.7693
+      }
+    },
+    {
+      "epoch": 246,
+      "hour": 20.5,
+      "uncorrected_spread_ns": 13.0548,
+      "legacy_gnss_rms_ps": 601.729,
+      "legacy_gnss_global_bias_ps": 244.837,
+      "daxda_rms_fs": 0.4975,
+      "daxda_abs_tt_walk_fs": 2.6783,
+      "daxda_peak_to_peak_fs": 1.4569,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.518,
+        "SAM-ONRJ": -0.495,
+        "EUR-PTB": 0.241,
+        "AFR-NMISA": -0.939,
+        "ASI-NICT": -0.171,
+        "OCE-NMIA": -0.055
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 13.3203,
+        "SAM-ONRJ": 0.2655,
+        "EUR-PTB": 0.6365,
+        "AFR-NMISA": 11.3347,
+        "ASI-NICT": 0.6036,
+        "OCE-NMIA": 0.7884
+      }
+    },
+    {
+      "epoch": 252,
+      "hour": 21.0,
+      "uncorrected_spread_ns": 13.3733,
+      "legacy_gnss_rms_ps": 947.293,
+      "legacy_gnss_global_bias_ps": 296.263,
+      "daxda_rms_fs": 0.5103,
+      "daxda_abs_tt_walk_fs": 2.4794,
+      "daxda_peak_to_peak_fs": 1.3651,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.521,
+        "SAM-ONRJ": 0.158,
+        "EUR-PTB": -0.503,
+        "AFR-NMISA": 0.395,
+        "ASI-NICT": 0.379,
+        "OCE-NMIA": 0.845
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 13.6452,
+        "SAM-ONRJ": 0.272,
+        "EUR-PTB": 0.652,
+        "AFR-NMISA": 11.6112,
+        "ASI-NICT": 0.6183,
+        "OCE-NMIA": 0.8076
+      }
+    },
+    {
+      "epoch": 258,
+      "hour": 21.5,
+      "uncorrected_spread_ns": 13.6917,
+      "legacy_gnss_rms_ps": 539.651,
+      "legacy_gnss_global_bias_ps": 122.581,
+      "daxda_rms_fs": 0.7956,
+      "daxda_abs_tt_walk_fs": 2.0527,
+      "daxda_peak_to_peak_fs": 2.4973,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 1.577,
+        "SAM-ONRJ": -0.191,
+        "EUR-PTB": -0.576,
+        "AFR-NMISA": -0.008,
+        "ASI-NICT": -0.92,
+        "OCE-NMIA": 0.309
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 13.9701,
+        "SAM-ONRJ": 0.2784,
+        "EUR-PTB": 0.6675,
+        "AFR-NMISA": 11.8877,
+        "ASI-NICT": 0.633,
+        "OCE-NMIA": 0.8268
+      }
+    },
+    {
+      "epoch": 264,
+      "hour": 22.0,
+      "uncorrected_spread_ns": 14.0102,
+      "legacy_gnss_rms_ps": 408.518,
+      "legacy_gnss_global_bias_ps": 265.125,
+      "daxda_rms_fs": 0.6947,
+      "daxda_abs_tt_walk_fs": 1.7351,
+      "daxda_peak_to_peak_fs": 2.2388,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -1.008,
+        "SAM-ONRJ": -0.546,
+        "EUR-PTB": -0.126,
+        "AFR-NMISA": 0.22,
+        "ASI-NICT": 1.231,
+        "OCE-NMIA": -0.053
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 14.295,
+        "SAM-ONRJ": 0.2848,
+        "EUR-PTB": 0.6831,
+        "AFR-NMISA": 12.1642,
+        "ASI-NICT": 0.6476,
+        "OCE-NMIA": 0.846
+      }
+    },
+    {
+      "epoch": 270,
+      "hour": 22.5,
+      "uncorrected_spread_ns": 14.3287,
+      "legacy_gnss_rms_ps": 557.514,
+      "legacy_gnss_global_bias_ps": 158.012,
+      "daxda_rms_fs": 0.6944,
+      "daxda_abs_tt_walk_fs": 2.0245,
+      "daxda_peak_to_peak_fs": 2.2172,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.115,
+        "SAM-ONRJ": 0.174,
+        "EUR-PTB": 0.557,
+        "AFR-NMISA": 0.274,
+        "ASI-NICT": -1.168,
+        "OCE-NMIA": 1.049
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 14.6199,
+        "SAM-ONRJ": 0.2912,
+        "EUR-PTB": 0.6986,
+        "AFR-NMISA": 12.4407,
+        "ASI-NICT": 0.6623,
+        "OCE-NMIA": 0.8652
+      }
+    },
+    {
+      "epoch": 276,
+      "hour": 23.0,
+      "uncorrected_spread_ns": 14.6471,
+      "legacy_gnss_rms_ps": 701.887,
+      "legacy_gnss_global_bias_ps": 163.617,
+      "daxda_rms_fs": 0.5401,
+      "daxda_abs_tt_walk_fs": 1.6534,
+      "daxda_peak_to_peak_fs": 1.4473,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.578,
+        "SAM-ONRJ": 0.635,
+        "EUR-PTB": -0.269,
+        "AFR-NMISA": -0.813,
+        "ASI-NICT": 0.038,
+        "OCE-NMIA": -0.529
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 14.9448,
+        "SAM-ONRJ": 0.2977,
+        "EUR-PTB": 0.7141,
+        "AFR-NMISA": 12.7172,
+        "ASI-NICT": 0.677,
+        "OCE-NMIA": 0.8844
+      }
+    },
+    {
+      "epoch": 282,
+      "hour": 23.5,
+      "uncorrected_spread_ns": 14.9656,
+      "legacy_gnss_rms_ps": 931.084,
+      "legacy_gnss_global_bias_ps": 375.201,
+      "daxda_rms_fs": 0.5968,
+      "daxda_abs_tt_walk_fs": 1.0535,
+      "daxda_peak_to_peak_fs": 1.59,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": 0.573,
+        "SAM-ONRJ": -0.542,
+        "EUR-PTB": -0.866,
+        "AFR-NMISA": -0.483,
+        "ASI-NICT": 0.724,
+        "OCE-NMIA": 0.087
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 15.2697,
+        "SAM-ONRJ": 0.3041,
+        "EUR-PTB": 0.7297,
+        "AFR-NMISA": 12.9937,
+        "ASI-NICT": 0.6917,
+        "OCE-NMIA": 0.9037
+      }
+    },
+    {
+      "epoch": 288,
+      "hour": 24.0,
+      "uncorrected_spread_ns": 15.284,
+      "legacy_gnss_rms_ps": 764.843,
+      "legacy_gnss_global_bias_ps": 390.166,
+      "daxda_rms_fs": 0.4494,
+      "daxda_abs_tt_walk_fs": 2.0488,
+      "daxda_peak_to_peak_fs": 1.3634,
+      "phase_coherence_R": 1.0,
+      "spoof_active": false,
+      "quarantined_nodes": [],
+      "node_offsets_fs": {
+        "NAM-NIST": -0.274,
+        "SAM-ONRJ": -0.554,
+        "EUR-PTB": 0.81,
+        "AFR-NMISA": -0.241,
+        "ASI-NICT": -0.33,
+        "OCE-NMIA": 0.09
+      },
+      "node_uncorrected_ns": {
+        "NAM-NIST": 15.5946,
+        "SAM-ONRJ": 0.3106,
+        "EUR-PTB": 0.7452,
+        "AFR-NMISA": 13.2702,
+        "ASI-NICT": 0.7064,
+        "OCE-NMIA": 0.9229
+      }
+    }
+  ],
+  "timestamp_utc": "2026-12-06T01:41:39Z",
+  "receipt_sha256": "acd968c51786a020239d179de20cebfedc266e022c3f4826b9cbf8edfc2553d5"
+}

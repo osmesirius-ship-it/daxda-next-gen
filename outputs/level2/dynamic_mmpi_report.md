@@ -1,3 +1,12 @@
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
 # DAXDA Level-2 Dynamic MMPI Psychometric Scale Generation — Output Report
 
 **Bounty Reference:** https://github.com/osmesirius-ship-it/daxda-next-gen/issues/35 (tag: `dynamic_mmpi-question`, Level-2)

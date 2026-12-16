@@ -1,0 +1,1126 @@
+{
+  "type": "FeatureCollection",
+  "name": "DAXDA_USA_Hidden_Treasures_Cl7_0",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.9553,
+          29.3055
+        ]
+      },
+      "properties": {
+        "target_id": "USA-LA-01",
+        "name": "Jean Lafitte's Barataria Bay & Contraband Bayou Hoard",
+        "state": "Louisiana",
+        "region": "South / Gulf Coast",
+        "category": "Pirate / Shipwreck",
+        "symbol": "\u2693",
+        "color": "#38bdf8",
+        "primary_metal": "Au/Ag",
+        "era_year": "1810\u20131821",
+        "estimated_value_usd": "$15M\u2013$50M est.",
+        "elevation_m": 1,
+        "predicted_depth_m": 3.6,
+        "density_contrast_ratio": 13.324,
+        "convergence_score": 93.13,
+        "shear_plane_grade2": "e_trend(85\u00b0) ^ e_conjugate(175\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Subsided Rangia clam shell chenier ridge 1.4 km west of Fort Livingston, where high-density chests sink vertically through peat until arresting on the Pleistocene prairie clay.",
+        "historical_context": "Privateer Jean Lafitte operated a smuggling kingdom out of Barataria Bay and Grande Terre Island before aiding Andrew Jackson at the Battle of New Orleans. Multiple Spanish gold doubloon and silver bar caches were reportedly buried along coastal chenier ridges and Contraband Bayou near Lake Charles.",
+        "land_jurisdiction": "Louisiana Wildlife & Fisheries / Coastal Public Trust",
+        "sha256_audit": "85cb677f81c318e0a7d6a340d08fa9c7b1726e6f9646a4ef7bc3f4c6e36e2109"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.7583,
+          45.7167
+        ]
+      },
+      "properties": {
+        "target_id": "USA-WA-01",
+        "name": "D.B. Cooper Ransom Drop Zone & Columbia River Bar",
+        "state": "Washington",
+        "region": "West Coast / Pacific",
+        "category": "Cipher / Legend",
+        "symbol": "\ud83d\udddd\ufe0f",
+        "color": "#c084fc",
+        "primary_metal": "Au/Ag",
+        "era_year": "1971",
+        "estimated_value_usd": "$194,200 unrecovered bills ($2M+ collector value)",
+        "elevation_m": 8,
+        "predicted_depth_m": 1.6,
+        "density_contrast_ratio": 11.04,
+        "convergence_score": 92.5,
+        "shear_plane_grade2": "e_trend(178\u00b0) ^ e_conjugate(88\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Upper Washougal River gravel-bar eddy 4.5 km upstream of the Columbia confluence, aligned with the Victor 23 flight-path wind-drift vector.",
+        "historical_context": "On November 24, 1971, hijacker 'D.B. Cooper' parachuted from Northwest Orient Flight 305 with $200,000 in $20 bills. Only $5,800 was ever found in 1980 at Tina Bar on the Columbia River; the remaining 97% remains unaccounted for in the Washougal / Columbia watershed.",
+        "land_jurisdiction": "Washington State DNR / Private riverfront parcels",
+        "sha256_audit": "640b99ca286859eab0c00005d96920f840ba273f4daadaf0a2d47cf51c085068"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2614,
+          26.7486
+        ]
+      },
+      "properties": {
+        "target_id": "USA-FL-02",
+        "name": "Gasparilla / Charlotte Harbor Pirate Bullion Cache",
+        "state": "Florida",
+        "region": "South / Gulf Coast",
+        "category": "Pirate / Shipwreck",
+        "symbol": "\u2693",
+        "color": "#38bdf8",
+        "primary_metal": "Au/Ag",
+        "era_year": "1784\u20131821",
+        "estimated_value_usd": "$10M\u2013$30M est.",
+        "elevation_m": 2,
+        "predicted_depth_m": 2.9,
+        "density_contrast_ratio": 11.365,
+        "convergence_score": 91.76,
+        "shear_plane_grade2": "e_trend(155\u00b0) ^ e_conjugate(65\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Inner-harbor mangrove hammock ridge on the eastern lee of Gasparilla Island, above historic storm-surge washover fans.",
+        "historical_context": "Folklore and coastal salvage accounts around Gasparilla Island and Pine Island Sound document buried Spanish colonial gold and silver caches stashed along barrier island mounds during the late Spanish-Florida privateering era.",
+        "land_jurisdiction": "Florida State Park / Private coastal parcels",
+        "sha256_audit": "b8ba5ba60d01b88ba2f971d537ef60d0c843cdc1b5e6583d13dcaec620815e48"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.95,
+          33.15
+        ]
+      },
+      "properties": {
+        "target_id": "USA-CA-01",
+        "name": "Lost Ship of the Desert (Colorado Desert / Salton Basin)",
+        "state": "California",
+        "region": "West Coast / Pacific",
+        "category": "Pirate / Shipwreck",
+        "symbol": "\u2693",
+        "color": "#38bdf8",
+        "primary_metal": "Au/Gems",
+        "era_year": "1615\u20131775",
+        "estimated_value_usd": "$50M+ est. pearls & gold",
+        "elevation_m": -45,
+        "predicted_depth_m": 4.5,
+        "density_contrast_ratio": 11.709,
+        "convergence_score": 91.36,
+        "shear_plane_grade2": "e_trend(318\u00b0) ^ e_conjugate(48\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Ancient shoreline berm -45m elevation along the San Jacinto / San Andreas fault trough (318\u00b0), where flash-flood sediments entombed the lower hull ballast.",
+        "historical_context": "Persistent 19th-century eyewitness accounts describe the weathered hull of a Spanish pearl-trading galleon (linked to Juan de Iturbe, 1615) stranded in the dry lakebed of ancient Lake Cahuilla (Anza-Borrego / Salton Sea basin) after a Colorado River flood.",
+        "land_jurisdiction": "Anza-Borrego Desert State Park / BLM / Imperial Irrigation District",
+        "sha256_audit": "ef195840ad7bcd1f2ee49c478f6b0da5e59fbcfe1a7825c5103da4823a208606"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.475,
+          41.6885
+        ]
+      },
+      "properties": {
+        "target_id": "USA-OH-03",
+        "name": "Maumee Bay / Toledo Rail Ferry Car Slip (Civil War Gold Route)",
+        "state": "Ohio",
+        "region": "Midwest / Great Lakes",
+        "category": "Railroad / Bullion",
+        "symbol": "\ud83d\ude82",
+        "color": "#fbbf24",
+        "primary_metal": "Au",
+        "era_year": "1864\u20131865",
+        "estimated_value_usd": "$15M\u2013$40M est.",
+        "elevation_m": 174,
+        "predicted_depth_m": 6.5,
+        "density_contrast_ratio": 13.8,
+        "convergence_score": 90.93,
+        "shear_plane_grade2": "e_trend(35\u00b0) ^ e_conjugate(125\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Old rail car ferry slip #3 basin, 120 meters east of the historic Maumee River harbor bulkhead.",
+        "historical_context": "Northern terminus of the Ohio rail corridor investigated in Civil War gold transshipments. Accounts describe bullion boxcars diverted or lost at the rail-to-lake vessel transfer slips connecting Ohio railways to Lake Erie / Lake Michigan car ferry routes.",
+        "land_jurisdiction": "Port Authority / State of Ohio submerged lands",
+        "sha256_audit": "56e10056b6b7bf62358208316059a3f29e70aef626db4dae826b807f0f6141c3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9035,
+          40.7995
+        ]
+      },
+      "properties": {
+        "target_id": "USA-NY-02",
+        "name": "HMS Hussar Revolutionary War Payroll Wreck (East River / Hell Gate)",
+        "state": "New York",
+        "region": "Northeast / Appalachia",
+        "category": "Pirate / Shipwreck",
+        "symbol": "\u2693",
+        "color": "#38bdf8",
+        "primary_metal": "Au",
+        "era_year": "1780",
+        "estimated_value_usd": "$50M\u2013$500M est. gold guineas",
+        "elevation_m": -18,
+        "predicted_depth_m": 19.5,
+        "density_contrast_ratio": 12.075,
+        "convergence_score": 86.41,
+        "shear_plane_grade2": "e_trend(42\u00b0) ^ e_conjugate(132\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Bedrock depression 95 meters offshore of historic Stony Point (Port Morris), beneath 4 meters of anoxic mud where high-velocity tidal eddies drop dense metal mass.",
+        "historical_context": "On November 23, 1780, the British 28-gun frigate HMS Hussar struck Pot Rock in Hell Gate and sank off Port Morris (Bronx) in 60+ feet of swirling tidal current, allegedly carrying \u00a3580,000\u2013\u00a3960,000 in gold guineas to pay British troops.",
+        "land_jurisdiction": "New York State / US Army Corps navigable waterway",
+        "sha256_audit": "4836f8f3058c4a7517f082a7e9946aa25f3a8055ef9532e9b2085cced2a3a99c"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.1047,
+          41.0936
+        ]
+      },
+      "properties": {
+        "target_id": "USA-NY-01",
+        "name": "Captain Kidd's Gardiners Island & Long Island Sound Cache",
+        "state": "New York",
+        "region": "Northeast / Appalachia",
+        "category": "Pirate / Shipwreck",
+        "symbol": "\u2693",
+        "color": "#38bdf8",
+        "primary_metal": "Au/Gems",
+        "era_year": "1699",
+        "estimated_value_usd": "$10M\u2013$30M est.",
+        "elevation_m": 12,
+        "predicted_depth_m": 2.1,
+        "density_contrast_ratio": 9.424,
+        "convergence_score": 86.32,
+        "shear_plane_grade2": "e_trend(72\u00b0) ^ e_conjugate(162\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Glacial boulder-erratic margin 160 meters inland from Cherry Harbor cove, marking a stable high-water benchmark above 300-year coastal erosion.",
+        "historical_context": "In June 1699, Captain William Kidd buried chests of gold dust, Arabian coins, and jewels from the Quedagh Merchant on Gardiners Island before his arrest in Boston. While Governor Bellomont recovered one portion, persistent historical accounts hold that additional caches along Block Island / Long Island Sound were never retrieved.",
+        "land_jurisdiction": "Private island (strictly restricted; no trespass)",
+        "sha256_audit": "b7e31597f4b93c083a579c718bd1d6ed54826382d68d707bfd7a5e1ddd93eccd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.7393,
+          33.7368
+        ]
+      },
+      "properties": {
+        "target_id": "USA-GA-01",
+        "name": "Confederate Treasury Last Wagon Train Gold (Washington, GA)",
+        "state": "Georgia",
+        "region": "South / Gulf Coast",
+        "category": "Civil War / Military",
+        "symbol": "\u269c\ufe0f",
+        "color": "#f97316",
+        "primary_metal": "Au/Ag",
+        "era_year": "1865",
+        "estimated_value_usd": "$100M+ est. gold/silver coin",
+        "elevation_m": 185,
+        "predicted_depth_m": 2.0,
+        "density_contrast_ratio": 9.2,
+        "convergence_score": 85.72,
+        "shear_plane_grade2": "e_trend(50\u00b0) ^ e_conjugate(320\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Historic wagon-road ford crossing along the Savannah River / Danburg corridor, 8 miles ENE of Washington, GA on the Carolina Slate Belt margin.",
+        "historical_context": "After evacuating Richmond in April 1865, Jefferson Davis and the Confederate Treasury transported hundreds of thousands of dollars in gold sovereigns, double eagles, and Mexican silver south through Abbeville, SC to Washington, GA, where a major portion disappeared during the Chennault raid and final disbanding.",
+        "land_jurisdiction": "Private land (Wilkes / Lincoln County, GA)",
+        "sha256_audit": "15cff995ec666291a68cf95be46939cc06893b45d2738ceb0f8fa3312afcf337"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.3542,
+          27.6386
+        ]
+      },
+      "properties": {
+        "target_id": "USA-FL-01",
+        "name": "1715 Spanish Treasure Fleet Unrecovered Galleons (Treasure Coast)",
+        "state": "Florida",
+        "region": "South / Gulf Coast",
+        "category": "Pirate / Shipwreck",
+        "symbol": "\u2693",
+        "color": "#38bdf8",
+        "primary_metal": "Au/Gems",
+        "era_year": "1715",
+        "estimated_value_usd": "$175M+ est. still unrecovered",
+        "elevation_m": -8,
+        "predicted_depth_m": 5.5,
+        "density_contrast_ratio": 10.168,
+        "convergence_score": 85.47,
+        "shear_plane_grade2": "e_trend(160\u00b0) ^ e_conjugate(70\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Second offshore coquina reef trench 320 meters east of Corrigan's Beach (Vero Beach), trapped in surge-channel crevices beneath 2.5m of mobile carbonate sand.",
+        "historical_context": "On July 31, 1715, a hurricane drove eleven Spanish treasure galleons onto the reefs between Sebastian Inlet and Fort Pierce. Millions in gold escudos, royal rings, and emeralds have been recovered, yet the Capitana's deepest stern bullion and the missing San Miguel remain largely buried.",
+        "land_jurisdiction": "State of Florida Admiralty Salvage Lease (exclusive permit zone)",
+        "sha256_audit": "84c8e60322e45147f0cda96a68d015057a786776cead07b64d42cbe22ca47b0d"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.9694,
+          41.9308
+        ]
+      },
+      "properties": {
+        "target_id": "USA-MA-01",
+        "name": "Whydah Gally Remaining Bullion Field (Wellfleet, Cape Cod)",
+        "state": "Massachusetts",
+        "region": "Northeast / Appalachia",
+        "category": "Pirate / Shipwreck",
+        "symbol": "\u2693",
+        "color": "#38bdf8",
+        "primary_metal": "Au/Ag",
+        "era_year": "1717",
+        "estimated_value_usd": "$100M\u2013$400M est. unrecovered",
+        "elevation_m": -6,
+        "predicted_depth_m": 7.2,
+        "density_contrast_ratio": 10.443,
+        "convergence_score": 85.34,
+        "shear_plane_grade2": "e_trend(165\u00b0) ^ e_conjugate(75\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Outer-bar trough 450 meters east of Marconi Beach, where dense cannon/coin concretions settle directly onto the Pleistocene clay basement beneath winter storm scour.",
+        "historical_context": "Black Sam Bellamy's pirate flagship Whydah Gally wrecked in a nor'easter off Wellfleet on April 26, 1717 carrying treasure plundered from 50+ ships. While Barry Clifford's team recovered over 200,000 artifacts, the main captain's cabin bullion concretions remain dispersed beneath shifting Cape Cod sandbars.",
+        "land_jurisdiction": "Commonwealth of Massachusetts / Cape Cod National Seashore (active salvage permit)",
+        "sha256_audit": "0efab8872209816509d0161f68870e5eb7144cbb57a8d632aef0fe5c0fac8cad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.358,
+          26.826
+        ]
+      },
+      "properties": {
+        "target_id": "USA-TX-02",
+        "name": "Padre Island 1554 Spanish Plate Fleet Deep Scatter",
+        "state": "Texas",
+        "region": "South / Gulf Coast",
+        "category": "Pirate / Shipwreck",
+        "symbol": "\u2693",
+        "color": "#38bdf8",
+        "primary_metal": "Ag/Au",
+        "era_year": "1554",
+        "estimated_value_usd": "$30M\u2013$80M est. remaining",
+        "elevation_m": -10,
+        "predicted_depth_m": 9.8,
+        "density_contrast_ratio": 10.733,
+        "convergence_score": 85.07,
+        "shear_plane_grade2": "e_trend(172\u00b0) ^ e_conjugate(82\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Mansfield Cut south-bar trough 520 meters offshore, where dense silver-disk concretions rest on the compacted Beaumont clay horizon.",
+        "historical_context": "Three Spanish naos (San Esteban, Espiritu Santo, Santa Maria de Yciar) wrecked off Padre Island in April 1554 carrying New Spain silver bullion and gold disks. Significant portions of the Espiritu Santo's deeper ballast and silver bullion scatter remain unrecovered.",
+        "land_jurisdiction": "State of Texas Antiquities Code / Padre Island National Seashore (protected)",
+        "sha256_audit": "f0eba2d007547977b848963dcdbd36477363ada83a4fec83bb806b12bf9a3a0d"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5231,
+          37.3344
+        ]
+      },
+      "properties": {
+        "target_id": "USA-VA-01",
+        "name": "The Beale Ciphers Gold & Silver Vault (Bedford County)",
+        "state": "Virginia",
+        "region": "Northeast / Appalachia",
+        "category": "Cipher / Legend",
+        "symbol": "\ud83d\udddd\ufe0f",
+        "color": "#c084fc",
+        "primary_metal": "Au/Ag",
+        "era_year": "1819\u20131821",
+        "estimated_value_usd": "$65M+ (2,921 lbs Au, 5,100 lbs Ag, jewels)",
+        "elevation_m": 310,
+        "predicted_depth_m": 1.83,
+        "density_contrast_ratio": 8.782,
+        "convergence_score": 84.59,
+        "shear_plane_grade2": "e_trend(52\u00b0) ^ e_conjugate(142\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Triangulated 3.6 miles NE of historic Buford's Tavern (Montvale) along a Blue Ridge foothill saddle following the 052\u00b0 Appalachian strike lineament.",
+        "historical_context": "According to the 1885 pamphlet, Thomas J. Beale buried two wagonloads of gold, silver, and jewels in a stone-lined vault six feet underground within four miles of Buford's Tavern (modern Montvale/Bedford County). Cipher #2 (Declaration of Independence key) was decoded; Cipher #1 (exact location) remains unsolved.",
+        "land_jurisdiction": "Private agricultural & forested parcels (Bedford County, VA)",
+        "sha256_audit": "70da59fb81f06c9dc1df10ebdc746a1ab3fbf5f03e04d89fab765c1d6474db65"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.265,
+          44.624
+        ]
+      },
+      "properties": {
+        "target_id": "USA-MI-01",
+        "name": "Lake Michigan Confederate Gold Boxcars (Frankfort-Manitowoc Corridor)",
+        "state": "Michigan",
+        "region": "Midwest / Great Lakes",
+        "category": "Railroad / Bullion",
+        "symbol": "\ud83d\ude82",
+        "color": "#fbbf24",
+        "primary_metal": "Au",
+        "era_year": "1892 / 1865 lore",
+        "estimated_value_usd": "$100M+ est. bullion",
+        "elevation_m": 176,
+        "predicted_depth_m": 42.0,
+        "density_contrast_ratio": 12.465,
+        "convergence_score": 83.07,
+        "shear_plane_grade2": "e_trend(278\u00b0) ^ e_conjugate(8\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Submerged moraine drop-off 6.2 km WNW of Point Betsie along the historic Ann Arbor Railroad ferry lane, where high-density iron-car axles anchor against sandy trough ridges.",
+        "historical_context": "Legend of gold-laden rail boxcars pushed off a Lake Michigan car ferry during a gale between Frankfort, Michigan and Manitowoc/Kewaunee, Wisconsin\u2014often linked to missing Civil War bullion or late-19th-century banking shipments.",
+        "land_jurisdiction": "State of Michigan Bottomlands Preserve (permit required)",
+        "sha256_audit": "0debf094bd5d14184ae3507db982897aff6ed1bd38db6e70d4fed861a2ad3565"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.8464,
+          43.5569
+        ]
+      },
+      "properties": {
+        "target_id": "USA-WY-01",
+        "name": "Butch Cassidy's Hole-in-the-Wall / Brown's Park Bullion Cache",
+        "state": "Wyoming",
+        "region": "Rocky Mountains / Plains",
+        "category": "Outlaw / Bandit",
+        "symbol": "\ud83e\udd20",
+        "color": "#ef4444",
+        "primary_metal": "Au",
+        "era_year": "1899\u20131901",
+        "estimated_value_usd": "$10M\u2013$25M est. double eagles",
+        "elevation_m": 1680,
+        "predicted_depth_m": 1.9,
+        "density_contrast_ratio": 8.118,
+        "convergence_score": 82.27,
+        "shear_plane_grade2": "e_trend(345\u00b0) ^ e_conjugate(75\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Narrow redbed cliff alcove 1.1 km south of the main Hole-in-the-Wall saddle notch, shielded beneath wind-packed talus.",
+        "historical_context": "Following the Wilcox (1899) and Tipton (1900) Union Pacific train robberies, Butch Cassidy and the Wild Bunch stashed heavy gold coin bags in red-wall sandstone crevices along the Hole-in-the-Wall fortress before fleeing to South America.",
+        "land_jurisdiction": "BLM Public Lands / Private ranch access (Johnson County, WY)",
+        "sha256_audit": "c51c943696e050f444f611ade7a00df766f69750c6cfbe2318cc53e5cb9adb35"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.3869,
+          36.4186
+        ]
+      },
+      "properties": {
+        "target_id": "USA-CA-02",
+        "name": "Joaquin Murrieta's Mother Lode / Cantua Creek Gold Cache",
+        "state": "California",
+        "region": "West Coast / Pacific",
+        "category": "Outlaw / Bandit",
+        "symbol": "\ud83e\udd20",
+        "color": "#ef4444",
+        "primary_metal": "Au",
+        "era_year": "1851\u20131853",
+        "estimated_value_usd": "$15M\u2013$40M est. gold dust & ingots",
+        "elevation_m": 410,
+        "predicted_depth_m": 2.4,
+        "density_contrast_ratio": 8.221,
+        "convergence_score": 81.9,
+        "shear_plane_grade2": "e_trend(325\u00b0) ^ e_conjugate(55\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Canyon-mouth rock-cut cistern 1.2 km upstream of historic Arroyo Cantua spring, parallel to the 325\u00b0 Coast Range thrust lineament.",
+        "historical_context": "Gold Rush bandit Joaquin Murrieta and his band raided Sierra foothills mining camps along the Mother Lode, caching stolen gold dust and Mexican coin in the Coast Range arroyos around Cantua Creek and Arroyo Cantua before the 1853 California Rangers raid.",
+        "land_jurisdiction": "Private ranchland / BLM (Fresno County, CA)",
+        "sha256_audit": "c0eb4c4d0d16007b04ac5e4d9ec8fc55fdf175d2b153bc2f41f73a786adeec46"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.1572,
+          37.4681
+        ]
+      },
+      "properties": {
+        "target_id": "USA-IL-01",
+        "name": "Cave-in-Rock River Pirate Hoard (Ohio River)",
+        "state": "Illinois",
+        "region": "Midwest / Great Lakes",
+        "category": "Outlaw / Bandit",
+        "symbol": "\ud83e\udd20",
+        "color": "#ef4444",
+        "primary_metal": "Au/Ag",
+        "era_year": "1797\u20131834",
+        "estimated_value_usd": "$2M\u2013$10M est.",
+        "elevation_m": 115,
+        "predicted_depth_m": 2.6,
+        "density_contrast_ratio": 8.221,
+        "convergence_score": 81.64,
+        "shear_plane_grade2": "e_trend(255\u00b0) ^ e_conjugate(345\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Collapsed sinkhole chimney 320 meters NNE of the main bluff mouth, aligned with the Fluorspar District NE-SW structural jointing.",
+        "historical_context": "Samuel Mason, the Harpe Brothers, and river pirates ambushed flatboats descending the Ohio River at the 55-foot limestone cavern of Cave-in-Rock, burying Spanish milled dollars and gold bullion in surrounding sinkholes and bluff crevices.",
+        "land_jurisdiction": "Illinois State Park (protected; no excavation)",
+        "sha256_audit": "dc63462692417975d6568d5a4be8bc9fe5dbdb18f8f6a3e493788231cc9558b1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7589,
+          36.8511
+        ]
+      },
+      "properties": {
+        "target_id": "USA-NV-01",
+        "name": "Lost Breyfogle Gold Mine (Death Valley / Amargosa Corridor)",
+        "state": "Nevada",
+        "region": "Southwest",
+        "category": "Lost Mine / Spanish",
+        "symbol": "\u26cf\ufe0f",
+        "color": "#eab308",
+        "primary_metal": "Au",
+        "era_year": "1864",
+        "estimated_value_usd": "$50M+ est. free-milling gold",
+        "elevation_m": 1020,
+        "predicted_depth_m": 1.5,
+        "density_contrast_ratio": 7.488,
+        "convergence_score": 80.84,
+        "shear_plane_grade2": "e_trend(315\u00b0) ^ e_conjugate(45\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Reddish-stained jasperoid outcrop along the Walker Lane dextral shear (315\u00b0) between Daylight Pass and the Bullfrog Hills.",
+        "historical_context": "Charles Breyfogle stumbled into Austin, Nevada in 1864 severely injured and carrying chunks of reddish-gray quartz encrusted with free gold. Despite dozens of expeditions across the Funeral Mountains and Beatty corridor, the ledge was never found.",
+        "land_jurisdiction": "Death Valley National Park (protected) / BLM Nevada",
+        "sha256_audit": "8ef94ab9d7097742f1c720c8e8b5b5ebc2ee766324e9d9330a98f5a8ef24ec19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.0112,
+          40.7289
+        ]
+      },
+      "properties": {
+        "target_id": "USA-OH-02",
+        "name": "Minerva / Sandy Creek Great Trail French Gold Cache",
+        "state": "Ohio",
+        "region": "Midwest / Great Lakes",
+        "category": "Civil War / Military",
+        "symbol": "\u269c\ufe0f",
+        "color": "#f97316",
+        "primary_metal": "Au",
+        "era_year": "1755",
+        "estimated_value_usd": "$10M\u2013$25M est. numismatic",
+        "elevation_m": 325,
+        "predicted_depth_m": 2.2,
+        "density_contrast_ratio": 7.886,
+        "convergence_score": 80.42,
+        "shear_plane_grade2": "e_trend(295\u00b0) ^ e_conjugate(45\u00b0)",
+        "nearest_geometric_attractor": "Au {111} Octahedral Dihedral (70.53\u00b0)",
+        "ground_zero_pinpoint": "210 meters north of the historic Sandy Creek railroad bridge, in a collapsed sandstone joint fissure aligned with the 045\u00b0 regional conjugate shear fracture.",
+        "historical_context": "French military payroll detachment ambushed along the Great Trail / Tuscarawas Trail during the French and Indian War (1755). Gold kegs and iron-bound chests were concealed at a natural rock amphitheater near the trail and later crossed by the Cleveland & Pittsburgh Railroad.",
+        "land_jurisdiction": "Private / Rail corridor buffer (Carroll-Stark-Columbiana border, OH)",
+        "sha256_audit": "e2ff0bb210bee7d40b95403f47834547a782d775a0aa493df55f833acf2dbbbe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.2681,
+          41.3578
+        ]
+      },
+      "properties": {
+        "target_id": "USA-PA-01",
+        "name": "Dents Run Civil War Union Gold Shipment",
+        "state": "Pennsylvania",
+        "region": "Northeast / Appalachia",
+        "category": "Civil War / Military",
+        "symbol": "\u269c\ufe0f",
+        "color": "#f97316",
+        "primary_metal": "Au",
+        "era_year": "1863",
+        "estimated_value_usd": "$50M\u2013$150M+ (26\u201352 gold bars)",
+        "elevation_m": 495,
+        "predicted_depth_m": 3.4,
+        "density_contrast_ratio": 8.05,
+        "convergence_score": 80.17,
+        "shear_plane_grade2": "e_trend(48\u00b0) ^ e_conjugate(318\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Secondary rock-shelter bench 85 meters upslope (NW) of the 2018 dig perimeter, where high-density metallic anomalies decouple from shallow ironstone float.",
+        "historical_context": "In June 1863, a Union Army detachment transporting gold bullion from Wheeling, WV toward the Philadelphia Mint vanished in the Elk County wilderness near Dents Run just before the Battle of Gettysburg. The site drew a famous 2018 FBI geophysical excavation.",
+        "land_jurisdiction": "Pennsylvania State Forest (DCNR permit required)",
+        "sha256_audit": "f67cdae0620f3e0f7e3dbcc46dcb7b48c5854a0a8e55fd55946c4e6efa8dc55b"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -134.4217,
+          58.1983
+        ]
+      },
+      "properties": {
+        "target_id": "USA-AK-01",
+        "name": "SS Islander Klondike Gold Bullion Wreck (Lynn Canal)",
+        "state": "Alaska",
+        "region": "West Coast / Pacific",
+        "category": "Pirate / Shipwreck",
+        "symbol": "\u2693",
+        "color": "#38bdf8",
+        "primary_metal": "Au",
+        "era_year": "1901",
+        "estimated_value_usd": "$100M\u2013$300M est. Klondike gold",
+        "elevation_m": -105,
+        "predicted_depth_m": 105.0,
+        "density_contrast_ratio": 12.88,
+        "convergence_score": 80.0,
+        "shear_plane_grade2": "e_trend(332\u00b0) ^ e_conjugate(62\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Detached bow debris field 640 meters NNW of the 1934 stern recovery buoy off Douglas Island, where the 19.32 g/cm3 bullion safe settled vertically into glacial silt.",
+        "historical_context": "On August 15, 1901, the steamship SS Islander struck an iceberg in Stevens Passage near Juneau while carrying Klondike miners and an estimated $3M+ (1901 value) in gold bullion. A 1934 salvage raised the stern, but the bow section containing the mailroom gold safe broke away and sank in 340+ feet of glacial water.",
+        "land_jurisdiction": "State of Alaska / Federal Admiralty jurisdiction",
+        "sha256_audit": "2fc10fcd143d3b4b385eeea4cad0285bb4efd4c86f3f1e6c3f06f62eea172221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.9667,
+          45.7444
+        ]
+      },
+      "properties": {
+        "target_id": "USA-OR-01",
+        "name": "Neahkahnie Mountain Spanish Beeswax Galleon Gold Cache",
+        "state": "Oregon",
+        "region": "West Coast / Pacific",
+        "category": "Pirate / Shipwreck",
+        "symbol": "\u2693",
+        "color": "#38bdf8",
+        "primary_metal": "Au/Ag",
+        "era_year": "1693 (Santo Cristo de Burgos)",
+        "estimated_value_usd": "$20M\u2013$60M est.",
+        "elevation_m": 210,
+        "predicted_depth_m": 3.0,
+        "density_contrast_ratio": 7.728,
+        "convergence_score": 79.52,
+        "shear_plane_grade2": "e_trend(350\u00b0) ^ e_conjugate(80\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Basalt bench overlooking Nehalem Spit at 210m elevation, triangulated from historic surveyed 'W' and arrow stone inscriptions.",
+        "historical_context": "Survivors of the wrecked 1693 Manila galleon Santo Cristo de Burgos (confirmed by archaeologists in 2022 off Nehalem Bay) reportedly carried a heavy treasure chest inland up the slopes of Neahkahnie Mountain and marked the burial site with carved basalt stones.",
+        "land_jurisdiction": "Oswald West State Park (Oregon Parks; protected)",
+        "sha256_audit": "50027a58b07dc66aaa28b4b00c7be35e0c8f83d9b0ea620189d3094fa2c92784"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.0936,
+          38.2089
+        ]
+      },
+      "properties": {
+        "target_id": "USA-MO-01",
+        "name": "Jesse James Robbers Cave / Meramec Valley Cache",
+        "state": "Missouri",
+        "region": "Midwest / Great Lakes",
+        "category": "Outlaw / Bandit",
+        "symbol": "\ud83e\udd20",
+        "color": "#ef4444",
+        "primary_metal": "Au/Ag",
+        "era_year": "1874\u20131881",
+        "estimated_value_usd": "$5M\u2013$20M est.",
+        "elevation_m": 215,
+        "predicted_depth_m": 3.1,
+        "density_contrast_ratio": 7.576,
+        "convergence_score": 78.9,
+        "shear_plane_grade2": "e_trend(60\u00b0) ^ e_conjugate(150\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Secondary dry-shelf alcove 140 meters inside an upper-level dolomite dissolution tube above the Meramec floodplain, sealed beneath travertine breakdown.",
+        "historical_context": "Following the Gad's Hill train robbery (1874) and Otterville/Blue Cut heists, Jesse James and the James-Younger Gang used Ozark karst caves along the Meramec River corridor to stash stolen express company gold coin and silver bars.",
+        "land_jurisdiction": "Private / Missouri State Park adjacent (permission required)",
+        "sha256_audit": "b7642770e8aa347430c270b45171d723e5689c65fed1f6ec364e0118821e6ae8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.7889,
+          39.4611
+        ]
+      },
+      "properties": {
+        "target_id": "USA-CO-02",
+        "name": "Reynolds Gang Civil War Gold Cache (South Park / Handcart Gulch)",
+        "state": "Colorado",
+        "region": "Rocky Mountains / Plains",
+        "category": "Outlaw / Bandit",
+        "symbol": "\ud83e\udd20",
+        "color": "#ef4444",
+        "primary_metal": "Au",
+        "era_year": "1864",
+        "estimated_value_usd": "$5M\u2013$15M est. gold dust & coin",
+        "elevation_m": 3180,
+        "predicted_depth_m": 2.5,
+        "density_contrast_ratio": 7.291,
+        "convergence_score": 78.67,
+        "shear_plane_grade2": "e_trend(42\u00b0) ^ e_conjugate(132\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Collapsed timbered prospect adit 400 meters up-gulch from the historic Handcart Gulch fork, aligned with the COMB NE fracture zone.",
+        "historical_context": "Confederate raiders led by Jim Reynolds robbed stagecoaches across South Park in 1864 and buried ~$40,000\u2013$60,000 in gold dust and greenbacks in a prospector's tunnel near Handcart Gulch and Geneva Creek before their capture.",
+        "land_jurisdiction": "Pike National Forest (Park County, CO)",
+        "sha256_audit": "37bc78c8970e85cb87a6f4f48b7dfc07db80d0ebc6de99e01aff6caf16cd04ac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.7128,
+          34.7386
+        ]
+      },
+      "properties": {
+        "target_id": "USA-OK-01",
+        "name": "Jesse James Wichita Mountains Golden Eagle Cache",
+        "state": "Oklahoma",
+        "region": "Rocky Mountains / Plains",
+        "category": "Outlaw / Bandit",
+        "symbol": "\ud83e\udd20",
+        "color": "#ef4444",
+        "primary_metal": "Au",
+        "era_year": "1875\u20131880",
+        "estimated_value_usd": "$15M\u2013$50M est. Spanish & outlaw gold",
+        "elevation_m": 540,
+        "predicted_depth_m": 2.7,
+        "density_contrast_ratio": 7.263,
+        "convergence_score": 78.32,
+        "shear_plane_grade2": "e_trend(295\u00b0) ^ e_conjugate(25\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Granite boulder-choke fissure along the WNW Southern Oklahoma Aulacogen fault (295\u00b0) south of Elk Mountain.",
+        "historical_context": "Jesse James allegedly used carved trail symbols in the granite boulders of the Wichita Mountains (Keechi Hills / Mount Scott corridor) to mark buried Mexican and stagecoach gold caches inside natural granite fissures.",
+        "land_jurisdiction": "Wichita Mountains Wildlife Refuge (USFWS protected; no digging)",
+        "sha256_audit": "36bfa513b7c8300588dc0d8a7e5cd8a2c804f85b00d0934cf4022e0bf5e5173e"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.7296,
+          44.3767
+        ]
+      },
+      "properties": {
+        "target_id": "USA-SD-01",
+        "name": "Deadwood Stagecoach & Black Hills Outlaw Gold Cache",
+        "state": "South Dakota",
+        "region": "Rocky Mountains / Plains",
+        "category": "Outlaw / Bandit",
+        "symbol": "\ud83e\udd20",
+        "color": "#ef4444",
+        "primary_metal": "Au",
+        "era_year": "1876\u20131878",
+        "estimated_value_usd": "$5M\u2013$20M est. bullion",
+        "elevation_m": 1410,
+        "predicted_depth_m": 2.3,
+        "density_contrast_ratio": 7.103,
+        "convergence_score": 78.3,
+        "shear_plane_grade2": "e_trend(5\u00b0) ^ e_conjugate(95\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Orthogonal creek-bend bench along the 005\u00b0 Black Hills cratonic dome lineament 3.4 km west of Deadwood Gulch.",
+        "historical_context": "During the Black Hills Gold Rush, road agents repeatedly hit the Cheyenne-Deadwood treasure coach carrying Homestake bullion. Several heavy strongboxes were jettisoned and buried in Spearfish Canyon / Lame Johnny Creek before posses closed in.",
+        "land_jurisdiction": "Black Hills National Forest / Private claims",
+        "sha256_audit": "0da97c6aaecca87a2739cdb7e28191158e495c368e55ec27cbd8192ad7ab934c"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.8481,
+          37.4525
+        ]
+      },
+      "properties": {
+        "target_id": "USA-CO-01",
+        "name": "Treasure Mountain French Gold Vault (Wolf Creek Pass)",
+        "state": "Colorado",
+        "region": "Rocky Mountains / Plains",
+        "category": "Lost Mine / Spanish",
+        "symbol": "\u26cf\ufe0f",
+        "color": "#eab308",
+        "primary_metal": "Au",
+        "era_year": "1790s",
+        "estimated_value_usd": "$100M+ est. gold bars",
+        "elevation_m": 3600,
+        "predicted_depth_m": 4.2,
+        "density_contrast_ratio": 7.374,
+        "convergence_score": 77.16,
+        "shear_plane_grade2": "e_trend(45\u00b0) ^ e_conjugate(315\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "High-elevation talus-choked adit along the 045\u00b0 Colorado Mineral Belt (COMB) shear on the southwestern flank of Treasure Mountain.",
+        "historical_context": "French explorers and trappers allegedly mined and smelted hundreds of gold ingots in the San Juan Mountains near Wolf Creek Pass, sealing the hoard in a high-altitude cavern on Treasure Mountain before being wiped out in a winter ambush.",
+        "land_jurisdiction": "Rio Grande / San Juan National Forest",
+        "sha256_audit": "3224edf24d8a1a32e82ada0116de9f86fa9bf02c2294818affd906e5473bb57e"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.5333,
+          34.3167
+        ]
+      },
+      "properties": {
+        "target_id": "USA-NM-02",
+        "name": "Lost Adams Diggings (Cibola / Catron County)",
+        "state": "New Mexico",
+        "region": "Southwest",
+        "category": "Lost Mine / Spanish",
+        "symbol": "\u26cf\ufe0f",
+        "color": "#eab308",
+        "primary_metal": "Au",
+        "era_year": "1864",
+        "estimated_value_usd": "$50M+ est. placer nuggets",
+        "elevation_m": 2210,
+        "predicted_depth_m": 3.5,
+        "density_contrast_ratio": 7.025,
+        "convergence_score": 76.65,
+        "shear_plane_grade2": "e_trend(48\u00b0) ^ e_conjugate(318\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Buried paleochannel bend along the Jemez Lineament (048\u00b0) between the Sawtooth Mountains and Datil volcanic field, where dense placer Au concentrates on basalt bedrock.",
+        "historical_context": "In 1864, a freighter named Adams and 21 prospectors were led to a zig-zag canyon in western New Mexico where walnut-sized gold nuggets lined a clear stream beneath twin peaks. After an Apache ambush, Adams survived but could never relocate the exact canyon.",
+        "land_jurisdiction": "Cibola National Forest / Private ranchland",
+        "sha256_audit": "fab054965a713084b13dca3e5c0c0c3f3854b37fa1c2048d5cea9c80b0ae683e"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.5264,
+          37.0475
+        ]
+      },
+      "properties": {
+        "target_id": "USA-UT-02",
+        "name": "Montezuma's Aztec Treasure (Kanab / Johnson Canyon)",
+        "state": "Utah",
+        "region": "Southwest",
+        "category": "Lost Mine / Spanish",
+        "symbol": "\u26cf\ufe0f",
+        "color": "#eab308",
+        "primary_metal": "Au/Gems",
+        "era_year": "1520 (1914 rediscovery lore)",
+        "estimated_value_usd": "$500M+ est. legendary",
+        "elevation_m": 1520,
+        "predicted_depth_m": 12.0,
+        "density_contrast_ratio": 8.4,
+        "convergence_score": 76.46,
+        "shear_plane_grade2": "e_trend(340\u00b0) ^ e_conjugate(70\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Sealed horizontal adit behind talus apron on the western Navajo sandstone escarpment of Three Lakes / Johnson Canyon, aligned with the 70\u00b0 conjugate joint set.",
+        "historical_context": "In 1914, prospector Freddy Crystal arrived in Kanab with a Spanish map claiming Aztec treasure had been carried north ahead of Cortes and sealed in a sandstone tunnel system above Johnson Canyon. Excavations uncovered carved shafts and masonry walls.",
+        "land_jurisdiction": "BLM Public Lands / Private parcels (Kane County, UT)",
+        "sha256_audit": "3f79f1cbca1b04e19993a2d8ccbf39ab0182ddff33252d8d6dd5b2a059d4e9e1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.4025,
+          33.4414
+        ]
+      },
+      "properties": {
+        "target_id": "USA-AZ-01",
+        "name": "Lost Dutchman's Gold Mine (Superstition Mountains)",
+        "state": "Arizona",
+        "region": "Southwest",
+        "category": "Lost Mine / Spanish",
+        "symbol": "\u26cf\ufe0f",
+        "color": "#eab308",
+        "primary_metal": "Au",
+        "era_year": "1848\u20131891",
+        "estimated_value_usd": "$200M+ est. high-grade ore",
+        "elevation_m": 1340,
+        "predicted_depth_m": 6.0,
+        "density_contrast_ratio": 7.431,
+        "convergence_score": 76.01,
+        "shear_plane_grade2": "e_trend(45\u00b0) ^ e_conjugate(315\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Hydrothermal breccia-pipe contact 1.8 km NNE of Weaver's Needle along the caldera ring-fracture intersection (Jemez 045\u00b0 / Walker 315\u00b0 orthogonal conjugate).",
+        "historical_context": "Jacob Waltz ('The Dutchman') died in Phoenix in 1891 after pulling ultra-rich rose-quartz gold ore from a concealed mine in the Superstition Mountains\u2014historically tied to the 1848 Peralta family expedition and the shadow of Weaver's Needle.",
+        "land_jurisdiction": "Tonto National Forest / Superstition Wilderness (mining prohibited)",
+        "sha256_audit": "a8948d8d8a42ddf82abdefcbd3d44cdc66319926737ecd31c8ac82a1cf893957"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7892,
+          41.8653
+        ]
+      },
+      "properties": {
+        "target_id": "USA-OH-01",
+        "name": "Ashtabula River Gorge Train Disaster Sub-Bed (1876)",
+        "state": "Ohio",
+        "region": "Midwest / Great Lakes",
+        "category": "Railroad / Bullion",
+        "symbol": "\ud83d\ude82",
+        "color": "#fbbf24",
+        "primary_metal": "Au",
+        "era_year": "1876",
+        "estimated_value_usd": "$2M (1876) / $60M+ est. modern",
+        "elevation_m": 190,
+        "predicted_depth_m": 4.8,
+        "density_contrast_ratio": 9.908,
+        "convergence_score": 75.52,
+        "shear_plane_grade2": "e_trend(245\u00b0) ^ e_conjugate(327\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "45 meters downstream (NNW) of the eastern stone bridge abutment pier, in a scour-and-fill bedrock depression trapped against the Chagrin shale shelf.",
+        "historical_context": "On December 29, 1876, the Lake Shore & Michigan Southern Railway 'Pacific Express' collapsed the Howe truss bridge over the Ashtabula River gorge during a blizzard. Eleven cars plunged 76 feet into the icy waters and burned. Persistent treasure lore identifies an express boxcar safe carrying gold bullion and coin trapped beneath iron trestle wreckage and deep riverbed silt.",
+        "land_jurisdiction": "Municipal / State waterway (Ashtabula County, OH)",
+        "sha256_audit": "6a601dc59550c49166003103e4caeb076876f8d43c1899ea1f507ac86bbc9edc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.8333,
+          40.5833
+        ]
+      },
+      "properties": {
+        "target_id": "USA-UT-01",
+        "name": "Lost Rhoades Gold Mine (Uinta Mountains)",
+        "state": "Utah",
+        "region": "Southwest",
+        "category": "Lost Mine / Spanish",
+        "symbol": "\u26cf\ufe0f",
+        "color": "#eab308",
+        "primary_metal": "Au",
+        "era_year": "1849\u20131869",
+        "estimated_value_usd": "$100M+ est. Spanish & Ute gold",
+        "elevation_m": 2890,
+        "predicted_depth_m": 7.4,
+        "density_contrast_ratio": 7.291,
+        "convergence_score": 74.73,
+        "shear_plane_grade2": "e_trend(90\u00b0) ^ e_conjugate(0\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "East-West Uinta-Tooele lineament (090\u00b0) intersection with a north-south glacial cirque fault in the upper Rock Creek / Duchesne drainage.",
+        "historical_context": "Thomas Rhoades and his son Caleb reportedly extracted high-grade gold from a secret Uinta Mountains mine under agreement with Ute Chief Walkara to help fund early Deseret coinage. The shaft was concealed after Rhoades' death.",
+        "land_jurisdiction": "Ashley National Forest / Uintah & Ouray Reservation boundary",
+        "sha256_audit": "fa4ce05a9cad9326c943cd6851d01547202d60b8a6454b2a488dd0b91bc26349"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.7851,
+          30.9182
+        ]
+      },
+      "properties": {
+        "target_id": "USA-TX-01",
+        "name": "Lost San Saba / Bowie Mine (Menard County)",
+        "state": "Texas",
+        "region": "South / Gulf Coast",
+        "category": "Lost Mine / Spanish",
+        "symbol": "\u26cf\ufe0f",
+        "color": "#eab308",
+        "primary_metal": "Ag/Au",
+        "era_year": "1756\u20131831",
+        "estimated_value_usd": "$50M+ est. silver ore & bars",
+        "elevation_m": 585,
+        "predicted_depth_m": 8.5,
+        "density_contrast_ratio": 7.291,
+        "convergence_score": 74.17,
+        "shear_plane_grade2": "e_trend(290\u00b0) ^ e_conjugate(20\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Contact zone between Paleozoic dolomite and Precambrian Llano Uplift faults 14 km WNW of Menard along the northern San Saba limestone bluff.",
+        "historical_context": "Spanish miners at Presidio San Luis de las Amarillas worked a storied silver vein along the San Saba River; Jim Bowie famously fought the 1831 Calf Creek battle while searching for the sealed mine shaft and smelted silver bars.",
+        "land_jurisdiction": "Private ranchland (Menard County, TX)",
+        "sha256_audit": "a54e9714e719fc21adfa5858de6906a8a4e3101adcd89dec48947cbfe8c2f7c5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.6669,
+          45.5247
+        ]
+      },
+      "properties": {
+        "target_id": "USA-MI-02",
+        "name": "Poverty Island French Gold Shipment (Green Bay Passage)",
+        "state": "Michigan",
+        "region": "Midwest / Great Lakes",
+        "category": "Pirate / Shipwreck",
+        "symbol": "\u2693",
+        "color": "#38bdf8",
+        "primary_metal": "Au",
+        "era_year": "1865",
+        "estimated_value_usd": "$20M\u2013$50M est.",
+        "elevation_m": 177,
+        "predicted_depth_m": 14.5,
+        "density_contrast_ratio": 7.291,
+        "convergence_score": 71.97,
+        "shear_plane_grade2": "e_trend(210\u00b0) ^ e_conjugate(300\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Submerged dolomite ledge 380 meters southwest of Poverty Island Light, trapped in a karst fracture pocket shielded from storm wave scouring.",
+        "historical_context": "At the close of the Civil War, a schooner allegedly transporting chests of French gold intended for Confederate forces was scuttled or wrecked in the rocky shoals near Poverty Island in the northern Green Bay passage.",
+        "land_jurisdiction": "State of Michigan Great Lakes bottomlands",
+        "sha256_audit": "1fae03e1d70fb52a8c1aec0a5b07c565f1d3f0870836ccdd097f797b0532f6c6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.6456,
+          32.9897
+        ]
+      },
+      "properties": {
+        "target_id": "USA-NM-01",
+        "name": "Victorio Peak Gold Cavern (Hemingway / Doc Noss Cache)",
+        "state": "New Mexico",
+        "region": "Southwest",
+        "category": "Lost Mine / Spanish",
+        "symbol": "\u26cf\ufe0f",
+        "color": "#eab308",
+        "primary_metal": "Au",
+        "era_year": "1937 (18th-c. bars)",
+        "estimated_value_usd": "$1B+ (legendary 16,000+ gold bars)",
+        "elevation_m": 1620,
+        "predicted_depth_m": 28.0,
+        "density_contrast_ratio": 7.209,
+        "convergence_score": 68.88,
+        "shear_plane_grade2": "e_trend(352\u00b0) ^ e_conjugate(82\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Collapsed vertical dissolution chimney on the north-northeast shoulder of Victorio Peak, 28 meters below the blasted collar at the Rio Grande Rift normal-fault hinge.",
+        "historical_context": "In 1937, Milton 'Doc' Noss claimed to discover a natural limestone chimney inside Victorio Peak (Hemingway Range) containing thousands of ancient Spanish gold bars, skeletons, and Wells Fargo artifacts. A 1939 dynamite blast sealed the shaft before the U.S. Army absorbed the peak into White Sands Missile Range.",
+        "land_jurisdiction": "U.S. Department of Defense \u2014 White Sands Missile Range (strictly restricted)",
+        "sha256_audit": "4d3342c99a0dda97a25c8fc1de8806a32471502f3a4b3463e89be35dcc2f71b2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6431,
+          37.8106
+        ]
+      },
+      "properties": {
+        "target_id": "USA-KY-01",
+        "name": "Lost Swift Silver Mine (Appalachian / Cumberland Gap Corridor)",
+        "state": "Kentucky",
+        "region": "Northeast / Appalachia",
+        "category": "Lost Mine / Spanish",
+        "symbol": "\u26cf\ufe0f",
+        "color": "#eab308",
+        "primary_metal": "Ag",
+        "era_year": "1760\u20131769",
+        "estimated_value_usd": "$25M+ est. smelted silver",
+        "elevation_m": 340,
+        "predicted_depth_m": 2.8,
+        "density_contrast_ratio": 4.335,
+        "convergence_score": 68.44,
+        "shear_plane_grade2": "e_trend(55\u00b0) ^ e_conjugate(145\u00b0)",
+        "nearest_geometric_attractor": "Orthogonal Crustal Conjugate (90.00\u00b0)",
+        "ground_zero_pinpoint": "Overhanging sandstone rock-house along a tributary hollow of the Red River, aligned with the Pine Mountain thrust conjugate fracture.",
+        "historical_context": "John Swift's 18th-century journal describes a rich silver mine and hidden smelted bullion caches in eastern Kentucky's Red River Gorge / Cumberland escarpment, sealed before his death.",
+        "land_jurisdiction": "Daniel Boone National Forest (ARPA protected)",
+        "sha256_audit": "89e0938aa0fd5f313f4a55eb2f97dd1f86365fed00b67f4aee1f97724e779bc2"
+      }
+    }
+  ]
+}

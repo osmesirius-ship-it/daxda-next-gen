@@ -1,3 +1,12 @@
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
 # DAXDA V14.1 Scientific Discovery Report: Resolving Fundamental Paradoxes via $Cl(7,0)$ Multivector Manifolds
 
 **Author:** DAXDA Scientific Discovery Engine (V14.1 - Fully Hardened)  
@@ -73,18 +82,25 @@ Expansion within 4D Minkowski spacetime $\mathbb{M}^{3,1}$ (represented by Grade
 
 $$\mathbf{M}_{	ext{sheltered}} = s \cdot 1 + \sum_{1 \le i < j < k \le 7} c_{ijk} e_{ijk} + \sum_{1 \le i < j < k < l \le 7} d_{ijkl} e_{ijkl}$$
 
-Because higher-grade blades do not couple to the $e_2$ electromagnetic vector field ($\langle e_{ijk} e_2 angle_0 = 0$), sheltered civilizations produce **zero unguided electromagnetic radiation**, resolving the Great Silence without requiring biological extinction.
+Because higher-grade blades do not couple to the $e_2$ electromagnetic vector field ($\langle e_{ijk} e_2 
+angle_0 = 0$), sheltered civilizations produce **zero unguided electromagnetic radiation**, resolving the Great Silence without requiring biological extinction.
 
 ---
 
 ### 2.3 Paradox Class III: Schrödinger's Cat & Quantum Measurement
-**Formulation:** Linear superposition of macroscopic states $|\psiangle = rac{1}{\sqrt{2}}(|	ext{alive}angle + |	ext{dead}angle)$.  
+**Formulation:** Linear superposition of macroscopic states $|\psi
+angle = rac{1}{\sqrt{2}}(|	ext{alive}
+angle + |	ext{dead}
+angle)$.  
 **$Cl(7,0)$ Resolution:**  
 Superposition is represented as a Grade-2 bivector rotation in the $e_5 \wedge e_6$ plane (Biological Homeostasis $\wedge$ Cognitive Coherence):
 
-$$R(	heta) = \cos\left(rac{	heta}{2}ight) + \sin\left(rac{	heta}{2}ight) (e_5 \wedge e_6)$$
+$$R(	heta) = \cos\left(rac{	heta}{2}
+ight) + \sin\left(rac{	heta}{2}
+ight) (e_5 \wedge e_6)$$
 
-Measurement corresponds to taking the scalar projection $\langle R \widetilde{R} angle_0 = 1.0$. Because the unit norm $\|R\|_2 = 1.0$ is strictly conserved under $Spin(7,0)$ rotor transport, state collapse is not a physical collapse of wave packets, but a deterministic basis rotation. Micro-reversibility is preserved with $\epsilon \le 10^{-15}$.
+Measurement corresponds to taking the scalar projection $\langle R \widetilde{R} 
+angle_0 = 1.0$. Because the unit norm $\|R\|_2 = 1.0$ is strictly conserved under $Spin(7,0)$ rotor transport, state collapse is not a physical collapse of wave packets, but a deterministic basis rotation. Micro-reversibility is preserved with $\epsilon \le 10^{-15}$.
 
 ---
 
@@ -94,7 +110,8 @@ Measurement corresponds to taking the scalar projection $\langle R \widetilde{R}
 Closed timelike curves (CTCs) represent non-ergodic phase-space loops in the $e_1 \wedge e_7$ bivector plane. In standard 4D spacetime, $\oint_{	ext{CTC}} dt 
 eq 0$ creates a paradox. In $Cl(7,0)$, the pseudoscalar dual $I = e_1 e_2 e_3 e_4 e_5 e_6 e_7$ absorbs topological phase winding:
 
-$$\oint_{	ext{CTC}} \mathbf{M}(t) \, dt = \int_{\Sigma} d\mathbf{M} = \langle I \cdot 	ext{Flux} angle_0 = 0$$
+$$\oint_{	ext{CTC}} \mathbf{M}(t) \, dt = \int_{\Sigma} d\mathbf{M} = \langle I \cdot 	ext{Flux} 
+angle_0 = 0$$
 
 The information lineage is preserved because the multivector trace retains the complete history in higher-grade coefficients, eliminating retrocausal paradoxes.
 

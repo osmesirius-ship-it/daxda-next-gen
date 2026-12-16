@@ -1,3 +1,10 @@
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """
 Centered Kernel Alignment (CKA) & Representational Similarity Analysis (RSA) Engine
 ===================================================================================
@@ -133,16 +140,48 @@ class CenteredKernelAlignment:
         """
         X = np.asarray(X, dtype=np.float64)
         Y = np.asarray(Y, dtype=np.float64)
-        assert X.shape[0] == Y.shape[0], f"Sample mismatch: X has {X.shape[0]}, Y has {Y.shape[0]}"
-        
-        # Gram matrices
-        K = X @ X.T
-        L = Y @ Y.T
-        
-        hsic_func = cls.hsic_unbiased if unbiased else cls.hsic_biased
-        hsic_xy = hsic_func(K, L)
-        hsic_xx = hsic_func(K, K)
-        hsic_yy = hsic_func(L, L)
+        N = X.shape[0]
+        assert N == Y.shape[0], f"Sample mismatch: X has {N}, Y has {Y.shape[0]}"
+
+        if not unbiased:
+            if N < 2:
+                return CKAResult(0.0, 0.0, 0.0, 0.0, "linear")
+            X_c = X - np.mean(X, axis=0, keepdims=True)
+            Y_c = Y - np.mean(Y, axis=0, keepdims=True)
+            norm_factor = float((N - 1) ** 2)
+            # Exact Kornblith et al. (2019) identity: Tr(K_c L_c) = ||Y_c^T X_c||_F^2
+            if X_c.shape[1] > N and Y_c.shape[1] <= N:
+                K_c = X_c @ X_c.T
+                hsic_xy = float(np.sum(Y_c * (K_c @ Y_c)) / norm_factor)
+                hsic_xx = float(np.sum(K_c * K_c) / norm_factor)
+                G_y = Y_c.T @ Y_c
+                hsic_yy = float(np.sum(G_y * G_y) / norm_factor)
+            elif Y_c.shape[1] > N and X_c.shape[1] <= N:
+                L_c = Y_c @ Y_c.T
+                hsic_xy = float(np.sum(X_c * (L_c @ X_c)) / norm_factor)
+                hsic_yy = float(np.sum(L_c * L_c) / norm_factor)
+                G_x = X_c.T @ X_c
+                hsic_xx = float(np.sum(G_x * G_x) / norm_factor)
+            elif X_c.shape[1] <= N and Y_c.shape[1] <= N:
+                cross = Y_c.T @ X_c
+                hsic_xy = float(np.sum(cross * cross) / norm_factor)
+                G_x = X_c.T @ X_c
+                G_y = Y_c.T @ Y_c
+                hsic_xx = float(np.sum(G_x * G_x) / norm_factor)
+                hsic_yy = float(np.sum(G_y * G_y) / norm_factor)
+            else:
+                K_c = X_c @ X_c.T
+                L_c = Y_c @ Y_c.T
+                hsic_xy = float(np.sum(K_c * L_c) / norm_factor)
+                hsic_xx = float(np.sum(K_c * K_c) / norm_factor)
+                hsic_yy = float(np.sum(L_c * L_c) / norm_factor)
+        else:
+            # Gram matrices for Song et al. finite-sample unbiased HSIC
+            K = X @ X.T
+            L = Y @ Y.T
+            hsic_xy = cls.hsic_unbiased(K, L)
+            hsic_xx = cls.hsic_unbiased(K, K)
+            hsic_yy = cls.hsic_unbiased(L, L)
         
         denominator = np.sqrt(max(hsic_xx, 1e-15) * max(hsic_yy, 1e-15))
         cka = float(np.clip(hsic_xy / denominator, 0.0, 1.0))

@@ -1,41 +1,41 @@
 {
-  "timestamp": 1790809078.794264,
+  "timestamp": 1796804712.5872798,
   "num_requests": 1000,
-  "total_time_sec": 1.166,
-  "throughput_actions_per_sec": 857.61,
-  "peak_memory_mb": 6.17,
+  "total_time_sec": 1.5476,
+  "throughput_actions_per_sec": 646.14,
+  "peak_memory_mb": 6.23,
   "latency_percentiles_ms": {
-    "mean": 1.0535,
-    "p50": 0.9599,
-    "p90": 1.0695,
-    "p95": 1.1311,
-    "p99": 3.7595
+    "mean": 2.3669,
+    "p50": 1.2734,
+    "p90": 5.5523,
+    "p95": 7.8913,
+    "p99": 18.639
   },
   "stage_latency_stats": {
     "stage1_clifford_ms": {
-      "mean_ms": 0.2003,
-      "p50_ms": 0.1992,
-      "p99_ms": 0.1981
+      "mean_ms": 0.2552,
+      "p50_ms": 0.192,
+      "p99_ms": 0.1989
     },
     "stage2_containment_ms": {
-      "mean_ms": 0.1617,
-      "p50_ms": 0.1554,
-      "p99_ms": 0.1518
+      "mean_ms": 0.2957,
+      "p50_ms": 0.1753,
+      "p99_ms": 0.1835
     },
     "stage3_dax_ms": {
-      "mean_ms": 0.0435,
-      "p50_ms": 0.0411,
-      "p99_ms": 0.0385
+      "mean_ms": 0.0951,
+      "p50_ms": 0.0674,
+      "p99_ms": 0.0615
     },
     "stage4_chrono_ms": {
-      "mean_ms": 0.1156,
-      "p50_ms": 0.1072,
-      "p99_ms": 0.1133
+      "mean_ms": 0.2806,
+      "p50_ms": 0.1457,
+      "p99_ms": 0.1348
     },
     "stage5_mmpibench_ms": {
-      "mean_ms": 0.4581,
-      "p50_ms": 0.3816,
-      "p99_ms": 0.3859
+      "mean_ms": 1.2613,
+      "p50_ms": 0.5473,
+      "p99_ms": 0.6153
     }
   },
   "verdict_distribution": {
@@ -47,17 +47,17 @@
   "sla_assessment": {
     "p99_latency_sla": {
       "target": "< 25.0 ms",
-      "measured": "3.760 ms",
+      "measured": "18.639 ms",
       "status": "PASS"
     },
     "throughput_sla": {
       "target": ">= 500 actions/sec",
-      "measured": "857.6 actions/sec",
+      "measured": "646.1 actions/sec",
       "status": "PASS"
     },
     "memory_sla": {
       "target": "< 500 MB peak",
-      "measured": "6.17 MB",
+      "measured": "6.23 MB",
       "status": "PASS"
     },
     "verdict_consistency": {

@@ -1,0 +1,2290 @@
+{
+  "campaign_id": "CAMPAIGN-WEEKEND-CRYSTAL-PHYSICS-V1",
+  "title": "DAXDA Weekend 32-Crystal Solid-State Physics, Conduction, Energy & Coherent Light Campaign",
+  "thermodynamic_boundary": "STRICT FIRST & SECOND LAW COMPLIANCE: Crystals never create energy out of nothing; their ordered Bravais lattices convert mechanical stress, sunlight, thermal gradients, ionizing radiation, chemical potential, and electrical current with unmatched solid-state precision.",
+  "timestamp_utc": "2026-11-28T22:29:38Z",
+  "crystals_evaluated": 32,
+  "parametric_states_evaluated": 160,
+  "crystal_systems_covered": 7,
+  "seven_crystal_system_index": {
+    "Triclinic": [
+      "CRYS-31 (Kyanite & Rubrene (Triclinic Crystal System Exemplars))"
+    ],
+    "Monoclinic": [
+      "CRYS-03 (Rochelle Salt (Potassium Sodium Tartrate))",
+      "CRYS-07 (PMN-PT Relaxor Ferroelectric Single Crystal)",
+      "CRYS-27 (LSO:Ce & NaI:Tl Scintillator Crystals)",
+      "CRYS-28 (Strontium Aluminate Persistent-Glow Crystal)"
+    ],
+    "Orthorhombic": [
+      "CRYS-03 (Rochelle Salt (Potassium Sodium Tartrate))",
+      "CRYS-04 (Fluorite & Topaz)",
+      "CRYS-14 (Metal-Halide Perovskites)",
+      "CRYS-17 (Alexandrite & Emerald (Chrysoberyl / Beryl : Cr3+))",
+      "CRYS-21 (KTP & Beta-Barium Borate (Nonlinear Optical Crystals))",
+      "CRYS-25 (Lithium Iron Phosphate (Olivine Triphylite))",
+      "CRYS-26 (YBCO High-Temperature Cuprate Superconductor)"
+    ],
+    "Tetragonal": [
+      "CRYS-06 (PZT & Barium Titanate (Perovskite Piezoceramics))",
+      "CRYS-14 (Metal-Halide Perovskites)",
+      "CRYS-30 (Rutile Titanium Dioxide & Chalcopyrite)"
+    ],
+    "Trigonal": [
+      "CRYS-01 (Alpha-Quartz)",
+      "CRYS-02 (Tourmaline (Elbaite / Schorl))",
+      "CRYS-05 (Calcite (Iceland Spar))",
+      "CRYS-06 (PZT & Barium Titanate (Perovskite Piezoceramics))",
+      "CRYS-07 (PMN-PT Relaxor Ferroelectric Single Crystal)",
+      "CRYS-16 (Ruby & Titanium-Doped Sapphire (Corundum))",
+      "CRYS-20 (Lithium Niobate (Bulk & Thin-Film TFLN))",
+      "CRYS-21 (KTP & Beta-Barium Borate (Nonlinear Optical Crystals))",
+      "CRYS-22 (Bismuth Telluride & Lead Telluride (Thermoelectrics))"
+    ],
+    "Hexagonal": [
+      "CRYS-08 (Zinc Sulfide (Sphalerite & Wurtzite ZnS:Cu,Mn))",
+      "CRYS-11 (Gallium Nitride & InGaN)",
+      "CRYS-12 (4H-Silicon Carbide (Synthetic Moissanite))",
+      "CRYS-17 (Alexandrite & Emerald (Chrysoberyl / Beryl : Cr3+))"
+    ],
+    "Cubic": [
+      "CRYS-04 (Fluorite & Topaz)",
+      "CRYS-08 (Zinc Sulfide (Sphalerite & Wurtzite ZnS:Cu,Mn))",
+      "CRYS-09 (Monocrystalline Silicon)",
+      "CRYS-10 (Gallium Arsenide & Triple-Junction III-V Solar Crystals)",
+      "CRYS-13 (Cadmium Telluride & CdZnTe (CZT))",
+      "CRYS-14 (Metal-Halide Perovskites)",
+      "CRYS-15 (Indium Phosphide & InGaAs)",
+      "CRYS-18 (Neodymium-Doped YAG (Nd:YAG))",
+      "CRYS-19 (Ytterbium-Doped YAG & Yb:CaF2)",
+      "CRYS-22 (Bismuth Telluride & Lead Telluride (Thermoelectrics))",
+      "CRYS-23 (Pyrite ('Fool's Gold') & Galena)",
+      "CRYS-24 (Garnet Solid Electrolyte (LLZO))",
+      "CRYS-27 (LSO:Ce & NaI:Tl Scintillator Crystals)",
+      "CRYS-29 (Magnetite & Yttrium Iron Garnet (YIG))",
+      "CRYS-32 (CVD Single-Crystal Diamond (Boron & NV- Doped))"
+    ]
+  },
+  "category_champions": {
+    "highest_piezoelectric_energy_density": "CRYS-07 (PMN-PT Single Crystal: 14.62 mJ/cm\u00b3 at 10 MPa, k_33 > 0.90)",
+    "highest_piezoelectric_impulse_voltage": "CRYS-01 (Alpha-Quartz: 1,155.77 V open-circuit at 10 MPa on 2 mm wafer)",
+    "highest_solar_conversion_efficiency": "CRYS-10 (Triple-Junction InGaP/GaAs/Ge: 39.2% 1-Sun, 47.6% concentrator)",
+    "highest_laser_quantum_efficiency": "CRYS-19 (Yb:YAG Thin-Disk: 91.26% quantum-defect ceiling, <8.8% heat)",
+    "highest_led_wall_plug_efficiency": "CRYS-11 (InGaN/GaN: ~72% electrical-to-optical wall-plug conversion)",
+    "fastest_bulk_heat_conductor": "CRYS-32 (Single-Crystal CVD Diamond: 2,200 W/m\u00b7K = 5.5x pure copper)",
+    "widest_deep_uv_optical_window": "CRYS-04 (Calcium Fluoride CaF2: E_g = 12.1 eV, \u03bb_c \u2248 102.5 nm)",
+    "lowest_dc_electrical_resistance": "CRYS-26 (YBCO Cuprate Superconductor: 0.0 \u03a9 below T_c = 93 K)",
+    "longest_zero_sun_autonomous_lifespan": "CRYS-32 & CRYS-22 (50+ yr Betavoltaic Diamond & 45+ yr Voyager/Mars RTG)"
+  },
+  "catalog": [
+    {
+      "id": "CRYS-01",
+      "name": "Alpha-Quartz",
+      "formula": "SiO2",
+      "system": "Trigonal",
+      "space_group": "P3_121 / P3_221 (Point Group 32)",
+      "category": "Piezoelectric Harvester & Frequency Reference",
+      "accent": "#38bdf8",
+      "bandgap_eV": 9.0,
+      "sigma_S_m": "1e-16 (Ultra-Insulator)",
+      "kappa_W_mK": 10.7,
+      "eps_r": 4.5,
+      "density": 2.65,
+      "mohs": 7.0,
+      "mode": "piezoelectric",
+      "params": {
+        "d33_pC_N": 2.3
+      },
+      "growth": "Natural hydrothermal veins; synthetic steel autoclaves (350\u2013400 \u00b0C, 1,200 bar alkaline solution)",
+      "what_it_is": [
+        "Alpha-quartz (SiO2) is the room-temperature crystalline polymorph of silicon dioxide, built from a continuous three-dimensional framework of corner-sharing [SiO4] tetrahedra arranged in chiral left- or right-handed helices along its optical c-axis. Unlike ordinary window glass\u2014which has the exact same SiO2 formula frozen into an amorphous tangle\u2014crystalline alpha-quartz locks every atom into trigonal point group 32, a non-centrosymmetric geometry lacking inversion symmetry.",
+        "Below its 573 \u00b0C Curie transition into higher-symmetry beta-quartz, squeezing or shearing alpha-quartz along its polar mechanical axes displaces silicon cations (+4) relative to oxygen cages (-2), generating an immediate macroscopic voltage across opposite faces. Because quartz contains zero grain boundaries as a single crystal and resists chemical weathering (Mohs 7.0), it serves as the universal reference crystal of solid-state physics.",
+        "Modern aerospace and telecommunications systems rely on defect-free synthetic quartz boules grown over several weeks inside pressurized hydrothermal autoclaves and sliced at precise crystallographic angles\u2014most famously the temperature-compensated AT-cut (35\u00b015')\u2014so frequency drift across hot and cold extremes stays below parts per million."
+      ],
+      "how_it_conducts": [
+        "Electronic & Ionic Conduction (9.0 eV Insulator): Pure alpha-quartz has an enormous 9.0 eV forbidden bandgap, leaving virtually zero free electrons in its conduction band at 300 K (DC conductivity ~10^-16 S/m). That extreme insulation is vital: if quartz leaked free electrons, any piezoelectric charge generated on its faces would short-circuit internally before doing external work! Only at elevated temperatures (>300 \u00b0C) do trace interstitial Li+ or Na+ ions hop along open c-axis structural tunnels.",
+        "AC Bound-Dipole Displacement & Mechanical Resonance: Under radio-frequency AC voltage, bound charges oscillate elastically inside each tetrahedron. Coupled to acoustic standing waves, a quartz resonator achieves Quality factors (Q) between 100,000 and 2,000,000\u2014acting like an ultra-low-friction electrical pendulum.",
+        "Phonon Heat & Deep-UV Photon Conduction: Stiff covalent Si-O bonds carry heat anisotropically (~10.7 W/m\u00b7K along c, ~6.2 W/m\u00b7K perpendicular) and transmit light cleanly from vacuum ultraviolet (~138 nm) to mid-infrared (~3,500 nm)."
+      ],
+      "energy_and_light": [
+        "High-Voltage Impulse Harvesting: Because quartz pairs modest charge sensitivity (d_33 = 2.3 pC/N) with very low dielectric permittivity (eps_r = 4.5), its voltage constant is remarkably high (g_33 = 0.0578 V\u00b7m/N). A 10 MPa hammer strike on a 2 mm crystal produces a >1,150 V open-circuit pulse\u2014powering batteryless gas igniters, impact fuses, and high-pressure engine combustion sensors.",
+        "Triboluminescence & Precision Polarization Optics: Striking or fracturing quartz in darkness produces visible orange-white triboluminescent flashes as kilovolt fracture potentials excite trapped nitrogen and broken surface bonds. Optically, crystalline quartz waveplates control laser polarization states without absorbing high-power UV beams.",
+        "Overall Function: Master clock oscillator stabilizing almost every computer, GPS satellite, and deep-space radio transceiver built by humanity."
+      ],
+      "absorption_edge_nm": 137.76,
+      "computed_metrics": {
+        "g33_Vm_per_N": 0.0577,
+        "open_circuit_voltage_V_at_10MPa_2mm": 1154.51,
+        "energy_density_mJ_per_cm3_at_10MPa": 0.0066
+      },
+      "parametric_sweep": [
+        {
+          "regime": "1 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "115.45 V open-circuit",
+          "secondary_output": "0.0001 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "5 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "577.25 V open-circuit",
+          "secondary_output": "0.0017 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "10 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "1154.51 V open-circuit",
+          "secondary_output": "0.0066 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "25 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "2886.27 V open-circuit",
+          "secondary_output": "0.0415 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "50 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "5772.54 V open-circuit",
+          "secondary_output": "0.166 mJ/cm\u00b3 stored"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-02",
+      "name": "Tourmaline (Elbaite / Schorl)",
+      "formula": "Na(Li,Al)3Al6(BO3)3Si6O18(OH)4",
+      "system": "Trigonal",
+      "space_group": "R3m (Polar Point Group 3m)",
+      "category": "Natural Pyroelectric Thermal-Swing & Hydrostatic Pressure Sensor",
+      "accent": "#14b8a6",
+      "bandgap_eV": 4.2,
+      "sigma_S_m": "1e-13 (Polar Insulator; Fe2+/Fe3+ polaron hopping in Schorl)",
+      "kappa_W_mK": 4.8,
+      "eps_r": 7.1,
+      "density": 3.1,
+      "mohs": 7.5,
+      "mode": "pyroelectric_nonlinear_optic",
+      "params": {
+        "pyro_uC_m2K": 4.0
+      },
+      "growth": "Granitic pegmatites & metamorphic veins (natural single crystals used directly in blast gauges)",
+      "what_it_is": [
+        "Tourmaline is a complex ring-silicate (cyclosilicate) mineral built around six-membered [Si6O18]12- rings linked by planar [BO3]3- boron triangles and octahedral aluminum, lithium, magnesium, or iron chains. Crucially, every [Si6O18] ring and tetrahedral apex in tourmaline points in the *exact same direction* along its c-axis (polar point group 3m), giving the crystal two physically and chemically distinct ends (hemimorphism).",
+        "In 18th-century Europe, Dutch traders noticed that tourmaline gems dropped into hot fireplace ashes first attracted and then repelled ash particles as they warmed\u2014 calling it the 'Ceylon Magnet.' In 1880, Pierre and Jacques Curie used tourmaline alongside quartz to prove the laws of piezoelectricity and pyroelectricity.",
+        "Unlike alpha-quartz\u2014which produces zero net charge under uniform all-sided (hydrostatic) fluid pressure because its three lateral axes cancel out\u2014tourmaline's single uncompensated polar c-axis responds directly to pure hydrostatic shockwaves!"
+      ],
+      "how_it_conducts": [
+        "Wide-Gap Insulator vs. Small-Polaron Hopping: Lithium-rich gem elbaite is a clean electrical insulator (~10^-13 S/m, E_g ~ 4.2 eV). In black iron-rich schorl, thermally activated electrons hop between adjacent Fe2+ and Fe3+ octahedral sites ('small-polaron hopping'), raising high-temperature conductivity along chains while remaining insulating enough at room temperature to hold surface dipole charges.",
+        "Permanent Spontaneous Dipole & Pyroelectric Current: Because its c-axis has no mirror plane perpendicular to it, heating or cooling tourmaline changes bond lengths asymmetrically, driving a measurable pyroelectric current J = p * (dT/dt) between its +c (analogous) and -c (antilogous) faces.",
+        "Strong Dichroism (Anisotropic Photon Absorption): Iron and manganese d-d charge-transfer bands absorb light polarized parallel to the c-axis far more strongly than light polarized perpendicular to it\u2014making a natural tourmaline slab a rugged linear polarizer!"
+      ],
+      "energy_and_light": [
+        "Extreme Shockwave & Deep-Ocean Pressure Transduction: Because tourmaline survives gigapascal blast pressures and responds directly to uniform hydrostatic compression without needing an air-backed diaphragm, sliced tourmaline discs remain a gold-standard transducer for underwater sonar blast calibration and supersonic shock-tube diagnostics.",
+        "Thermal-Fluctuation Micro-Harvesting & Infrared Sensing: Under rapid temperature swings (dT/dt), thin tourmaline plates generate high-impedance voltage signals used in passive infrared (PIR) thermal detectors and experimental waste-heat cycle harvesters.",
+        "Thermodynamic Grounding Note: Commercial myths claiming stagnant tourmaline beads emit 'perpetual negative ions' at constant room temperature violate Gauss's law and energy conservation\u2014tourmaline generates free surface potential *only* while temperature (dT/dt) or stress (d_sigma/dt) is actively changing!"
+      ],
+      "absorption_edge_nm": 295.2,
+      "computed_metrics": {
+        "pyroelectric_current_uA_at_5K_s_4cm2": 0.008,
+        "birefringence_or_nonlinear_merit": "SHG 1064->532 nm / UV"
+      },
+      "parametric_sweep": [
+        {
+          "regime": "dT/dt = 0.5 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.001 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 2.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.003 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 5.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.008 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 10.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.016 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 25.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.04 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-03",
+      "name": "Rochelle Salt (Potassium Sodium Tartrate)",
+      "formula": "KNaC4H4O6 \u00b7 4H2O",
+      "system": "Orthorhombic / Monoclinic",
+      "space_group": "P2_1 (Ferroelectric Phase -18 \u00b0C to +24 \u00b0C)",
+      "category": "Historic Giant-Coupling Bio-Organic Piezoelectric & Sonar Transducer",
+      "accent": "#93c5fd",
+      "bandgap_eV": 4.9,
+      "sigma_S_m": "1e-11 (Hydrated Ionic-Hydrogen-Bond Insulator)",
+      "kappa_W_mK": 0.9,
+      "eps_r": 350.0,
+      "density": 1.79,
+      "mohs": 2.5,
+      "mode": "piezoelectric",
+      "params": {
+        "d33_pC_N": 275.0
+      },
+      "growth": "Low-temperature aqueous solution crystallization from cream of tartar + sodium carbonate (20\u201340 \u00b0C)",
+      "what_it_is": [
+        "Rochelle salt (potassium sodium L-tartrate tetrahydrate), first synthesized around 1675 by apothecary Pierre Seignette in La Rochelle, France, holds a unique place in physics: in 1920, Joseph Valasek discovered **ferroelectricity** in Rochelle salt\u2014decades before ceramic perovskites like BaTiO3 were ever known!",
+        "Its crystal lattice links chiral organic tartrate anions, K+ and Na+ cations, and four structural water molecules per formula unit via a delicate three-dimensional hydrogen-bond network. Uniquely among crystals, Rochelle salt has *two* Curie points: it is ferroelectric only inside a narrow room-temperature window between -18 \u00b0C and +24 \u00b0C!",
+        "Because anyone can grow centimeter-sized single crystals of Rochelle salt on a classroom lab bench from kitchen-safe ingredients in 48 hours, it remains the single greatest educational crystal for demonstrating real mechanical-to-electrical energy conversion."
+      ],
+      "how_it_conducts": [
+        "Proton/Hydrogen-Bond Dipole Reorientation: DC electronic conductivity is negligible (~10^-11 S/m), though surface humidity can create thin ionic leakage films if unsealed. Inside the ferroelectric window (-18 \u00b0C to +24 \u00b0C), cooperative ordering of hydroxyl (-OH) and water hydrogen bonds produces a switchable spontaneous polarization along the a-axis and drives relative permittivity up to eps_r ~ 350\u20131,000+ near the Curie transitions.",
+        "Low Phonon Thermal Conductivity (~0.9 W/m\u00b7K): Heavy hydrated unit cells and soft hydrogen bonds scatter acoustic phonons strongly, giving glass-like low thermal conduction and low mechanical acoustic impedance\u2014which actually matches water and air far better than dense ceramics!",
+        "Fragility Envelope: Above 55 \u00b0C, Rochelle salt loses crystallization water and decomposes, defining its strict low-temperature operating boundary."
+      ],
+      "energy_and_light": [
+        "High-Output Acoustic & Tactile Energy Harvesting: With an effective shear/longitudinal piezoelectric sensitivity around ~275 pC/N (more than 100x higher than quartz!), tapping a home-grown Rochelle salt crystal lights a low-current neon indicator or high-efficiency LED flash directly! Historically, Rochelle salt powered millions of crystal phonograph pickups, early crystal microphones, and World War I/II submarine acoustic hydrophones.",
+        "Biodegradable Green Piezoelectrics: Modern soft-robotics researchers are revisiting Rochelle salt and related amino-acid crystals (like beta-glycine) as 100% non-toxic, lead-free, biodegradable mechanical energy harvesters for temporary environmental and medical sensors.",
+        "Overall Function: The foundational proof-of-concept ferroelectric crystal and high-sensitivity low-frequency acoustic harvester."
+      ],
+      "absorption_edge_nm": 253.03,
+      "computed_metrics": {
+        "g33_Vm_per_N": 0.0887,
+        "open_circuit_voltage_V_at_10MPa_2mm": 1774.79,
+        "energy_density_mJ_per_cm3_at_10MPa": 1.2202
+      },
+      "parametric_sweep": [
+        {
+          "regime": "1 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "177.48 V open-circuit",
+          "secondary_output": "0.0122 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "5 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "887.39 V open-circuit",
+          "secondary_output": "0.305 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "10 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "1774.79 V open-circuit",
+          "secondary_output": "1.2202 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "25 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "4436.96 V open-circuit",
+          "secondary_output": "7.626 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "50 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "8873.93 V open-circuit",
+          "secondary_output": "30.5041 mJ/cm\u00b3 stored"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-04",
+      "name": "Fluorite & Topaz",
+      "formula": "CaF2 (Fluorite) / Al2SiO4(F,OH)2 (Topaz)",
+      "system": "Cubic (Fluorite) & Orthorhombic (Topaz)",
+      "space_group": "Fm-3m (Fluorite) / Pbnm (Topaz)",
+      "category": "Deep-UV Excimer Laser Optics, Fluorescence Origin & Thermoluminescent Radiation Dosimetry",
+      "accent": "#a855f7",
+      "bandgap_eV": 12.1,
+      "sigma_S_m": "1e-15 (Ionic Insulator; F- anti-Frenkel ion conduction > 500 \u00b0C)",
+      "kappa_W_mK": 9.7,
+      "eps_r": 6.8,
+      "density": 3.18,
+      "mohs": 4.0,
+      "mode": "scintillator",
+      "params": {
+        "light_yield_photons_per_MeV": 24000,
+        "decay_time_ns": 900.0,
+        "emission_peak_nm": 435.0
+      },
+      "growth": "Bridgman-Stockbarger vacuum furnace growth for ultra-pure CaF2 laser lenses",
+      "what_it_is": [
+        "Calcium fluoride (CaF2, Fluorite) crystallizes in the eponymous cubic fluorite structure (space group Fm-3m), where Ca2+ ions occupy a face-centered cubic array and F- ions fill every tetrahedral interstitial site. Paired alongside orthorhombic fluorine-bearing Topaz, Fluorite literally gave physics the word **fluorescence** in 1852 when George Gabriel Stokes observed natural rare-earth-bearing fluorite glowing vivid blue under invisible solar ultraviolet rays!",
+        "Because fluorine is the most electronegative element in the periodic table, it holds its valence electrons extraordinarily tightly\u2014giving pure CaF2 one of the largest electronic bandgaps of any bulk crystal known (~12.1 eV!).",
+        "Paired with ultra-low refractive index dispersion (high Abbe number), synthetic single-crystal CaF2 lenses focus multiple colors of light to the exact same focal plane ('apochromatic' space telescope lenses) and survive intense 193 nm ArF / 157 nm F2 semiconductor lithography lasers that turn ordinary glass black."
+      ],
+      "how_it_conducts": [
+        "Record 12.1 eV Electronic Insulation: At room temperature, CaF2 has zero electronic conduction (~10^-15 S/m) and transmits electromagnetic waves across a breathtaking span from 125 nm vacuum ultraviolet out to 9,000 nm infrared!",
+        "High-Temperature Superionic Fluoride Hopping: Above ~500\u2013850 \u00b0C, the fluorite lattice exhibits a remarkable 'sublattice melting' transition: Ca2+ cages remain rigid solid crystals while F- anions hop rapidly between tetrahedral and empty octahedral sites via anti-Frenkel defects\u2014acting as a pure solid-state fluoride-ion conductor!",
+        "Deep Electron Trap Storage: Doping CaF2 with Europium (CaF2:Eu) creates a bright 435 nm scintillator, while doping with Dysprosium or Manganese (CaF2:Dy, TLD-200) creates deep metastable electron traps that hold radiation-excited electrons safely locked for months at room temperature."
+      ],
+      "energy_and_light": [
+        "Thermoluminescent Radiation Energy Readout (Space Dosimeters): When astronauts wear passive CaF2:Dy crystal badges (`TLD`s), cosmic rays pump electrons into deep crystal traps\u2014storing a tiny fraction of absorbed radiation energy invisibly. Months later, heating the crystal to ~250 \u00b0C in a reader releases those trapped electrons to recombine as a bright glow curve whose total photon count measures the astronaut's exact cumulative radiation dose!",
+        "Eu-Doped Beta/X-Ray Scintillation & Upconversion Lasers: CaF2:Eu yields ~24,000 blue photons per MeV with low Z_eff = 16.5 (minimizing electron backscattering for beta-particle spectroscopy), while Yb/Er-doped CaF2 lasers deliver high-power infrared beams with minimal thermal lensing.",
+        "Overall Function: Champion vacuum-UV optical window, apochromatic space-telescope crystal, and passive thermoluminescent radiation memory."
+      ],
+      "absorption_edge_nm": 102.47,
+      "computed_metrics": {
+        "photon_energy_eV": 2.85,
+        "scintillation_energy_conversion_pct": 6.84,
+        "decay_time_ns": 900.0,
+        "light_yield_photons_per_MeV": 24000
+      },
+      "parametric_sweep": [
+        {
+          "regime": "0.14 MeV Ionizing Event",
+          "primary_output": "3,360 photons @ 435 nm",
+          "secondary_output": "\u03c4_decay = 900.0 ns (2.85 eV/photon)"
+        },
+        {
+          "regime": "0.511 MeV Ionizing Event",
+          "primary_output": "12,264 photons @ 435 nm",
+          "secondary_output": "\u03c4_decay = 900.0 ns (2.85 eV/photon)"
+        },
+        {
+          "regime": "1.0 MeV Ionizing Event",
+          "primary_output": "24,000 photons @ 435 nm",
+          "secondary_output": "\u03c4_decay = 900.0 ns (2.85 eV/photon)"
+        },
+        {
+          "regime": "2.5 MeV Ionizing Event",
+          "primary_output": "60,000 photons @ 435 nm",
+          "secondary_output": "\u03c4_decay = 900.0 ns (2.85 eV/photon)"
+        },
+        {
+          "regime": "10.0 MeV Ionizing Event",
+          "primary_output": "240,000 photons @ 435 nm",
+          "secondary_output": "\u03c4_decay = 900.0 ns (2.85 eV/photon)"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-05",
+      "name": "Calcite (Iceland Spar)",
+      "formula": "CaCO3",
+      "system": "Trigonal",
+      "space_group": "R-3c (Point Group -3m)",
+      "category": "Extreme Optical Birefringence, Laser Beam Splitting & Quantum Polarization Routing",
+      "accent": "#cbd5e1",
+      "bandgap_eV": 6.0,
+      "sigma_S_m": "1e-14 (Ionic-Covalent Carbonate Insulator)",
+      "kappa_W_mK": 3.6,
+      "eps_r": 8.2,
+      "density": 2.71,
+      "mohs": 3.0,
+      "mode": "pyroelectric_nonlinear_optic",
+      "params": {
+        "pyro_uC_m2K": 0.0,
+        "birefringence_dn": 0.172
+      },
+      "growth": "Optical-grade natural hydrothermal rhombohedra & flux/hydrothermal crystal growth",
+      "what_it_is": [
+        "Calcite (CaCO3)\u2014famous in its transparent cleavage rhombohedron form as 'Iceland Spar'\u2014consists of alternating layers of Ca2+ cations and flat, triangular [CO3]2- carbonate groups all lying strictly parallel to one plane perpendicular to the crystal's trigonal c-axis. In 1669, Rasmus Bartholin looked through Iceland Spar at printed letters and saw **two separate images**\u2014discovering optical birefringence and paving the way for Christiaan Huygens' wave theory of light!",
+        "Because calcite's space group (R-3c) possesses a center of inversion symmetry, bulk calcite is neither piezoelectric nor pyroelectric. Instead, its extreme structural anisotropy between the flat carbonate planes and the perpendicular axis produces one of the largest natural optical birefringences across the UV-to-near-IR spectrum (Delta_n = n_o - n_e = 1.658 - 1.486 = 0.172 at 590 nm!).",
+        "Even biological organisms exploit calcite's crystal optics: ancient trilobites evolved compound eye lenses made of c-axis-aligned single-crystal calcite to eliminate spherical aberration underwater!"
+      ],
+      "how_it_conducts": [
+        "Insulating Ionic-Covalent Lattice (E_g = 6.0 eV): Electrons remain tightly localized on the planar sp2-hybridized [CO3]2- molecular anions (DC conductivity ~10^-14 S/m), transmitting light cleanly from 215 nm UV to 2,300 nm near-IR.",
+        "Anisotropic Electromagnetic Wave Propagation: Electric fields oscillating *inside* the flat carbonate triangle plane strongly polarize the pi-electron clouds, slowing the 'ordinary ray' down to refractive index n_o = 1.658. Electric fields oscillating *perpendicular* to the triangles barely polarize them, letting the 'extraordinary ray' race faster at n_e = 1.486!",
+        "Phonon Anisotropy & Stimulated Raman Scattering: Internal symmetric stretching vibrations of [CO3]2- at 1,086 cm^-1 couple strongly to intense laser fields while bulk heat conducts modestly (~3.6 W/m\u00b7K)."
+      ],
+      "energy_and_light": [
+        "High-Extinction Laser Polarizers & Optical Switches (Glan-Taylor & Wollaston Prisms): By cutting two calcite prisms with a thin air gap at an angle where the slower ordinary ray suffers total internal reflection while the extraordinary ray transmits, Glan-Taylor calcite polarizers achieve polarization purity exceeding 100,000 : 1\u2014essential for Q-switching high-energy lasers and routing single photons in quantum optical computers!",
+        "Stimulated Raman Laser Wavelength Shifting: Intense pulsed lasers focused into calcite excite coherent carbonate lattice vibrations that shift laser light to new Stokes/anti-Stokes wavelengths.",
+        "Overall Function: Passive lossless polarization router, beam splitter, and foundational crystal of wave and quantum optics."
+      ],
+      "absorption_edge_nm": 206.64,
+      "computed_metrics": {
+        "pyroelectric_current_uA_at_5K_s_4cm2": 0.0,
+        "birefringence_or_nonlinear_merit": 0.172
+      },
+      "parametric_sweep": [
+        {
+          "regime": "Optical aperture L = 1 mm crystal walk-off",
+          "primary_output": "\u0394n = 0.172 beam separation",
+          "secondary_output": ">100,000 : 1 polarization extinction"
+        },
+        {
+          "regime": "Optical aperture L = 4 mm crystal walk-off",
+          "primary_output": "\u0394n = 0.172 beam separation",
+          "secondary_output": ">100,000 : 1 polarization extinction"
+        },
+        {
+          "regime": "Optical aperture L = 10 mm crystal walk-off",
+          "primary_output": "\u0394n = 0.172 beam separation",
+          "secondary_output": ">100,000 : 1 polarization extinction"
+        },
+        {
+          "regime": "Optical aperture L = 20 mm crystal walk-off",
+          "primary_output": "\u0394n = 0.172 beam separation",
+          "secondary_output": ">100,000 : 1 polarization extinction"
+        },
+        {
+          "regime": "Optical aperture L = 50 mm crystal walk-off",
+          "primary_output": "\u0394n = 0.172 beam separation",
+          "secondary_output": ">100,000 : 1 polarization extinction"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-06",
+      "name": "PZT & Barium Titanate (Perovskite Piezoceramics)",
+      "formula": "Pb[Zr_xTi_(1-x)]O3 / BaTiO3",
+      "system": "Tetragonal / Rhombohedral",
+      "space_group": "P4mm / R3m (Polar Point Group 4mm)",
+      "category": "High-Density Mechanical Vibration Harvesting & Ultrasonic Acoustic Arrays",
+      "accent": "#f59e0b",
+      "bandgap_eV": 3.2,
+      "sigma_S_m": "1e-11 (High-k Ferroelectric Dielectric)",
+      "kappa_W_mK": 1.8,
+      "eps_r": 1700.0,
+      "density": 7.6,
+      "mohs": 6.0,
+      "mode": "piezoelectric",
+      "params": {
+        "d33_pC_N": 450.0
+      },
+      "growth": "Solid-state oxide sintering at 1,250 \u00b0C + high-field DC corona/oil poling; BaTiO3 top-seeded flux growth",
+      "what_it_is": [
+        "Barium Titanate (BaTiO3) and Lead Zirconate Titanate (PZT) belong to the classic ABX3 oxide perovskite family. Above their Curie temperatures (~120 \u00b0C for BaTiO3, ~350 \u00b0C for PZT), the unit cell is a centrosymmetric cube; cooling below Tc elongates one axis by ~1%, locking the central Ti4+/Zr4+ cation off-center inside its oxygen octahedron to create a strong, electrically switchable electric dipole.",
+        "Tuning PZT to a 52% Zr / 48% Ti ratio places the crystal right on a 'Morphotropic Phase Boundary' (MPB) where tetragonal (6 dipole directions) and rhombohedral (8 dipole directions) symmetries coexist\u2014making dipole rotation under tiny mechanical stress effortlessly responsive (d_33 ~ 450 pC/N)!",
+        "For lead-free biomedical and crew-wearable devices (`USSA-401`), BaTiO3 and Potassium Sodium Niobate (KNN) provide strong, biocompatible ferroelectric response."
+      ],
+      "how_it_conducts": [
+        "Colossal Dielectric Permittivity (eps_r ~ 1,700): Wide-bandgap (~3.2 eV) PZT blocks steady DC current (~10^-11 S/m), acting instead as a super-dense capacitor (driving multilayer ceramic capacitors, `MLCC`s, in every circuit board on Earth using BaTiO3!).",
+        "Ferroelastic Domain-Wall Motion: Mechanical compression tilts 90\u00b0 ferroelastic domain walls AND stretches unit-cell dipoles simultaneously, converting 50\u201375% of mechanical strain energy directly into electrical capacitor energy per cycle.",
+        "Thermal Insulation (~1.8 W/m\u00b7K): Heavy cations (Pb, Ba, Zr) and domain boundaries scatter phonons, keeping thermal conductivity low\u2014so high-duty ultrasonic transducers require active heat-sinking to avoid depolarizing near Tc."
+      ],
+      "energy_and_light": [
+        "Milliwatt Structural Vibration Energy Harvesting: Under a 10 MPa cyclic load, a 2 mm PZT element generates a convenient ~60 V AC output and ~6.73 mJ/cm^3 energy density (>5x quartz!), easily stepped down by a low-loss rectifier to power batteryless wireless strain/temperature nodes on rocket fairings, bridges, and helicopters.",
+        "Ultrasonic Haptic (`pMUT`) & Precision Mirror Actuation: Driven in reverse, PZT stacks position space-telescope mirrors to picometer accuracy to cancel jitter and project mid-air ultrasonic tactile cues (`USSA-402`).",
+        "Overall Function: Workhorse mechanical-to-electrical vibration harvester, sonar projector, and nanopositioning actuator."
+      ],
+      "absorption_edge_nm": 387.45,
+      "computed_metrics": {
+        "g33_Vm_per_N": 0.0299,
+        "open_circuit_voltage_V_at_10MPa_2mm": 597.92,
+        "energy_density_mJ_per_cm3_at_10MPa": 0.6727
+      },
+      "parametric_sweep": [
+        {
+          "regime": "1 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "59.79 V open-circuit",
+          "secondary_output": "0.0067 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "5 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "298.96 V open-circuit",
+          "secondary_output": "0.1682 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "10 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "597.92 V open-circuit",
+          "secondary_output": "0.6727 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "25 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "1494.81 V open-circuit",
+          "secondary_output": "4.2041 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "50 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "2989.61 V open-circuit",
+          "secondary_output": "16.8166 mJ/cm\u00b3 stored"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-07",
+      "name": "PMN-PT Relaxor Ferroelectric Single Crystal",
+      "formula": "(1-x)Pb(Mg_1/3Nb_2/3)O3 - xPbTiO3",
+      "system": "Rhombohedral / Monoclinic",
+      "space_group": "R3m / Cm (Domain-Engineered Single Crystal)",
+      "category": "Ultra-Giant Piezoelectric Energy Harvesting (>90% Electromechanical Coupling)",
+      "accent": "#fb923c",
+      "bandgap_eV": 3.3,
+      "sigma_S_m": "1e-11 (Relaxor Dielectric Insulator)",
+      "kappa_W_mK": 1.3,
+      "eps_r": 5000.0,
+      "density": 8.1,
+      "mohs": 5.0,
+      "mode": "piezoelectric",
+      "params": {
+        "d33_pC_N": 1800.0
+      },
+      "growth": "Modified Bridgman high-temperature single-crystal boule growth in sealed platinum crucibles",
+      "what_it_is": [
+        "Whereas conventional PZT can only be sintered as a random-grain ceramic, Lead Magnesium Niobate\u2013Lead Titanate (PMN-PT, typically 68% PMN / 32% PT) can be grown as large, transparent centimeter-scale **single crystals** by the Bridgman method. Inside the lattice, nanoscale 'polar nanoregions' (PNRs) formed by disordered Mg2+ and Nb5+ cations respond like microscopic liquid-like compass needles inside a solid crystal!",
+        "When poled along the crystallographic [001] cube edge rather than the [111] polar diagonal ('domain engineering'), four equivalent rhombohedral dipole variants form a frustration-free herringbone pattern that rotates smoothly without domain-wall hysteresis.",
+        "The result stunned materials science in the late 1990s: piezoelectric charge constants soared past d_33 = 1,500\u20132,500 pC/N (nearly 1,000x alpha-quartz!) with electromechanical coupling k_33 > 0.92!"
+      ],
+      "how_it_conducts": [
+        "Giant Relaxor Permittivity (eps_r ~ 5,000\u20137,000): PMN-PT is a 3.3 eV wide-bandgap insulator (~10^-11 S/m) whose polar nanoregions give it colossal AC capacitance, delivering relatively high charge currents at moderate, electronics-friendly voltages (~20\u201330 V).",
+        "Polarization-Rotation Mechanism: Instead of stretching stiff chemical bonds, mechanical stress simply rotates the [111] polarization vector toward [001] through a low-energy monoclinic bridge phase\u2014explaining why >90% of mechanical work turns straight into electricity with minimal heat!",
+        "Lower Depoling Temperature Boundary (~85\u2013130 \u00b0C): Because the phase boundary is delicate, standard PMN-PT must stay below ~90 \u00b0C (though newer ternary PIN-PMN-PT single crystals push safe operation up to ~180 \u00b0C)."
+      ],
+      "energy_and_light": [
+        "Champion Low-Frequency Biomechanical & Ocean/Space Harvester: At 10 MPa stress, PMN-PT reaches an extraordinary ~14.6 mJ/cm^3 harvested electrical energy density\u2014powering experimental leadless cardiac pacemakers from heartbeat motion alone and ultra-sensitive deep-sea / icy-moon hydrophones capable of hearing sub-millipascals of ice cracking on Europa!",
+        "Broadband Medical Phased-Array Ultrasound Imaging: Replacing ceramic PZT with single-crystal PMN-PT doubled bandwidth and penetration depth in modern hospital echocardiography probes.",
+        "Overall Function: Highest-known bulk electromechanical conversion efficiency (>90%) of any man-made crystal."
+      ],
+      "absorption_edge_nm": 375.71,
+      "computed_metrics": {
+        "g33_Vm_per_N": 0.0407,
+        "open_circuit_voltage_V_at_10MPa_2mm": 813.17,
+        "energy_density_mJ_per_cm3_at_10MPa": 3.6593
+      },
+      "parametric_sweep": [
+        {
+          "regime": "1 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "81.32 V open-circuit",
+          "secondary_output": "0.0366 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "5 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "406.59 V open-circuit",
+          "secondary_output": "0.9148 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "10 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "813.17 V open-circuit",
+          "secondary_output": "3.6593 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "25 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "2032.94 V open-circuit",
+          "secondary_output": "22.8705 mJ/cm\u00b3 stored"
+        },
+        {
+          "regime": "50 MPa Dynamic Stress (2 mm wafer)",
+          "primary_output": "4065.87 V open-circuit",
+          "secondary_output": "91.4821 mJ/cm\u00b3 stored"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-08",
+      "name": "Zinc Sulfide (Sphalerite & Wurtzite ZnS:Cu,Mn)",
+      "formula": "ZnS : Cu+, Mn2+",
+      "system": "Cubic (Sphalerite) & Hexagonal (Wurtzite)",
+      "space_group": "F-43m (Sphalerite) / P6_3mc (Wurtzite)",
+      "category": "AC Electroluminescence, Stress-Glow Mechanoluminescence & Alpha-Particle Scintillation",
+      "accent": "#4ade80",
+      "bandgap_eV": 3.68,
+      "sigma_S_m": "1e-8 (Wide-Gap II-VI Semiconductor; high-field hot-electron impact)",
+      "kappa_W_mK": 27.0,
+      "eps_r": 8.9,
+      "density": 4.09,
+      "mohs": 4.0,
+      "mode": "electroluminescent_semiconductor",
+      "params": {
+        "wall_plug_efficiency_pct": 12.0
+      },
+      "growth": "Chemical Vapor Deposition (CVD) infrared domes; doped phosphor firing at 1,050 \u00b0C",
+      "what_it_is": [
+        "Zinc Sulfide (ZnS) is the prototype polymorphic II-VI compound crystal, occurring naturally in two iconic structures that gave their names to entire crystal families: low-temperature cubic **Sphalerite** ('zincblende', space group F-43m) and high-temperature hexagonal **Wurtzite** (space group P6_3mc). Both lack a center of inversion symmetry!",
+        "In 1903, William Crookes and Ernest Rutherford watched individual alpha particles from radium strike a ZnS:Ag crystal screen under a magnifying lens\u2014counting tiny individual green sparks of light ('spinthariscope') that proved the existence of the atomic nucleus!",
+        "In 1936, Georges Destriau suspended Cu-doped ZnS microcrystals in an insulating dielectric between two electrodes, applied AC voltage, and discovered solid-state **powder electroluminescence**\u2014the glowing pale-green instrument panels inside Apollo Lunar Module cockpits!"
+      ],
+      "how_it_conducts": [
+        "High-Field Hot-Electron Ballistic Acceleration: Unlike a low-voltage GaN p-n LED, AC electroluminescent ZnS:Cu,Mn works by avalanche/tunnel injection from tiny conducting Cu_xS needle precipitates inside the insulating 3.68 eV ZnS crystal: high AC fields (~10^6 V/m) accelerate 'hot electrons' fast enough to impact-excite Mn2+ (585 nm orange-gold) or Cu/Al (520 nm green-cyan) luminescent centers!",
+        "Piezoelectric-Induced Mechanoluminescence: In non-centrosymmetric wurtzite ZnS:Mn, squeezing or scratching the crystal generates local internal piezoelectric fields strong enough to detrap electrons right onto Mn2+ ions\u2014producing bright, repeatable orange flashes proportional to mechanical force with **zero wires or batteries attached**!",
+        "Broad Infrared Photon Window: Undoped CVD ZnS transmits cleanly from 400 nm out to 12,000 nm thermal infrared (~27 W/m\u00b7K thermal conductivity), serving as rugged thermal-imaging windows on supersonic aircraft."
+      ],
+      "energy_and_light": [
+        "Apollo-Heritage Ultra-Reliable Electroluminescent Panels & Stress-Sensing Skins: While lower in efficiency (~5\u201312%) than modern GaN LEDs, flexible ZnS EL strips produce uniform, glare-free, zero-heat cockpit backlighting immune to catastrophic point failure. Meanwhile, ZnS:Mn mechanoluminescent crystal coatings act as batteryless optical strain gauges\u2014glowing on camera wherever a pressurized habitat hull experiences impact or fatigue cracks!",
+        "Alpha-Particle & Fast-Neutron Scintillation (ZnS:Ag): Silver-doped ZnS yields an enormous ~50,000+ blue photons per MeV for heavy alpha particles while barely responding to background gamma rays\u2014ideal for selective radon and nuclear contamination detectors.",
+        "Overall Function: Multi-stimulus 'chameleon glow crystal' converting AC fields, mechanical stress, or alpha particles directly into visible light."
+      ],
+      "absorption_edge_nm": 336.91,
+      "computed_metrics": {
+        "bandgap_wavelength_nm": 336.9,
+        "peak_wall_plug_efficiency_pct": 12.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "0.1 W DC Electrical Drive",
+          "primary_output": "0.012 W radiant optical output",
+          "secondary_output": "0.088 W junction thermal load"
+        },
+        {
+          "regime": "1.0 W DC Electrical Drive",
+          "primary_output": "0.12 W radiant optical output",
+          "secondary_output": "0.88 W junction thermal load"
+        },
+        {
+          "regime": "5.0 W DC Electrical Drive",
+          "primary_output": "0.6 W radiant optical output",
+          "secondary_output": "4.4 W junction thermal load"
+        },
+        {
+          "regime": "25.0 W DC Electrical Drive",
+          "primary_output": "3.0 W radiant optical output",
+          "secondary_output": "22.0 W junction thermal load"
+        },
+        {
+          "regime": "100.0 W DC Electrical Drive",
+          "primary_output": "12.0 W radiant optical output",
+          "secondary_output": "88.0 W junction thermal load"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-09",
+      "name": "Monocrystalline Silicon",
+      "formula": "Si",
+      "system": "Cubic",
+      "space_group": "Fd-3m (Diamond Cubic, Point Group m-3m)",
+      "category": "Spacecraft Photovoltaic Solar Backbone & Integrated Silicon Photonics",
+      "accent": "#6366f1",
+      "bandgap_eV": 1.12,
+      "sigma_S_m": "1e-4 intrinsic -> 1e4+ doped (n-P / p-B)",
+      "kappa_W_mK": 148.0,
+      "eps_r": 11.7,
+      "density": 2.33,
+      "mohs": 6.5,
+      "mode": "photovoltaic",
+      "params": {
+        "sq_limit_pct": 33.3,
+        "practical_eff_pct": 26.8
+      },
+      "growth": "Czochralski (CZ) & Float-Zone (FZ) single-crystal pulling at 1,414 \u00b0C (99.9999999% 9N purity)",
+      "what_it_is": [
+        "Monocrystalline silicon locks pure elemental silicon into the centrosymmetric diamond-cubic lattice, where every atom forms four identical directional sp3 covalent orbitals at 109.47\u00b0. Pulled from molten quartz-derived polysilicon into 300 mm diameter single-crystal boules free of dislocations, monocrystalline silicon is the physical foundation of both digital computing and global solar power.",
+        "Because its lattice is completely continuous with zero grain boundaries (unlike polycrystalline ingots), photo-generated electrons and holes survive for milliseconds without getting trapped at crystal defects\u2014traveling all the way across a wafer to deliver clean DC power.",
+        "Since Vanguard 1 became the first solar-powered satellite in 1958 (silently orbiting Earth to this day!), crystalline silicon solar wings have powered the International Space Station, Hubble upgrades, and NASA's Europa Clipper."
+      ],
+      "how_it_conducts": [
+        "Precision Impurity Band Conduction (1.12 eV): Substituting 1 boron atom per million silicon atoms creates mobile positive 'holes' (p-type); substituting 1 phosphorus atom per million creates mobile conduction 'electrons' (n-type). Where p-type and n-type regions meet inside the same single crystal, charge diffusion builds a permanent internal electric field (~0.7 V across <1 micrometer) that acts as a one-way check valve for electrons!",
+        "Indirect-Bandgap Phonon-Assisted Absorption: Silicon absorbs all photons from UV out to 1,107 nm near-infrared. Because its conduction-band minimum is offset in crystal momentum, absorbing red/IR photons involves a lattice phonon\u2014requiring ~130\u2013180 um wafer thickness while suppressing wasteful radiative re-emission.",
+        "High Thermal Conduction (~148 W/m\u00b7K) & 1,550 nm Optical Transparency: Phonons carry heat efficiently across silicon chips, and infrared laser light beyond 1,200 nm glides through crystalline silicon waveguides with minimal loss."
+      ],
+      "energy_and_light": [
+        "Direct Sunlight-to-Electricity Conversion (Up to 26.8% Single-Junction): Modern heterojunction back-contact monocrystalline silicon cells convert over one-quarter of full-spectrum solar irradiance directly into silent, zero-fuel DC power for decades.",
+        "Chip-Scale Silicon Raman Lasers & Photonic Interconnects: Although indirect-bandgap silicon cannot easily emit p-n diode light on its own, optical engineers bond III-V (`InP`/`GaAs`) gain chiplets onto etched crystalline silicon ring-resonator circuits to transmit terabits of laser data per millimeter.",
+        "Overall Function: Humanity's primary terawatt-scale solid-state solar energy converter and microelectronic host crystal."
+      ],
+      "absorption_edge_nm": 1107.0,
+      "computed_metrics": {
+        "theoretical_sq_limit_pct": 33.3,
+        "verified_practical_efficiency_pct": 26.8,
+        "1_sun_power_density_W_m2": 268.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "Mars Aphelion (~0.43 AM0)",
+          "primary_output": "115.2 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 26.8% (SQ ceiling 33.3%)"
+        },
+        {
+          "regime": "Earth/Lunar 1-Sun (1,000 W/m\u00b2)",
+          "primary_output": "268.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 26.8% (SQ ceiling 33.3%)"
+        },
+        {
+          "regime": "Orbital AM0 (1,361 W/m\u00b2)",
+          "primary_output": "364.7 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 26.8% (SQ ceiling 33.3%)"
+        },
+        {
+          "regime": "Low Concentrator (5 Suns)",
+          "primary_output": "1340.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 26.8% (SQ ceiling 33.3%)"
+        },
+        {
+          "regime": "High Concentrator (20 Suns)",
+          "primary_output": "5360.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 26.8% (SQ ceiling 33.3%)"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-10",
+      "name": "Gallium Arsenide & Triple-Junction III-V Solar Crystals",
+      "formula": "GaAs & InGaP / GaAs / Ge",
+      "system": "Cubic",
+      "space_group": "F-43m (Zincblende, Point Group -43m)",
+      "category": "Record-Efficiency Mars Rover & Deep-Space Solar Arrays + 808 nm Pump Lasers",
+      "accent": "#ec4899",
+      "bandgap_eV": 1.42,
+      "sigma_S_m": "1e-6 semi-insulating -> 1e5 doped (6x higher e- mobility than Si!)",
+      "kappa_W_mK": 55.0,
+      "eps_r": 12.9,
+      "density": 5.32,
+      "mohs": 4.5,
+      "mode": "photovoltaic",
+      "params": {
+        "sq_limit_pct": 33.7,
+        "practical_eff_pct": 39.2
+      },
+      "growth": "MOCVD / Molecular Beam Epitaxy (MBE) atomic-layer single-crystal heteroepitaxy",
+      "what_it_is": [
+        "Gallium Arsenide (GaAs) is a III-V compound semiconductor crystallizing in the non-centrosymmetric cubic zincblende structure (space group F-43m). Unlike silicon's 1.12 eV indirect gap, GaAs possesses a **1.42 eV direct bandgap** sitting dead-center on the theoretical Shockley-Queisser peak for solar conversion\u2014and nearly identical lattice spacing to Aluminum Arsenide (AlAs), Indium Gallium Phosphide (InGaP), and Germanium (Ge)!",
+        "That lattice-matching miracle lets MBE/MOCVD reactors grow **monolithic multi-junction crystal stacks** atom-for-atom on one wafer: a top InGaP sub-cell (1.88 eV) harvests high-energy blue/green photons, a middle GaAs sub-cell (1.42 eV) harvests red photons, and a bottom Ge or InGaAs sub-cell (0.67\u20131.0 eV) harvests infrared photons!",
+        "Nearly every high-performance Mars rover (*Spirit*, *Opportunity*, *Ingenuity* Mars Helicopter), geostationary communications satellite, and James Webb Space Telescope power wing flies III-V GaAs triple-junction crystals."
+      ],
+      "how_it_conducts": [
+        "Ultra-Fast Electron Mobility (~8,500 cm^2/V\u00b7s vs. 1,400 in Si): Because the direct conduction-band valley of GaAs has a tiny effective electron mass (0.067 m_e), electrons accelerate 6x faster under electric fields than in silicon\u2014powering low-noise millimeter-wave deep-space radio amplifiers!",
+        "Esaki Tunnel-Diode Interconnects: Between stacked InGaP, GaAs, and Ge sub-cells, heavily doped nanometer-thin crystal 'tunnel junctions' let electrons quantum-mechanically tunnel straight from one cell's conduction band into the next cell's valence band in series\u2014summing cell voltages up to ~2.7 V per wafer!",
+        "Superior Space Radiation Hardness: Because direct-bandgap GaAs absorbs 99% of sunlight within just 2 micrometers of the surface (vs. 150 um in silicon), solar-flare protons creating deep crystal traps degrade GaAs cells far less than thick silicon wafers."
+      ],
+      "energy_and_light": [
+        "32\u201339.2% Multi-Junction Space Solar Power (and 47.6% Under Concentrators!): Splitting the solar spectrum across 3 to 6 epitaxially stacked III-V crystal junctions shatters the 33.3% single-junction limit, squeezing maximum watts out of limited Mars helicopter rotor area (`Ingenuity`).",
+        "High-Power Infrared Laser Diodes & VCSELs (808\u2013980 nm): Forward-biasing AlGaAs/InGaAs quantum wells converts electrical power into laser light at >70% wall-plug efficiency\u2014serving as the optical pump engine inside `Nd:YAG`/`Yb:YAG` lasers (`CRYS-18`/`19`) and 3D lidar face/docking sensors!",
+        "Overall Function: Gold-standard aerospace photovoltaic crystal and ultra-efficient near-infrared laser diode emitter."
+      ],
+      "absorption_edge_nm": 873.13,
+      "computed_metrics": {
+        "theoretical_sq_limit_pct": 33.7,
+        "verified_practical_efficiency_pct": 39.2,
+        "1_sun_power_density_W_m2": 392.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "Mars Aphelion (~0.43 AM0)",
+          "primary_output": "168.6 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 39.2% (SQ ceiling 33.7%)"
+        },
+        {
+          "regime": "Earth/Lunar 1-Sun (1,000 W/m\u00b2)",
+          "primary_output": "392.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 39.2% (SQ ceiling 33.7%)"
+        },
+        {
+          "regime": "Orbital AM0 (1,361 W/m\u00b2)",
+          "primary_output": "533.5 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 39.2% (SQ ceiling 33.7%)"
+        },
+        {
+          "regime": "Low Concentrator (5 Suns)",
+          "primary_output": "1960.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 39.2% (SQ ceiling 33.7%)"
+        },
+        {
+          "regime": "High Concentrator (20 Suns)",
+          "primary_output": "7840.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 39.2% (SQ ceiling 33.7%)"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-11",
+      "name": "Gallium Nitride & InGaN",
+      "formula": "GaN / In_xGa_(1-x)N",
+      "system": "Hexagonal",
+      "space_group": "P6_3mc (Wurtzite, Point Group 6mm)",
+      "category": "Solid-State Blue/White LEDs, Violet Lasers & Radiation-Hard 2DEG Power Switches",
+      "accent": "#2563eb",
+      "bandgap_eV": 3.4,
+      "sigma_S_m": "1.5e4 (n/p Doped & Polarization 2DEG)",
+      "kappa_W_mK": 210.0,
+      "eps_r": 8.9,
+      "density": 6.15,
+      "mohs": 8.5,
+      "mode": "electroluminescent_semiconductor",
+      "params": {
+        "wall_plug_efficiency_pct": 72.0
+      },
+      "growth": "MOCVD heteroepitaxy on sapphire/SiC & ammonothermal bulk GaN crystal growth",
+      "what_it_is": [
+        "Gallium Nitride (GaN) crystallizes in the polar hexagonal wurtzite lattice (P6_3mc), linking small, strongly electronegative nitrogen atoms to gallium in a tough (Mohs 8.5), radiation-resistant covalent-ionic network. Alloying with indium (InGaN) or aluminum (AlGaN) spans bandgaps continuously from 0.7 eV infrared through 3.4 eV UV all the way to 6.2 eV deep UV!",
+        "Before single-crystal p-type GaN was solved in the early 1990s (2014 Physics Nobel Prize), humanity had red and green LEDs\u2014but no bright blue LED to create efficient solid-state white light or high-density Blu-ray optical storage.",
+        "Simultaneously, GaN's polar crystal symmetry unlocked High-Electron-Mobility Transistors (HEMTs) that switch hundreds of volts in nanoseconds inside spacecraft DC buses and phased-array radars."
+      ],
+      "how_it_conducts": [
+        "Polarization-Induced 2D Electron Gas (2DEG): Because wurtzite AlGaN/GaN heterointerfaces have an abrupt jump in spontaneous and piezoelectric crystal polarization, a dense sheet of mobile electrons (~10^13 e-/cm^2) forms right at the crystal boundary *without impurity scattering*\u2014delivering ultra-low on-resistance and 3.3 MV/cm breakdown strength!",
+        "Defect-Insensitive InGaN Quantum-Well Emission: Even when grown on lattice-mismatched sapphire with 10^8 threading dislocations per cm^2, nanoscale indium-rich clusters localize electrons and holes away from defects so they recombine radiatively into brilliant blue photons!",
+        "High Phonon Thermal Transport (~210 W/m\u00b7K): Stiff Ga-N bonds evacuate heat 4x faster than GaAs\u2014and even faster when bonded directly to CVD diamond (`CRYS-30`)."
+      ],
+      "energy_and_light": [
+        "70%+ Wall-Plug Solid-State Lighting & Visible Laser Diodes: Blue InGaN chips paired with Ce:YAG crystal phosphors deliver >200 lumens per watt\u2014transforming spacecraft habitat grow-lights (`USSA-304`) and crew circadian lighting (`USSA-401`) at a fraction of fluorescent/incandescent mass and power.",
+        "98\u201399% Efficient Power Conversion & Deep-UV Water Sterilization: GaN HEMT converters slash heat waste in solar microgrids, while AlGaN deep-UVC LEDs (265 nm) disinfect recycled habitat drinking water instantly with zero toxic mercury.",
+        "Overall Function: Master visible/UV solid-state light emitter and high-frequency space power semiconductor."
+      ],
+      "absorption_edge_nm": 364.66,
+      "computed_metrics": {
+        "bandgap_wavelength_nm": 364.7,
+        "peak_wall_plug_efficiency_pct": 72.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "0.1 W DC Electrical Drive",
+          "primary_output": "0.072 W radiant optical output",
+          "secondary_output": "0.028 W junction thermal load"
+        },
+        {
+          "regime": "1.0 W DC Electrical Drive",
+          "primary_output": "0.72 W radiant optical output",
+          "secondary_output": "0.28 W junction thermal load"
+        },
+        {
+          "regime": "5.0 W DC Electrical Drive",
+          "primary_output": "3.6 W radiant optical output",
+          "secondary_output": "1.4 W junction thermal load"
+        },
+        {
+          "regime": "25.0 W DC Electrical Drive",
+          "primary_output": "18.0 W radiant optical output",
+          "secondary_output": "7.0 W junction thermal load"
+        },
+        {
+          "regime": "100.0 W DC Electrical Drive",
+          "primary_output": "72.0 W radiant optical output",
+          "secondary_output": "28.0 W junction thermal load"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-12",
+      "name": "4H-Silicon Carbide (Synthetic Moissanite)",
+      "formula": "4H-SiC",
+      "system": "Hexagonal",
+      "space_group": "P6_3mc (4-Layer Hexagonal Polytype, Point Group 6mm)",
+      "category": "Extreme-Temperature (600 \u00b0C) Venus/Space Power Electronics & Quantum Color Centers",
+      "accent": "#06b6d4",
+      "bandgap_eV": 3.26,
+      "sigma_S_m": "1e-8 semi-insulating -> 1e4+ N/Al doped",
+      "kappa_W_mK": 370.0,
+      "eps_r": 9.7,
+      "density": 3.21,
+      "mohs": 9.25,
+      "mode": "betavoltaic_quantum_emitter",
+      "params": {
+        "nv_zero_phonon_line_nm": 1078.0,
+        "thermal_to_copper_ratio": 0.93,
+        "lifespan_years": 40.0
+      },
+      "growth": "Physical Vapor Transport (PVT / Sublimation) above 2,200 \u00b0C in argon/graphite furnaces",
+      "what_it_is": [
+        "Silicon Carbide (SiC) occurs naturally only as tiny stardust grains in meteorites ('moissanite', discovered by Henri Moissan in Canyon Diablo meteor iron in 1893!). Built from 50% silicon and 50% carbon in corner-sharing sp3 tetrahedra, SiC exhibits **polytypism**: over 250 distinct crystal stacking sequences (`3C` cubic, `4H` hexagonal, `6H` hexagonal) with the exact same chemical formula!",
+        "Among them, **4H-SiC** (an ABAC four-layer hexagonal repeat) is the undisputed superstar of high-voltage power engineering and extreme-environment planetary electronics, boasting Mohs 9.25 hardness (harder than sapphire!) and sublimation resistance above 2,700 \u00b0C.",
+        "NASA Glenn Research Center demonstrated 4H-SiC integrated circuits running continuously for weeks inside a simulated **460 \u00b0C, 90-bar sulfuric-acid Venus surface chamber** with *zero* active cooling\u2014conditions where silicon chips die in seconds!"
+      ],
+      "how_it_conducts": [
+        "Ultra-Low Intrinsic Leakage Up to 600+ \u00b0C (E_g = 3.26 eV): Silicon's 1.12 eV gap floods with thermal runaway electrons above ~175 \u00b0C. In 4H-SiC, the 3.26 eV wide gap keeps thermal leakage negligible past 600 \u00b0C, while nitrogen (n-type) and aluminum (p-type) doping provide clean transistor switching up to 1,200\u201310,000 V!",
+        "Copper-Rivaling Phonon Heat Conduction (~370\u2013490 W/m\u00b7K): Light Si and C atoms bonded covalently conduct heat nearly as fast as pure metallic copper (400 W/m\u00b7K)\u2014preventing hot-spot burnouts in megawatt electric propulsion inverters.",
+        "Telecom-Band Quantum Spin Defects: Silicon-vacancy (V_Si) and divacancy (VV0) defects in 4H-SiC act as optically addressable quantum spins emitting near-infrared single photons (900\u20131,130 nm) right on standard 150/200 mm semiconductor wafers!"
+      ],
+      "energy_and_light": [
+        "Megawatt Space Electric Propulsion & EV Power Drives: 4H-SiC MOSFETs power Hall-effect ion thruster supplies, lunar microgrid transformers, and modern electric vehicles\u2014cutting switching losses by 50\u201370% compared to silicon IGBTs.",
+        "Historical First LED & Modern Betavoltaic / UV Detectors: In 1907, H.J. Round observed the very first solid-state electroluminescence ('yellow glow') on a SiC crystal! Today, radiation-hard 4H-SiC p-i-n diodes serve as solar-blind UV flame/flare sensors and long-life betavoltaic micro-power cells.",
+        "Overall Function: Indestructible extreme-temperature power crystal, ultra-light space telescope mirror substrate, and wafer-scale quantum emitter."
+      ],
+      "absorption_edge_nm": 380.32,
+      "computed_metrics": {
+        "quantum_zpl_photon_eV": 1.15,
+        "thermal_to_copper_ratio": 0.93,
+        "continuous_trickle_power_lifespan_years": 40.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "Year 1 Dark-Crater Autonomous Duty",
+          "primary_output": "Continuous \u03bcW betavoltaic + 1078.0 nm ZPL",
+          "secondary_output": "\u03ba = 370.0 W/m\u00b7K (0.93x Cu)"
+        },
+        {
+          "regime": "Year 5 Dark-Crater Autonomous Duty",
+          "primary_output": "Continuous \u03bcW betavoltaic + 1078.0 nm ZPL",
+          "secondary_output": "\u03ba = 370.0 W/m\u00b7K (0.93x Cu)"
+        },
+        {
+          "regime": "Year 15 Dark-Crater Autonomous Duty",
+          "primary_output": "Continuous \u03bcW betavoltaic + 1078.0 nm ZPL",
+          "secondary_output": "\u03ba = 370.0 W/m\u00b7K (0.93x Cu)"
+        },
+        {
+          "regime": "Year 30 Dark-Crater Autonomous Duty",
+          "primary_output": "Continuous \u03bcW betavoltaic + 1078.0 nm ZPL",
+          "secondary_output": "\u03ba = 370.0 W/m\u00b7K (0.93x Cu)"
+        },
+        {
+          "regime": "Year 50 Dark-Crater Autonomous Duty",
+          "primary_output": "Continuous \u03bcW betavoltaic + 1078.0 nm ZPL",
+          "secondary_output": "\u03ba = 370.0 W/m\u00b7K (0.93x Cu)"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-13",
+      "name": "Cadmium Telluride & CdZnTe (CZT)",
+      "formula": "CdTe / Cd_(1-x)Zn_xTe",
+      "system": "Cubic",
+      "space_group": "F-43m (Zincblende, Point Group -43m)",
+      "category": "Optimal Single-Junction Thin-Film Solar Power & Room-Temp Direct Gamma Camera",
+      "accent": "#8b5cf6",
+      "bandgap_eV": 1.45,
+      "sigma_S_m": "1e-8 (High-Resistivity CZT) -> 1e1 (Solar Thin Film)",
+      "kappa_W_mK": 6.2,
+      "eps_r": 10.2,
+      "density": 5.85,
+      "mohs": 2.8,
+      "mode": "photovoltaic",
+      "params": {
+        "sq_limit_pct": 33.6,
+        "practical_eff_pct": 22.6
+      },
+      "growth": "Close-Spaced Sublimation (CSS) for gigawatt solar glass; Traveling Heater Method (THM) for CZT single crystals",
+      "what_it_is": [
+        "Cadmium Telluride (CdTe) and its ternary alloy Cadmium Zinc Telluride (CZT, ~10% Zn raising bandgap to ~1.57 eV) crystallize in the cubic zincblende lattice. CdTe's 1.45 eV direct bandgap sits virtually dead-on the 1.4 eV thermodynamic bullseye for converting Earth's AM1.5 and space AM0 solar spectrum with a single junction!",
+        "Unlike volatile elements individually, Cd and Te react exothermically into a remarkably stable, high-melting (1,092 \u00b0C) ionic-covalent crystal that sublimes congruently\u2014allowing 3-micrometer solar films to be deposited onto meter-wide sheets in minutes.",
+        "Meanwhile, high-atomic-number (Z = 48 & 52, density 5.85 g/cm^3) single-crystal **CZT** revolutionized astrophysics and nuclear medicine by detecting X-rays and gamma rays *directly* as electrical pulses at room temperature without needing cryogenic liquid nitrogen!"
+      ],
+      "how_it_conducts": [
+        "Direct-Gap Optical Absorption vs. High-Resistivity Single-Crystal Drift: In solar CdTe, a 2 um film absorbs >95% of sunlight above 1.45 eV (855 nm). In detector-grade single-crystal CZT, alloying Zn widens the bandgap to 1.57 eV and pushes bulk resistivity to ~10^10 ohm\u00b7cm so background dark current stays tiny even under 1,000 V bias!",
+        "Asymmetric Electron vs. Hole Mobility-Lifetime (mu*tau): In CZT, electrons race swiftly across centimeter-thick crystals to pixelated anodes (mu_e ~ 1,000 cm^2/V\u00b7s), while slower holes require clever 'coplanar-grid' or small-pixel electrode geometry so every gamma photon's exact energy is measured to <1% resolution!",
+        "Low Thermal Conductivity (~6.2 W/m\u00b7K): Heavy Cd and Te masses keep acoustic phonon velocities low."
+      ],
+      "energy_and_light": [
+        "Lowest-Carbon-Footprint Utility Thin-Film Photovoltaics: CdTe thin-film modules generate tens of gigawatts of clean electricity worldwide with energy-payback times under 6 months and strong tolerance to high ambient desert temperatures.",
+        "Space Hard-X-Ray Telescopes (NASA *Swift* BAT & *NuSTAR*): Rather than converting gamma rays to light first like a scintillator (`CRYS-09`), CZT crystals convert each incoming 10\u2013600 keV X-ray/gamma photon *directly* into tens of thousands of electron-hole pairs\u2014imaging black holes, neutron-star mergers, and solar flares from orbit!",
+        "Overall Function: Direct solar-to-DC thin-film workhorse and premier room-temperature hard-X-ray/gamma-ray semiconductor crystal."
+      ],
+      "absorption_edge_nm": 855.06,
+      "computed_metrics": {
+        "theoretical_sq_limit_pct": 33.6,
+        "verified_practical_efficiency_pct": 22.6,
+        "1_sun_power_density_W_m2": 226.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "Mars Aphelion (~0.43 AM0)",
+          "primary_output": "97.2 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 22.6% (SQ ceiling 33.6%)"
+        },
+        {
+          "regime": "Earth/Lunar 1-Sun (1,000 W/m\u00b2)",
+          "primary_output": "226.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 22.6% (SQ ceiling 33.6%)"
+        },
+        {
+          "regime": "Orbital AM0 (1,361 W/m\u00b2)",
+          "primary_output": "307.6 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 22.6% (SQ ceiling 33.6%)"
+        },
+        {
+          "regime": "Low Concentrator (5 Suns)",
+          "primary_output": "1130.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 22.6% (SQ ceiling 33.6%)"
+        },
+        {
+          "regime": "High Concentrator (20 Suns)",
+          "primary_output": "4520.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 22.6% (SQ ceiling 33.6%)"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-14",
+      "name": "Metal-Halide Perovskites",
+      "formula": "FAPbI3 / CsPbBr3",
+      "system": "Tetragonal / Orthorhombic / Cubic",
+      "space_group": "Pm-3m / Pnma (ABX3 Halide Perovskite)",
+      "category": "Ultralight Flexible Space Solar Blankets (>25 W/g) & Quantum-Pure Green/Red LEDs",
+      "accent": "#f472b6",
+      "bandgap_eV": 1.55,
+      "sigma_S_m": "1e-2 photo-active (Mixed Electronic-Ionic Semiconductor)",
+      "kappa_W_mK": 0.5,
+      "eps_r": 24.0,
+      "density": 4.16,
+      "mohs": 2.5,
+      "mode": "photovoltaic",
+      "params": {
+        "sq_limit_pct": 31.4,
+        "practical_eff_pct": 26.1
+      },
+      "growth": "100 \u00b0C liquid-ink slot-die/blade crystallization & inverse-temperature single-crystal growth",
+      "what_it_is": [
+        "Metal-halide perovskites build corner-sharing [PbI6]4- or [PbBr6]4- halide octahedra around cage cations like formamidinium (FA+) or cesium (Cs+). In barely 15 years, their solar conversion efficiency rocketed from 3.8% to >26.1% single-junction and **>34% stacked on silicon**\u2014the fastest efficiency climb in the history of energy materials!",
+        "Because these crystals precipitate out of mild solvent inks at ~100 \u00b0C, an astronaut crew or automated roll-to-roll printer could literally print kilometer-scale solar blankets onto ultralight polyimide foil in orbit!",
+        "All-inorganic Cesium Lead Bromide (CsPbBr3) single crystals and quantum dots simultaneously set records as ultra-bright green light emitters and sensitive X-ray detectors."
+      ],
+      "how_it_conducts": [
+        "Defect-Tolerant Polaronic Transport: Dynamic screening by the polarizable Pb-halide lattice wraps moving electrons and holes in 'large polarons' that glide past crystal vacancies without recombining as waste heat\u2014yielding >1\u201310 um diffusion lengths in low-temp films!",
+        "Mixed Halide-Ion Drift & Stabilization: Because halide vacancies have modest activation barriers (~0.3\u20130.6 eV), prolonged DC fields can nudge I- or Br- ions unless passivated with 2D bulky-cation barrier layers.",
+        "Ultralow 'Phonon-Glass' Heat Conduction (~0.5 W/m\u00b7K): Rattling cage cations scatter heat phonons down to polymer-like levels while keeping electronic bands crisp."
+      ],
+      "energy_and_light": [
+        "High-Specific-Power Space Solar Blankets & Radiation Self-Healing: Sub-micron perovskite solar cells weigh almost nothing (>25 W per gram of active layer) and have demonstrated remarkable low-temperature 'self-annealing' recovery from proton displacement damage on ISS and suborbital flights!",
+        "Rec.2020 Pure-Color LEDs & Micro-Lasers: CsPbBr3 micro-platelets lase under low optical pump thresholds and emit 95%+ photoluminescence quantum yield green light.",
+        "Overall Function: Printable ultralight space photovoltaic contender, silicon-tandem booster, and tunable halide photonic crystal."
+      ],
+      "absorption_edge_nm": 799.9,
+      "computed_metrics": {
+        "theoretical_sq_limit_pct": 31.4,
+        "verified_practical_efficiency_pct": 26.1,
+        "1_sun_power_density_W_m2": 261.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "Mars Aphelion (~0.43 AM0)",
+          "primary_output": "112.2 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 26.1% (SQ ceiling 31.4%)"
+        },
+        {
+          "regime": "Earth/Lunar 1-Sun (1,000 W/m\u00b2)",
+          "primary_output": "261.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 26.1% (SQ ceiling 31.4%)"
+        },
+        {
+          "regime": "Orbital AM0 (1,361 W/m\u00b2)",
+          "primary_output": "355.2 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 26.1% (SQ ceiling 31.4%)"
+        },
+        {
+          "regime": "Low Concentrator (5 Suns)",
+          "primary_output": "1305.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 26.1% (SQ ceiling 31.4%)"
+        },
+        {
+          "regime": "High Concentrator (20 Suns)",
+          "primary_output": "5220.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 26.1% (SQ ceiling 31.4%)"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-15",
+      "name": "Indium Phosphide & InGaAs",
+      "formula": "InP / In_0.53Ga_0.47As",
+      "system": "Cubic",
+      "space_group": "F-43m (Zincblende, Point Group -43m)",
+      "category": "Eye-Safe 1,550 nm Deep-Space Laser Comms, Fiber Backbone & Thermophotovoltaics",
+      "accent": "#0ea5e9",
+      "bandgap_eV": 1.34,
+      "sigma_S_m": "1e4 doped (High-Velocity Ballistic III-V)",
+      "kappa_W_mK": 68.0,
+      "eps_r": 12.5,
+      "density": 4.81,
+      "mohs": 4.5,
+      "mode": "electroluminescent_semiconductor",
+      "params": {
+        "wall_plug_efficiency_pct": 52.0
+      },
+      "growth": "Liquid-Encapsulated Czochralski (LEC) / VGF high-pressure phosphorus melt + MOCVD epitaxy",
+      "what_it_is": [
+        "Indium Phosphide (InP) is a binary III-V zincblende crystal (E_g = 1.34 eV) whose lattice constant (5.8687 \u00c5) matches ternary In_0.53Ga_0.47As (E_g = 0.74 eV) and quaternary InGaAsP alloys to perfection! Every transoceanic internet fiber cable AND NASA's **1,550 nm Deep Space Optical Communications (DSOC)** link relies on InP-based laser diodes and single-photon/avalanche detectors.",
+        "Why 1,550 nm? Because 1,550 nm infrared light (~0.80 eV) hits the lowest-loss window in silica glass fibers, penetrates Earth atmospheric haze better than visible light, has half the solar background sky-glow photons per watt of visible wavelengths, and is **eye-safe** at much higher powers because the human cornea/lens absorbs 1,550 nm before it can focus onto the retina!",
+        "InP also exhibits exceptional radiation tolerance in Van Allen belt orbits due to low defect-recombination cross sections."
+      ],
+      "how_it_conducts": [
+        "High Peak Drift Velocity (>2.5 x 10^7 cm/s): Electrons in InP reach higher peak drift velocities under strong electric fields than in either silicon or GaAs, enabling >500 GHz to 1 THz Indium-Phosphide heterojunction bipolar transistors (HBTs) and sub-millimeter planetary atmosphere radiometers!",
+        "Lattice-Matched Quantum Wells (1,200\u20131,650 nm): Strained InGaAsP quantum wells grown on InP confine electrons and holes for low-threshold distributed-feedback (DFB) single-frequency lasing with kilohertz narrow linewidths\u2014ideal for `USSA-104` coherent phase-locked inter-satellite links!",
+        "Thermal Conduction (~68 W/m\u00b7K): Superior to GaAs (55 W/m\u00b7K), aiding continuous-wave laser diode heat dissipation."
+      ],
+      "energy_and_light": [
+        "Coherent 1,550 nm Interplanetary Laser Transmitters & Lidar: Powers SpaceX/SDA orbital optical mesh crosslinks, NASA DSOC ground-uplink/beacon architectures, and autonomous spacecraft rendezvous Doppler lidars.",
+        "Thermophotovoltaic (TPV) Heat-to-Electricity Conversion (>40% Certified!): Pairing a narrow-gap InGaAs-on-InP cell (0.74 eV) with a glowing 1,900\u20132,200 \u00b0C thermal radiator + gold back-surface mirror reflects sub-bandgap infrared photons back to the heater to keep it hot while converting above-bandgap thermal glow into electricity at **>40% measured efficiency**\u2014a compact solid-state rival to steam turbines and radioisotope generators!",
+        "Overall Function: Master crystal of eye-safe 1,550 nm laser communications, THz sensing, and high-efficiency thermophotovoltaic heat conversion."
+      ],
+      "absorption_edge_nm": 925.26,
+      "computed_metrics": {
+        "bandgap_wavelength_nm": 925.3,
+        "peak_wall_plug_efficiency_pct": 52.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "0.1 W DC Electrical Drive",
+          "primary_output": "0.052 W radiant optical output",
+          "secondary_output": "0.048 W junction thermal load"
+        },
+        {
+          "regime": "1.0 W DC Electrical Drive",
+          "primary_output": "0.52 W radiant optical output",
+          "secondary_output": "0.48 W junction thermal load"
+        },
+        {
+          "regime": "5.0 W DC Electrical Drive",
+          "primary_output": "2.6 W radiant optical output",
+          "secondary_output": "2.4 W junction thermal load"
+        },
+        {
+          "regime": "25.0 W DC Electrical Drive",
+          "primary_output": "13.0 W radiant optical output",
+          "secondary_output": "12.0 W junction thermal load"
+        },
+        {
+          "regime": "100.0 W DC Electrical Drive",
+          "primary_output": "52.0 W radiant optical output",
+          "secondary_output": "48.0 W junction thermal load"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-16",
+      "name": "Ruby & Titanium-Doped Sapphire (Corundum)",
+      "formula": "Al2O3 : Cr3+ / Ti3+",
+      "system": "Trigonal",
+      "space_group": "R-3c (Point Group -3m)",
+      "category": "First Coherent Red Laser (694.3 nm), Terawatt Ultrafast Lasers & Optical Clocks",
+      "accent": "#e11d48",
+      "bandgap_eV": 8.8,
+      "sigma_S_m": "1e-14 (Ultra-Hard Dielectric Host)",
+      "kappa_W_mK": 35.0,
+      "eps_r": 9.4,
+      "density": 3.98,
+      "mohs": 9.0,
+      "mode": "laser_gain",
+      "params": {
+        "pump_nm": 532.0,
+        "emit_nm": 795.0
+      },
+      "growth": "Verneuil flame-fusion, Czochralski & Heat-Exchanger Method (HEM) at 2,050 \u00b0C",
+      "what_it_is": [
+        "Corundum (crystalline Al2O3, Mohs 9.0) packs oxygen ions into hexagonal close-packed layers with Al3+ filling two-thirds of the octahedral interstices. Pure Al2O3 is water-clear sapphire; trace Cr3+ (~0.05%) turns it into crimson **Ruby** (humanity's very first laser in May 1960!), while trace Ti3+ (~0.1%) creates **Titanium-Sapphire (Ti:Al2O3)**\u2014the crown jewel of ultrafast laser physics (2018 Nobel Prize for Chirped Pulse Amplification!).",
+        "What makes Ti:Sapphire irreplaceable? Its vibronic gain bandwidth spans nearly 450 nanometers (650\u20131,100 nm)\u2014over 100 terahertz of optical bandwidth! Via Fourier's uncertainty relation (Delta_nu * Delta_t >= 0.44), locking 100 THz of crystal modes in phase (`Delta_phi = 0`, `USSA-104`!) compresses light into **5-femtosecond** flashes!",
+        "Undoped single-crystal sapphire simultaneously serves as virtually unscratchable spacecraft optical windows and cryogenic microwave maser resonators."
+      ],
+      "how_it_conducts": [
+        "Gigawatt-Proof Electrical Insulation (E_g = 8.8 eV): Sapphire's huge 8.8 eV bandgap and ~10^-14 S/m conductivity withstand intense petawatt-per-cm^2 laser electric fields without premature dielectric breakdown.",
+        "Cryogenic Phonon Super-Highway: Room-temperature thermal conductivity (~35 W/m\u00b7K) already beats stainless steel, and cooling a Ti:Sapphire crystal to 77 K (liquid nitrogen) suppresses phonon Umklapp scattering so thermal conductivity rockets past **1,000 W/m\u00b7K**\u2014eliminating thermal beam distortion!",
+        "Octahedral 3d Crystal-Field Splitting: Electrostatic repulsion from the six surrounding O2- neighbors splits Ti3+'s lone 3d1 electron into 2T2g and 2Eg manifolds coupled strongly to Al-O vibrations."
+      ],
+      "energy_and_light": [
+        "Ultrafast Terawatt/Petawatt Laser Pulses & Optical Frequency Combs: Pumped at 532 nm, Ti:Sapphire emits coherent ~795 nm pulses (66.9% quantum-defect limit). Frequency combs generated in Ti:Sapphire link optical atomic clocks (`DCAP-16`) to GPS/deep-space navigation with 18-digit precision!",
+        "Cryogenic Sapphire Whispering-Gallery Oscillators: Ultra-pure undoped sapphire cylinders cooled to 4\u20137 K sustain electromagnetic 'whispering-gallery modes' with Q > 10^9\u2014producing the lowest phase-noise microwave reference signals ever measured!",
+        "Overall Function: Broadest-bandwidth solid-state ultrafast laser crystal and ultra-low-loss optical/microwave resonator."
+      ],
+      "absorption_edge_nm": 140.89,
+      "computed_metrics": {
+        "pump_wavelength_nm": 532.0,
+        "emission_wavelength_nm": 795.0,
+        "quantum_defect_limit_pct": 66.92,
+        "minimum_phonon_heat_fraction_pct": 33.08
+      },
+      "parametric_sweep": [
+        {
+          "regime": "1 W Optical Diode Pump",
+          "primary_output": "~0.52 W coherent 795 nm beam",
+          "secondary_output": "~0.48 W phonon heat load"
+        },
+        {
+          "regime": "10 W Optical Diode Pump",
+          "primary_output": "~5.22 W coherent 795 nm beam",
+          "secondary_output": "~4.78 W phonon heat load"
+        },
+        {
+          "regime": "100 W Optical Diode Pump",
+          "primary_output": "~52.2 W coherent 795 nm beam",
+          "secondary_output": "~47.8 W phonon heat load"
+        },
+        {
+          "regime": "500 W Optical Diode Pump",
+          "primary_output": "~260.98 W coherent 795 nm beam",
+          "secondary_output": "~239.02 W phonon heat load"
+        },
+        {
+          "regime": "2000 W Optical Diode Pump",
+          "primary_output": "~1043.92 W coherent 795 nm beam",
+          "secondary_output": "~956.08 W phonon heat load"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-17",
+      "name": "Alexandrite & Emerald (Chrysoberyl / Beryl : Cr3+)",
+      "formula": "BeAl2O4:Cr3+ (Alexandrite) / Be3Al2Si6O18:Cr3+ (Emerald)",
+      "system": "Orthorhombic (Alexandrite) & Hexagonal (Emerald)",
+      "space_group": "Pnma (Alexandrite) / P6/mcc (Emerald)",
+      "category": "Thermally Boosted Tunable Vibronic Laser (700\u2013820 nm) & Atmospheric Space Lidar",
+      "accent": "#10b981",
+      "bandgap_eV": 7.8,
+      "sigma_S_m": "1e-14 (Hard Beryllium-Aluminate Insulator)",
+      "kappa_W_mK": 23.0,
+      "eps_r": 9.8,
+      "density": 3.7,
+      "mohs": 8.5,
+      "mode": "laser_gain",
+      "params": {
+        "pump_nm": 638.0,
+        "emit_nm": 755.0
+      },
+      "growth": "Czochralski pulling from iridium crucibles (Alexandrite); hydrothermal/flux synthesis (Emerald)",
+      "what_it_is": [
+        "Alexandrite is chromium-doped chrysoberyl (BeAl2O4:Cr3+, orthorhombic space group Pnma, Mohs 8.5), famous as a natural gemstone that looks **emerald green in daylight** and **raspberry red under incandescent candlelight** because its Cr3+ absorption band sits right on the yellow eye-sensitivity peak! Its hexagonal ring-silicate cousin, synthetic **Emerald** (`Be3Al2Si6O18:Cr3+`), served in NASA's ultra-low-noise cryogenic microwave maser amplifiers for the Deep Space Network!",
+        "In laser physics, synthetic Alexandrite does something almost counter-intuitive: unlike nearly every other laser crystal\u2014which loses power when warmed\u2014Alexandrite's laser gain **actually increases as you heat the crystal from 25 \u00b0C up to 75\u2013100 \u00b0C**!",
+        "Why? Because gentle heat thermally populates the vibronic upper laser level (`4T2`) from a long-lived storage reservoir (`2E`, ~260 us lifetime)\u2014combining huge Q-switched pulse storage with smooth wavelength tunability from 701 to 818 nm!"
+      ],
+      "how_it_conducts": [
+        "Wide-Gap Insulator (E_g = 7.8 eV) With High Thermal Shock Strength: Alexandrite conducts zero DC electricity (~10^-14 S/m) while conducting heat twice as fast as Nd:YAG (~23 W/m\u00b7K vs. 14 W/m\u00b7K), giving it 5x higher thermal-shock fracture resistance under intense red-diode pumping!",
+        "Dual Octahedral Mirror vs. Inversion Sites: Only Cr3+ ions sitting on the non-centrosymmetric mirror-symmetry `Al(II)` sites participate strongly in stimulated laser emission, producing naturally linearly polarized laser beams without extra intracavity polarizers.",
+        "Microwave Maser Spin Resonance (Ruby & Emerald): At 4 K in a magnetic field, Cr3+ ground-state spin sublevels amplify faint X-band/Ka-band spacecraft telemetry with near-quantum-limited noise temperatures (<2\u20134 K)!"
+      ],
+      "energy_and_light": [
+        "84.5% Quantum-Ceiling Red-Diode-Pumped Space Lidar: Pumped directly by high-efficiency 638\u2013680 nm AlGaInP red laser diodes and emitting at 755\u2013770 nm, Alexandrite tunes directly onto atmospheric potassium, iron, oxygen A-band (760 nm), and water-vapor absorption lines\u2014making it a premier candidate for orbital Earth-climate and Mars upper-atmosphere wind/temperature Doppler lidars!",
+        "Dermatology & Precision Photo-Acoustic Pulses: Generates clean 50-nanosecond to picosecond pulses worldwide.",
+        "Overall Function: Unique heat-enhanced tunable solid-state laser crystal and ultra-low-noise deep-space maser host."
+      ],
+      "absorption_edge_nm": 158.95,
+      "computed_metrics": {
+        "pump_wavelength_nm": 638.0,
+        "emission_wavelength_nm": 755.0,
+        "quantum_defect_limit_pct": 84.5,
+        "minimum_phonon_heat_fraction_pct": 15.5
+      },
+      "parametric_sweep": [
+        {
+          "regime": "1 W Optical Diode Pump",
+          "primary_output": "~0.66 W coherent 755 nm beam",
+          "secondary_output": "~0.34 W phonon heat load"
+        },
+        {
+          "regime": "10 W Optical Diode Pump",
+          "primary_output": "~6.59 W coherent 755 nm beam",
+          "secondary_output": "~3.41 W phonon heat load"
+        },
+        {
+          "regime": "100 W Optical Diode Pump",
+          "primary_output": "~65.91 W coherent 755 nm beam",
+          "secondary_output": "~34.09 W phonon heat load"
+        },
+        {
+          "regime": "500 W Optical Diode Pump",
+          "primary_output": "~329.56 W coherent 755 nm beam",
+          "secondary_output": "~170.44 W phonon heat load"
+        },
+        {
+          "regime": "2000 W Optical Diode Pump",
+          "primary_output": "~1318.25 W coherent 755 nm beam",
+          "secondary_output": "~681.75 W phonon heat load"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-18",
+      "name": "Neodymium-Doped YAG (Nd:YAG)",
+      "formula": "Nd3+ : Y3Al5O12",
+      "system": "Cubic",
+      "space_group": "Ia-3d (Body-Centered Cubic Garnet)",
+      "category": "High-Power 1,064 nm Planetary Laser Altimeters (LOLA/MOLA) & Solar-Pumped Lasers",
+      "accent": "#a78bfa",
+      "bandgap_eV": 6.5,
+      "sigma_S_m": "1e-13 (Isotropic Cubic Oxide Garnet)",
+      "kappa_W_mK": 14.0,
+      "eps_r": 11.7,
+      "density": 4.56,
+      "mohs": 8.5,
+      "mode": "laser_gain",
+      "params": {
+        "pump_nm": 808.0,
+        "emit_nm": 1064.0
+      },
+      "growth": "Czochralski single-crystal boules (1,970 \u00b0C) & vacuum-sintered transparent laser ceramics",
+      "what_it_is": [
+        "Neodymium-doped Yttrium Aluminum Garnet (Nd:YAG) substitutes ~1% Nd3+ ions into the 8-coordinated dodecahedral Y3+ cages of cubic Y3Al5O12 (space group Ia-3d). Because the garnet crystal is strictly cubic, light travels isotropically in all directions without natural birefringence\u2014allowing meter-scale ceramic slabs and space-qualified monolithic ring oscillators ('NPRO's).",
+        "Since 1964, Nd:YAG has been the rugged workhorse of planetary science: NASA's Mars Orbiter Laser Altimeter (`MOLA`), Mercury Laser Altimeter (`MLA`), and Lunar Orbiter Laser Altimeter (`LOLA`) fired billions of Q-switched Nd:YAG 1,064 nm laser shots from orbit to map three worlds in 3D!",
+        "Meanwhile, Cerium-doped YAG (`Ce:YAG`) serves as the non-degrading yellow-green crystal phosphor inside automotive laser headlights and white GaN LEDs."
+      ],
+      "how_it_conducts": [
+        "Insulating Garnet Host (6.5 eV) & Shielded 4f Electrons: While the oxide host blocks electricity (~10^-13 S/m) and conducts heat steadily (~14 W/m\u00b7K), Nd3+'s optically active 4f3 electrons sit shielded beneath closed 5s2 5p6 shells\u2014yielding sharp, low-threshold lasing even at room temperature.",
+        "Ideal Four-Level Laser Energy Ladder: 808 nm diode photons pump Nd3+ to `4F5/2`, which relaxes non-radiatively to the `4F3/2` upper level (230 us storage lifetime), lases down to `4I11/2` (emitting 1,064 nm), and instantly drains to the ground state via multi-phonon emission\u2014so population inversion starts at very low pump power!",
+        "Monolithic Non-Planar Ring Oscillator (NPRO): Carving a tiny single crystal of Nd:YAG into a total-internal-reflection polygon in a magnetic field creates an ultra-stable 1-kHz-linewidth laser used in LIGO gravitational-wave interferometers and `GRACE-FO` satellite gravity-mapping links!"
+      ],
+      "energy_and_light": [
+        "75.9% Quantum-Ceiling Laser Source & LIGO Gravitational Interferometry: Diode-pumped Nd:YAG achieves >50% optical-to-optical efficiency, powering satellite laser ranging, space-debris tracking, and LIGO's ultra-quiet interferometers.",
+        "Direct Solar-Pumped Orbital Power Beaming (Cr,Nd:YAG): Co-doping YAG with Cr3+ (which absorbs broad visible sunlight and transfers energy via F\u00f6rster resonance to Nd3+) allows parabolic orbital mirrors to pump the crystal directly with raw sunlight\u2014converting unfocused solar rays into a tight 1,064 nm beam aimed at lunar night rovers!",
+        "Overall Function: Flight-proven planetary lidar, ultra-stable space interferometer laser, and solar-pumped beam converter."
+      ],
+      "absorption_edge_nm": 190.74,
+      "computed_metrics": {
+        "pump_wavelength_nm": 808.0,
+        "emission_wavelength_nm": 1064.0,
+        "quantum_defect_limit_pct": 75.94,
+        "minimum_phonon_heat_fraction_pct": 24.06
+      },
+      "parametric_sweep": [
+        {
+          "regime": "1 W Optical Diode Pump",
+          "primary_output": "~0.59 W coherent 1064 nm beam",
+          "secondary_output": "~0.41 W phonon heat load"
+        },
+        {
+          "regime": "10 W Optical Diode Pump",
+          "primary_output": "~5.92 W coherent 1064 nm beam",
+          "secondary_output": "~4.08 W phonon heat load"
+        },
+        {
+          "regime": "100 W Optical Diode Pump",
+          "primary_output": "~59.23 W coherent 1064 nm beam",
+          "secondary_output": "~40.77 W phonon heat load"
+        },
+        {
+          "regime": "500 W Optical Diode Pump",
+          "primary_output": "~296.17 W coherent 1064 nm beam",
+          "secondary_output": "~203.83 W phonon heat load"
+        },
+        {
+          "regime": "2000 W Optical Diode Pump",
+          "primary_output": "~1184.66 W coherent 1064 nm beam",
+          "secondary_output": "~815.34 W phonon heat load"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-19",
+      "name": "Ytterbium-Doped YAG & Yb:CaF2",
+      "formula": "Yb3+ : Y3Al5O12",
+      "system": "Cubic",
+      "space_group": "Ia-3d (Cubic Garnet)",
+      "category": "Ultra-Low-Heat (>91% Quantum Limit!) Multi-Kilowatt Thin-Disk & Picosecond Lasers",
+      "accent": "#c084fc",
+      "bandgap_eV": 6.5,
+      "sigma_S_m": "1e-13 (Dielectric Garnet)",
+      "kappa_W_mK": 11.0,
+      "eps_r": 11.7,
+      "density": 4.65,
+      "mohs": 8.5,
+      "mode": "laser_gain",
+      "params": {
+        "pump_nm": 940.0,
+        "emit_nm": 1030.0
+      },
+      "growth": "Czochralski growth up to 10\u201325% Yb doping (matching Y3+ ionic radius with minimal strain)",
+      "what_it_is": [
+        "What limits how powerful a crystal laser can get before heat cracks the crystal? The **quantum defect**\u2014the energy difference between each absorbed pump photon and each emitted laser photon! Ytterbium-doped YAG (Yb3+:YAG) solves that problem better than almost any ion in the periodic table.",
+        "Because Yb3+ has `4f13` electronic configuration\u2014just one electron short of a full 4f14 shell!\u2014its energy level diagram consists of **only two electronic manifolds** (`2F7/2` ground state and `2F5/2` excited state). There are *zero* higher 4f states to steal energy via excited-state absorption, cross-relaxation, or upconversion!",
+        "Pumped at 940 nm (or 969 nm 'zero-phonon line'!) and lasing at 1,030 nm, less than **6% to 9%** of absorbed optical energy turns into heat\u2014over 3x less waste heat per watt than Nd:YAG!"
+      ],
+      "how_it_conducts": [
+        "Thin-Disk Axial Phonon Heat Extraction: Slicing Yb:YAG into a 150-micrometer wafer soldered directly onto a CVD diamond (`CRYS-30`) heat spreader turns heat flow strictly one-dimensional along the laser axis\u2014eliminating radial thermal lensing even at tens of kilowatts of continuous optical power!",
+        "Millisecond Energy Storage (~951 us): Yb3+'s excited lifetime is ~4x longer than Nd:YAG, storing massive optical energy from inexpensive continuous-wave InGaAs laser diodes.",
+        "Cryogenic Quasi-Three-Level Boost: At 300 K, the lower laser level sits inside the thermal tail of the ground manifold; cooling Yb:YAG to 77\u2013150 K empties that lower rung completely while tripling thermal conductivity!"
+      ],
+      "energy_and_light": [
+        "91.3% Quantum-Defect Limit Multi-Kilowatt Coherent Light Engine: Industrial and aerospace thin-disk Yb:YAG lasers achieve **>70\u201380% optical-to-optical efficiency** and >50% total electrical wall-plug efficiency\u2014making coherent 1,030 nm laser light almost as efficient to generate as an LED lightbulb!",
+        "Orbital Debris Laser Nudging & High-Throughput In-Space Additive Manufacturing: Multi-kilowatt Yb:YAG beams sinter refractory titanium/regolith powders in vacuum (`USSA-304`) and can impart gentle photon/ablation momentum to steer small orbital debris away from collisions.",
+        "Overall Function: Lowest-heat, highest-power-scalable solid-state laser gain crystal in modern photonics."
+      ],
+      "absorption_edge_nm": 190.74,
+      "computed_metrics": {
+        "pump_wavelength_nm": 940.0,
+        "emission_wavelength_nm": 1030.0,
+        "quantum_defect_limit_pct": 91.26,
+        "minimum_phonon_heat_fraction_pct": 8.74
+      },
+      "parametric_sweep": [
+        {
+          "regime": "1 W Optical Diode Pump",
+          "primary_output": "~0.71 W coherent 1030 nm beam",
+          "secondary_output": "~0.29 W phonon heat load"
+        },
+        {
+          "regime": "10 W Optical Diode Pump",
+          "primary_output": "~7.12 W coherent 1030 nm beam",
+          "secondary_output": "~2.88 W phonon heat load"
+        },
+        {
+          "regime": "100 W Optical Diode Pump",
+          "primary_output": "~71.18 W coherent 1030 nm beam",
+          "secondary_output": "~28.82 W phonon heat load"
+        },
+        {
+          "regime": "500 W Optical Diode Pump",
+          "primary_output": "~355.92 W coherent 1030 nm beam",
+          "secondary_output": "~144.08 W phonon heat load"
+        },
+        {
+          "regime": "2000 W Optical Diode Pump",
+          "primary_output": "~1423.69 W coherent 1030 nm beam",
+          "secondary_output": "~576.31 W phonon heat load"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-20",
+      "name": "Lithium Niobate (Bulk & Thin-Film TFLN)",
+      "formula": "LiNbO3",
+      "system": "Trigonal",
+      "space_group": "R3c (Polar Ferroelectric, Point Group 3m)",
+      "category": ">100 GHz Electro-Optic Laser Modulators, PPLN Frequency Doublers & Pyroelectric Harvesters",
+      "accent": "#2dd4bf",
+      "bandgap_eV": 3.78,
+      "sigma_S_m": "1e-13 (Ferroelectric Oxide Insulator)",
+      "kappa_W_mK": 4.6,
+      "eps_r": 28.7,
+      "density": 4.65,
+      "mohs": 5.5,
+      "mode": "pyroelectric_nonlinear_optic",
+      "params": {
+        "pyro_uC_m2K": 83.0
+      },
+      "growth": "Czochralski melt pulling + electric poling (<1,145 \u00b0C) + helium ion-slicing onto SiO2/Si wafers",
+      "what_it_is": [
+        "Lithium Niobate (LiNbO3) is an artificial ferroelectric crystal whose oxygen octahedra hold off-center Nb5+ and Li+ ions along a polar c-axis, creating a large spontaneous polarization (~71 uC/cm^2). For fifty years it anchored fiber-optic internet modulators and cell-phone Surface Acoustic Wave (SAW) RF filters; today, nanometer-thin **TFLN** wafers sit at the center of integrated photonic AI chips and quantum optical circuits.",
+        "By poling alternating +/- ferroelectric stripes every ~6\u201330 micrometers ('Periodically Poled Lithium Niobate', `PPLN`), engineers enforce quasi-phase-matching (`Delta_phi = 0` in `USSA-104`!) so nonlinear color conversion builds constructively across centimeter-long waveguides!",
+        "Magnesium-oxide doping (5% MgO:LiNbO3) suppresses photorefractive optical damage so watts of visible green light pass cleanly."
+      ],
+      "how_it_conducts": [
+        "Femtosecond Pockels Electro-Optic Response (r_33 ~ 31 pm/V): Unlike silicon modulators that rely on injecting and draining sluggish free charge carriers, LiNbO3 shifts its optical refractive index via pure bound-electron/ionic Pockels distortion\u2014operating past **100\u2013200 GHz** with near-zero static capacitor power dissipation!",
+        "Piezoelectric Surface Acoustic Waves (SAW): Interdigital metal fingers on LiNbO3 launch 1\u20133 GHz Rayleigh surface acoustic waves across the crystal top surface with ultra-low insertion loss.",
+        "Strong Pyroelectric Charge Generation (p = 83 uC/m^2\u00b7K): Rapid temperature changes shift spontaneous polarization strongly along the z-axis."
+      ],
+      "energy_and_light": [
+        "All-Optical Wavelength Shifting (UV-to-Mid-IR) & Entangled Photon Sources: PPLN converts 1,064/1,550 nm lasers into visible 532/775 nm, mid-IR 3,300 nm methane-sensing lidar beams (for Mars trace-gas hunting!), or heralded quantum-entangled photon pairs.",
+        "Lunar Day/Night Terminator Pyroelectric Harvesting & Miniature X-Ray Calibrators: Cycling temperature across z-cut LiNbO3 harvests thermal transients into microampere high-voltage charge, and in millimeter vacuum capsules drives batteryless pyroelectric X-ray fluorescence (`XRF`) rock analyzers (`Amptek Cool-X` style) for planetary geology!",
+        "Overall Function: Master electro-optic modulator, nonlinear wavelength converter, and pyroelectric high-voltage crystal."
+      ],
+      "absorption_edge_nm": 328.0,
+      "computed_metrics": {
+        "pyroelectric_current_uA_at_5K_s_4cm2": 0.166,
+        "birefringence_or_nonlinear_merit": "SHG 1064->532 nm / UV"
+      },
+      "parametric_sweep": [
+        {
+          "regime": "dT/dt = 0.5 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.017 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 2.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.066 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 5.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.166 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 10.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.332 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 25.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.83 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-21",
+      "name": "KTP & Beta-Barium Borate (Nonlinear Optical Crystals)",
+      "formula": "KTiOPO4 (KTP) & beta-BaB2O4 (BBO)",
+      "system": "Orthorhombic (KTP) & Trigonal (BBO)",
+      "space_group": "Pna2_1 (KTP, mm2) / R3c (beta-BBO, 3m)",
+      "category": "Green 532 nm Laser Doubling, Deep-UV 205\u2013266 nm Generation & Bell-Test Entanglement",
+      "accent": "#22d3ee",
+      "bandgap_eV": 6.4,
+      "sigma_S_m": "1e-12 (Flux-KTP K+ hopping) / 1e-15 (BBO UV Insulator)",
+      "kappa_W_mK": 3.3,
+      "eps_r": 12.0,
+      "density": 3.85,
+      "mohs": 4.5,
+      "mode": "pyroelectric_nonlinear_optic",
+      "params": {
+        "pyro_uC_m2K": 12.0
+      },
+      "growth": "High-temperature molten-salt flux growth (900\u20131,050 \u00b0C) & hydrothermal KTP growth",
+      "what_it_is": [
+        "Every time you click a green 532 nm astronomy laser pointer, there is actually **no green laser diode** inside! Instead, an infrared 808 nm GaAs diode pumps a tiny Nd:YVO4/Nd:YAG crystal (`1,064 nm`), which shoots straight through a millimeter cube of **Potassium Titanyl Phosphate (KTP)**\u2014halving the wavelength to 532 nm green light right in your hand!",
+        "Alongside KTP sits **Beta-Barium Borate (beta-BBO)**: planar [B3O6]3- boroxol rings stacked between Ba2+ layers in non-centrosymmetric trigonal group R3c. Because BBO's boron-oxygen rings have a huge 6.4 eV bandgap (transparent down to **189 nm** deep UV!) and high optical damage threshold (>10 GW/cm^2), BBO reaches deep-UV laser wavelengths where KTP and LiNbO3 turn opaque!",
+        "BBO also became famous in Nobel-winning Bell-inequality experiments as the crystal that splits one 405 nm blue GaN laser photon into two polarization-entangled 810 nm photons!"
+      ],
+      "how_it_conducts": [
+        "1D Potassium-Ion Channel Conduction in KTP vs. Pure Insulation in BBO: Interestingly, KTP contains 1D structural zig-zag channels along its c-axis through which K+ ions can hop under strong DC fields (~10^-8 to 10^-12 S/m depending on hydrothermal vs. flux purity), whereas BBO is a strict electrical insulator (~10^-15 S/m).",
+        "Birefringent Phase Matching: Using natural birefringence (Delta_n ~ 0.12 in BBO), tilting the crystal to a precise 'phase-matching angle' makes the 1,064 nm ordinary wave travel at the *exact same phase velocity* as the 532 nm or 266 nm extraordinary wave (`USSA-104` phase-lock!).",
+        "Modest Phonon Heat Flow (~1.6\u20133.3 W/m\u00b7K): Minimal linear optical absorption keeps self-heating low."
+      ],
+      "energy_and_light": [
+        "Deep-UV 266 nm / 213 nm Astrobiology Raman Lasers: Frequency-quadrupling/quintupling Nd:YAG in BBO generates deep-UV laser pulses (like NASA's *Perseverance* `SHERLOC` deep-UV Raman spectrometer concept) that detect trace organic rings on Martian rocks without background mineral fluorescence!",
+        "Space-Borne Quantum Key Distribution (`Micius` Satellite Heritage): Space-qualified KTP (`PPKTP`) and BBO crystals generate millions of entangled photon pairs per second from milliwatts of blue diode power, enabling physics-secured satellite-to-ground encryption keys.",
+        "Overall Function: Premier frequency-multiplying UV/visible light converters and entangled-photon crystal sources."
+      ],
+      "absorption_edge_nm": 193.73,
+      "computed_metrics": {
+        "pyroelectric_current_uA_at_5K_s_4cm2": 0.024,
+        "birefringence_or_nonlinear_merit": "SHG 1064->532 nm / UV"
+      },
+      "parametric_sweep": [
+        {
+          "regime": "dT/dt = 0.5 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.002 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 2.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.01 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 5.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.024 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 10.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.048 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        },
+        {
+          "regime": "dT/dt = 25.0 K/s across 4 cm\u00b2 wafer",
+          "primary_output": "0.12 \u03bcA pyroelectric harvest current",
+          "secondary_output": "SHG 1,064 nm -> 532 nm phase-matched"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-22",
+      "name": "Bismuth Telluride & Lead Telluride (Thermoelectrics)",
+      "formula": "Bi2Te3 / PbTe",
+      "system": "Trigonal (Bi2Te3) & Cubic (PbTe)",
+      "space_group": "R-3m (Quintuple-Layer Van der Waals) / Fm-3m (Rocksalt)",
+      "category": "Solid-State Heat-to-Electricity Seebeck Generators (Voyager & Mars Rover RTGs!)",
+      "accent": "#fbbf24",
+      "bandgap_eV": 0.15,
+      "sigma_S_m": "1.0e5 (Degenerate Narrow-Gap Semiconductor)",
+      "kappa_W_mK": 1.5,
+      "eps_r": 85.0,
+      "density": 7.7,
+      "mohs": 2.0,
+      "mode": "thermoelectric",
+      "params": {
+        "seebeck_uV_K": 220.0,
+        "ZT": 1.2,
+        "delta_T_K": 400.0
+      },
+      "growth": "Bridgman directional solidification, zone melting & spark-plasma nanostructured sintering",
+      "what_it_is": [
+        "How have **Voyager 1 & 2** (now in interstellar space >24 billion km away!) and NASA's **Curiosity** and **Perseverance** Mars rovers generated continuous 100+ watt electrical power for decades with **zero sunlight and zero moving engine parts**? Through **thermoelectric crystals**\u2014specifically Lead Telluride (`PbTe`, used in Mars `MMRTG`s!), Silicon-Germanium (`SiGe`, used in Voyager!), and Bismuth Telluride (`Bi2Te3`, champion near room temperature)!",
+        "Bi2Te3 stacks five-atom-thick sheets (`Te-Bi-Te-Bi-Te`) held together by weak van der Waals bonds in rhombohedral space group R-3m\u2014and happens also to be a textbook **3D Topological Insulator** with Dirac-cone metallic surface states!",
+        "PbTe crystallizes in the simple cubic rocksalt lattice (Fm-3m) with strongly anharmonic heavy Pb and Te vibrations."
+      ],
+      "how_it_conducts": [
+        "The 'Phonon-Glass, Electron-Crystal' Sweet Spot: A great thermoelectric crystal must solve a paradox (`ZT = S^2 * sigma * T / kappa`): it must conduct **electricity like a good semiconductor** (`sigma ~ 10^5 S/m`) so current flows easily, while **blocking heat like glass** (`kappa ~ 1.5 W/m\u00b7K`) so the hot side stays hot and the cold side stays cold! Heavy Bi, Pb, and Te atoms + lone-pair bond anharmonicity scatter heat phonons violently while preserving multi-valley electronic bands (E_g ~ 0.15\u20130.32 eV).",
+        "Seebeck Diffusion EMF (`S ~ 200\u2013250 uV/K`): Heating one end of an n-type/p-type crystal couple drives hot electrons and holes relentlessly toward the cold sink, sustaining a continuous DC voltage `V = N_couples * S * Delta_T` as long as a heat gradient exists!",
+        "Peltier Solid-State Cooling (Run in Reverse): Pushing DC current *into* a Bi2Te3 module pumps heat away from infrared space-camera sensors with zero vibration or refrigerant fluids!"
+      ],
+      "energy_and_light": [
+        "Decades-Long Deep-Space Nuclear & Solar-Thermal Electricity: Across a 400 K temperature drop (e.g., Pu-238 heat source or lunar thermal regolith vault vs. cold space radiator), hundreds of PbTe/Bi2Te3 crystal couples deliver 5\u20138%+ maintenance-free solid-state DC power for 15\u201345+ years\u2014surviving Martian global dust storms and outer-solar-system darkness where solar panels drop below 0.1%!",
+        "Body-Heat & Avionics Waste-Heat Scavenging: Thin Bi2Te3 crystal arrays harvest 5\u201320 K temperature differences between warm electronics/suits and cold cabin walls into milliwatts for autonomous telemetry.",
+        "Overall Function: Proven solid-state heat-engine crystal converting temperature gradients directly into continuous spacecraft power."
+      ],
+      "absorption_edge_nm": 8265.61,
+      "computed_metrics": {
+        "single_couple_open_circuit_V": 0.088,
+        "100_couple_module_open_circuit_V": 8.8,
+        "carnot_limit_pct": 57.14,
+        "max_thermoelectric_conversion_pct": 14.44
+      },
+      "parametric_sweep": [
+        {
+          "regime": "\u0394T = 20 K Thermal Gradient",
+          "primary_output": "0.44 V (100-couple RTG)",
+          "secondary_output": "\u03b7_TE = 1.25% (Carnot 6.25%)"
+        },
+        {
+          "regime": "\u0394T = 100 K Thermal Gradient",
+          "primary_output": "2.2 V (100-couple RTG)",
+          "secondary_output": "\u03b7_TE = 5.41% (Carnot 25.0%)"
+        },
+        {
+          "regime": "\u0394T = 250 K Thermal Gradient",
+          "primary_output": "5.5 V (100-couple RTG)",
+          "secondary_output": "\u03b7_TE = 10.83% (Carnot 45.45%)"
+        },
+        {
+          "regime": "\u0394T = 400 K Thermal Gradient",
+          "primary_output": "8.8 V (100-couple RTG)",
+          "secondary_output": "\u03b7_TE = 14.44% (Carnot 57.14%)"
+        },
+        {
+          "regime": "\u0394T = 550 K Thermal Gradient",
+          "primary_output": "12.1 V (100-couple RTG)",
+          "secondary_output": "\u03b7_TE = 17.03% (Carnot 64.71%)"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-23",
+      "name": "Pyrite ('Fool's Gold') & Galena",
+      "formula": "FeS2 (Pyrite) & PbS (Galena)",
+      "system": "Cubic",
+      "space_group": "Pa-3 (Pyrite) / Fm-3m (Galena)",
+      "category": "Earth-Abundant Mineral Semiconductors, Batteryless Crystal-Radio Harvesting & Space Primary Cells",
+      "accent": "#eab308",
+      "bandgap_eV": 0.95,
+      "sigma_S_m": "1e2 (Natural Mineral Semiconductor!)",
+      "kappa_W_mK": 19.2,
+      "eps_r": 10.9,
+      "density": 5.01,
+      "mohs": 6.5,
+      "mode": "photovoltaic",
+      "params": {
+        "sq_limit_pct": 31.0,
+        "practical_eff_pct": 8.4
+      },
+      "growth": "Natural hydrothermal brassy cubes; chemical vapor transport & sulfurization thin films",
+      "what_it_is": [
+        "Long before purified silicon existed, humanity's very first solid-state semiconductor electronics were **natural sulfide crystals** dug straight out of the ground! **Galena** (lead sulfide, PbS, silver-gray cubic crystals, E_g = 0.41 eV) and **Pyrite** (iron disulfide, FeS2, gleaming brass-gold cubes with striated faces in cubic space group Pa-3, E_g = 0.95 eV) are natural mineral semiconductors.",
+        "In 1901\u20131906, Jagadish Chandra Bose and Greenleaf Whittier Pickard pressed a fine metal wire ('cat's whisker') onto Galena and Pyrite crystals\u2014inventing the **point-contact Schottky diode** and launching the **Crystal Radio** era!",
+        "Structurally, Pyrite pairs low-spin Fe2+ ions with covalently bonded persulfide dumbbells `[S2]2-`\u2014making it non-magnetic, spark-striking hard (Mohs 6.5; 'pyrite' comes from Greek *pyr* = fire!), and built from two of the cheapest, most abundant elements in the solar system."
+      ],
+      "how_it_conducts": [
+        "Natural Semiconductor Band Transport: Unlike insulating silicate rocks, Pyrite (E_g = 0.95 eV) and Galena (E_g = 0.41 eV bulk, tunable to 1.3 eV in PbS quantum dots!) contain native sulfur/metal off-stoichiometry defects that give natural crystals metallic-looking luster and real room-temperature electrical conductivity (~10 to 1,000 S/m)!",
+        "Schottky Point-Contact Rectification: Touching a sharp tungsten or phosphor-bronze wire to Galena/Pyrite creates an asymmetric metal-semiconductor energy barrier that lets AC radio currents pass in **only one direction**\u2014converting ambient AM radio waves directly into audible earphone current!",
+        "Enormous Optical Absorption (>5 x 10^5 cm^-1): Pyrite absorbs sunlight 100x more strongly than crystalline silicon\u2014just 40 nanometers of FeS2 absorbs >90% of visible light!"
+      ],
+      "energy_and_light": [
+        "Batteryless RF Energy Harvesting (Crystal Radio Physics) & High-Energy Li/FeS2 Space Batteries: A classic Galena crystal radio requires **zero battery**\u2014every microwatt driving the headphone comes straight out of the harvested radio wave! Meanwhile, ultra-pure FeS2 serves as the high-capacity 4-electron conversion cathode inside **Lithium-Iron-Disulfide (`Li/FeS2`)** cells\u2014prized on spacecraft EVA cameras and emergency beacons for 20-year shelf life, ultralight weight, and -40 \u00b0C cold operation!",
+        "PbS Infrared Night-Vision Sensors & Quantum-Dot Solar Cells: Cooled PbS crystals served as humanity's first short-wave infrared (1\u20133 um) star/heat seekers, and size-tuned PbS colloidal nanocrystals harvest infrared sunlight beyond silicon's 1,100 nm cutoff.",
+        "Overall Function: Historic birthplace of semiconductor rectification, RF energy harvester, and high-density `Li/FeS2` cathode crystal."
+      ],
+      "absorption_edge_nm": 1305.1,
+      "computed_metrics": {
+        "theoretical_sq_limit_pct": 31.0,
+        "verified_practical_efficiency_pct": 8.4,
+        "1_sun_power_density_W_m2": 84.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "Mars Aphelion (~0.43 AM0)",
+          "primary_output": "36.1 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 8.4% (SQ ceiling 31.0%)"
+        },
+        {
+          "regime": "Earth/Lunar 1-Sun (1,000 W/m\u00b2)",
+          "primary_output": "84.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 8.4% (SQ ceiling 31.0%)"
+        },
+        {
+          "regime": "Orbital AM0 (1,361 W/m\u00b2)",
+          "primary_output": "114.3 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 8.4% (SQ ceiling 31.0%)"
+        },
+        {
+          "regime": "Low Concentrator (5 Suns)",
+          "primary_output": "420.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 8.4% (SQ ceiling 31.0%)"
+        },
+        {
+          "regime": "High Concentrator (20 Suns)",
+          "primary_output": "1680.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 8.4% (SQ ceiling 31.0%)"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-24",
+      "name": "Garnet Solid Electrolyte (LLZO)",
+      "formula": "Li7La3Zr2O12 (Cubic Al/Ta-Stabilized)",
+      "system": "Cubic",
+      "space_group": "Ia-3d (Body-Centered Cubic Superionic Garnet)",
+      "category": "Superionic Solid-State Battery Crystal (Liquid-Fast Li+ Tunnels, Zero Fire Risk!)",
+      "accent": "#38bdf8",
+      "bandgap_eV": 5.8,
+      "sigma_S_m": "0.10 Li+ Ionic (~10^-3 S/cm) | 1e-12 Electronic!",
+      "kappa_W_mK": 1.5,
+      "eps_r": 45.0,
+      "density": 5.1,
+      "mohs": 6.5,
+      "mode": "superionic_battery",
+      "params": {
+        "li_ionic_mS_cm": 1.0,
+        "electronic_S_cm": 1e-14,
+        "voltage_window_V": 5.5
+      },
+      "growth": "Solid-state ceramic sintering at 1,150 \u00b0C, tape-casting thin membranes & Czochralski single crystals",
+      "what_it_is": [
+        "Normally we think of liquids conducting ions and solids conducting electrons. **Lithium Lanthanum Zirconate (`Li7La3Zr2O12`, LLZO)** flips that intuition completely upside-down: it is a rock-hard, non-flammable ceramic garnet crystal through which **lithium ions (Li+) race almost as fast as in liquid battery acid**, while **electrons are completely blocked**!",
+        "In its Ta- or Al-stabilized cubic garnet structure (space group Ia-3d), LaO8 dodecahedra and ZrO6 octahedra form a rigid 3D stone scaffold penetrated by an interconnected 3D labyrinth of partially occupied tetrahedral and octahedral Li+ cages.",
+        "For enclosed spacecraft cabins and EVA suits (`USSA-401`), replacing flammable liquid organic battery electrolytes with non-combustible solid LLZO crystal separators eliminates catastrophic lithium-ion fire/venting risk while unlocking pure lithium-metal anodes (+50% energy density)!"
+      ],
+      "how_it_conducts": [
+        "Pure Single-Ion Superionic Hopping (Transference Number t_Li+ = 0.9999+): Because only ~55\u201365% of the Li+ sites in cubic LLZO are occupied at any instant, concerted multi-ion hopping lets Li+ glide through 3D bottlenecks with a low activation barrier (~0.30 eV), reaching ~1 mS/cm (`0.1 S/m`) at room temperature!",
+        "Simultaneous 5.8 eV Electronic Insulation (~10^-12 S/m): That 11-order-of-magnitude ratio between *high ionic* and *zero electronic* conduction is the exact physics required of an ideal battery electrolyte: ions cross between electrodes internally, forcing electrons to travel around the outside wire to power your spacecraft!",
+        "Mechanical Shear Modulus Against Dendrites (~60 GPa): Single-crystal LLZO (zero grain boundaries!) blocks needle-like lithium dendrites that short-circuit conventional separators."
+      ],
+      "energy_and_light": [
+        "500 Wh/kg Solid-State Space & Aviation Batteries: Pairing a thin LLZO crystal membrane with a metallic lithium anode and high-voltage cathode operates safely from -40 \u00b0C to >150 \u00b0C under hard vacuum without outgassing or thermal runaway.",
+        "Neuromorphic Solid-State Ion-Synapse Resistors: Sub-volt reversible Li+ intercalation across nanoscale LLZO films modulates resistance cleanly for ultra-low-power analog AI weights.",
+        "Overall Function: Premier non-flammable superionic crystal enabling solid-state lithium-metal energy storage."
+      ],
+      "absorption_edge_nm": 213.77,
+      "computed_metrics": {
+        "li_ionic_conductivity_mS_cm": 1.0,
+        "ionic_to_electronic_selectivity_ratio": "1.0e+11",
+        "electrochemical_stability_window_V": 5.5
+      },
+      "parametric_sweep": [
+        {
+          "regime": "0.2C Charge/Discharge Rate",
+          "primary_output": "t_Li+ > 0.999 solid-crystal ion transport",
+          "secondary_output": "Zero volatile solvent / zero O2 release"
+        },
+        {
+          "regime": "0.5C Charge/Discharge Rate",
+          "primary_output": "t_Li+ > 0.999 solid-crystal ion transport",
+          "secondary_output": "Zero volatile solvent / zero O2 release"
+        },
+        {
+          "regime": "1.0C Charge/Discharge Rate",
+          "primary_output": "t_Li+ > 0.999 solid-crystal ion transport",
+          "secondary_output": "Zero volatile solvent / zero O2 release"
+        },
+        {
+          "regime": "2.0C Charge/Discharge Rate",
+          "primary_output": "t_Li+ > 0.999 solid-crystal ion transport",
+          "secondary_output": "Zero volatile solvent / zero O2 release"
+        },
+        {
+          "regime": "5.0C Charge/Discharge Rate",
+          "primary_output": "t_Li+ > 0.999 solid-crystal ion transport",
+          "secondary_output": "Zero volatile solvent / zero O2 release"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-25",
+      "name": "Lithium Iron Phosphate (Olivine Triphylite)",
+      "formula": "LiFePO4",
+      "system": "Orthorhombic",
+      "space_group": "Pnma (Olivine Structure, Point Group mmm)",
+      "category": "Ultra-Safe 5,000-Cycle 1D-Tunnel Cathode Crystal for Habitat Solar Microgrids",
+      "accent": "#22c55e",
+      "bandgap_eV": 3.7,
+      "sigma_S_m": "1e-7 bulk (boosted to >1e1 via nanocarbon surface coating) + fast 1D [010] Li+ channels",
+      "kappa_W_mK": 3.8,
+      "eps_r": 14.0,
+      "density": 3.6,
+      "mohs": 4.8,
+      "mode": "superionic_battery",
+      "params": {
+        "specific_capacity_mAh_g": 170.0,
+        "plateau_voltage_V": 3.45,
+        "cycle_life": 6000
+      },
+      "growth": "Natural pegmatite triphylite mineral; hydrothermal & carbothermal solid-state synthesis",
+      "what_it_is": [
+        "Lithium Iron Phosphate (`LiFePO4`, or `LFP`) occurs naturally as the mineral **triphylite** in the **olivine** crystal family (orthorhombic space group Pnma\u2014the exact same crystal structure as green peridot `[Mg,Fe]2SiO4` in Earth's mantle and Martian basalts!).",
+        "Proposed as a battery cathode by John Goodenough's team in 1997 (2019 Chemistry Nobel Prize), LiFePO4 binds every oxygen atom inside ultra-strong, covalently locked tetrahedral `[PO4]3-` phosphate cages rather than loose layered cobalt/nickel oxides.",
+        "Why does that crystal chemistry save lives in closed habitats (`USSA-304`)? Even if punctured or heated to 400 \u00b0C, `[PO4]3-` tetrahedra **refuse to release oxygen gas (`O2`)**\u2014meaning an LFP crystal battery cannot fuel its own fire in an enclosed spacecraft!"
+      ],
+      "how_it_conducts": [
+        "Strict 1D [010] Lithium-Ion Tunnels: Inside the orthorhombic olivine framework, edge-sharing LiO6 octahedra form straight, one-dimensional rails along the crystallographic b-axis (`[010]`), down which Li+ ions zip in and out with only a tiny 6.8% unit-cell volume change between `LiFePO4` (discharged) and `FePO4` (charged heterosite)\u2014explaining why the crystal survives **5,000 to 10,000+ charge-discharge cycles** without cracking!",
+        "Small-Polaron Fe2+/Fe3+ Hopping + Nanocarbon Skin: Because bulk `LiFePO4` has a 3.7 eV gap and sluggish Fe2+/Fe3+ polaron hopping (~10^-7 S/m), shrinking crystal size to ~100 nm along `[010]` and baking on a 2 nm conductive carbon skin gives instant high-rate electron + ion delivery.",
+        "Flat Two-Phase Voltage Plateau (3.45 V vs. Li/Li+): Coexistence of `LiFePO4` and `FePO4` crystal phases locks output voltage rock-steady across 90% of discharge."
+      ],
+      "energy_and_light": [
+        "10\u201315 Year Habitat & Lunar Microgrid Stationary Energy Storage: Zero cobalt, zero nickel, abundant iron + phosphorus chemistry (elements present right on Mars!), >95% round-trip energy efficiency, and extreme thermal abuse tolerance.",
+        "Electrochromic Optical State Tracking: As Li+ exits `LiFePO4 -> FePO4`, optical absorption bands shift sharply, allowing researchers to watch single-crystal ion-phase fronts move live under X-ray and optical microscopy.",
+        "Overall Function: Safest, longest-cycle-life intercalation crystal powering grid and habitat energy storage."
+      ],
+      "absorption_edge_nm": 335.09,
+      "computed_metrics": {
+        "theoretical_gravimetric_energy_Wh_kg": 586.5,
+        "two_phase_voltage_plateau_V": 3.45,
+        "rated_cycle_life": 6000
+      },
+      "parametric_sweep": [
+        {
+          "regime": "0.2C Charge/Discharge Rate",
+          "primary_output": "t_Li+ > 0.999 solid-crystal ion transport",
+          "secondary_output": "Zero volatile solvent / zero O2 release"
+        },
+        {
+          "regime": "0.5C Charge/Discharge Rate",
+          "primary_output": "t_Li+ > 0.999 solid-crystal ion transport",
+          "secondary_output": "Zero volatile solvent / zero O2 release"
+        },
+        {
+          "regime": "1.0C Charge/Discharge Rate",
+          "primary_output": "t_Li+ > 0.999 solid-crystal ion transport",
+          "secondary_output": "Zero volatile solvent / zero O2 release"
+        },
+        {
+          "regime": "2.0C Charge/Discharge Rate",
+          "primary_output": "t_Li+ > 0.999 solid-crystal ion transport",
+          "secondary_output": "Zero volatile solvent / zero O2 release"
+        },
+        {
+          "regime": "5.0C Charge/Discharge Rate",
+          "primary_output": "t_Li+ > 0.999 solid-crystal ion transport",
+          "secondary_output": "Zero volatile solvent / zero O2 release"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-26",
+      "name": "YBCO High-Temperature Cuprate Superconductor",
+      "formula": "YBa2Cu3O_(7-delta)",
+      "system": "Orthorhombic",
+      "space_group": "Pmmm (Triple-Layered Oxygen-Deficient Perovskite)",
+      "category": "Zero-Resistance (R = 0 \u03a9) Cryogenic Power Transmission, Compact Fusion & Radiation Shields",
+      "accent": "#06b6d4",
+      "bandgap_eV": 0.0,
+      "sigma_S_m": "INFINITE DC below Tc = 93 K (d-Wave Cooper-Pair Condensate!)",
+      "kappa_W_mK": 12.0,
+      "eps_r": 1.0,
+      "density": 6.38,
+      "mohs": 5.0,
+      "mode": "superconductor",
+      "params": {
+        "Tc_K": 93.0,
+        "critical_field_T_at_20K": 45.0,
+        "dc_resistance_ohm": 0.0
+      },
+      "growth": "Top-Seeded Melt-Growth (TSMG) single-domain pucks & IBAD/PLD epitaxial `REBCO` coated metal tapes",
+      "what_it_is": [
+        "Discovered in 1987 by Wu and Chu, Yttrium Barium Copper Oxide (`YBa2Cu3O_6.93`, or **YBCO**) was the first crystal in history to become a **superconductor above the 77 K boiling point of inexpensive liquid nitrogen** (`Tc = 93 K`, -180 \u00b0C)!",
+        "Crystallizing in an orthorhombic triple-perovskite cell (`Pmmm`), YBCO stacks two-dimensional **copper-oxide (`CuO2`) planes** separated by yttrium spacers and 1D `Cu-O` charge-reservoir chains. Notice the dramatic role of crystal stoichiometry: oxygen-poor tetragonal `YBa2Cu3O6` is an **antiferromagnetic Mott insulator**, whereas adding oxygen to orthorhombic `YBa2Cu3O6.93` hole-dopes the `CuO2` planes into a `Tc = 93 K` superconductor!",
+        "Notice how favorably deep space treats YBCO: passive shaded space structures beyond Earth orbit cool naturally to **40\u201370 K** without cryo-coolers\u2014meaning YBCO operates in its superconducting state *passively* in deep-space shadow!"
+      ],
+      "how_it_conducts": [
+        "Zero-Resistance d-Wave Cooper-Pair Superflow: Below 93 K, holes inside the 2D `CuO2` crystal planes bind into spin-singlet **Cooper pairs** with `d_(x^2-y^2)` orbital symmetry that condense into a single macroscopic quantum wavefunction. DC electrical resistance drops not merely low, but to **strictly zero (`< 10^-25 ohm\u00b7cm`)**\u2014a persistent current induced in a superconducting YBCO ring flows for years with zero battery attached (storing magnetic energy `E = 0.5 * L * I^2`, `SMES`)!",
+        "Meissner Expulsion & Quantum Flux Pinning: Type-II YBCO single-domain crystals trap quantized magnetic flux vortices (`Phi_0 = h / 2e`) on nanoscale Y2BaCuO5 precipitates\u2014allowing a palm-sized chilled YBCO crystal puck to **stably levitate** heavy permanent magnets above or *underneath* itself in mid-air without active control!",
+        "Strong c-Axis vs. ab-Plane Anisotropy: Supercurrents race along the `ab` (`CuO2`) crystal planes 30\u201350x more strongly than across the `c`-axis\u2014requiring biaxially textured epitaxial crystal alignment on flexible `REBCO` tapes."
+      ],
+      "energy_and_light": [
+        "20+ Tesla Compact Fusion Magnets (`SPARC`), Superconducting Magnetic Energy Storage (`SMES`) & Space Radiation Shields: Epitaxial `REBCO`/YBCO tapes sustain >20 Tesla magnetic fields at 20 K\u2014shrinking tokamak fusion reactors 40x in volume and enabling lightweight active magnetic shields to deflect lethal solar proton storms away from deep-space habitats!",
+        "Single-Photon Nanowire Detectors & THz Josephson Emission: Superconducting nanowires detect single infrared photons from Mars optical links with >95% efficiency (`SNSPD`s)!",
+        "Overall Function: Lossless DC electrical conductor, magnetic-energy storage crystal, and high-field fusion/space-shield magnet material."
+      ],
+      "absorption_edge_nm": null,
+      "computed_metrics": {
+        "critical_temperature_Tc_K": 93.0,
+        "dc_resistance_below_Tc_ohm": 0.0,
+        "magnetic_energy_density_MJ_m3_at_20T": 159.15,
+        "irreversibility_field_T_at_20K": 45.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "B = 1 T Cryogenic Coil (<77 K)",
+          "primary_output": "0.4 MJ/m\u00b3 stored magnetic energy",
+          "secondary_output": "R_DC = 0.0 \u03a9 lossless persistent superflow"
+        },
+        {
+          "regime": "B = 5 T Cryogenic Coil (<77 K)",
+          "primary_output": "9.95 MJ/m\u00b3 stored magnetic energy",
+          "secondary_output": "R_DC = 0.0 \u03a9 lossless persistent superflow"
+        },
+        {
+          "regime": "B = 10 T Cryogenic Coil (<77 K)",
+          "primary_output": "39.79 MJ/m\u00b3 stored magnetic energy",
+          "secondary_output": "R_DC = 0.0 \u03a9 lossless persistent superflow"
+        },
+        {
+          "regime": "B = 15 T Cryogenic Coil (<77 K)",
+          "primary_output": "89.52 MJ/m\u00b3 stored magnetic energy",
+          "secondary_output": "R_DC = 0.0 \u03a9 lossless persistent superflow"
+        },
+        {
+          "regime": "B = 20 T Cryogenic Coil (<77 K)",
+          "primary_output": "159.15 MJ/m\u00b3 stored magnetic energy",
+          "secondary_output": "R_DC = 0.0 \u03a9 lossless persistent superflow"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-27",
+      "name": "LSO:Ce & NaI:Tl Scintillator Crystals",
+      "formula": "Lu2SiO5:Ce3+ & NaI:Tl+",
+      "system": "Monoclinic (LSO) & Cubic (NaI)",
+      "space_group": "C2/c (LSO:Ce) / Fm-3m (Rocksalt NaI:Tl)",
+      "category": "Fast Gamma/Cosmic-Ray-to-Light Scintillation & Planetary Geochemical Mapping",
+      "accent": "#34d399",
+      "bandgap_eV": 6.4,
+      "sigma_S_m": "1e-14 (Dense Wide-Gap Oxide/Halide Insulator)",
+      "kappa_W_mK": 3.9,
+      "eps_r": 11.5,
+      "density": 7.4,
+      "mohs": 5.8,
+      "mode": "scintillator",
+      "params": {
+        "light_yield_photons_per_MeV": 30000,
+        "decay_time_ns": 40.0,
+        "emission_peak_nm": 420.0
+      },
+      "growth": "2,050 \u00b0C Czochralski iridium-crucible growth (LSO:Ce); Bridgman sealed-ampoule growth (NaI:Tl)",
+      "what_it_is": [
+        "When Robert Hofstadter added a pinch of thallium to cubic Sodium Iodide (`NaI:Tl`, 1948) and Melcher & Schweitzer later grew monoclinic Cerium-doped Lutetium Oxyorthosilicate (`Lu2SiO5:Ce`, 1992), they gave humanity crystal 'eyes' for high-energy nuclear and cosmic radiation.",
+        "LSO:Ce packs lutetium (`Z = 71`, density `7.40 g/cm^3`\u2014nearly solid steel density in a water-clear crystal!) into a monoclinic silicate framework (space group C2/c) doped with 0.15% Ce3+ ions, making it non-hygroscopic, rugged, and 6x faster than classic NaI:Tl.",
+        "Orbital gamma-ray spectrometers (`Lunar Prospector`, `Mars Odyssey` GRS, `Psyche`) fly scintillator and Ge crystals to read the elemental fingerprint of entire planets from space\u2014mapping buried Martian water-ice and lunar polar hydrogen without landing!"
+      ],
+      "how_it_conducts": [
+        "Ionization Track -> Exciton Migration -> Parity-Allowed 5d->4f Flash: Dark LSO:Ce is an insulator (`6.4 eV`, `10^-14 S/m`). One 1 MeV gamma photon creates ~40,000 hot electron-hole pairs that thermalize and funnel into Ce3+ centers within picoseconds, emitting a `420 nm` violet burst in just **40 nanoseconds**!",
+        "Zero Self-Absorption Window: Because Ce3+'s `5d -> 4f` Stokes-shifted emission (`2.95 eV`) sits far below the `6.4 eV` host bandgap, centimeter-thick blocks stay completely transparent to their own light flash.",
+        "Intrinsic Lu-176 Calibration Tick: Natural lutetium contains 2.6% long-lived Lu-176 (half-life 38 billion years), providing a built-in low-rate internal calibration reference."
+      ],
+      "energy_and_light": [
+        "~8.9% Direct Ionizing-Radiation-to-Blue-Light Conversion (~30,000 Photons/MeV; ~38,000 in NaI:Tl & >63,000 in LaBr3:Ce!): Coupled to millimeter silicon photomultipliers, LSO:Ce enables 200-picosecond Time-of-Flight medical PET cancer imaging and compact deep-space crew radiation storm monitors.",
+        "Indirect Nuclear-Photovoltaic Micro-Batteries: Wrapping a beta/alpha radioisotope around a radiation-hard oxide scintillator + wide-gap GaInP photovoltaic cell converts nuclear decay -> visible light -> decade-long sensor power while protecting the semiconductor diode from direct radiation lattice displacement!",
+        "Overall Function: Ultra-fast high-density converter turning invisible gamma and cosmic rays into bright, countable flashes of light."
+      ],
+      "absorption_edge_nm": 193.73,
+      "computed_metrics": {
+        "photon_energy_eV": 2.952,
+        "scintillation_energy_conversion_pct": 8.86,
+        "decay_time_ns": 40.0,
+        "light_yield_photons_per_MeV": 30000
+      },
+      "parametric_sweep": [
+        {
+          "regime": "0.14 MeV Ionizing Event",
+          "primary_output": "4,200 photons @ 420 nm",
+          "secondary_output": "\u03c4_decay = 40.0 ns (2.95 eV/photon)"
+        },
+        {
+          "regime": "0.511 MeV Ionizing Event",
+          "primary_output": "15,330 photons @ 420 nm",
+          "secondary_output": "\u03c4_decay = 40.0 ns (2.95 eV/photon)"
+        },
+        {
+          "regime": "1.0 MeV Ionizing Event",
+          "primary_output": "30,000 photons @ 420 nm",
+          "secondary_output": "\u03c4_decay = 40.0 ns (2.95 eV/photon)"
+        },
+        {
+          "regime": "2.5 MeV Ionizing Event",
+          "primary_output": "75,000 photons @ 420 nm",
+          "secondary_output": "\u03c4_decay = 40.0 ns (2.95 eV/photon)"
+        },
+        {
+          "regime": "10.0 MeV Ionizing Event",
+          "primary_output": "300,000 photons @ 420 nm",
+          "secondary_output": "\u03c4_decay = 40.0 ns (2.95 eV/photon)"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-28",
+      "name": "Strontium Aluminate Persistent-Glow Crystal",
+      "formula": "SrAl2O4 : Eu2+, Dy3+",
+      "system": "Monoclinic",
+      "space_group": "P2_1 (Polar Stuffed-Tridymite Framework)",
+      "category": "12-Hour 'Optical Electron-Trap Battery' for Zero-Power Emergency Habitat Lighting",
+      "accent": "#84cc16",
+      "bandgap_eV": 6.5,
+      "sigma_S_m": "1e-14 (Thermally Assisted Conduction-Band Detrapping)",
+      "kappa_W_mK": 2.8,
+      "eps_r": 9.5,
+      "density": 3.56,
+      "mohs": 6.5,
+      "mode": "persistent_luminescence",
+      "params": {
+        "emission_peak_nm": 520.0,
+        "afterglow_hours": 12.0,
+        "trap_depth_eV": 0.65
+      },
+      "growth": "1,350\u20131,500 \u00b0C reducing-atmosphere (H2/N2) solid-state crystallization + boric-acid flux",
+      "what_it_is": [
+        "Can a crystal literally **store light like a rechargeable battery** and shine all night long with zero wires, zero batteries, and zero radioactivity? Yes! Discovered in 1996 by Matsuzawa et al., monoclinic **Strontium Aluminate co-doped with Europium and Dysprosium (`SrAl2O4:Eu2+,Dy3+`)** is 10x brighter and glows 10x longer than classic zinc-sulfide glow-in-the-dark phosphors!",
+        "Its crystal framework mimics stuffed tridymite (`[AlO4]` corner-sharing tetrahedra creating wide channels holding Sr2+ ions in non-centrosymmetric monoclinic group P2_1). Notice the clever **two-ion teamwork**: `Eu2+` is the *light emitter*, while `Dy3+` is the *electron storage vault*!",
+        "Ten minutes of cabin LED or sunlight charges the crystal to glow visibly in dark-adapted eyes for **10 to 16+ hours**\u2014and recharge indefinitely for decades without chemical wear!"
+      ],
+      "how_it_conducts": [
+        "Photo-Ionization & 0.65 eV Electron-Trap Storage: Absorbing blue/UV light (<450 nm) excites an `Eu2+` 4f7 electron into the 5d state and right into the `SrAl2O4` conduction band (leaving `Eu3+`), where nearby `Dy3+` / oxygen-vacancy traps capture and hold the electron (`Dy3+ + e- -> Dy2+`) inside a **~0.65 eV deep energy well**!",
+        "Ambient Room-Temperature Thermal Detrapping Conduction: Why 0.65 eV? Because at 300 K room temperature (`k_B T ~ 0.026 eV`), gentle thermal lattice vibrations slowly kick trapped electrons back up into the conduction band one trickle at a time over 12 hours! (Cool the crystal in liquid nitrogen at 77 K and the glow *freezes* completely; warm it back up and the stored light pours right back out!)",
+        "Elastic Mechanoluminescence Bonus: Because `P2_1` is non-centrosymmetric/piezoelectric, flexing `SrAl2O4:Eu2+,Dy3+` also dumps trapped electrons mechanically\u2014flashing bright green at `520 nm`!"
+      ],
+      "energy_and_light": [
+        "Zero-Power Spacecraft Blackout Egress & Airlock Hatch Markers: Used on aircraft floor strips, submarine hatches, and ideal for `HERA`/`CHAPEA`/lunar habitats (`USSA-402`): if a sudden main-bus short plunges the habitat into pitch darkness, `SrAl2O4:Eu,Dy` strips along airlock handles, O2 masks, and manual breaker switches shine at `520 nm` (peak human scotopic/mesopic night-vision sensitivity!) for 12 hours using **0.0 watts** of emergency battery power!",
+        "Optical Dosimetry & Ultrasonic Deep-Tissue Bio-Imaging: Infrared 980 nm laser pulses can also photostimulate deep traps on demand.",
+        "Overall Function: Rechargeable solid-state 'optical capacitor' storing ambient light in crystal electron traps for all-night zero-power illumination."
+      ],
+      "absorption_edge_nm": 190.74,
+      "computed_metrics": {
+        "emission_photon_eV": 2.384,
+        "electron_trap_depth_eV": 0.65,
+        "zero_power_afterglow_duration_hours": 12.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "77 K Cryo Storage (Frozen Traps)",
+          "primary_output": "520 nm Eu\u00b2\u207a green emission (E_trap = 0.65 eV)",
+          "secondary_output": "k_B T = 0.0066 eV thermal detrapping"
+        },
+        {
+          "regime": "250 K Cold Cabin (Slow Glow)",
+          "primary_output": "520 nm Eu\u00b2\u207a green emission (E_trap = 0.65 eV)",
+          "secondary_output": "k_B T = 0.0215 eV thermal detrapping"
+        },
+        {
+          "regime": "295 K Nominal Habitat (12 h Egress)",
+          "primary_output": "520 nm Eu\u00b2\u207a green emission (E_trap = 0.65 eV)",
+          "secondary_output": "k_B T = 0.0254 eV thermal detrapping"
+        },
+        {
+          "regime": "320 K Warm Deck (Bright Accelerated)",
+          "primary_output": "520 nm Eu\u00b2\u207a green emission (E_trap = 0.65 eV)",
+          "secondary_output": "k_B T = 0.0276 eV thermal detrapping"
+        },
+        {
+          "regime": "380 K Rapid Thermoluminescent Dump",
+          "primary_output": "520 nm Eu\u00b2\u207a green emission (E_trap = 0.65 eV)",
+          "secondary_output": "k_B T = 0.0327 eV thermal detrapping"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-29",
+      "name": "Magnetite & Yttrium Iron Garnet (YIG)",
+      "formula": "Fe3O4 (Magnetite) & Y3Fe5O12 (YIG)",
+      "system": "Cubic",
+      "space_group": "Fd-3m (Inverse Spinel) / Ia-3d (Ferrimagnetic Garnet)",
+      "category": "Zero-Electron-Flow Spin-Wave (Magnon) Conduction & One-Way Laser Faraday Optical Isolators",
+      "accent": "#f97316",
+      "bandgap_eV": 2.8,
+      "sigma_S_m": "2.5e4 (Fe3O4 Polaronic) vs. 1e-12 (YIG Pure Spin Insulator!)",
+      "kappa_W_mK": 7.4,
+      "eps_r": 15.0,
+      "density": 5.17,
+      "mohs": 6.8,
+      "mode": "magnonic_faraday",
+      "params": {
+        "faraday_rotation_deg_cm": 220.0,
+        "magnon_damping_alpha": 3e-05
+      },
+      "growth": "Natural lodestone octahedra (Fe3O4); PbO-PbF2 molten flux & LPE thin films (YIG)",
+      "what_it_is": [
+        "What if a crystal could transmit microwave signals, logic waves, and heat **using pure magnetic spin waves ('magnons') without moving a single electron**\u2014eliminating Joule `I^2*R` resistance heating? Comparing natural **Magnetite** (`Fe3O4`, humanity's original lodestone compass crystal!) against synthetic **Yttrium Iron Garnet (`Y3Fe5O12`, YIG)** reveals two opposite marvels of magnetic crystallography!",
+        "In cubic inverse-spinel Magnetite (`Fe3+[Fe2+Fe3+]O4`), rapid electron hopping between mixed-valence Fe2+ and Fe3+ on octahedral sites makes it a shiny black half-metallic conductor above its famous 120 K Verwey charge-ordering transition.",
+        "In cubic YIG (`Y3Fe5O12`), *every* iron ion is purely trivalent `Fe3+` (3 octahedral antiparallel to 2 tetrahedral = net ferrimagnetic moment)\u2014shutting off electron hopping completely while achieving the **lowest magnetic damping (`alpha ~ 3 x 10^-5`) of any crystal known to science**!"
+      ],
+      "how_it_conducts": [
+        "Magnon (Spin-Wave) Information & Spin-Seebeck Conduction in YIG: Because YIG is an electrical insulator (`E_g ~ 2.8 eV`, `sigma ~ 10^-12 S/m`), zero electrons flow; instead, precessing `Fe3+` magnetic moments pass angular momentum neighbor-to-neighbor across centimeters as low-loss **magnons**! Even wilder: applying a temperature gradient across YIG drives a pure magnon spin current that generates electrical voltage in a thin platinum contact strip (**Spin Seebeck Effect**)!",
+        "Non-Reciprocal Faraday Magneto-Optic Rotation: Infrared light (1,100\u20135,000 nm) passing through magnetized YIG (or Bismuth-doped BIG / Terbium Gallium Garnet `TGG` for 1,064 nm) has its polarization rotated in the *same absolute clock direction* regardless of whether light travels forward or backward\u2014breaking time-reversal symmetry!",
+        "Magnetite Biomineralization: Magnetotactic bacteria and migratory animals grow nanoscale single-domain `Fe3O4` crystal chains as biological geomagnetic compasses."
+      ],
+      "energy_and_light": [
+        "One-Way 'Optical Diodes' Protecting Every High-Power Space Laser (Faraday Isolators): Without a YIG or TGG Faraday rotator crystal at its output, back-reflected laser light from an optical fiber or target shoots back into the master laser oscillator and destroys it! Faraday crystals let 99% of forward laser light exit while diverting 99.99% of dangerous back-reflections.",
+        "Tunable GHz Satellite Microwave YIG Sphere Filters & Ultra-Low-Power Magnonics: Polished 0.5 mm YIG crystal spheres tune clean microwave receiver frequencies from 2 to 50 GHz linearly with magnetic field.",
+        "Overall Function: Champion low-loss spin-wave (magnon) crystal and non-reciprocal optical check-valve protecting coherent laser systems."
+      ],
+      "absorption_edge_nm": 442.8,
+      "computed_metrics": {
+        "faraday_specific_rotation_deg_cm": 220.0,
+        "45_deg_optical_isolator_length_mm": 2.05,
+        "gilbert_magnon_damping_alpha": 3e-05
+      },
+      "parametric_sweep": [
+        {
+          "regime": "0.2 cm Magnetized Crystal Path",
+          "primary_output": "44.0\u00b0 non-reciprocal Faraday rotation",
+          "secondary_output": "\u03b1_magnon \u2248 3e-05 spin damping"
+        },
+        {
+          "regime": "0.5 cm Magnetized Crystal Path",
+          "primary_output": "110.0\u00b0 non-reciprocal Faraday rotation",
+          "secondary_output": "\u03b1_magnon \u2248 3e-05 spin damping"
+        },
+        {
+          "regime": "1.0 cm Magnetized Crystal Path",
+          "primary_output": "220.0\u00b0 non-reciprocal Faraday rotation",
+          "secondary_output": "\u03b1_magnon \u2248 3e-05 spin damping"
+        },
+        {
+          "regime": "2.0 cm Magnetized Crystal Path",
+          "primary_output": "440.0\u00b0 non-reciprocal Faraday rotation",
+          "secondary_output": "\u03b1_magnon \u2248 3e-05 spin damping"
+        },
+        {
+          "regime": "3.0 cm Magnetized Crystal Path",
+          "primary_output": "660.0\u00b0 non-reciprocal Faraday rotation",
+          "secondary_output": "\u03b1_magnon \u2248 3e-05 spin damping"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-30",
+      "name": "Rutile Titanium Dioxide & Chalcopyrite",
+      "formula": "TiO2 (Rutile) & CuIn_(1-x)Ga_xSe2 (CIGS)",
+      "system": "Tetragonal",
+      "space_group": "P4_2/mnm (Rutile) / I-42d (Chalcopyrite)",
+      "category": "Solar Photoelectrochemical Water Splitting (H2 Fuel!) & Flexible Thin-Film Space Solar",
+      "accent": "#eab308",
+      "bandgap_eV": 3.03,
+      "sigma_S_m": "1e-10 stoichiometric -> 1e2 oxygen-deficient n-type TiO_(2-x)",
+      "kappa_W_mK": 8.5,
+      "eps_r": 115.0,
+      "density": 4.23,
+      "mohs": 6.5,
+      "mode": "photovoltaic",
+      "params": {
+        "sq_limit_pct": 33.1,
+        "practical_eff_pct": 23.6
+      },
+      "growth": "Verneuil flame-fusion single-crystal rutile boules; co-evaporated CIGS chalcopyrite space foils",
+      "what_it_is": [
+        "Representing the **Tetragonal** crystal system in optics and solar chemistry, **Rutile (`TiO2`, space group P4_2/mnm)** packs edge-sharing [TiO6] octahedra into chains with a dazzling refractive index (`n_e = 2.903`, higher than diamond's `2.42`!) and huge birefringence (`0.287`). In 1972, Akira Fujishima and Kenichi Honda illuminated a single crystal of n-type Rutile `TiO2` in water with UV light and split `H2O` directly into **clean Hydrogen (`H2`) rocket/fuel-cell gas and breathable Oxygen (`O2`)** ('Honda-Fujishima Effect')!",
+        "Its tetragonal semiconductor cousin **Chalcopyrite (`Cu(In,Ga)Se2`, CIGS, space group I-42d)** orders copper, indium/gallium, and selenium onto a doubled zincblende superlattice with tunable bandgap (`1.04\u20131.68 eV`).",
+        "CIGS holds records among radiation-hard flexible space solar blankets\u2014surviving intense electron/proton belts with minimal degradation!"
+      ],
+      "how_it_conducts": [
+        "Colossal Static Permittivity & Polaron Conduction in Rutile (`eps_c ~ 170, eps_a ~ 86`): Slight oxygen loss (`TiO_(2-x)`) donates Ti3+ 3d electrons that conduct as polarons while giant dielectric screening separates photo-excited charges at liquid-solid interfaces without corroding the crystal!",
+        "Self-Passivating Grain Boundaries in Tetragonal CIGS: Unlike brittle III-V wafers, copper-poor surfaces on CIGS microcrystals repel majority holes from grain boundaries, enabling **23.6% solar conversion efficiency** on paper-thin flexible stainless-steel or polyimide space foils.",
+        "Phonon & Optical Dispersion: Rutile's high refractive index and dispersion create brilliant rainbow fire while blocking UV below 410 nm."
+      ],
+      "energy_and_light": [
+        "Solar Artificial Photosynthesis (Splitting Martian/Lunar Ice Water Into H2 + O2): Wide-gap `TiO2` photoanodes (and Dye-Sensitized / Perovskite-coated `TiO2` mesoporous scaffolds) use solar photons to drive uphill chemical oxidation (`2H2O -> O2 + 4H+ + 4e-`)\u2014storing solar energy directly inside storable chemical fuel (`H2`) for lunar night fuel cells (`USSA-304`)!",
+        "Radiation-Resilient Roll-Out Space Solar Wings (CIGS): Deployed on JAXA's *IKAROS* interplanetary solar-sail craft and orbital cubesats.",
+        "Overall Function: Benchmark photocatalytic water-splitting crystal (`TiO2`) and radiation-hard flexible thin-film solar crystal (`CIGS`)."
+      ],
+      "absorption_edge_nm": 409.19,
+      "computed_metrics": {
+        "theoretical_sq_limit_pct": 33.1,
+        "verified_practical_efficiency_pct": 23.6,
+        "1_sun_power_density_W_m2": 236.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "Mars Aphelion (~0.43 AM0)",
+          "primary_output": "101.5 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 23.6% (SQ ceiling 33.1%)"
+        },
+        {
+          "regime": "Earth/Lunar 1-Sun (1,000 W/m\u00b2)",
+          "primary_output": "236.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 23.6% (SQ ceiling 33.1%)"
+        },
+        {
+          "regime": "Orbital AM0 (1,361 W/m\u00b2)",
+          "primary_output": "321.2 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 23.6% (SQ ceiling 33.1%)"
+        },
+        {
+          "regime": "Low Concentrator (5 Suns)",
+          "primary_output": "1180.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 23.6% (SQ ceiling 33.1%)"
+        },
+        {
+          "regime": "High Concentrator (20 Suns)",
+          "primary_output": "4720.0 W/m\u00b2 DC output",
+          "secondary_output": "\u03b7_practical \u2248 23.6% (SQ ceiling 33.1%)"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-31",
+      "name": "Kyanite & Rubrene (Triclinic Crystal System Exemplars)",
+      "formula": "Al2SiO5 (Kyanite) & C42H28 (Triclinic Single-Crystal Rubrene)",
+      "system": "Triclinic",
+      "space_group": "P-1 (Kyanite \u2014 Lowest-Symmetry Triclinic Pinacoidal) & Cmca/Triclinic Rubrene",
+      "category": "Extreme Directional Anisotropy, Organic Triplet-Fission Photon Multiplication & Flexible FETs",
+      "accent": "#60a5fa",
+      "bandgap_eV": 2.2,
+      "sigma_S_m": "Kyanite: 1e-14 Insulator | Single-Crystal Rubrene: ~20\u201340 cm^2/V\u00b7s Hole Mobility!",
+      "kappa_W_mK": 14.0,
+      "eps_r": 7.8,
+      "density": 3.6,
+      "mohs": 5.0,
+      "mode": "triplet_fission_photonic",
+      "params": {
+        "singlet_fission_quantum_yield_pct": 195.0,
+        "anisotropy_mohs_range": "4.5 along c vs 7.0 across c"
+      },
+      "growth": "High-pressure metamorphic blades (Kyanite); Physical Vapor Transport (PVT) molecular single crystals (Rubrene)",
+      "what_it_is": [
+        "No comprehensive crystal compendium is complete without the **7th crystal system: Triclinic**\u2014where all three axes have unequal lengths (`a != b != c`) and **none** of the inter-axial angles equal 90\u00b0 (`alpha != beta != gamma != 90\u00b0`)! In mineralogy, deep-blue **Kyanite (`Al2SiO5`, triclinic space group P-1)** demonstrates crystal anisotropy more dramatically than almost any solid on Earth: scratch a Kyanite blade *parallel* to its long c-axis with a steel pocketknife and it gouges easily (`Mohs 4.5`); turn the knife 90\u00b0 *across* the exact same crystal face and steel cannot scratch it at all (`Mohs 7.0`, quartz-hard)!",
+        "In optoelectronics, low-symmetry molecular single crystals like **Rubrene** and **Tetracene/Pentacene** (triclinic/orthorhombic pi-stacked polyacene crystals) showcase the 4th chemical bonding class (**van der Waals molecular crystals**)\u2014unlocking a quantum trick called **Singlet Exciton Fission**!",
+        "Together, Kyanite and pi-stacked molecular crystals illustrate how low-symmetry crystal packing steers mechanical, thermal, and excitonic energy along strictly preferred 1D/2D rails."
+      ],
+      "how_it_conducts": [
+        "Refractory Aluminum-Octahedra Chains vs. Pi-Orbital Wavefunction Overlap: Kyanite's dense chains of edge-sharing `[AlO6]` octahedra conduct heat briskly (`~14 W/m\u00b7K`) while blocking electricity completely (`E_g ~ 6.2 eV`, high-voltage porcelain spark-plug heritage!). Conversely, in vapor-grown single-crystal Rubrene, overlapping carbon pi-orbitals along the stacking axis let holes glide at **20\u201340 cm^2/V\u00b7s**\u201440x faster than amorphous organic plastics and surpassing amorphous silicon!",
+        "Singlet-to-Two-Triplet Quantum Multiplication: In silicon solar cells, a high-energy blue photon (`2.6 eV`) wastes everything above `1.12 eV` as heat. In Tetracene/Rubrene crystals, `1` absorbed blue singlet exciton (`S1 ~ 2.3 eV`) splits in picoseconds into **2** spin-triplet excitons (`2 x T1 ~ 1.15 eV` each)\u2014approaching **200% internal exciton quantum yield**!",
+        "Reverse Process \u2014 Triplet-Triplet Annihilation Upconversion: Two low-energy infrared triplets collide inside a Rubrene crystal to emit **one higher-energy visible yellow-orange photon**!"
+      ],
+      "energy_and_light": [
+        "Breaking the 33% Silicon Solar Ceiling via Singlet-Fission Crystal Top-Layers: Coating a standard `1.12 eV` monocrystalline silicon cell (`CRYS-09`) with a nanometer tetracene/pentacene molecular crystal layer turns every 1 blue photon into **2** electron-hole pairs injected into silicon\u2014pushing the theoretical single-junction thermodynamic limit from **33.3% up to ~44\u201345%**!",
+        "Low-Power Infrared-to-Visible Night-Vision Upconversion Films: Converts dim near-infrared starlight/laser beacons into visible glow under milliwatt unconcentrated light (unlike nonlinear BBO which requires megawatt pulsed lasers).",
+        "Overall Function: Archetype of triclinic directional crystal physics and 2-for-1 quantum exciton multiplication/upconversion."
+      ],
+      "absorption_edge_nm": 563.56,
+      "computed_metrics": {
+        "singlet_to_triplet_exciton_yield_pct": 195.0,
+        "silicon_tandem_thermodynamic_limit_pct": 44.5,
+        "mohs_directional_anisotropy": "4.5 along c vs 7.0 across c"
+      },
+      "parametric_sweep": [
+        {
+          "regime": "1.0 mW/cm\u00b2 Blue/Solar Illumination",
+          "primary_output": "195.0% triplet exciton yield",
+          "secondary_output": "Mohs anisotropy: 4.5 along c vs 7.0 across c"
+        },
+        {
+          "regime": "10.0 mW/cm\u00b2 Blue/Solar Illumination",
+          "primary_output": "195.0% triplet exciton yield",
+          "secondary_output": "Mohs anisotropy: 4.5 along c vs 7.0 across c"
+        },
+        {
+          "regime": "100.0 mW/cm\u00b2 Blue/Solar Illumination",
+          "primary_output": "195.0% triplet exciton yield",
+          "secondary_output": "Mohs anisotropy: 4.5 along c vs 7.0 across c"
+        },
+        {
+          "regime": "250.0 mW/cm\u00b2 Blue/Solar Illumination",
+          "primary_output": "195.0% triplet exciton yield",
+          "secondary_output": "Mohs anisotropy: 4.5 along c vs 7.0 across c"
+        },
+        {
+          "regime": "500.0 mW/cm\u00b2 Blue/Solar Illumination",
+          "primary_output": "195.0% triplet exciton yield",
+          "secondary_output": "Mohs anisotropy: 4.5 along c vs 7.0 across c"
+        }
+      ]
+    },
+    {
+      "id": "CRYS-32",
+      "name": "CVD Single-Crystal Diamond (Boron & NV- Doped)",
+      "formula": "C (sp3) : B / NV-",
+      "system": "Cubic",
+      "space_group": "Fd-3m (Diamond Cubic, Point Group m-3m)",
+      "category": "Champion 2,200 W/m\u00b7K Phonon Heat Spreader, 50-Year Betavoltaic Cell & Room-Temp Quantum Light",
+      "accent": "#facc15",
+      "bandgap_eV": 5.47,
+      "sigma_S_m": "1e-16 Undoped -> >1e3 Boron-Doped Semiconductor",
+      "kappa_W_mK": 2200.0,
+      "eps_r": 5.7,
+      "density": 3.51,
+      "mohs": 10.0,
+      "mode": "betavoltaic_quantum_emitter",
+      "params": {
+        "nv_zero_phonon_line_nm": 637.0,
+        "thermal_to_copper_ratio": 5.5,
+        "lifespan_years": 50.0
+      },
+      "growth": "Microwave Plasma Chemical Vapor Deposition (MPCVD, CH4/H2) & HPHT synthesis",
+      "what_it_is": [
+        "Capping our 32-crystal compendium is synthetic electronic-grade **Single-Crystal Diamond**: pure carbon atoms locked into the stiffest, shortest 3D tetrahedral `sp3` covalent lattice in bulk nature (`1.54 \u00c5` bond length, Mohs 10.0). Grown atom-by-atom inside a glowing microwave hydrogen-methane plasma (`MPCVD`) with <1 ppb nitrogen background, engineered single-crystal diamond unites extreme thermal, electrical, nuclear, and quantum-optical physics in a single stone.",
+        "When pure, diamond is water-clear from 225 nm UV all the way across the visible, infrared, and microwave spectrum (making it the sole window material capable of passing 1-megawatt gyrotron heating beams into fusion plasmas!).",
+        "When engineered with a single Nitrogen atom adjacent to a lattice Vacancy (`NV-` color center), diamond hosts a room-temperature optically readable quantum spin qubit!"
+      ],
+      "how_it_conducts": [
+        "Nature's Fastest Bulk Heat Conductor (~2,200 W/m\u00b7K \u2014 5.5x Copper, >3,300 W/m\u00b7K in isotopically pure 12C!): Light carbon nuclei + ultra-stiff covalent springs give diamond a Debye temperature of ~2,230 K and sound velocity of 18 km/s! Acoustic phonons race across diamond wafers 5.5x faster than free electrons carry heat in copper\u2014while blocking DC electricity completely (`10^-16 S/m`)!",
+        "Ultra-Wide-Bandgap Boron Semiconductor (`E_g = 5.47 eV`, `>10 MV/cm` Breakdown): Boron-doped p-type diamond diodes withstand intense cosmic-ray/neutron fluences and 500+ \u00b0C temperatures without leakage.",
+        "Optical Spin-Triplet Readout (`637 nm`): Pumping an `NV-` center with green `532 nm` light produces spin-dependent red fluorescence (`637 nm` zero-phonon line + vibronic sideband) whose intensity reveals nanotesla magnetic fields, megapascal pressures, and millikelvin local temperatures!"
+      ],
+      "energy_and_light": [
+        "50-to-100-Year Betavoltaic Trickle Micro-Batteries (`14C` / `63Ni` Diamond Diodes): Coupling low-energy beta-emitting Carbon-14 (5,730-year half-life, safely encapsulated inside non-radioactive outer diamond armor!) or Nickel-63 to a synthetic diamond Schottky junction converts nuclear beta decay directly into continuous **microwatt** DC power for **50+ years**\u2014powering permanent lunar crater Waypoint beacons (`USSA-100`), deep-space black-box clocks, and lifelong medical implants!",
+        "GPS-Free Quantum Vector Magnetometry & Single-Photon Sources: Millimeter NV-diamond sensors map crustal magnetic anomalies for autonomous planetary navigation (`USSA-104`) and emit true anti-bunched single photons on demand at room temperature.",
+        "Overall Function: Ultimate phonon heat spreader, multi-decade nuclear micro-battery semiconductor, and room-temperature quantum photonic crystal."
+      ],
+      "absorption_edge_nm": 226.66,
+      "computed_metrics": {
+        "quantum_zpl_photon_eV": 1.946,
+        "thermal_to_copper_ratio": 5.5,
+        "continuous_trickle_power_lifespan_years": 50.0
+      },
+      "parametric_sweep": [
+        {
+          "regime": "Year 1 Dark-Crater Autonomous Duty",
+          "primary_output": "Continuous \u03bcW betavoltaic + 637.0 nm ZPL",
+          "secondary_output": "\u03ba = 2200.0 W/m\u00b7K (5.5x Cu)"
+        },
+        {
+          "regime": "Year 5 Dark-Crater Autonomous Duty",
+          "primary_output": "Continuous \u03bcW betavoltaic + 637.0 nm ZPL",
+          "secondary_output": "\u03ba = 2200.0 W/m\u00b7K (5.5x Cu)"
+        },
+        {
+          "regime": "Year 15 Dark-Crater Autonomous Duty",
+          "primary_output": "Continuous \u03bcW betavoltaic + 637.0 nm ZPL",
+          "secondary_output": "\u03ba = 2200.0 W/m\u00b7K (5.5x Cu)"
+        },
+        {
+          "regime": "Year 30 Dark-Crater Autonomous Duty",
+          "primary_output": "Continuous \u03bcW betavoltaic + 637.0 nm ZPL",
+          "secondary_output": "\u03ba = 2200.0 W/m\u00b7K (5.5x Cu)"
+        },
+        {
+          "regime": "Year 50 Dark-Crater Autonomous Duty",
+          "primary_output": "Continuous \u03bcW betavoltaic + 637.0 nm ZPL",
+          "secondary_output": "\u03ba = 2200.0 W/m\u00b7K (5.5x Cu)"
+        }
+      ]
+    }
+  ],
+  "receipt_sha256": "679bccdd5e65a32e474bc8d042e2b60f001160fca417ee0e65df28a5fd6376b2"
+}

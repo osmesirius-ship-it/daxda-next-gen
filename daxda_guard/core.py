@@ -1,16 +1,16 @@
-# -------------------------------------------------------------------------
-# Copyright (c) 2024-2026 Nicole Bess. All Rights Reserved.
-# Property of DAXDA AI, LLC (Ohio Doc #202628904766 / Filing #F700972).
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
 #
-# PROPRIETARY AND CONFIDENTIAL. Unauthorized copying, reverse engineering,
-# distribution, or AI model training/distillation of this file via any medium
-# is strictly prohibited without the express written permission of Nicole Bess.
-# -------------------------------------------------------------------------
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """DAXDA Guard C++ Ctypes Bridge (core.py).
 Binds directly to libdaxda_core.so for sub-millisecond governance execution.
 """
 
 import os
+import sys
 import time
 import math
 import ctypes
@@ -307,13 +307,22 @@ class _PortableLibShim:
         return self._core._blade_table[idx_a][idx_b]
 
     def daxda_benchmark_blade_lookup(self, iterations: int) -> float:
-        import numpy as np
         n = min(max(1, int(iterations)), 1_000_000)
-        idx = np.arange(n, dtype=np.int32)
-        t0 = time.perf_counter_ns()
-        _ = (idx & 127) ^ ((idx * 3) & 127)
-        elapsed_ns = time.perf_counter_ns() - t0
-        return float(elapsed_ns) / float(n)
+        try:
+            import numpy as np
+            idx = np.arange(n, dtype=np.int32)
+            t0 = time.perf_counter_ns()
+            _ = (idx & 127) ^ ((idx * 3) & 127)
+            elapsed_ns = time.perf_counter_ns() - t0
+            return float(elapsed_ns) / float(n)
+        except ImportError:
+            n_py = min(n, 100_000)
+            bt = self._core._blade_table
+            t0 = time.perf_counter_ns()
+            for k in range(n_py):
+                _ = bt[k & 127][(k * 3) & 127]
+            elapsed_ns = time.perf_counter_ns() - t0
+            return float(elapsed_ns) / float(n_py)
 
     def daxda_evaluate_governance(self, domain_bytes, input_bytes, mv_ptr, rcpt_ptr):
         mv = self._unwrap(mv_ptr) if mv_ptr is not None else None

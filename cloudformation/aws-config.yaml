@@ -1,0 +1,373 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: >-
+  Enables AWS Config with a private, retained S3 history bucket and optional
+  same-Region notifications.
+
+Metadata:
+  AWSToolsMetrics:
+    AWSAgentToolkit: aws-cloudformation@3
+  com.aws.cloudformation.Context:
+    arch: Config recorder -> S3 history and snapshots; optional SNS notifications.
+    must:
+      - One configuration recorder and delivery channel per account and Region.
+      - AWS Config SNS topics must remain unencrypted; encrypted topics are unsupported.
+      - In multi-Region deployments, create the account-level service-linked role in one designated Region.
+  AWS::CloudFormation::Interface:
+    ParameterGroups:
+      - Label:
+          default: Recorder Configuration
+        Parameters:
+          - AllSupported
+          - IncludeGlobalResourceTypes
+          - ResourceTypes
+          - ServiceLinkedRoleRegion
+          - RecordingFrequency
+      - Label:
+          default: Delivery Channel Configuration
+        Parameters:
+          - DeliveryChannelName
+          - Frequency
+      - Label:
+          default: Delivery Notifications
+        Parameters:
+          - TopicArn
+          - NotificationEmail
+    ParameterLabels:
+      AllSupported:
+        default: Support all resource types
+      IncludeGlobalResourceTypes:
+        default: Include global resource types
+      ResourceTypes:
+        default: Resource types to record when not recording all
+      ServiceLinkedRoleRegion:
+        default: Region that creates the Config service-linked role
+      RecordingFrequency:
+        default: Configuration recorder frequency
+      DeliveryChannelName:
+        default: Delivery channel name
+      Frequency:
+        default: Snapshot delivery frequency
+      TopicArn:
+        default: Existing same-Region SNS topic ARN
+      NotificationEmail:
+        default: Email subscription for a new topic (optional)
+
+Parameters:
+  AllSupported:
+    Type: String
+    Default: 'True'
+    Description: Whether to record all supported resource types.
+    AllowedValues:
+      - 'True'
+      - 'False'
+
+  IncludeGlobalResourceTypes:
+    Type: String
+    Default: 'False'
+    Description: Whether to include supported global resource types in recording.
+    AllowedValues:
+      - 'True'
+      - 'False'
+
+  ResourceTypes:
+    Type: CommaDelimitedList
+    Default: AWS::EC2::Instance
+    Description: Resource types to record when AllSupported is False.
+
+  RecordingFrequency:
+    Type: String
+    Default: CONTINUOUS
+    Description: Frequency with which AWS Config records configuration changes.
+    AllowedValues:
+      - CONTINUOUS
+      - DAILY
+
+  DeliveryChannelName:
+    Type: String
+    Default: <Generated>
+    Description: Optional delivery channel name; leave unchanged to let CloudFormation generate one.
+
+  Frequency:
+    Type: String
+    Default: 24hours
+    Description: Frequency with which AWS Config delivers configuration snapshots.
+    AllowedValues:
+      - 1hour
+      - 3hours
+      - 6hours
+      - 12hours
+      - 24hours
+
+  TopicArn:
+    Type: String
+    Default: <New Topic>
+    Description: Existing same-Region SNS topic ARN, or leave unchanged to create a topic.
+
+  NotificationEmail:
+    Type: String
+    Default: <None>
+    Description: Optional email subscription for a newly created SNS topic.
+
+  ServiceLinkedRoleRegion:
+    Type: String
+    Default: <DeployToAnyRegion>
+    Description: >-
+      Region in which to create the account-level Config service-linked role.
+      In multi-Region deployments, set one designated Region and deploy there first.
+
+Conditions:
+  IsAllSupported: !Equals
+    - !Ref AllSupported
+    - 'True'
+  IsIncludeGlobalResourceTypes: !Equals
+    - !Ref IncludeGlobalResourceTypes
+    - 'True'
+  IsGeneratedDeliveryChannelName: !Equals
+    - !Ref DeliveryChannelName
+    - <Generated>
+  CreateTopic: !Equals
+    - !Ref TopicArn
+    - <New Topic>
+  CreateSubscription: !And
+    - !Condition CreateTopic
+    - !Not
+      - !Equals
+        - !Ref NotificationEmail
+        - <None>
+  CreateConfigSLR: !Or
+    - !Equals
+      - !Ref ServiceLinkedRoleRegion
+      - <DeployToAnyRegion>
+    - !Equals
+      - !Ref ServiceLinkedRoleRegion
+      - !Ref AWS::Region
+
+Mappings:
+  Settings:
+    FrequencyMap:
+      1hour: One_Hour
+      3hours: Three_Hours
+      6hours: Six_Hours
+      12hours: Twelve_Hours
+      24hours: TwentyFour_Hours
+
+Resources:
+  ConfigBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Metadata:
+      com.aws.cloudformation.Context:
+        why: Stores AWS Config history and snapshots; generated name avoids bucket-name collisions.
+        must:
+          - Keep public access blocked, encryption enabled, and HTTPS-only access enforced.
+          - Retain the bucket on stack deletion or replacement to preserve configuration history.
+        mutable: change-with-constraints
+        mutability:
+          BucketEncryption: must-never-change
+          PublicAccessBlockConfiguration: must-never-change
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      VersioningConfiguration:
+        Status: Enabled
+
+  ConfigBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Metadata:
+      com.aws.cloudformation.Context:
+        why: Grants the AWS Config service principal only the bucket and object access needed for delivery.
+        must:
+          - Keep AWS:SourceAccount and AWS:SourceArn restrictions on AWS Config delivery permissions.
+          - Keep the bucket-owner-full-control ACL condition and deny insecure transport.
+    Properties:
+      Bucket: !Ref ConfigBucket
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Sid: AWSConfigBucketPermissionsCheck
+            Effect: Allow
+            Principal:
+              Service: config.amazonaws.com
+            Action: s3:GetBucketAcl
+            Resource: !GetAtt ConfigBucket.Arn
+            Condition:
+              StringEquals:
+                AWS:SourceAccount: !Ref AWS::AccountId
+              ArnLike:
+                AWS:SourceArn: !Sub 'arn:${AWS::Partition}:config:${AWS::Region}:${AWS::AccountId}:*'
+          - Sid: AWSConfigBucketExistenceCheck
+            Effect: Allow
+            Principal:
+              Service: config.amazonaws.com
+            Action: s3:ListBucket
+            Resource: !GetAtt ConfigBucket.Arn
+            Condition:
+              StringEquals:
+                AWS:SourceAccount: !Ref AWS::AccountId
+              ArnLike:
+                AWS:SourceArn: !Sub 'arn:${AWS::Partition}:config:${AWS::Region}:${AWS::AccountId}:*'
+          - Sid: AWSConfigBucketDelivery
+            Effect: Allow
+            Principal:
+              Service: config.amazonaws.com
+            Action: s3:PutObject
+            Resource: !Sub '${ConfigBucket.Arn}/AWSLogs/${AWS::AccountId}/Config/*'
+            Condition:
+              StringEquals:
+                s3:x-amz-acl: bucket-owner-full-control
+                AWS:SourceAccount: !Ref AWS::AccountId
+              ArnLike:
+                AWS:SourceArn: !Sub 'arn:${AWS::Partition}:config:${AWS::Region}:${AWS::AccountId}:*'
+          - Sid: AWSConfigBucketSecureTransport
+            Effect: Deny
+            Principal: '*'
+            Action: s3:*
+            Resource:
+              - !GetAtt ConfigBucket.Arn
+              - !Sub '${ConfigBucket.Arn}/*'
+            Condition:
+              Bool:
+                aws:SecureTransport: 'false'
+
+  ConfigTopic:
+    Condition: CreateTopic
+    Type: AWS::SNS::Topic
+    Metadata:
+      com.aws.cloudformation.Context:
+        why: Optional same-Region destination for AWS Config notifications.
+        must:
+          - Keep this topic unencrypted because AWS Config does not support encrypted SNS topics.
+    Properties:
+      TopicName: !Sub '${AWS::StackName}-config-topic'
+      DisplayName: AWS Config Notification Topic
+
+  ConfigTopicPolicy:
+    Condition: CreateTopic
+    Type: AWS::SNS::TopicPolicy
+    Metadata:
+      com.aws.cloudformation.Context:
+        why: Allows AWS Config to publish notifications to the stack-created topic.
+        must:
+          - Keep publishing restricted to AWS Config from this account and Region.
+    Properties:
+      Topics:
+        - !Ref ConfigTopic
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Sid: AWSConfigSNSPolicy
+            Effect: Allow
+            Principal:
+              Service: config.amazonaws.com
+            Action: sns:Publish
+            Resource: !Ref ConfigTopic
+            Condition:
+              StringEquals:
+                AWS:SourceAccount: !Ref AWS::AccountId
+              ArnLike:
+                AWS:SourceArn: !Sub 'arn:${AWS::Partition}:config:${AWS::Region}:${AWS::AccountId}:*'
+
+  EmailNotification:
+    Condition: CreateSubscription
+    Type: AWS::SNS::Subscription
+    Properties:
+      Endpoint: !Ref NotificationEmail
+      Protocol: email
+      TopicArn: !Ref ConfigTopic
+
+  ConfigRecorderRole:
+    Condition: CreateConfigSLR
+    Type: AWS::IAM::ServiceLinkedRole
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Metadata:
+      com.aws.cloudformation.Context:
+        why: Provides the account-level service-linked role assumed by AWS Config.
+        must:
+          - Create this role in only one designated Region per account.
+          - Retain the shared service-linked role when this stack is removed.
+    Properties:
+      AWSServiceName: config.amazonaws.com
+
+  ConfigRecorder:
+    Type: AWS::Config::ConfigurationRecorder
+    DependsOn:
+      - ConfigBucketPolicy
+    Metadata:
+      com.aws.cloudformation.Context:
+        why: Records configuration changes for the selected resource types.
+        must:
+          - Only one configuration recorder can be active per account and Region.
+          - Keep the role ARN aligned with the AWS Config service-linked role.
+    Properties:
+      RoleARN: !Sub 'arn:${AWS::Partition}:iam::${AWS::AccountId}:role/aws-service-role/config.amazonaws.com/AWSServiceRoleForConfig'
+      RecordingGroup:
+        AllSupported: !If
+          - IsAllSupported
+          - true
+          - false
+        IncludeGlobalResourceTypes: !If
+          - IsAllSupported
+          - !If
+            - IsIncludeGlobalResourceTypes
+            - true
+            - false
+          - false
+        ResourceTypes: !If
+          - IsAllSupported
+          - !Ref AWS::NoValue
+          - !Ref ResourceTypes
+      RecordingMode:
+        RecordingFrequency: !Ref RecordingFrequency
+
+  ConfigDeliveryChannel:
+    Type: AWS::Config::DeliveryChannel
+    DependsOn:
+      - ConfigBucketPolicy
+      - ConfigRecorder
+    Metadata:
+      com.aws.cloudformation.Context:
+        why: Delivers AWS Config history and snapshots to S3 and optionally sends notifications to SNS.
+        must:
+          - Only one delivery channel can exist per account and Region.
+          - An existing SNS topic must be in this Region and authorize AWS Config to publish.
+    Properties:
+      Name: !If
+        - IsGeneratedDeliveryChannelName
+        - !Ref AWS::NoValue
+        - !Ref DeliveryChannelName
+      ConfigSnapshotDeliveryProperties:
+        DeliveryFrequency: !FindInMap
+          - Settings
+          - FrequencyMap
+          - !Ref Frequency
+      S3BucketName: !Ref ConfigBucket
+      SnsTopicARN: !If
+        - CreateTopic
+        - !Ref ConfigTopic
+        - !Ref TopicArn
+
+Outputs:
+  ConfigBucketName:
+    Description: S3 bucket containing AWS Config history and snapshots.
+    Value: !Ref ConfigBucket
+  ConfigRecorderName:
+    Description: AWS Config configuration recorder name.
+    Value: !Ref ConfigRecorder
+  ConfigDeliveryChannelName:
+    Description: AWS Config delivery channel name.
+    Value: !Ref ConfigDeliveryChannel
+  ConfigTopicArn:
+    Description: AWS Config notification topic ARN.
+    Value: !If
+      - CreateTopic
+      - !Ref ConfigTopic
+      - !Ref TopicArn

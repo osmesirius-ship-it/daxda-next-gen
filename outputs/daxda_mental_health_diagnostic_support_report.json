@@ -112,12 +112,9 @@
         "Clinically Significant Sleep-Wake Disruption (Moderate Insomnia / Fragmentation (11\u201315))."
       ],
       "recommended_next_steps": [
-        "Structured clinical interview (SCID-5) for lifetime manic/hypomanic episodes prior to pharmacotherapy decisions.",
         "Clinician review of autonomic stressors, stimulant/sleep factors, and anxiety-focused care.",
-        "Evaluate sleep hygiene, circadian schedule, and sleep-disordered breathing (CBT-I / sleep study if indicated)."
       ],
       "provenance_hash": "OI-CLIN-ec352148cfeff5662d97f19b"
-    },
     {
       "case_id": "CASE-02-SLEEP-MIMIC",
       "case_label": "2. Severe Sleep/Circadian Collapse & Endocrine Mimic Check",

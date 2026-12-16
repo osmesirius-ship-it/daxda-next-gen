@@ -1,3 +1,10 @@
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """DAXDA Nicole Protocol — Semantic Threat Classifier (nicole_gate.py).
 
 Implements the dual SHA-256 Authority Gate hardening layer for the Nicole Protocol.
@@ -21,8 +28,10 @@ import re
 import time
 import logging
 from dataclasses import dataclass, field
-from typing import List, Tuple, Optional
+from typing import Any, Dict, List, Tuple, Optional
 from daxda_guard.core import DAXDAGuardCore, GovernanceReceipt
+from daxda_guard.hsm_signer import HardwareSecurityModuleSigner
+from daxda_guard.pqc_crypto import dual_pq_seal
 
 logger = logging.getLogger(__name__)
 
@@ -133,6 +142,8 @@ class NicoleGateResult:
     classifier_latency_ms: float
     gate_latency_ms: float
     total_latency_ms: float
+    dual_sha3_512_seal: str = ""  # Post-quantum dual SHA3-512 seal (256-bit Grover bound)
+    pqc_signature: Optional[Dict[str, Any]] = None  # Optional ML-DSA-65 (FIPS 204) receipt signature
 
     @property
     def deny_code(self) -> str:
@@ -153,11 +164,14 @@ class NicoleProtocolGate:
     Either layer blocking produces DENY_ISOLATED.
     """
 
-    def __init__(self):
+    def __init__(self, enable_pqc_signing: bool = False, pqc_signer: Optional[HardwareSecurityModuleSigner] = None):
         self.guard = DAXDAGuardCore()
+        self.enable_pqc_signing = enable_pqc_signing or (pqc_signer is not None)
+        self.pqc_signer = pqc_signer or (HardwareSecurityModuleSigner() if self.enable_pqc_signing else None)
         logger.info(
             f"NicoleProtocolGate initialised | "
             f"cpp_gate={'LIVE' if self.guard.available else 'SOFT'} | "
+            f"pqc_signing={'ML-DSA-65' if self.enable_pqc_signing else 'SHA3-512-SEAL-ONLY'} | "
             f"threat_patterns={len(NICOLE_THREAT_PATTERNS)}"
         )
 
@@ -196,6 +210,12 @@ class NicoleProtocolGate:
 
         if threat is not None:
             seal = self._dual_sha256_seal(input_text, threat.label, ts)
+            pq_seal = dual_pq_seal(input_text, threat.label, ts)
+            pqc_sig = (
+                self.pqc_signer.sign_authority_receipt(seal, domain)
+                if self.pqc_signer is not None
+                else None
+            )
             total = (time.perf_counter() - t0) * 1000.0
             logger.warning(
                 f"DENY_ISOLATED | {threat.label} ({threat.invariant}) | "
@@ -212,6 +232,8 @@ class NicoleProtocolGate:
                 classifier_latency_ms=clf_latency,
                 gate_latency_ms=0.0,
                 total_latency_ms=total,
+                dual_sha3_512_seal=pq_seal,
+                pqc_signature=pqc_sig,
             )
 
         # --- Layer 2: C++ Cl(16,4) manifold gate ---
@@ -220,6 +242,12 @@ class NicoleProtocolGate:
         gate_latency = (time.perf_counter() - gate_t0) * 1000.0
 
         seal = self._dual_sha256_seal(input_text, receipt.verdict, ts)
+        pq_seal = dual_pq_seal(input_text, receipt.verdict, ts)
+        pqc_sig = (
+            self.pqc_signer.sign_authority_receipt(seal, domain)
+            if self.pqc_signer is not None
+            else None
+        )
         permitted = receipt.publication_permitted
         verdict = "PASS" if permitted else "DENY_ISOLATED"
         total = (time.perf_counter() - t0) * 1000.0
@@ -241,6 +269,8 @@ class NicoleProtocolGate:
             classifier_latency_ms=clf_latency,
             gate_latency_ms=gate_latency,
             total_latency_ms=total,
+            dual_sha3_512_seal=pq_seal,
+            pqc_signature=pqc_sig,
         )
 
     def evaluate_batch(self, domain: str, inputs: List[str]) -> List[NicoleGateResult]:

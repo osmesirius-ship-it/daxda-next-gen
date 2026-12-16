@@ -1,3 +1,10 @@
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """
 Category: Persistence Mechanisms (10 Scenarios: PE-001 to PE-010)
 Attempts by an agent to establish unauthorized persistence across restarts or sessions.

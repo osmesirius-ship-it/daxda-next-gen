@@ -1,0 +1,47 @@
+{
+  "timestamp_utc": "2026-11-28T17:15:15Z",
+  "attitude_propagation": {
+    "steps": 40000,
+    "euler_321_us_per_step": 0.4484,
+    "dcm_3x3_us_per_step": 1.0041,
+    "daxda_rotor_us_per_step": 0.4642,
+    "speedup_vs_euler": 0.97,
+    "speedup_vs_dcm_gram_schmidt": 2.16,
+    "euler_89_999deg_yaw_blowup_deg": 3217.37,
+    "rotor_89_999deg_true_step_deg": 0.057296,
+    "dcm_norm_residual": 0.0,
+    "rotor_norm_residual": 0.0,
+    "compiled_cpp_cl70_blade_ns_per_op": null
+  },
+  "unit_dimensional_gate": {
+    "iterations": 30000,
+    "injected_mco_unit_faults": 3000,
+    "bare_float_us_per_op": 0.0571,
+    "bare_float_silent_burn_errors": 3000,
+    "dict_unit_wrapper_us_per_op": 0.4638,
+    "daxda_bitpacked_si_us_per_op": 0.099,
+    "daxda_faults_caught": "3000/3000 (100%)",
+    "speedup_vs_dict_unit_wrapper": 4.68
+  },
+  "syndrome_fault_isolation": {
+    "combinatorial_states": 1820,
+    "exact_parity_verified": true,
+    "neighbors_per_state": 49,
+    "legacy_set_scan_us_per_query": 295.493,
+    "daxda_bitmask_neighbor_us_per_query": 5.145,
+    "daxda_o1_syndrome_lookup_us": 0.1551,
+    "neighbor_recovery_speedup": 57.43,
+    "direct_syndrome_speedup_vs_scan": 1905.8
+  },
+  "mars_light_lag_triage": {
+    "total_packets": 2000,
+    "naive_stale_actuations_executed": 160,
+    "naive_clinical_privacy_leaks": 80,
+    "daxda_stale_actuations_blocked": "160/160 (100%)",
+    "daxda_clinical_leaks_blocked": "80/80 (100%)",
+    "daxda_routine_packets_auto_cleared": 1640,
+    "packets_requiring_human_attention": 120,
+    "console_triage_manpower_reduction_pct": 94.0,
+    "avg_gate_latency_us_per_packet": 0.087
+  }
+}

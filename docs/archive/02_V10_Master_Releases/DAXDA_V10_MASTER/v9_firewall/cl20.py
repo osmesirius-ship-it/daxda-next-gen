@@ -1,3 +1,10 @@
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """Minimal, auditable Clifford algebra Cl(2,0).
 
 Basis ordering: [1, e1, e2, e12], with e1^2=e2^2=1 and e12^2=-1.

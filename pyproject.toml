@@ -1,3 +1,10 @@
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 [build-system]
 requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
@@ -8,7 +15,11 @@ version = "1.0.0"
 description = "DAXDA Guard Air-Gapped Synchronous AI Security & Audit SDK"
 readme = "README.md"
 requires-python = ">=3.8"
-dependencies = []
+dependencies = [
+    "pqcrypto>=0.4.0",
+    "dilithium-py>=1.4.0",
+    "kyber-py>=1.2.0",
+]
 
 [project.optional-dependencies]
 dev = [

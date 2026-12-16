@@ -1,3 +1,12 @@
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
 # DAXDA Next-Gen Master Clifford Algebra Specification
 ## Side-by-Side Comparison of $Cl(13,0)$, $Cl(16,2)$, and the Ultimate $Cl(16,4)$ Algebra Engine
 

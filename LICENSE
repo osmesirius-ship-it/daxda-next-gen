@@ -1,21 +1,52 @@
-MIT License
+DUAL LICENSE NOTICE — DAXDA ECOSYSTEM & ASSOCIATED WORKS
+Copyright (c) 2024-2026 Nicole Bess. All Rights Reserved.
+Author: Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
 
-Copyright (c) 2026 DAXDA AI Project
+This repository and all original source code, documentation, reports,
+manuscripts, and configurations authored by Nicole Bess are dual-licensed
+under TWO mutually exclusive options. You must choose and strictly comply
+with ONE of the following:
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+===========================================================================
+OPTION 1 — OPEN SOURCE (GNU AFFERO GENERAL PUBLIC LICENSE, VERSION 3.0)
+===========================================================================
+You may use, modify, and redistribute this work under the terms of the
+GNU Affero General Public License, Version 3.0 ("AGPL-3.0-only"), the
+full verbatim text of which is provided in LICENSE-AGPL-3.0.txt and at:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+    https://www.gnu.org/licenses/agpl-3.0.en.html
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Under AGPL-3.0, if you modify this work or use it to provide a network-
+accessible service, SaaS platform, API, or derivative product, you MUST
+make the complete corresponding source code of your entire combined/modified
+work publicly available under AGPL-3.0.
+
+===========================================================================
+OPTION 2 — COMMERCIAL / PROPRIETARY LICENSE (FORMAL WRITTEN CONTRACT)
+===========================================================================
+If you wish to use, modify, integrate, distribute, or deploy any part of
+this work WITHOUT complying with the copyleft and source-disclosure
+requirements of AGPL-3.0 (including any closed-source, proprietary,
+internal enterprise, commercial SaaS, or custom derivative use), you MUST
+execute and submit a detailed, formal written Commercial License Contract
+signed by Nicole Bess prior to such use.
+
+See COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for contract submission
+requirements and contact:
+
+    Author & Licensor: Nicole Bess
+    Email: nicole@daxda.ai / osmesirius@gmail.com
+
+===========================================================================
+CONTRIBUTIONS & THIRD-PARTY EXCLUSIONS
+===========================================================================
+1. Anyone submitting code, documentation, or modifications to this project
+   must submit an executed Contributor Agreement (see
+   COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md).
+2. Trademarks, brand names ("DAXDA", "Nicole Protocol", "AOG-1"), and
+   logos are NOT licensed under AGPL-3.0 without separate written consent.
+3. Third-party repositories, external libraries (observer-intelligence,
+   AI-Horde-Worker, horde-worker-reGen, bounty-plaza, complexitylib,
+   third-party packages), and preserved historical/analytical source
+   corpora remain governed by their respective original licenses.

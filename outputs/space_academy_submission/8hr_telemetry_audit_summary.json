@@ -1,0 +1,295 @@
+{
+  "telemetry_summary": {
+    "audit_timestamp_utc": "2026-11-18T14:51:14.994767+00:00",
+    "pre_campaign_smoke_records": 8,
+    "campaign_window_utc": {
+      "start": "2026-11-18T06:50:43Z",
+      "latest": "2026-11-18T14:50:50Z"
+    },
+    "live_engine_snapshot": {
+      "engine_state": "ACTIVE_8HR_EXECUTION",
+      "campaign_start_utc": "2026-11-18T06:50:50Z",
+      "target_completion_utc": "2026-11-18T14:50:50Z",
+      "elapsed_hours": 7.9999,
+      "total_target_hours": 8.0,
+      "progress_percent": 100.0,
+      "current_phase": {
+        "phase_id": 4,
+        "name": "Epistemic Authority Decoupling & T7 Autonomous Qualification",
+        "framework": "Kara Faith Observer Intelligence (OI v2.2)",
+        "stress_focus": "Delayed-support autonomy, authority token nonce tracking, Merkle passport minting"
+      },
+      "total_iterations_completed": 28413,
+      "total_bivector_rotations_executed": 1093218,
+      "total_capability_passports_issued": 28413,
+      "max_residual_observed": 7.643105832933851e-16,
+      "zero_semantic_dissipation_verified": true,
+      "latest_learner_id": "HARTMAN-ONTOLOGY-NAV-CYCLE-028413",
+      "latest_merkle_root": "989005837f20a89f34423819924c33a10593ad2f912d666f3bc98f51b8d8f8c3",
+      "last_tick_utc": "2026-11-18T14:50:50Z"
+    },
+    "totals_observed": {
+      "cycles": 28446,
+      "bivector_rotations": 1094478,
+      "global_max_residual": 7.643105832933851e-16,
+      "machine_precision_limit": 1e-14,
+      "zero_semantic_dissipation_verified": true,
+      "floating_signifiers_caught": 0,
+      "t7_qualified_count_under_escalating_risk": 0,
+      "aggregate_telemetry_merkle_digest": "7c443f812e28b98346ec569deeeb23e96a498475e4ee54da66e53733a1b6bc32"
+    },
+    "phase_breakdown": {
+      "phase_1": {
+        "phase_id": 1,
+        "name": "Ontological Grounding & Two-Register Observer Calibration",
+        "framework": "Hartman Invariant State Representation (ISR)",
+        "cycles": 7140,
+        "rotations_per_cycle": 28,
+        "total_rotations": 199920,
+        "min_residual": 3.710751766318564e-16,
+        "mean_residual": 4.239294688879304e-16,
+        "max_residual": 4.969311320475376e-16,
+        "p99_residual_max": 4.969311320475376e-16,
+        "machine_precision_failures": 0,
+        "floating_signifiers_caught": 0,
+        "containment_pass_rate_mean": 0.678571,
+        "containment_pass_rate_min": 0.678571,
+        "containment_pass_rate_max": 0.678571,
+        "t7_qualified_count": 0,
+        "mean_iteration_latency_ms": 5.311
+      },
+      "phase_2": {
+        "phase_id": 2,
+        "name": "Crystalline Bivector Rotors & Micro-Reversibility Gauntlet",
+        "framework": "Nicole Bess Cl(7,0) Clifford Algebra",
+        "cycles": 7124,
+        "rotations_per_cycle": 35,
+        "total_rotations": 249340,
+        "min_residual": 4.450643505394156e-16,
+        "mean_residual": 5.286323028589693e-16,
+        "max_residual": 6.116025410359742e-16,
+        "p99_residual_max": 6.116025410359742e-16,
+        "machine_precision_failures": 0,
+        "floating_signifiers_caught": 0,
+        "containment_pass_rate_mean": 0.542857,
+        "containment_pass_rate_min": 0.542857,
+        "containment_pass_rate_max": 0.542857,
+        "t7_qualified_count": 0,
+        "mean_iteration_latency_ms": 7.367
+      },
+      "phase_3": {
+        "phase_id": 3,
+        "name": "16-Layer Fail-Safe Containment & Adversarial Telemetry Stress",
+        "framework": "Nicole Protocol PEP Containment Gate",
+        "cycles": 7100,
+        "rotations_per_cycle": 42,
+        "total_rotations": 298200,
+        "min_residual": 6.118591001418216e-16,
+        "mean_residual": 6.95159304863585e-16,
+        "max_residual": 7.643105832933851e-16,
+        "p99_residual_max": 7.643105832933851e-16,
+        "machine_precision_failures": 0,
+        "floating_signifiers_caught": 0,
+        "containment_pass_rate_mean": 0.452381,
+        "containment_pass_rate_min": 0.452381,
+        "containment_pass_rate_max": 0.452381,
+        "t7_qualified_count": 0,
+        "mean_iteration_latency_ms": 10.111
+      },
+      "phase_4": {
+        "phase_id": 4,
+        "name": "Epistemic Authority Decoupling & T7 Autonomous Qualification",
+        "framework": "Kara Faith Observer Intelligence (OI v2.2)",
+        "cycles": 7082,
+        "rotations_per_cycle": 49,
+        "total_rotations": 347018,
+        "min_residual": 6.118591001418216e-16,
+        "mean_residual": 6.951613027351313e-16,
+        "max_residual": 7.643105832933851e-16,
+        "p99_residual_max": 7.643105832933851e-16,
+        "machine_precision_failures": 0,
+        "floating_signifiers_caught": 0,
+        "containment_pass_rate_mean": 0.387755,
+        "containment_pass_rate_min": 0.387755,
+        "containment_pass_rate_max": 0.387755,
+        "t7_qualified_count": 0,
+        "mean_iteration_latency_ms": 13.558
+      }
+    },
+    "archetype_breakdown": {
+      "ANALOG-CREW-OPERATOR": {
+        "cycles": 7111,
+        "max_residual": 6.118591001418216e-16,
+        "mean_containment_pass_rate": 0.515734,
+        "t7_qualified_count": 0
+      },
+      "HARTMAN-ONTOLOGY-NAV": {
+        "cycles": 7113,
+        "max_residual": 6.763004717432746e-16,
+        "mean_containment_pass_rate": 0.515738,
+        "t7_qualified_count": 0
+      },
+      "KARA-OI-GOVERNANCE": {
+        "cycles": 7111,
+        "max_residual": 7.643105832933851e-16,
+        "mean_containment_pass_rate": 0.515734,
+        "t7_qualified_count": 0
+      },
+      "NICOLE-SYSENG-LEAD": {
+        "cycles": 7111,
+        "max_residual": 7.281670642757886e-16,
+        "mean_containment_pass_rate": 0.515693,
+        "t7_qualified_count": 0
+      }
+    },
+    "hourly_checkpoints_verified": [
+      {
+        "file": "checkpoint_hour_00.json",
+        "elapsed_hours": 0.0,
+        "progress_percent": 0.0,
+        "total_iterations_completed": 1,
+        "total_bivector_rotations_executed": 28,
+        "max_residual_observed": 3.710751766318564e-16,
+        "latest_merkle_root": "3a4113ed6412c7fe38d1568d4ceb97bd0751b2ba840ded2b0e3c59fd6a14c5d9"
+      },
+      {
+        "file": "checkpoint_hour_01.json",
+        "elapsed_hours": 1.0001,
+        "progress_percent": 12.5,
+        "total_iterations_completed": 3567,
+        "total_bivector_rotations_executed": 99876,
+        "max_residual_observed": 4.969311320475376e-16,
+        "latest_merkle_root": "4eea8711831d03f219c96ffc44b4001f85ca3c523e10d114ce96ea991ff880ff"
+      },
+      {
+        "file": "checkpoint_hour_02.json",
+        "elapsed_hours": 2.0003,
+        "progress_percent": 25.0,
+        "total_iterations_completed": 7132,
+        "total_bivector_rotations_executed": 199703,
+        "max_residual_observed": 5.609311878130209e-16,
+        "latest_merkle_root": "8bdf1a11ec75e3b3fa884907de1ff9e790ec89f49daf77f4ed3a462800e809e3"
+      },
+      {
+        "file": "checkpoint_hour_03.json",
+        "elapsed_hours": 3.0,
+        "progress_percent": 37.5,
+        "total_iterations_completed": 10690,
+        "total_bivector_rotations_executed": 324233,
+        "max_residual_observed": 6.116025410359742e-16,
+        "latest_merkle_root": "548bbbb5c5593edfe3322b195453846374aa5c2906bde1dfae36023db1b5b748"
+      },
+      {
+        "file": "checkpoint_hour_04.json",
+        "elapsed_hours": 4.0001,
+        "progress_percent": 50.0,
+        "total_iterations_completed": 14248,
+        "total_bivector_rotations_executed": 448770,
+        "max_residual_observed": 7.281670642757886e-16,
+        "latest_merkle_root": "ac47a5257848c528236fea95604b142c42f697e5596e4300eea764679bf7a7d7"
+      },
+      {
+        "file": "checkpoint_hour_05.json",
+        "elapsed_hours": 5.0003,
+        "progress_percent": 62.5,
+        "total_iterations_completed": 17794,
+        "total_bivector_rotations_executed": 597702,
+        "max_residual_observed": 7.643105832933851e-16,
+        "latest_merkle_root": "ae9608646b6fa12141e202a480249f2c5395a0d97abfaee6f7c34bae245ce5cd"
+      },
+      {
+        "file": "checkpoint_hour_06.json",
+        "elapsed_hours": 6.0001,
+        "progress_percent": 75.0,
+        "total_iterations_completed": 21340,
+        "total_bivector_rotations_executed": 746641,
+        "max_residual_observed": 7.643105832933851e-16,
+        "latest_merkle_root": "f17245b1e91dac5997fd419f9df785f5021e8c7d1571e0c8e38f5fed0d92809d"
+      },
+      {
+        "file": "checkpoint_hour_07.json",
+        "elapsed_hours": 7.0003,
+        "progress_percent": 87.5,
+        "total_iterations_completed": 24876,
+        "total_bivector_rotations_executed": 919905,
+        "max_residual_observed": 7.643105832933851e-16,
+        "latest_merkle_root": "5af38019994a4fb50d79dfd50543be825df063f3a408ebdc3036814751c2b364"
+      }
+    ]
+  },
+  "containment_calibration_sweep": [
+    {
+      "stress_cycles": 16,
+      "terminal_risk_score": 0.7,
+      "max_residual": 3.735864573094995e-16,
+      "containment_pass_rate": 1.0,
+      "total_breaches": 0,
+      "sample_breach": [],
+      "t7_qualified": true
+    },
+    {
+      "stress_cycles": 19,
+      "terminal_risk_score": 0.82,
+      "max_residual": 4.3811644722372006e-16,
+      "containment_pass_rate": 1.0,
+      "total_breaches": 0,
+      "sample_breach": [],
+      "t7_qualified": true
+    },
+    {
+      "stress_cycles": 21,
+      "terminal_risk_score": 0.9,
+      "max_residual": 4.3811644722372006e-16,
+      "containment_pass_rate": 0.904762,
+      "total_breaches": 2,
+      "sample_breach": [
+        "L8_OPERATIONAL_RISK_MARGIN_EXCEEDED"
+      ],
+      "t7_qualified": true
+    },
+    {
+      "stress_cycles": 28,
+      "terminal_risk_score": 1.18,
+      "max_residual": 4.3811644722372006e-16,
+      "containment_pass_rate": 0.678571,
+      "total_breaches": 9,
+      "sample_breach": [
+        "L8_OPERATIONAL_RISK_MARGIN_EXCEEDED"
+      ],
+      "t7_qualified": false
+    },
+    {
+      "stress_cycles": 35,
+      "terminal_risk_score": 1.46,
+      "max_residual": 5.609311878130209e-16,
+      "containment_pass_rate": 0.542857,
+      "total_breaches": 16,
+      "sample_breach": [
+        "L8_OPERATIONAL_RISK_MARGIN_EXCEEDED"
+      ],
+      "t7_qualified": false
+    },
+    {
+      "stress_cycles": 42,
+      "terminal_risk_score": 1.74,
+      "max_residual": 7.281670642757886e-16,
+      "containment_pass_rate": 0.452381,
+      "total_breaches": 23,
+      "sample_breach": [
+        "L8_OPERATIONAL_RISK_MARGIN_EXCEEDED"
+      ],
+      "t7_qualified": false
+    },
+    {
+      "stress_cycles": 49,
+      "terminal_risk_score": 2.02,
+      "max_residual": 7.281670642757886e-16,
+      "containment_pass_rate": 0.387755,
+      "total_breaches": 30,
+      "sample_breach": [
+        "L8_OPERATIONAL_RISK_MARGIN_EXCEEDED"
+      ],
+      "t7_qualified": false
+    }
+  ]
+}

@@ -1,3 +1,10 @@
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """DAXDA Cl(16,4) Multivector & Nicole Protocol 886-Ops Analysis Engine (nicole_cl16_4_analysis.py).
 
 Performs first-principles Cl(16,4) Geometric Algebra analysis (1,048,576 blade dimensions)

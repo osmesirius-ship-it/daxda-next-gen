@@ -1,3 +1,10 @@
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """
 Unit and regression tests for the DAXDA 13x13 Isomorphic Pyramid Matrix Benchmark Sandbox.
 Enforces that the runner sandbox cannot self-grade, and verifies all 169 matrix nodes pass.

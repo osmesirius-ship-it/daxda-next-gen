@@ -1,0 +1,411 @@
+{
+  "report_kind": "independent_phase_ii_validation",
+  "hermes_executed": false,
+  "source_forensics": {
+    "raw": {
+      "sha256": "473fc7c84312fadb4d1955bdf4102c0352354381593422dd0d6462d61f540ec6",
+      "utf8_bytes": 8605,
+      "token_count_script_rule": 1674,
+      "unique_casefolded_tokens_script_rule": 305,
+      "sentence_segments": 139,
+      "paragraphs_by_nonempty_line": 1
+    },
+    "wrapper_bytes": 151,
+    "occurrences": [
+      {
+        "bytes": 4227,
+        "sha256": "090f34001516c83e62b7f46a1e6b0ab2f75fdecf5f07bc2e0b0f9d8eee887f4d"
+      },
+      {
+        "bytes": 4227,
+        "sha256": "090f34001516c83e62b7f46a1e6b0ab2f75fdecf5f07bc2e0b0f9d8eee887f4d"
+      }
+    ],
+    "blocks_byte_identical": true,
+    "command_prefix_bytes": 148,
+    "passage": {
+      "sha256": "23c4f4d53b5b943f9b6c1ba45a8c3a07c2464d78be9dbb241e08193e857bcf5f",
+      "utf8_bytes": 4079,
+      "token_count_script_rule": 799,
+      "unique_casefolded_tokens": 278,
+      "token_count_unicode_letter_runs": 801,
+      "sentence_segments": 70,
+      "repeated_exact_sentences": []
+    },
+    "normalized_copy": {
+      "sha256": "fadfd17f907ed6eb65786b8dd833fc50c7e68807ba17775aff89145ce8641071",
+      "utf8_bytes": 4078,
+      "matches_collapsed_ascii_whitespace_transform": true
+    },
+    "tokenizer_reconciliation": "The script tokenizer keeps hyphenated compounds as one token; the Unicode-letter-run counter splits the two hyphenated forms three-cornered and blue-lit, producing 801 rather than 799."
+  },
+  "primary_text_witness": {
+    "source": "https://archive.org/download/the_emerald_tablets_of_thoth_202202/the_emerald_tablets_of_thoth_djvu.txt",
+    "sha256_downloaded_ocr_bytes": "b5541b445c4e25bd58fee565f4846eebb943c9ffe7a0c13286f924892d094b11",
+    "comparison": {
+      "source_url": "https://archive.org/download/the_emerald_tablets_of_thoth_202202/the_emerald_tablets_of_thoth_djvu.txt",
+      "phrase_presence_in_normalized_ocr": {
+        "Fill thou my body with Spirit of Light": true,
+        "Name them by name, I, the Seven": true,
+        "Untanas, Quertas, Chietal": true,
+        "Goyana, Huer": true,
+        "Semveta": true,
+        "Turn not thy face from the Light": true,
+        "Know, O man, thou art complex": true,
+        "Only through blood could they have formed being": true,
+        "the three-cornered pathway": true
+      },
+      "ordered_token_alignment": {
+        "tokenization": "Case-folded alphabetic tokens; hyphenated compounds split; SequenceMatcher matching blocks of at least eight tokens.",
+        "submitted_token_count": 801,
+        "witness_token_count": 23786,
+        "matched_tokens_in_reported_blocks": 468,
+        "submitted_token_coverage": 0.58427,
+        "blocks": [
+          {
+            "submitted_token_start": 16,
+            "witness_token_start": 10499,
+            "token_count": 44,
+            "text": "fill thou my body with spirit of light come from the flower that shines through the darkness come from the halls where the seven lords rule name them by name i the seven three four five and six seven eight nine by their names"
+          },
+          {
+            "submitted_token_start": 61,
+            "witness_token_start": 10543,
+            "token_count": 15,
+            "text": "call them to aid me free me and save me from the darkness of night"
+          },
+          {
+            "submitted_token_start": 94,
+            "witness_token_start": 10574,
+            "token_count": 54,
+            "text": "darkness and fill me with light know ye o man that when ye have done this ye shall be free from the fetters that bind ye cast off the bondage of the brothers of night see ye not that the names have the power to free by vibration the fetters that bind use them"
+          },
+          {
+            "submitted_token_start": 157,
+            "witness_token_start": 10637,
+            "token_count": 13,
+            "text": "he too may come forth from the night thou o man art thy"
+          },
+          {
+            "submitted_token_start": 171,
+            "witness_token_start": 10652,
+            "token_count": 13,
+            "text": "helper let him not lie in the bondage of night now unto thee"
+          },
+          {
+            "submitted_token_start": 185,
+            "witness_token_start": 10665,
+            "token_count": 26,
+            "text": "give my magic take it and dwell on the pathway of light light unto thee life unto thee sun may thou be on the cycle above"
+          },
+          {
+            "submitted_token_start": 219,
+            "witness_token_start": 12039,
+            "token_count": 15,
+            "text": "this wisdom free may ye be o man living in light and in brightness turn"
+          },
+          {
+            "submitted_token_start": 235,
+            "witness_token_start": 12055,
+            "token_count": 34,
+            "text": "thy face from the light thy soul dwells in realms of brightness ye are a child of the light turn thy thoughts inward not outward find thou the light soul within know that thou"
+          },
+          {
+            "submitted_token_start": 294,
+            "witness_token_start": 12114,
+            "token_count": 16,
+            "text": "one with the cosmos a flame and a child of the light now to thee give"
+          },
+          {
+            "submitted_token_start": 315,
+            "witness_token_start": 12134,
+            "token_count": 9,
+            "text": "thought turn away know that the brightness flows through"
+          },
+          {
+            "submitted_token_start": 345,
+            "witness_token_start": 12167,
+            "token_count": 13,
+            "text": "soul in tune with the light take ye this wisdom and heed it"
+          },
+          {
+            "submitted_token_start": 381,
+            "witness_token_start": 12490,
+            "token_count": 33,
+            "text": "light search ye the mysteries of earth's heart learn of the law that exists holding the stars in their balance by the force of the primordial mist seek ye the flame of the"
+          },
+          {
+            "submitted_token_start": 416,
+            "witness_token_start": 12526,
+            "token_count": 32,
+            "text": "bathe in the glare of its flame follow the three cornered pathway until thou too art a flame speak thou in words without voice to those who dwell down below enter the"
+          },
+          {
+            "submitted_token_start": 450,
+            "witness_token_start": 12559,
+            "token_count": 14,
+            "text": "temple and bathe in the fire of all life know o man thou art"
+          },
+          {
+            "submitted_token_start": 466,
+            "witness_token_start": 12574,
+            "token_count": 8,
+            "text": "a being of earth and of fire let"
+          },
+          {
+            "submitted_token_start": 475,
+            "witness_token_start": 12583,
+            "token_count": 29,
+            "text": "flame shine out brightly be thou only the fire wisdom is hidden in darkness when lit by the flame of the soul find thou the wisdom and be light"
+          },
+          {
+            "submitted_token_start": 514,
+            "witness_token_start": 12622,
+            "token_count": 11,
+            "text": "ever more wisdom find it in the heart of the flame"
+          },
+          {
+            "submitted_token_start": 541,
+            "witness_token_start": 12648,
+            "token_count": 14,
+            "text": "wisdom list to my voice and obey tear open the veils of the darkness"
+          },
+          {
+            "submitted_token_start": 564,
+            "witness_token_start": 12670,
+            "token_count": 14,
+            "text": "ancient atlantis speak of the days of the kingdom of shadows speak of the"
+          },
+          {
+            "submitted_token_start": 579,
+            "witness_token_start": 12685,
+            "token_count": 8,
+            "text": "of the children of shadows out of the"
+          },
+          {
+            "submitted_token_start": 600,
+            "witness_token_start": 12710,
+            "token_count": 13,
+            "text": "great power far in the past before atlantis existed men there were who"
+          },
+          {
+            "submitted_token_start": 665,
+            "witness_token_start": 12785,
+            "token_count": 12,
+            "text": "below to the place whence they came but some there were who"
+          },
+          {
+            "submitted_token_start": 773,
+            "witness_token_start": 12924,
+            "token_count": 28,
+            "text": "but know ye the masters were mighty in magic able to lift the veil from the face of the serpent able to send him back to his place"
+          }
+        ],
+        "interpretation_limit": "This is ordered lexical corroboration, not a sentence-by-sentence proof of exact copying; OCR omissions, edits, and common phrasing affect the alignment."
+      },
+      "submitted_to_witness_name_comparison": [
+        {
+          "submitted": "Untanis",
+          "digitized_witness": "Untanas",
+          "levenshtein_distance": 1,
+          "max_length_normalized_similarity": 0.857143
+        },
+        {
+          "submitted": "quertus",
+          "digitized_witness": "Quertas",
+          "levenshtein_distance": 1,
+          "max_length_normalized_similarity": 0.857143
+        },
+        {
+          "submitted": "siete",
+          "digitized_witness": "Chietal",
+          "levenshtein_distance": 4,
+          "max_length_normalized_similarity": 0.428571
+        },
+        {
+          "submitted": "Goyana",
+          "digitized_witness": "Goyana",
+          "levenshtein_distance": 0,
+          "max_length_normalized_similarity": 1.0
+        },
+        {
+          "submitted": "puerta",
+          "digitized_witness": "Huertal",
+          "levenshtein_distance": 2,
+          "max_length_normalized_similarity": 0.714286
+        },
+        {
+          "submitted": "simfeta",
+          "digitized_witness": "Semveta",
+          "levenshtein_distance": 2,
+          "max_length_normalized_similarity": 0.714286
+        },
+        {
+          "submitted": "ardal",
+          "digitized_witness": "Ardal",
+          "levenshtein_distance": 0,
+          "max_length_normalized_similarity": 1.0
+        }
+      ],
+      "mean_normalized_string_similarity": 0.795918,
+      "limits": [
+        "Phrase presence in an OCR derivative is textual corroboration, not proof that the supplied variants were caused by speech recognition.",
+        "The seven target forms are treated as a positional comparison; the spelling differences alone do not establish an audio mechanism.",
+        "The digitized witness is not demonstrated to be the exact edition or transcript source used by the investigator."
+      ],
+      "edition_assessment": {
+        "digitized_witness": "Internet Archive item the_emerald_tablets_of_thoth_202202, OCR derivative of a 48-page scanned text",
+        "published_date_of_this_witness": "not established by item metadata",
+        "secondary_bibliographic_claim": "Some secondary references list a Doreal 1930 edition, while other scholarship treats the publication chronology as uncertain.",
+        "textual_scope": [
+          "Tablet VI: The Key of Magic (invocation and seven names)",
+          "Tablet VII: The Seven Lords (light passage)",
+          "Tablet VIII: The Key of Mysteries (Earth/fire/Atlantis passage)"
+        ]
+      }
+    }
+  },
+  "number_analysis": {
+    "literal_number_token_counts": {
+      "one": 3,
+      "two": 0,
+      "three": 2,
+      "four": 1,
+      "five": 1,
+      "six": 1,
+      "seven": 3,
+      "eight": 1,
+      "nine": 1,
+      "siete": 1
+    },
+    "three_to_nine": {
+      "sequence": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "count": 7,
+      "sum": 42,
+      "mean": 6.0,
+      "difference_between_adjacent_terms": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "3_plus_4_plus_5_pythagorean_identity": true,
+      "group_sums": [
+        12,
+        30
+      ]
+    },
+    "interpretation": "The digitized Tablet VII explicitly identifies Three through Nine as the cycles from which the Seven descend. In the submitted wording, I is best read as the speaker in context, not a numeral. The passage does not state that 1 and 2 are reserved for Unity and Duality."
+  },
+  "geometric_control": {
+    "feature_definition": "Exact replication of the provided Phase I script's seven ratios, including its hard-coded constant historical axis and hand-picked garbled-substring list.",
+    "observed_split": {
+      "left_sentences": 54,
+      "right_sentences": 16,
+      "left_vector": [
+        0.36428571428571427,
+        0.1111111111111111,
+        0.9259259259259259,
+        0.7090909090909091,
+        0.9629629629629629,
+        1.0,
+        0.7962962962962963
+      ],
+      "right_vector": [
+        0.4811715481171548,
+        0.0,
+        0.3125,
+        0.0,
+        0.875,
+        1.0,
+        0.3125
+      ],
+      "angle_degrees": 31.125663987741,
+      "top_bivector_coefficients": [
+        [
+          "e46",
+          0.7090909090909091
+        ],
+        [
+          "e45",
+          0.6204545454545455
+        ],
+        [
+          "e36",
+          0.6134259259259259
+        ],
+        [
+          "e35",
+          0.5092592592592593
+        ],
+        [
+          "e67",
+          -0.4837962962962963
+        ],
+        [
+          "e57",
+          -0.39583333333333337
+        ],
+        [
+          "e14",
+          -0.3411943704830734
+        ],
+        [
+          "e13",
+          -0.3316899255053021
+        ]
+      ]
+    },
+    "axis_ablation_angles_degrees": {
+      "drop_constant_historical_axis": 35.538189512150424,
+      "drop_hand_coded_fidelity_axis": 30.635555172121112,
+      "drop_both_axes": 36.77005789564413
+    },
+    "random_partition_control": {
+      "seed": 20261213,
+      "permutations": 10000,
+      "preserved": "the exact 70-sentence inventory and 54/16 group sizes; sentence order within each sampled group remains original",
+      "angle_quantiles_degrees": {
+        "0": 2.4369883989514776,
+        "0.01": 4.778185136746943,
+        "0.05": 5.7650304675203285,
+        "0.1": 6.352450094020523,
+        "0.25": 7.388482323844744,
+        "0.5": 8.812403177810845,
+        "0.75": 10.57095129853299,
+        "0.9": 12.530095753745467,
+        "0.95": 13.815115567567114,
+        "0.99": 16.732037285362434,
+        "1": 25.383562684066668
+      },
+      "observed_angle_at_or_above_count": 0,
+      "empirical_upper_tail_fraction": 0.0,
+      "interpretation_limit": "This is a conditional descriptive control, not a confirmatory p-value: the boundary, feature sets, and hand-coded fidelity axis were chosen after inspecting the text, and sentences are not exchangeable under a literary narrative."
+    },
+    "geometric_limit": "The bivector coefficients are consequences of the chosen feature coordinates and split. Rotor norm/grade invariance is generic Cl(7,0) algebra, not passage-specific evidence."
+  },
+  "conclusions": {
+    "confirmed": [
+      "The archived raw corpus contains two byte-identical command-plus-passage blocks.",
+      "The 3-through-9 sequence is explicitly present in Doreal's digitized Tablet VII.",
+      "The submitted seven unusual forms align positionally with seven spellings in the digitized Tablet VI invocation, with variants.",
+      "The submitted wording is a modified/transcribed excerpt drawing on Tablets VI, VII, and VIII."
+    ],
+    "not_confirmed": [
+      "That the variants were specifically caused by automatic speech recognition; no audio or transcript provenance is available.",
+      "That 1 and 2 are assigned to Unity/Duality in this text.",
+      "That the reported Cl(7,0) angle or Spin(7) invariance is a hidden or text-specific physical invariant.",
+      "That the digitized witness is the exact print edition used by the investigator."
+    ]
+  }
+}

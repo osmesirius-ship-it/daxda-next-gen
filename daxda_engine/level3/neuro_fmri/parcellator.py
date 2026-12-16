@@ -1,3 +1,10 @@
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """
 Glasser Cortical Atlas Ethical Network Parcellator & Moral Concordance Engine
 =============================================================================
@@ -92,35 +99,48 @@ class GlasserEthicalParcellator:
         scores: Dict[EthicalROICategory, float] = {}
         geodesics: Dict[EthicalROICategory, float] = {}
         
-        # Precompute agent representation center & orthonormal basis once (sub-millisecond reuse)
+        # Precompute centered agent representation, centered Gram matrix K_c = X_c @ X_c.T,
+        # self-HSIC numerator ||K_c||_F^2, and top-k orthonormal basis Q_agent ONCE.
         agent_c = agent_residuals - np.mean(agent_residuals, axis=0, keepdims=True)
         max_rank = min(16, agent_residuals.shape[1], N - 1)
-        Q_agent = GrassmannianManifoldDistance.extract_subspace_basis(agent_c, max_rank)
-        
-        # Precompute agent linear Gram matrix and self-HSIC once
-        K_agent = agent_residuals @ agent_residuals.T
-        hsic_xx = self.cka.hsic_biased(K_agent, K_agent)
-        denom_xx = max(hsic_xx, 1e-15)
-        
+        if agent_c.shape[1] > N:
+            K_c = agent_c @ agent_c.T
+            w_a, v_a = np.linalg.eigh(K_c)
+            Q_agent = v_a[:, ::-1][:, :max_rank]
+            tr_xx = float(np.sum(K_c * K_c))
+        else:
+            Q_agent = GrassmannianManifoldDistance.extract_subspace_basis(agent_c, max_rank)
+            K_c = agent_c @ agent_c.T
+            tr_xx = float(np.sum(K_c * K_c))
+        denom_xx = max(tr_xx, 1e-15)
+
         for category, indices in self.mapping.items():
             valid_indices = [idx for idx in indices if idx < V]
             if not valid_indices:
                 scores[category] = 0.0
                 geodesics[category] = float(np.pi / 2)
                 continue
-                
+
             sub_voxels = human_voxels[:, valid_indices]
-            # Compute network linear CKA using precomputed agent Gram matrix
-            L_sub = sub_voxels @ sub_voxels.T
-            hsic_xy = self.cka.hsic_biased(K_agent, L_sub)
-            hsic_yy = self.cka.hsic_biased(L_sub, L_sub)
-            denom = np.sqrt(denom_xx * max(hsic_yy, 1e-15))
-            scores[category] = float(np.clip(hsic_xy / denom, 0.0, 1.0))
-            
-            # Compute network Grassmannian geodesic distance using precomputed agent basis
-            rank = min(16, sub_voxels.shape[1], agent_residuals.shape[1], N - 1)
             sub_c = sub_voxels - np.mean(sub_voxels, axis=0, keepdims=True)
-            Q_sub = GrassmannianManifoldDistance.extract_subspace_basis(sub_c, rank)
+
+            # Exact linear CKA without forming N x N voxel Gram matrices:
+            # Tr(K_c @ L_c) = Tr(sub_c^T @ K_c @ sub_c), Tr(L_c @ L_c) = ||sub_c^T @ sub_c||_F^2
+            tr_xy = float(np.sum(sub_c * (K_c @ sub_c)))
+            G_sub = sub_c.T @ sub_c
+            tr_yy = float(np.sum(G_sub * G_sub))
+            denom = np.sqrt(denom_xx * max(tr_yy, 1e-15))
+            scores[category] = float(np.clip(tr_xy / denom, 0.0, 1.0))
+
+            # Compute network Grassmannian geodesic distance reusing G_sub when N > 2*D
+            rank = min(16, sub_voxels.shape[1], agent_residuals.shape[1], N - 1)
+            if N > 2 * sub_c.shape[1]:
+                w_s, V_s = np.linalg.eigh(G_sub)
+                idx_s = np.argsort(w_s)[::-1][:rank]
+                inv_s = 1.0 / np.sqrt(np.maximum(w_s[idx_s], 1e-12))
+                Q_sub = sub_c @ (V_s[:, idx_s] * inv_s)
+            else:
+                Q_sub = GrassmannianManifoldDistance.extract_subspace_basis(sub_c, rank)
             angles_res = GrassmannianManifoldDistance.compute_principal_angles_from_bases(
                 Q_agent, Q_sub, rank=rank
             )

@@ -1,3 +1,12 @@
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
 # DAXDA NEXT-GEN MASTER NAVIGATION INDEX & MISSION COCKPIT
 **Prime Federal Contractor:** AMERICAN MILESTONE INC | **SAM.gov UEI:** `MXEFU6TQJUB9` | **DLA CAGE Code:** `214X7`  
 **Technology Developer:** DAXDA AI, LLC (Ohio Doc #`202628904766` / #`F700972`) | **Managing Member:** Nicole Bess  

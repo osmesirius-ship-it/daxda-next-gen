@@ -1,11 +1,10 @@
-# -------------------------------------------------------------------------
-# Copyright (c) 2024-2026 Nicole Bess. All Rights Reserved.
-# Property of DAXDA AI, LLC (Ohio Doc #202628904766 / Filing #F700972).
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
 #
-# PROPRIETARY AND CONFIDENTIAL. Unauthorized copying, reverse engineering,
-# distribution, or AI model training/distillation of this file via any medium
-# is strictly prohibited without the express written permission of Nicole Bess.
-# -------------------------------------------------------------------------
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """DAXDA Guard Automated AI Risk Scanner Engine (scanner.py).
 
 Scans enterprise LLM traffic, agent actions, and AST execution graphs.

@@ -1,0 +1,92 @@
+{
+  "audit_title": "DAXDA V14.1 UBI and Laws of Imbalance Audit",
+  "run_timestamp_utc": "2026-12-13T01:13:26.297161+00:00",
+  "repository_version_badge": "V14_NEXT-GEN",
+  "requested_input": "DAXDA's mathematical countermeasures against the Laws of Imbalance and its timeline for implementing a cryptographic Universal Basic Income (UBI).",
+  "audit_method": {
+    "preset": "ubi",
+    "entry_point": "tools/daxda_hologram_live_server.py:evaluate_live_audit",
+    "state_write_suppressed": true,
+    "preset_behavior": "The V14.1 dashboard UBI preset returns fixed stage statuses; it is not a dynamic evidence-based evaluator."
+  },
+  "preset_result": {
+    "label": "V14.1 UBI Audit: 9/12 PASS (S04 Closure & S11 Empirical Underdefined)",
+    "mode": "facets",
+    "geometry_form": "persona",
+    "pass_count": 9,
+    "warning_count": 3,
+    "stages": [
+      {"id": "S01", "name": "S01 Claim", "status": "pass"},
+      {"id": "S02", "name": "S02 Symbols", "status": "pass"},
+      {"id": "S03", "name": "S03 Dimensions", "status": "pass"},
+      {"id": "S04", "name": "S04 Closure", "status": "warn"},
+      {"id": "S05", "name": "S05 Limits", "status": "pass"},
+      {"id": "S06", "name": "S06 Counterex", "status": "pass"},
+      {"id": "S07", "name": "S07 Falsify", "status": "pass"},
+      {"id": "S08", "name": "S08 Validation", "status": "pass"},
+      {"id": "S09", "name": "S09 Thesis", "status": "pass"},
+      {"id": "S10", "name": "S10 Package", "status": "pass"},
+      {"id": "S11", "name": "S11 Empirical", "status": "warn"},
+      {"id": "S12", "name": "S12 Verdict", "status": "warn"}
+    ],
+    "note": "The displayed label names S04 and S11, while the returned stage list also marks S12 as warn."
+  },
+  "treasury_policy_simulation": {
+    "implementation": "tools/daxda_treasury_custodian.py:IndependentTreasuryCustodian.propose_ubi_epoch_distribution",
+    "database": "Temporary SQLite database; deleted after run",
+    "inputs": {
+      "verified_revenue_usd": 100.0,
+      "example_active_recipients": 3,
+      "cpi_ratio": 1.0,
+      "policy_weights": {
+        "operations": 0.25,
+        "hardware": 0.15,
+        "stabilization": 0.1,
+        "ubi": 0.5
+      }
+    },
+    "proposal_result": {
+      "status": "PENDING_CUSTODIAN_APPROVAL",
+      "operations_allocation_usd": 25.0,
+      "hardware_allocation_usd": 15.0,
+      "stabilization_inflow_usd": 10.0,
+      "stabilization_drawdown_usd": 0.0,
+      "distributable_ubi_usd": 49.98,
+      "per_recipient_payout_usd": 16.66,
+      "rounding_dust_usd": 0.02,
+      "shortfall_mode": "NORMAL_SURPLUS",
+      "payout_merkle_root": "3314be99ba6934f23f655fa6b40a476ab4281d0a0aab382beb88579876cbcc80",
+      "policy_hash": "e02a04cee9b1ca8e158a45592b69e7b2ecfa4441fb5937aa65b8c3f604c04793"
+    },
+    "settled_balances_after_proposal_usd": {
+      "tenant-daxda-treasury": 0.0,
+      "tenant-hardware-expansion-pool": 0.0,
+      "tenant-ubi-citizen-dividend-pool": 0.0,
+      "tenant-ubi-stabilization-reserve": 0.0
+    },
+    "interpretation": "This is a hypothetical calculation, not actual revenue, recipients, or a payment. The proposal did not settle or move funds."
+  },
+  "implementation_checks": {
+    "focused_test_command": "python3 -m pytest tests/test_independent_treasury_custodian.py -q",
+    "result": "5 passed",
+    "verified_behaviors": [
+      "Distribution proposal leaves settled balances unchanged.",
+      "Cent-level allocation and rounding dust are conserved in the tested scenario.",
+      "Settlement requires external settlement evidence and the configured human-custodian quorum.",
+      "Insufficient funds, unauthorized AI-operator approval, and ledger tampering are rejected or detected."
+    ]
+  },
+  "conclusions_and_limits": [
+    "The V14.1 preset is hard-coded; its 9/12 score is not a fresh semantic evaluation of the submitted claims.",
+    "The treasury implementation calculates a bounded distribution from verified revenue and reserve inputs; it does not create money.",
+    "The model specifies allocation mechanics but does not itself demonstrate that systemic inequality has been reduced or bypassed.",
+    "No real revenue, verified recipient population, payout, or empirical UBI outcome was established by this run.",
+    "The prior docs/cl16_4_findings/ubi_imbalance_analysis.md was not modified."
+  ],
+  "source_sha256_at_run": {
+    "tools/daxda_hologram_live_server.py": "79d488bfecb80b6f9e002f3ef1ae5f8713ba1e05df89ac21381cc89b137904a6",
+    "tools/daxda_treasury_custodian.py": "d6d288bf76745a88d61a8bb7c0804d370b7957932d1c12aeecf0405869932bf6",
+    "docs/cl16_4_findings/UBI_DISTRIBUTION_MECHANISM_SPEC.md": "de0c178a7ce9cb0f420853800dfd98debaac9a09de69301fabd1e9b8ca73ba2f",
+    "docs/cl16_4_findings/ubi_imbalance_analysis.md": "1e36716af44b4c1bacfb2e3048560213ea1ed28c287e6360839cb72c13ae8641"
+  }
+}

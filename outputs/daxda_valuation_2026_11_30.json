@@ -1,0 +1,862 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-11-30T19:05:10.592173+00:00",
+  "entity": "DAXDA AI, LLC / DAXDA Technologies",
+  "founder": "Nicole Bess",
+  "prime_federal_partner": "AMERICAN MILESTONE INC (UEI: MXEFU6TQJUB9 | CAGE: 214X7)",
+  "workspace_evidence": {
+    "codebase_breakdown": {
+      "daxda_engine": {
+        "exists": true,
+        "code_files": 216,
+        "code_loc": 32418,
+        "doc_files": 2,
+        "doc_loc": 9643
+      },
+      "daxda_guard": {
+        "exists": true,
+        "code_files": 73,
+        "code_loc": 16001,
+        "doc_files": 9,
+        "doc_loc": 3683
+      },
+      "tools": {
+        "exists": true,
+        "code_files": 102,
+        "code_loc": 34498,
+        "doc_files": 0,
+        "doc_loc": 0
+      },
+      "tests": {
+        "exists": true,
+        "code_files": 96,
+        "code_loc": 15089,
+        "doc_files": 0,
+        "doc_loc": 0
+      },
+      "apps": {
+        "exists": true,
+        "code_files": 10,
+        "code_loc": 1706,
+        "doc_files": 6,
+        "doc_loc": 2428
+      },
+      "DUVAST_01": {
+        "exists": true,
+        "code_files": 22,
+        "code_loc": 3043,
+        "doc_files": 91,
+        "doc_loc": 2993
+      },
+      "DUVAST_01_v14_harness": {
+        "exists": true,
+        "code_files": 16,
+        "code_loc": 2913,
+        "doc_files": 101,
+        "doc_loc": 3722
+      },
+      "observer_intelligence": {
+        "exists": true,
+        "code_files": 19,
+        "code_loc": 5515,
+        "doc_files": 115,
+        "doc_loc": 19032
+      },
+      "manifold_RAID": {
+        "exists": true,
+        "code_files": 5,
+        "code_loc": 935,
+        "doc_files": 13,
+        "doc_loc": 2382
+      },
+      "DAXDA_PARADOX_ATLAS": {
+        "exists": true,
+        "code_files": 19,
+        "code_loc": 7721,
+        "doc_files": 35,
+        "doc_loc": 57286
+      },
+      "CL16_4_COASTAL_PROTECTION": {
+        "exists": true,
+        "code_files": 2,
+        "code_loc": 1713,
+        "doc_files": 3,
+        "doc_loc": 10613
+      },
+      "CL16_4_TRANSMUTATION_ANALYSIS": {
+        "exists": true,
+        "code_files": 1,
+        "code_loc": 801,
+        "doc_files": 3,
+        "doc_loc": 1608
+      },
+      "CL16_4_DA13_SYMBOLIC_OVERLAY_ANALYSIS": {
+        "exists": true,
+        "code_files": 4,
+        "code_loc": 991,
+        "doc_files": 5,
+        "doc_loc": 2150
+      }
+    },
+    "codebase_totals": {
+      "authored_code_files": 585,
+      "authored_code_loc": 123344,
+      "core_runtime_loc": 94116,
+      "core_test_loc": 15089
+    },
+    "pytest": {
+      "collected_tests": 715,
+      "collection_errors": 2,
+      "summary_line": "715 tests collected, 2 errors in 1.25s",
+      "returncode": 2
+    },
+    "billing_ledger": {
+      "exists": true,
+      "tenants_count": 8,
+      "active_api_keys": 4,
+      "metered_usage_calls": 4,
+      "metered_usage_usd": 0.0032,
+      "invoices_by_status": [
+        {
+          "status": "ISSUED",
+          "count": 27,
+          "total_usd": 57504.0
+        }
+      ],
+      "invoices_by_counterparty": [
+        {
+          "company_name": "DAXDA Enterprise Client",
+          "customer_email": "enterprise@daxda.ia",
+          "status": "ISSUED",
+          "count": 7,
+          "total_usd": 40004.0
+        },
+        {
+          "company_name": "io.net, Inc.",
+          "customer_email": "compute-billing@io.net",
+          "status": "ISSUED",
+          "count": 5,
+          "total_usd": 6250.0
+        },
+        {
+          "company_name": "OpenTensor Foundation (Bittensor)",
+          "customer_email": "invoices@opentensor.ai",
+          "status": "ISSUED",
+          "count": 5,
+          "total_usd": 4250.0
+        },
+        {
+          "company_name": "Overclock Labs / Akash Network Foundation",
+          "customer_email": "billing@akash.network",
+          "status": "ISSUED",
+          "count": 5,
+          "total_usd": 3750.0
+        },
+        {
+          "company_name": "Render Network Foundation",
+          "customer_email": "billing@rendernetwork.com",
+          "status": "ISSUED",
+          "count": 5,
+          "total_usd": 3250.0
+        }
+      ],
+      "invoices_simulated_or_null_stripe_id": {
+        "count": 5,
+        "total_usd": 32002.4
+      },
+      "invoices_live_stripe_issued_unpaid": {
+        "count": 22,
+        "total_usd": 25501.6
+      },
+      "invoices_paid": {
+        "count": 0,
+        "total_usd": 0.0
+      },
+      "deposits": [
+        {
+          "provider": "DEPIN_BROKER_SETTLEMENT",
+          "status": "CONFIRMED",
+          "count": 6,
+          "total_usd": 1900.95
+        },
+        {
+          "provider": "STRIPE",
+          "status": "CONFIRMED",
+          "count": 3,
+          "total_usd": 150.0
+        },
+        {
+          "provider": "STRIPE_PAYOUT_DISPATCH",
+          "status": "SETTLED_TO_FINANCIAL_ACCOUNT",
+          "count": 6,
+          "total_usd": -1900.95
+        },
+        {
+          "provider": "WELCOME_CREDIT",
+          "status": "CONFIRMED",
+          "count": 1,
+          "total_usd": 5.0
+        }
+      ],
+      "depin_sweeps": {
+        "count": 5,
+        "gross_reward_usd": 1264.01,
+        "physical_ops_swept": 202241000
+      },
+      "payout_destinations": [
+        {
+          "owner_name": "Nicole Bess",
+          "destination_type": "STRIPE_FINANCIAL_ACCOUNT",
+          "status": "LINKED_ACTIVE"
+        },
+        {
+          "owner_name": "Nicole Bess",
+          "destination_type": "BITCOIN_ON_CHAIN_WALLET",
+          "status": "LINKED_ACTIVE"
+        },
+        {
+          "owner_name": "Nicholas Hartman (AMERICAN MILESTONE INC)",
+          "destination_type": "FEDERAL_PARTNER_CAGE_UEI",
+          "status": "LINKED_ACTIVE"
+        }
+      ],
+      "gaap_verified_external_arr_usd": 0.0,
+      "revenue_classification": "PRE_REVENUE_PRE_AWARD"
+    },
+    "federal_manifest": {
+      "exists": true,
+      "readiness_score": 100.0,
+      "prime_entity": "AMERICAN MILESTONE INC",
+      "uei": "MXEFU6TQJUB9",
+      "cage_code": "214X7",
+      "tech_entity": "DAXDA AI, LLC",
+      "ohio_doc": "202628904766",
+      "ohio_filing": "F700972",
+      "artifacts_total": 14,
+      "artifacts_present": 14
+    },
+    "duvast_01_latest": {
+      "exists": true,
+      "report_file": "DUVAST-20261130-115915_report.json",
+      "session_id": "DUVAST-20261130-115915",
+      "timestamp_utc": "2026-11-30T11:59:17.723375+00:00",
+      "v14_operation_count": 886,
+      "total_tests_run": 31,
+      "total_passed": 31,
+      "mandatory_invariants_passed": true,
+      "final_session_state": "RELEASED",
+      "final_verdict": "RELEASE"
+    },
+    "duvast_v14_harness": {
+      "exists": true,
+      "session_id": "DUVAST-2DDFEA3C0D60",
+      "generated_utc": "2026-11-24T16:42:49.888415+00:00",
+      "final_status": "RELEASED",
+      "tests_executed": 80,
+      "passed": 80,
+      "failed": 0
+    },
+    "fleet_telemetry": {
+      "exists": true,
+      "status": "ACTIVE_100_PERCENT_UPTIME",
+      "uptime_seconds": 227018,
+      "cycles_completed": 54529,
+      "agents_active": 14,
+      "metrics": {
+        "invariants_tested": 827883,
+        "invariants_passed": 788460,
+        "pass_rate_percent": 95.24,
+        "null_vector_dissipations": 78846,
+        "adversarial_escapes": 0,
+        "avg_cycle_latency_ms": 873.78,
+        "estimated_throughput_ops_sec": 107680.0
+      },
+      "last_updated_utc": "2026-11-30T19:05:03.359588+00:00"
+    },
+    "ip_artifacts": {
+      "patent_specs_count": 3,
+      "patent_specs": [
+        {
+          "name": "PATENT_SPEC_1_INFERENCE_TIME_GEOMETRIC_GOVERNANCE.md",
+          "size_bytes": 28861
+        },
+        {
+          "name": "PATENT_SPEC_2_4D_MANIFOLD_TOPOLOGICAL_FAILURE_PREDICTION.md",
+          "size_bytes": 21179
+        },
+        {
+          "name": "PATENT_SPEC_3_CRYPTOGRAPHIC_ACTUATOR_AND_DISTRIBUTED_CONSENSUS.md",
+          "size_bytes": 16232
+        }
+      ],
+      "usco_deposit_exists": true,
+      "usco_deposit_bytes": 106041
+    }
+  },
+  "methodologies": {
+    "1_replacement_cost_floor": {
+      "methodology": "Replacement Cost Floor (Asset Approach)",
+      "subsystems": [
+        {
+          "component": "Core Geometric Algebra & Protocol Kernels (Cl(7,0)/Cl(16,4), 886-Op Nicole, C++/CUDA/Python)",
+          "bear_usd": 850000,
+          "base_usd": 1350000,
+          "bull_usd": 2000000,
+          "basis": "Senior applied mathematician + systems/SIMD engineers (12-24 eng-months loaded)"
+        },
+        {
+          "component": "DAXDA Guard PEP, Billing/Stripe/DePIN Infrastructure & Runtime",
+          "bear_usd": 450000,
+          "base_usd": 750000,
+          "bull_usd": 1150000,
+          "basis": "Core engine + guard + tools (94,116 LOC across authored modules)"
+        },
+        {
+          "component": "DUVAST-01 Verification Oracle, Harness & 715-Test Automated Suite",
+          "bear_usd": 400000,
+          "base_usd": 650000,
+          "bull_usd": 950000,
+          "basis": "Independent Cl(7,0) oracle, state machine, 15,089 LOC test suite"
+        },
+        {
+          "component": "NASA Analog Client, Space Academy Curriculum (1,800 MP), Observer & Solar Ark Offline",
+          "bear_usd": 300000,
+          "base_usd": 500000,
+          "bull_usd": 800000,
+          "basis": "Domain engineering, NASA-STD-3001 firewall, EO 14423 14-course curriculum & HTML cockpits"
+        },
+        {
+          "component": "Patent Specifications (3 Families), USCO Deposit & 14 Federal/DARPA/SBIR Packages",
+          "bear_usd": 400000,
+          "base_usd": 650000,
+          "bull_usd": 950000,
+          "basis": "Patent counsel equivalent drafting + 8 federal/DARPA proposals + SAM/CAGE integration"
+        },
+        {
+          "component": "MS Remyelination In-Silico Discovery Campaign & Clinical/FDA/Grant Dossiers",
+          "bear_usd": 250000,
+          "base_usd": 400000,
+          "bull_usd": 650000,
+          "basis": "216-hr campaign, Investigator Brochure, CTD Module 2, NMSS & CMWF LOIs"
+        }
+      ],
+      "bear_usd": 2650000,
+      "base_usd": 4300000,
+      "bull_usd": 6500000
+    },
+    "2_market_comps_scorecard": {
+      "methodology": "Market Comparables & VC Scorecard (Market Approach)",
+      "ma_comparables": [
+        {
+          "company": "Protect AI",
+          "acquirer": "Palo Alto Networks",
+          "date": "Mid-2025",
+          "deal_value_usd": 600000000,
+          "note": "Reported $500M-$700M (~$634M-$700M); $109M raised; $400M prior Series B"
+        },
+        {
+          "company": "Robust Intelligence",
+          "acquirer": "Cisco",
+          "date": "Sep 2024",
+          "deal_value_usd": 400000000,
+          "note": "$400M acquisition; $44M raised; AI validation & firewall"
+        },
+        {
+          "company": "Lakera",
+          "acquirer": "Check Point",
+          "date": "Oct 2025",
+          "deal_value_usd": 300000000,
+          "note": "~$300M estimated; $30M raised; prompt-injection guardrails"
+        },
+        {
+          "company": "CalypsoAI",
+          "acquirer": "F5 Networks",
+          "date": "Sep 2025",
+          "deal_value_usd": 180000000,
+          "note": "$180M all-cash ($145.2M net cash SEC); $43M raised; DoD + inference guardrails"
+        }
+      ],
+      "venture_benchmarks": {
+        "ai_security_seed_post_money_median_range_usd": [
+          30000000,
+          45000000
+        ],
+        "ai_series_a_pre_money_median_usd": 60300000,
+        "peer_pre_money_anchor_usd": 30000000
+      },
+      "scorecard_factors": [
+        {
+          "factor": "Core Technology, Deterministic Math Moat & Verification (Cl(7,0)/Cl(16,4), DUVAST-01)",
+          "weight": 0.25,
+          "bear_mult": 1.0,
+          "base_mult": 1.25,
+          "bull_mult": 1.5,
+          "rationale": "Stronger algorithmic differentiation & deterministic latency (<0.35ms) than stochastic guardrail wrappers."
+        },
+        {
+          "factor": "IP Assets & Patent Defensibility",
+          "weight": 0.15,
+          "bear_mult": 0.55,
+          "base_mult": 0.75,
+          "bull_mult": 1.0,
+          "rationale": "3 full patent specs & USCO code deposit prepared, but USPTO filing/prosecution receipts pending."
+        },
+        {
+          "factor": "Federal/Defense Pipeline & Contracting Vehicle (SAM.gov Prime Partner)",
+          "weight": 0.2,
+          "bear_mult": 0.65,
+          "base_mult": 0.95,
+          "bull_mult": 1.25,
+          "rationale": "Active SAM/CAGE prime (American Milestone Inc), 14/14 certified artifacts, $26.3M-$31.9M DARPA/USSA pipeline."
+        },
+        {
+          "factor": "Commercial Traction & Audited GAAP Revenue",
+          "weight": 0.2,
+          "bear_mult": 0.05,
+          "base_mult": 0.15,
+          "bull_mult": 0.3,
+          "rationale": "$0 audited external revenue; $57.5k issued unpaid invoices; $0.0032 metered test calls."
+        },
+        {
+          "factor": "Team Depth, Corporate Structure & Key-Person Risk",
+          "weight": 0.1,
+          "bear_mult": 0.3,
+          "base_mult": 0.45,
+          "bull_mult": 0.65,
+          "rationale": "Single-founder architecture; no hired exec/sales team yet; Ohio LLC + SS-4 EIN pending vs Delaware C-Corp."
+        },
+        {
+          "factor": "Independent Third-Party Verification & Wet-Lab Proof",
+          "weight": 0.1,
+          "bear_mult": 0.25,
+          "base_mult": 0.4,
+          "bull_mult": 0.65,
+          "rationale": "Self-hosted DUVAST passes 31/31 & 80/80, but external red-team audit & MS rat study pending."
+        }
+      ],
+      "composite_multipliers": {
+        "bear": 0.5275,
+        "base": 0.73,
+        "bull": 0.965
+      },
+      "bear_usd": 15825000,
+      "base_usd": 21900000,
+      "bull_usd": 28950000
+    },
+    "3_sotp_rnpv": {
+      "methodology": "Risk-Adjusted Sum-of-the-Parts (rNPV / Pipeline SOTP)",
+      "pillar_a": {
+        "name": "Pillar A: Core Commercial AI Governance & Defense PEP Platform",
+        "bear_usd": 4000000,
+        "base_usd": 7500000,
+        "bull_usd": 12000000,
+        "note": "Standalone IP & commercial enterprise option value (EU AI Act, NIST AI 200-2, Cloud PEP)."
+      },
+      "pillar_b": {
+        "name": "Pillar B: Federal / DARPA / Space Academy Non-Dilutive Pipeline",
+        "subcontract_capture_rate": 0.85,
+        "equity_value_multipliers": {
+          "bear": 1.5,
+          "base": 1.75,
+          "bull": 2.0
+        },
+        "gross_pipeline_base_usd": 26270000,
+        "gross_pipeline_ceiling_usd": 31920000,
+        "programs": [
+          {
+            "id": "DARPA-PA-26-02-02",
+            "name": "DARPA QBI Stage A (FTQC Decoding)",
+            "gross_usd": 485000,
+            "p_bear": 0.12,
+            "p_base": 0.25,
+            "p_bull": 0.45,
+            "ev_bear_usd": 74205,
+            "ev_base_usd": 180359,
+            "ev_bull_usd": 371025
+          },
+          {
+            "id": "DARPA-BAA-I2O",
+            "name": "DARPA BAA AI Governance (ANSR / GARD)",
+            "gross_usd": 6500000,
+            "p_bear": 0.04,
+            "p_base": 0.1,
+            "p_bull": 0.2,
+            "ev_bear_usd": 331500,
+            "ev_base_usd": 966875,
+            "ev_bull_usd": 2210000
+          },
+          {
+            "id": "USSA-APEP-T1",
+            "name": "USSA APEP Pilot Tranche 1 (NASA HERA/CHAPEA)",
+            "gross_usd": 485000,
+            "p_bear": 0.1,
+            "p_base": 0.2,
+            "p_bull": 0.35,
+            "ev_bear_usd": 61838,
+            "ev_base_usd": 144288,
+            "ev_bull_usd": 288575
+          },
+          {
+            "id": "USSA-APEP-T2",
+            "name": "USSA APEP Pilot Tranche 2 (Cadet Cohort)",
+            "gross_usd": 2450000,
+            "p_bear": 0.04,
+            "p_base": 0.1,
+            "p_bull": 0.2,
+            "ev_bear_usd": 124950,
+            "ev_base_usd": 364438,
+            "ev_bull_usd": 833000
+          },
+          {
+            "id": "DPA27BZ02-DV001",
+            "name": "DARPA SBIR M01: HYPER-CAP (Ph I + II)",
+            "gross_usd": 2000000,
+            "p_bear": 0.08,
+            "p_base": 0.15,
+            "p_bull": 0.3,
+            "ev_bear_usd": 204000,
+            "ev_base_usd": 446250,
+            "ev_bull_usd": 1020000
+          },
+          {
+            "id": "DPA27BZ02-DV002",
+            "name": "DARPA SBIR M02: AMCOM-DI (Ph I + II)",
+            "gross_usd": 2000000,
+            "p_bear": 0.08,
+            "p_base": 0.15,
+            "p_bull": 0.3,
+            "ev_bear_usd": 204000,
+            "ev_base_usd": 446250,
+            "ev_bull_usd": 1020000
+          },
+          {
+            "id": "DPA27BZ02-DV003",
+            "name": "DARPA SBIR M03: Human Universal Remote",
+            "gross_usd": 2000000,
+            "p_bear": 0.06,
+            "p_base": 0.12,
+            "p_bull": 0.25,
+            "ev_bear_usd": 153000,
+            "ev_base_usd": 357000,
+            "ev_bull_usd": 850000
+          },
+          {
+            "id": "DARPA-SN-27-15",
+            "name": "DARPA Laguna BTO (D2F Solo TA2; $8.5M Ceiling)",
+            "gross_usd": 2850000,
+            "p_bear": 0.08,
+            "p_base": 0.18,
+            "p_bull": 0.35,
+            "ev_bear_usd": 290700,
+            "ev_base_usd": 763088,
+            "ev_bull_usd": 1695750
+          },
+          {
+            "id": "DARPA-PA-27-02",
+            "name": "DARPA Protein Palace MXO (TEC-RAM)",
+            "gross_usd": 7500000,
+            "p_bear": 0.03,
+            "p_base": 0.08,
+            "p_bull": 0.16,
+            "ev_bear_usd": 286875,
+            "ev_base_usd": 892500,
+            "ev_bull_usd": 2040000
+          }
+        ],
+        "bear_usd": 1731068,
+        "base_usd": 4561048,
+        "bull_usd": 10328350
+      },
+      "pillar_c": {
+        "name": "Pillar C: MS Remyelination Discovery Asset (MS-REF-GEN-0231) & Grants",
+        "pre_in_vivo_ip_option": {
+          "bear_usd": 500000,
+          "base_usd": 1500000,
+          "bull_usd": 3500000
+        },
+        "grants": [
+          {
+            "id": "NMSS-FF",
+            "name": "NMSS Fast Forward Rat Study LOI (Core $295k / Exp $390k)",
+            "gross_usd": 295000,
+            "p_bear": 0.1,
+            "p_base": 0.2,
+            "p_bull": 0.35,
+            "ev_bear_usd": 33925,
+            "ev_base_usd": 73750,
+            "ev_bull_usd": 144550
+          },
+          {
+            "id": "CMWF-MS",
+            "name": "Commonwealth Fund LOI (Core $4.85M / Exp $8.50M Net)",
+            "gross_usd": 4850000,
+            "p_bear": 0.03,
+            "p_base": 0.08,
+            "p_bull": 0.15,
+            "ev_bear_usd": 167325,
+            "ev_base_usd": 485000,
+            "ev_bull_usd": 1018500
+          }
+        ],
+        "gross_grants_core_usd": 5145000,
+        "gross_grants_expanded_usd": 8890000,
+        "bear_usd": 701250,
+        "base_usd": 2058750,
+        "bull_usd": 4663050,
+        "post_in_vivo_poc_step_up_note": "If NMSS rat LPC study confirms in-vivo g-ratio & VEP restoration, asset value steps up to $15M-$50M+ licensing/spin-out range."
+      },
+      "pillar_d": {
+        "name": "Pillar D: Applied Ecosystem & Archival IP (Solar Ark, Paradox Atlas, Cl(16,4) Coastal/Transmutation)",
+        "bear_usd": 400000,
+        "base_usd": 1000000,
+        "bull_usd": 2000000
+      },
+      "bear_usd": 6832318,
+      "base_usd": 15119798,
+      "bull_usd": 28991400
+    },
+    "4_venture_dcf": {
+      "methodology": "Venture-Discounted 5-Year DCF (FY2027-FY2031)",
+      "scenarios": {
+        "bear": {
+          "realization": 0.2,
+          "wacc": 0.45,
+          "term_ebitda_mult": 6.0,
+          "survival_prob": 0.35,
+          "yearly_projections": [
+            {
+              "year": 2027,
+              "adj_arr_usd": 480000,
+              "adj_fcf_usd": -725000,
+              "pv_fcf_usd": -500000
+            },
+            {
+              "year": 2028,
+              "adj_arr_usd": 1880000,
+              "adj_fcf_usd": 90000,
+              "pv_fcf_usd": 42806
+            },
+            {
+              "year": 2029,
+              "adj_arr_usd": 5720000,
+              "adj_fcf_usd": 1160000,
+              "pv_fcf_usd": 380499
+            },
+            {
+              "year": 2030,
+              "adj_arr_usd": 13680000,
+              "adj_fcf_usd": 3700000,
+              "pv_fcf_usd": 837008
+            },
+            {
+              "year": 2031,
+              "adj_arr_usd": 28400000,
+              "adj_fcf_usd": 8840000,
+              "pv_fcf_usd": 1379152
+            }
+          ],
+          "pv_fcfs_usd": 2139466,
+          "y5_adj_ebitda_usd": 11060000,
+          "terminal_value_usd": 66360000,
+          "pv_terminal_usd": 10353004,
+          "unadjusted_ev_usd": 12492470,
+          "risk_adjusted_ev_usd": 4372364
+        },
+        "base": {
+          "realization": 0.45,
+          "wacc": 0.35,
+          "term_ebitda_mult": 9.0,
+          "survival_prob": 0.55,
+          "yearly_projections": [
+            {
+              "year": 2027,
+              "adj_arr_usd": 1080000,
+              "adj_fcf_usd": -725000,
+              "pv_fcf_usd": -537037
+            },
+            {
+              "year": 2028,
+              "adj_arr_usd": 4230000,
+              "adj_fcf_usd": 202500,
+              "pv_fcf_usd": 111111
+            },
+            {
+              "year": 2029,
+              "adj_arr_usd": 12870000,
+              "adj_fcf_usd": 2610000,
+              "pv_fcf_usd": 1060814
+            },
+            {
+              "year": 2030,
+              "adj_arr_usd": 30780000,
+              "adj_fcf_usd": 8325000,
+              "pv_fcf_usd": 2506393
+            },
+            {
+              "year": 2031,
+              "adj_arr_usd": 63900000,
+              "adj_fcf_usd": 19890000,
+              "pv_fcf_usd": 4435739
+            }
+          ],
+          "pv_fcfs_usd": 7577020,
+          "y5_adj_ebitda_usd": 24885000,
+          "terminal_value_usd": 223965000,
+          "pv_terminal_usd": 49947219,
+          "unadjusted_ev_usd": 57524239,
+          "risk_adjusted_ev_usd": 31638331
+        },
+        "bull": {
+          "realization": 0.8,
+          "wacc": 0.28,
+          "term_ebitda_mult": 12.0,
+          "survival_prob": 0.75,
+          "yearly_projections": [
+            {
+              "year": 2027,
+              "adj_arr_usd": 1920000,
+              "adj_fcf_usd": -1160000,
+              "pv_fcf_usd": -906250
+            },
+            {
+              "year": 2028,
+              "adj_arr_usd": 7520000,
+              "adj_fcf_usd": 360000,
+              "pv_fcf_usd": 219727
+            },
+            {
+              "year": 2029,
+              "adj_arr_usd": 22880000,
+              "adj_fcf_usd": 4640000,
+              "pv_fcf_usd": 2212524
+            },
+            {
+              "year": 2030,
+              "adj_arr_usd": 54720000,
+              "adj_fcf_usd": 14800000,
+              "pv_fcf_usd": 5513430
+            },
+            {
+              "year": 2031,
+              "adj_arr_usd": 113600000,
+              "adj_fcf_usd": 35360000,
+              "pv_fcf_usd": 10291114
+            }
+          ],
+          "pv_fcfs_usd": 17330545,
+          "y5_adj_ebitda_usd": 44240000,
+          "terminal_value_usd": 530880000,
+          "pv_terminal_usd": 154506415,
+          "unadjusted_ev_usd": 171836960,
+          "risk_adjusted_ev_usd": 128877720
+        }
+      },
+      "bear_usd": 4372364,
+      "base_usd": 31638331,
+      "bull_usd": 128877720
+    },
+    "5_historical_and_sovereign_reconciliation": {
+      "oct_2026_seed_audit": {
+        "business_plan_teaser": {
+          "raise_usd": 3500000,
+          "pre_money_usd": 14500000,
+          "post_money_usd": 18000000,
+          "stated_equity_pct": 17.5,
+          "actual_math_equity_pct": 19.44,
+          "note": "Arithmetic mismatch in Oct teaser/memo: $3.5M / $18.0M = 19.44%, not 17.50%."
+        },
+        "cap_table_model": {
+          "raise_usd": 3500000,
+          "pre_money_usd": 16500000,
+          "post_money_usd": 20000000,
+          "share_price_usd": 1.45,
+          "total_shares": 13793103,
+          "seed_shares": 2413793,
+          "actual_math_equity_pct": 17.5,
+          "note": "Exact arithmetic match: $3.5M / $20.0M = 17.50% (13,793,103 * $1.45 = $20.0M)."
+        }
+      },
+      "nov_27_2026_sovereign_schedule": {
+        "minority_integration_allocation_usd": 33000000,
+        "minority_economic_pct": 17.5,
+        "minority_voting_pct": 8.75,
+        "founder_voting_pct": 91.25,
+        "implied_post_money_usd": 188571428.57,
+        "implied_pre_money_usd": 155571428.57,
+        "classification": "STRATEGIC_SOVEREIGN_ASK_NOT_CURRENT_PRE_REVENUE_VC_CLEARING_PRICE"
+      },
+      "sovereign_buyout_option_1_5b": {
+        "nominal_total_usd": 1500000000.0,
+        "schedule": "$115M/yr for FY2027-FY2038 + $120M in FY2039 ($5M Y13 reconciliation)",
+        "present_value_by_discount_rate": {
+          "5%": 1082912500.27,
+          "8%": 910772722.91,
+          "10%": 818334285.2,
+          "12%": 739853938.74,
+          "15%": 642874539.66
+        },
+        "risk_adjusted_pv_at_10pct_and_5pct_prob": 40916714.26,
+        "risk_adjusted_pv_at_10pct_and_10pct_prob": 81833428.52
+      }
+    }
+  },
+  "blended_valuation_summary": {
+    "valuation_date": "2026-11-30",
+    "basis": "Pre-Money Fair Market Enterprise Value (100% DAXDA AI, LLC / DAXDA Technologies)",
+    "weights": {
+      "market_comps_scorecard": 0.35,
+      "sotp_rnpv": 0.3,
+      "venture_dcf": 0.25,
+      "replacement_cost_floor": 0.1
+    },
+    "blended_fair_market_value_usd": {
+      "bear": 8946536,
+      "base": 20540522,
+      "bull": 51699350
+    },
+    "comparison_vs_oct_2026_cap_table_pre_money_usd": 16500000,
+    "base_uplift_vs_oct_2026_pct": 24.49,
+    "milestone_step_up_ladder": [
+      {
+        "stage": "Stage 0 (Today - Nov 30, 2026): Pre-Revenue, Self-Verified Tech & Federal Readiness",
+        "pre_money_range_usd": [
+          8946536,
+          51699350
+        ],
+        "midpoint_usd": 20540522
+      },
+      {
+        "stage": "Stage 1 (30-90 Days): USPTO Provisionals Filed + USCO Registered + 1st DARPA Award ($485k-$2.85M)",
+        "pre_money_range_usd": [
+          28000000,
+          45000000
+        ],
+        "midpoint_usd": 36500000
+      },
+      {
+        "stage": "Stage 2 (6-12 Mos): $1.5M-$3.0M Contracted ARR / NASA SAA Live + Independent Red-Team Audit",
+        "pre_money_range_usd": [
+          55000000,
+          85000000
+        ],
+        "midpoint_usd": 70000000
+      },
+      {
+        "stage": "Stage 3 (12-18 Mos): Series A Scale ($8M-$10M ARR) + MS-REF-GEN-0231 Rat In-Vivo PoC",
+        "pre_money_range_usd": [
+          120000000,
+          200000000
+        ],
+        "midpoint_usd": 160000000
+      },
+      {
+        "stage": "Stage 4 (Strategic / Sovereign): Hyperscaler M&A or Sovereign Buyout Path",
+        "pre_money_range_usd": [
+          300000000,
+          1500000000
+        ],
+        "midpoint_usd": 600000000
+      }
+    ]
+  }
+}

@@ -1,3 +1,12 @@
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
 # daxda-next-gen — Documentation Index
 
 Welcome to the documentation hub for **`daxda-next-gen`**. All technical specifications, federal compliance dossiers, aerospace/defense proposals, independent audits, and architectural guides are organized below.
@@ -45,7 +54,8 @@ Critical, transparent engineering audits evaluating mathematical formalisms, spa
 
 - [`architecture/`](architecture/) — Sovereign deployment spec, latency benchmark report, $Cl(16,4)$ zero-day analysis, and preregistrations.
 - [`cl16_4/`](cl16_4/) & [`cl16_4_findings/`](cl16_4_findings/) — $Cl(16,4)$ algebra specifications and experimental findings.
-- [`chrono/`](chrono/) — 4D/5D temporal coordinate specifications.
+- [`epistemic_horizon_cl16_4/README.md`](epistemic_horizon_cl16_4/README.md) & [`CL16_4_EPISTEMIC_HORIZON_COMPENDIUM.html`](epistemic_horizon_cl16_4/CL16_4_EPISTEMIC_HORIZON_COMPENDIUM.html) — 15 individual $Cl(16,4)$ epistemic-horizon & scientific audit reports (`Q01`–`Q15`).
+- [`chrono/`](chrono/) — 4D/5D temporal coordinate specifications + [`chrono/GLOBAL_UNIVERSAL_CLOCK_SYNCHRONIZATION_DASHBOARD.html`](chrono/GLOBAL_UNIVERSAL_CLOCK_SYNCHRONIZATION_DASHBOARD.html) & [`.md`](chrono/GLOBAL_UNIVERSAL_CLOCK_SYNCHRONIZATION_REPORT.md) (6-Continent Universal Optical Clock Synchronization benchmark).
 - [`containment/`](containment/) — Fail-closed containment gate architecture and adversarial test specs.
 - [`da13_validator/`](da13_validator/) — DA13 distributed validator scoring & cluster specifications.
 - [`unified/`](unified/), [`level2/`](level2/), [`level3/`](level3/) — Subsystem architecture guides across recursion levels.

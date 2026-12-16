@@ -1,3 +1,10 @@
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """
 DA13 Authentication & Authorization Middleware
 ==============================================
@@ -104,6 +111,79 @@ class AuthMiddleware:
         signing_input = f"{header_b64}.{payload_b64}".encode("utf-8")
         signature = hmac.new(secret_value, signing_input, hashlib.sha256).digest()
         return f"{header_b64}.{payload_b64}.{cls._b64url_encode(signature)}"
+
+    @classmethod
+    def issue_pqc_jwt_token(
+        cls,
+        client_id: str,
+        role: UserRole,
+        secret_key: bytes,
+        algorithm: str = "ML-DSA-65",
+        ttl_seconds: int = 3600,
+    ) -> str:
+        """Signs a post-quantum JWT using NIST FIPS 204 (ML-DSA-65 by default)."""
+        from daxda_guard.pqc_crypto import sign_message
+
+        issued_at = int(time.time())
+        header = {"alg": algorithm, "typ": "JWT", "pqc": "NIST-FIPS-204"}
+        payload = {
+            "sub": client_id,
+            "role": role.value if isinstance(role, UserRole) else str(role),
+            "iat": issued_at,
+            "exp": issued_at + ttl_seconds,
+        }
+        header_b64 = cls._b64url_encode(json.dumps(header, separators=(",", ":"), sort_keys=True).encode("utf-8"))
+        payload_b64 = cls._b64url_encode(json.dumps(payload, separators=(",", ":"), sort_keys=True).encode("utf-8"))
+        signing_input = f"{header_b64}.{payload_b64}".encode("utf-8")
+        signature = sign_message(secret_key, signing_input, algorithm=algorithm)
+        return f"{header_b64}.{payload_b64}.{cls._b64url_encode(signature)}"
+
+    def authenticate_pqc_jwt(
+        self,
+        token: Optional[str],
+        public_key: bytes,
+        algorithm: str = "ML-DSA-65",
+    ) -> Optional[ClientContext]:
+        """Verifies a NIST FIPS 204 (ML-DSA) JWT and returns the associated client context."""
+        if not token:
+            return None
+        token = token.strip()
+        if token.lower().startswith("bearer "):
+            token = token[7:].strip()
+
+        parts = token.split(".")
+        if len(parts) != 3:
+            return None
+
+        header_b64, payload_b64, sig_b64 = parts
+        try:
+            from daxda_guard.pqc_crypto import verify_signature
+
+            header = json.loads(base64.urlsafe_b64decode((header_b64 + "=" * (-len(header_b64) % 4)).encode("utf-8")))
+            if header.get("alg") != algorithm:
+                return None
+            sig_bytes = base64.urlsafe_b64decode((sig_b64 + "=" * (-len(sig_b64) % 4)).encode("utf-8"))
+            signing_input = f"{header_b64}.{payload_b64}".encode("utf-8")
+            if not verify_signature(public_key, signing_input, sig_bytes, algorithm=algorithm):
+                return None
+            payload = json.loads(base64.urlsafe_b64decode((payload_b64 + "=" * (-len(payload_b64) % 4)).encode("utf-8")))
+        except (TypeError, ValueError, KeyError):
+            return None
+
+        exp = payload.get("exp")
+        if exp is not None and int(exp) < time.time():
+            return None
+
+        client_id = payload.get("sub") or "anonymous-guest"
+        role_name = payload.get("role", "validator")
+        try:
+            role = UserRole(role_name.lower())
+        except ValueError:
+            role = UserRole.VALIDATOR
+
+        if client_id not in self.clients:
+            self.clients[client_id] = ClientContext(client_id=client_id, role=role)
+        return self.clients[client_id]
 
     def authenticate_jwt(self, token: Optional[str]) -> Optional[ClientContext]:
         """Verifies an HS256 JWT and returns the associated client context."""

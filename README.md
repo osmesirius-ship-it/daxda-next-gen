@@ -1,3 +1,12 @@
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
 <p align="center">
   <img src="assets/branding/daxda_logo.jpg" width="220" alt="DAXDA Evil Eye Logo"/>
 </p>
@@ -52,6 +61,8 @@ Every claim that enters the pipeline is extracted, challenged, attacked, stress-
 This is not a language model. This is a **governing intelligence** — an 886-operation mathematical watchman that stands between the raw inference of frontier AI and the decisions of human beings.
 
 > *Built on Clifford Geometric Algebra $Cl(16,4) \longrightarrow Cl(32,8) \longrightarrow Cl(64,16) \longrightarrow Cl(128,32)$ — spanning from 1,048,576 discrete blade states to 160-dimensional non-Abelian topological anyon manifolds.*
+>
+> **Post-Quantum & Execution Order Standard:** DAXDA Guard natively supports **NIST FIPS 204 (`ML-DSA-65`)**, **NIST FIPS 203 (`ML-KEM-768`)**, and **NIST FIPS 202 (`SHA3-512`)** via the native C `pqcrypto` backend (`daxda_guard/pqc_crypto.py`). In all integrated deployments, **DAXDA Guard ALWAYS executes first, ahead of Observer Intelligence (OI) / Aetheris** (`daxda_guard/oi_bridge.py`).
 
 ---
 

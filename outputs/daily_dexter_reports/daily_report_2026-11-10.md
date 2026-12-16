@@ -1,3 +1,12 @@
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
 # DAXDA.IA — Daily Operations & Governance Report
 **Date:** `2026-11-10` | **Generated:** `2026-11-10 20:41:23 UTC`  
 **Commander Agent:** Dexter (Chief Invariant Architect & PEP Orchestrator)  

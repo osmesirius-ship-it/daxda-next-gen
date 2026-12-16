@@ -1,0 +1,79 @@
+{
+  "Catalog": "AWS",
+  "ClientToken": "daxda-careflow-cds-ace-hackathon-sept-2026-001",
+  "Origin": "Partner Referral",
+  "OpportunityType": "Net New Business",
+  "NationalSecurity": "No",
+  "PartnerOpportunityIdentifier": "DAXDA-CAREFLOW-CDS-2026-001",
+  "PrimaryNeedsFromAws": [
+    "Co-Sell - Architectural Validation",
+    "Co-Sell - Technical Consultation",
+    "Co-Sell - Deal Support"
+  ],
+  "Customer": {
+    "Account": {
+      "CompanyName": "MetroHealth Regional Care System & Pharmacy Network",
+      "Industry": "Healthcare",
+      "WebsiteUrl": "https://metrohealth-regional-demo.org",
+      "Address": {
+        "City": "Seattle",
+        "StateOrRegion": "Washington",
+        "PostalCode": "98101",
+        "CountryCode": "US"
+      }
+    }
+  },
+  "Project": {
+    "Title": "DAXDA CareFlow CDS - Omnichannel Healthcare Agent",
+    "DeliveryModels": [
+      "SaaS or PaaS",
+      "Professional Services"
+    ],
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "CustomerBusinessProblem": "MetroHealth Regional Care System & Pharmacy Network faces a 42% prescription non-adherence rate, $4.2M in annual uncollected prescription copays, 68% patient abandonment of unmonitored SMS reminders, and patient portal login friction. DAXDA CareFlow CDS replaces static notification blasts with an autonomous omnichannel healthcare conversational agent powered by Amazon Bedrock AgentCore and AWS Communication Developer Services (AWS End User Messaging SMS, RCS, WhatsApp, and Amazon SES), preserving continuous context across all channels with Amazon DynamoDB and HIPAA-compliant S3 Object Lock audit vaults.",
+    "ExpectedCustomerSpend": [
+      {
+        "Amount": "12500",
+        "CurrencyCode": "USD",
+        "Frequency": "Monthly",
+        "TargetCompany": "AWS"
+      }
+    ],
+    "SalesActivities": [
+      "Initialized discussions with customer",
+      "Customer has shown interest in solution",
+      "Conducted POC / Demo"
+    ],
+    "AdditionalComments": "AWS Services: EUM (SMS, RCS, WhatsApp), SES, Bedrock AgentCore (Claude 3.5 Sonnet), DynamoDB, S3, CloudWatch. Support: AWS CDS/HLS joint discovery, EUM WhatsApp WABA & RCS verification review, Marketplace CPPO."
+  },
+  "Marketing": {
+    "CampaignName": "AWS CDS Agentic AI Hackathon -Sept. 2026",
+    "Source": "Marketing Activity",
+    "Channels": [
+      "Virtual Event"
+    ],
+    "AwsFundingUsed": "No"
+  },
+  "SoftwareRevenue": {
+    "DeliveryModel": "Subscription",
+    "Value": {
+      "Amount": "180000",
+      "CurrencyCode": "USD"
+    },
+    "EffectiveDate": "2027-03-31",
+    "ExpirationDate": "2028-03-31"
+  },
+  "LifeCycle": {
+    "Stage": "Qualified",
+    "TargetCloseDate": "2027-03-31",
+    "NextSteps": "Schedule joint customer discovery call with AWS CDS and HLS specialists and complete technical validation for EUM WhatsApp WABA and carrier RCS brand verification."
+  },
+  "OpportunityTeam": [
+    {
+      "Email": "osmesirius@gmail.com",
+      "FirstName": "Nicole",
+      "LastName": "Bess",
+      "BusinessTitle": "OpportunityOwner"
+    }
+  ]
+}

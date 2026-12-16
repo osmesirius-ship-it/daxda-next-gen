@@ -1,3 +1,12 @@
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
 # [BOUNTY-SOLUTION] #1: Cl(16,4) Hypercombinatorial Governance Engine — $8,000
 
 **Bounty**: [`docs/BOUNTY_DAXDA_CLENGINE.md`](file:///Users/user/daxda%20next%20gen/DAXDA-NEXTGEN/daxda-next-gen/docs/BOUNTY_DAXDA_CLENGINE.md)  

@@ -1,3 +1,12 @@
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
 # [BOUNTY SOLUTION REPORT] DAXDA 5D+ Non-Linear Temporal Manifolds & Quantum Causal Loop Harmonization – Chrono-Synchronicity Mapping
 
 **Bounty Target**: [`BOUNTY_DAXDA_L2_5D_CHRONO.md`](../../bounties/level2/BOUNTY_DAXDA_L2_5D_CHRONO.md)  

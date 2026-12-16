@@ -1,3 +1,12 @@
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
 # Devpost Submission Details
 
 **Hackathon**: AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon  
@@ -13,7 +22,7 @@
 | :--- | :--- |
 | **Project Title** | DAXDA CareFlow CDS |
 | **Participant / Partner** | DAXDA AI Inc. (AWS Partner Network) |
-| **Primary Contact** | `dexter@daxda.ai` |
+| **Primary Contact** |  Osmesirius@gmail.com` |
 | **AWS Partner Central ACE Campaign Code** | `AWS CDS Agentic AI Hackathon -Sept. 2026` |
 | **License** | Apache License 2.0 (Open Source) |
 | **Repository URL** | Public GitHub / GitLab: `https://github.com/daxda-ai/daxda-careflow-cds` |

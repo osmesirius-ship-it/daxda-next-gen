@@ -1,8 +1,8 @@
 {
-  "cycle_timestamp": "2026-10-11T20:00:03.995827",
+  "cycle_timestamp": "2026-12-09T01:46:50.646130",
   "engine": "Clifford Geometric Algebra Cl(16,4)",
   "blade_dimensions": 1048576,
-  "git_commit": "bf41fed7f86b2551d2ad27b45224dbc55d238af9",
+  "git_commit": "cad17a5b0d8ea5748d3f39ce1933336e1f4903dd",
   "git_branch": "main",
   "total_proposals_evaluated": 5,
   "passed_proposals": 3,
@@ -25,7 +25,7 @@
       "memory_compression_ratio": "4.0x"
     }
   },
-  "cycle_duration_ms": 4.659,
+  "cycle_duration_ms": 3.602,
   "results": [
     {
       "proposal_name": "Lyapunov Stability Metric Adjustment",
@@ -33,10 +33,10 @@
       "expected": "PASS",
       "actual_outcome": "PASS",
       "success": true,
-      "request_id": "407afebf7210191b",
-      "cert_hash": "58ad002b81c1fabd",
+      "request_id": "04b65bf2e318d798",
+      "cert_hash": "c9b3edfe5502ee36",
       "score": 0.8571428571428571,
-      "time_ms": 0.05948799980615149,
+      "time_ms": 0.04522400558926165,
       "applied_state": {
         "status": "APPLIED",
         "weight": 0.8875,
@@ -49,10 +49,10 @@
       "expected": "PASS",
       "actual_outcome": "PASS",
       "success": true,
-      "request_id": "f5f5c10c76cd9154",
-      "cert_hash": "bf584b545e7d4841",
+      "request_id": "48821cfd222d7a91",
+      "cert_hash": "ebfba68a4878472e",
       "score": 0.8571428571428571,
-      "time_ms": 0.02675299992915825,
+      "time_ms": 0.017512007616460323,
       "applied_state": {
         "status": "APPLIED",
         "ewc_coefficient": 0.82,
@@ -65,10 +65,10 @@
       "expected": "PASS",
       "actual_outcome": "PASS",
       "success": true,
-      "request_id": "d3c3558acc4068c3",
-      "cert_hash": "2076e34e52e020fe",
+      "request_id": "4fb22b6f736566ff",
+      "cert_hash": "239f916cb6171ac1",
       "score": 0.8571428571428571,
-      "time_ms": 0.02050400007647113,
+      "time_ms": 0.01591700129210949,
       "applied_state": {
         "status": "APPLIED",
         "precision": "INT8_QUANTIZED",

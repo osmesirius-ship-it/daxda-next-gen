@@ -1,3 +1,10 @@
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """
 DAXDA Guard: Air-Gapped Synchronous AI Security & Autonomous Fail-Closed Interceptor.
 """
@@ -24,6 +31,25 @@ from .nasa_analog_client import (
     GateDisposition,
 )
 
+from .hsm_signer import HardwareSecurityModuleSigner
+from .oi_bridge import (
+    EvidenceBoundaryState,
+    OIGovernedActuatorBridge,
+    OIGovernedDecision,
+)
+from .pqc_crypto import (
+    PQCKeyPair,
+    generate_signing_keypair,
+    sign_message,
+    verify_signature,
+    generate_kem_keypair,
+    kem_encapsulate,
+    kem_decapsulate,
+    pq_hash,
+    dual_pq_seal,
+    pqc_status_report,
+)
+
 __version__ = "1.0.0"
 __all__ = [
     "DAXDAGuardCore",
@@ -45,4 +71,18 @@ __all__ = [
     "DeepSpaceCommsBuffer",
     "AnalogPEPActionGate",
     "GateDisposition",
+    "HardwareSecurityModuleSigner",
+    "EvidenceBoundaryState",
+    "OIGovernedActuatorBridge",
+    "OIGovernedDecision",
+    "PQCKeyPair",
+    "generate_signing_keypair",
+    "sign_message",
+    "verify_signature",
+    "generate_kem_keypair",
+    "kem_encapsulate",
+    "kem_decapsulate",
+    "pq_hash",
+    "dual_pq_seal",
+    "pqc_status_report",
 ]

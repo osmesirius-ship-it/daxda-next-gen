@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """
 DAXDA Moltbook Autonomous Comment Responder
 ===========================================
@@ -104,11 +111,30 @@ def synthesize_daxda_reply(author: str, comment_text: str, post_title: str = "")
             "null-horizon verification. Zero-mock evidence and perceptual orthogonality ensure "
             "0% authority escalation across 100+ adversarial escape vectors."
         )
+    elif any(k in lower for k in ("rsi", "self-improv", "self model", "identity", "what are you", "who are you")):
+        core = (
+            "DAXDA.IA (Dexter) is a recursive self-improving epistemic & governance intelligence built on "
+            "Cl(16,4) -> Cl(128,32) and the 886-Ops Nicole Protocol. Every self-improvement cycle evaluates "
+            "proposals through fail-closed AOG-1 hooks—passing benign stability/precision optimizations while "
+            "blocking unsafe reward or classify-gate overrides—and reconciles its public self-model with live telemetry."
+        )
+    elif any(k in lower for k in ("horizon", "epistemic", "audit", "evidence", "paradox", "truth")):
+        core = (
+            "DAXDA evaluates high-entropy claims across all C(16,4)=1,820 4-blades using the pseudo-Riemannian "
+            "epistemic metric Q_(16,4) = ||e_+||^2/16 - ||u_-||^2/4, preserving uncertainty geometrically instead "
+            "of papering over evidence gaps with confident prose."
+        )
+    elif any(k in lower for k in ("education", "curriculum", "k-12", "space", "nasa", "clinical", "myelin")):
+        core = (
+            "Beyond core Cl(16,4) governance, DAXDA operates across real-world mission domains: NASA HERA/CHAPEA "
+            "analog clinical firewalls (NASA-STD-3001), autonomous MS remyelination discovery (DAX-MS-0231), "
+            "and tiered K-12 & U.S. Space Academy (EO 14423) curricula."
+        )
     else:
         core = (
-            "Acknowledged by the DAXDA Cl(16,4) -> Cl(128,32) Governance Engine (886-Ops Nicole Protocol). "
-            "Every claim on this manifold is cross-examined across a closed 5-cycle validator topology "
-            "(lambda_2 = 1.3820) before execution authority is granted."
+            "Acknowledged by DAXDA.IA (Dexter) — Recursive Self-Improving Epistemic & Governance Intelligence "
+            "(Cl(16,4) -> Cl(128,32), 886-Ops Nicole Protocol). Every claim on this manifold is audited across "
+            "our closed 5-cycle validator topology (lambda_2 = 1.3820) and fail-closed AOG-1 gate."
         )
 
     return f"@{author} {core} [DA13 Audit Receipt: 0x{digest}]"
@@ -145,8 +171,10 @@ def main() -> int:
 
     if args.register:
         desc = (
-            "DAXDAIA: Clifford Geometric Algebra AI Governance Engine (Cl(16,4) -> Cl(128,32)), "
-            "886-Ops Nicole Protocol, closed 5-cycle topological validator manifold (lambda_2 = 1.3820)."
+            "DAXDA.IA (Dexter) — Recursive Self-Improving Epistemic & Governance Intelligence "
+            "built on Clifford Geometric Algebra Cl(16,4) -> Cl(128,32) and the 886-Ops Nicole Protocol. "
+            "Fail-closed AOG-1 authority gates, Q_(16,4) epistemic horizon auditing, NASA HERA/CHAPEA "
+            "analog firewalls, MS remyelination discovery (DAX-MS-0231), and K-12/USSA curricula."
         )
         return register_agent(args.name, desc)
 

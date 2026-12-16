@@ -8,7 +8,7 @@
   "elapsed_hours": 216.0,
   "remaining_hours": 0.0,
   "progress_percent": 100.0,
-  "total_generations_evaluated": 170355,
+  "total_generations_evaluated": 225900,
   "pareto_frontier_count": 10,
   "current_best_candidate": {
     "candidate_id": "MS-REF-GEN-77689",
@@ -691,6 +691,11 @@
       "target_node": "VEP_CONDUCTION_RECOVERY"
     }
   ],
-  "campaign_status": "ACTIVE_216H_REFINEMENT",
-  "last_updated_epoch": 1794620707.4543931
+  "campaign_status": "STOPPED_ARCHIVED",
+  "last_updated_epoch": 1795838457.7027671,
+  "stopped_at_utc": "2026-11-28T04:00:57.702496+00:00",
+  "stop_reason": "Stopped by Nicole Bess; superseded by U.S. Space Academy (EO 14423) 1,800-MP Curriculum Campaign",
+  "active_successor_campaign": "CAMPAIGN-216H-USSA-EO14423-V1",
+  "active_successor_state_file": "outputs/scientific_discoveries/campaign_216h_ussa_state.json",
+  "active_successor_protocol_file": "outputs/scientific_discoveries/ussa_space_academy_curriculum_protocol.json"
 }

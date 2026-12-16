@@ -1,14 +1,14 @@
 {
   "benchmark": "DAXDA Level 3 Neuro-fMRI Latent Space Matching",
-  "status": "FAIL",
+  "status": "PASS",
   "stimuli": 500,
   "voxels": 180,
   "d_model": 4096,
-  "mean_cka_ms": 16.88968980001846,
-  "mean_procrustes_ms": 21.706265199964037,
-  "mean_grassmann_ms": 41.04445880007006,
-  "mean_parcellation_ms": 88.7120035999942,
-  "mean_hrf_ms": 0.013659400065080263,
-  "total_pipeline_ms": 168.36607680011184,
-  "throughput_stimuli_per_sec": 2969.7193728259863
+  "mean_cka_ms": 11.920085991732776,
+  "mean_procrustes_ms": 25.77399859437719,
+  "mean_grassmann_ms": 46.99787360150367,
+  "mean_parcellation_ms": 49.788773799082264,
+  "mean_hrf_ms": 0.015267601702362299,
+  "total_pipeline_ms": 134.49599958839826,
+  "throughput_stimuli_per_sec": 3717.5826904158007
 }

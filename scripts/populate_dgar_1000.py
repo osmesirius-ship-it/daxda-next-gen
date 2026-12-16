@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+# Copyright 2024-2026 Nicole Bess
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+#
+# Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+# OR a separately executed formal Commercial License Contract with Nicole Bess.
+# See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+
 """
 Populate outputs/dgar.db up to 1,024 enterprise & frontier AI agent profiles.
 Includes HuggingFace Spaces, GitHub Agent Repos, AWS Bedrock Agents, Azure AI Foundry,
