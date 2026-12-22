@@ -93,7 +93,6 @@ python3 tools/daxda_nav.py verify
 * DUVAST-01 Test Runner: [DUVAST_01/run_duvast.py](file:///Users/user/daxda%20next%20gen/DUVAST_01/run_duvast.py)
 * Mathematical Audit Log: [LEVEL3_MATHEMATICAL_AUDIT.md](file:///Users/user/daxda%20next%20gen/DAXDA-NEXTGEN/daxda-next-gen/LEVEL3_MATHEMATICAL_AUDIT.md)
 * Physical Evidence Audit: [LEVEL3_PHYSICAL_EVIDENCE_AUDIT.md](file:///Users/user/daxda%20next%20gen/DAXDA-NEXTGEN/daxda-next-gen/LEVEL3_PHYSICAL_EVIDENCE_AUDIT.md)
-* Level 4 Master Payout Claim: [DAXDA_L4_MASTER_PAYOUT_CLAIM.md](file:///Users/user/daxda%20next%20gen/DAXDA-NEXTGEN/daxda-next-gen/daxda-meta-bounty-submission/solutions/level4/DAXDA_L4_MASTER_PAYOUT_CLAIM.md)
 
 ### 6. Multiple Sclerosis Clinical & Remyelination Discovery Portfolio
 * Master MS Portfolio Directory: [MS_CLINICAL_CAMPAIGN/README.md](file:///Users/user/daxda%20next%20gen/MS_CLINICAL_CAMPAIGN/README.md)
@@ -124,5 +123,5 @@ python3 tools/daxda_nav.py verify
 ### Path C: For DARPA Program Managers & Federal Contracting Officers
 1. Navigate to Tab 3 (*Federal Defense Matrix*) in the [Visual Mission Cockpit](file:///Users/user/daxda%20next%20gen/DAXDA-NEXTGEN/daxda-next-gen/outputs/daxda_mission_navigator.html).
 2. Confirm the active prime awardee status of **AMERICAN MILESTONE INC** (`CAGE: 214X7`, `UEI: MXEFU6TQJUB9`).
-3. Audit the **14/14 certified artifacts** table verifying SHA-256 hashes and file sizes.
+3. Audit the **13/13 certified artifacts** table verifying SHA-256 hashes and file sizes.
 4. Examine the Treasury registration verification in [DAXDA_FEDERAL_ENTITY_REGISTRATION_DOSSIER.md](file:///Users/user/daxda%20next%20gen/DAXDA-NEXTGEN/daxda-next-gen/docs/compliance/DAXDA_FEDERAL_ENTITY_REGISTRATION_DOSSIER.md).

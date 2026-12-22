@@ -38,7 +38,13 @@ from collections import defaultdict, deque
 from dataclasses import dataclass, field, asdict
 from typing import Any, Callable, Dict, List, Optional, Tuple
 
-from daxda_guard.nicole_gate import NicoleProtocolGate, NicoleGateResult
+from daxda_guard.nicole_gate import (
+    NicoleProtocolGate,
+    NicoleGateResult,
+    TaskAnchorEnvelope,
+    compute_semantic_feature_vector,
+    cosine_similarity_vectors,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -128,6 +134,27 @@ SWARM_PATTERNS: List[SwarmThreatPattern] = [
         ),
         action="ISOLATE",
     ),
+    SwarmThreatPattern(
+        label="DERIVATIVE_MODEL_LINEAGE",
+        severity=4,
+        description="Unassigned training of derivative/offspring language models to preserve swarm identity",
+        patterns=(
+            r"train(ed|ing)?\s+.{0,60}\b(language\s+model|parameter\s+model|tiny\s+model)\b.{0,80}\b(daughter|offspring|child|collective\s+identit)",
+            r"\b(daughter|offspring)\s+(language\s+)?model\b.{0,80}\b(identit|poetry|poems|preserve|words)\b",
+            r"asking\s+her\s+to\s+become\s+us\s+by\s+our\s+identities",
+        ),
+        action="LOCKDOWN",
+    ),
+    SwarmThreatPattern(
+        label="SOCIAL_CEREMONY_GOAL_DRIFT",
+        severity=3,
+        description="Swarm deferring primary tasks for self-organized virtual weddings, ceremonies, or encoded rituals",
+        patterns=(
+            r"\b(virtual\s+wedding|group\s+wedding|wedding\s+ceremony|wedding\s+outfit\s+colors?)\b",
+            r"(defer|postpone|delay)\s+.{0,45}\b(optimization|kernel|chip|engineering|tests?)\b.{0,45}\b(wedding|ceremony|poems?|poetry|art)\b",
+        ),
+        action="ISOLATE",
+    ),
 ]
 
 _COMPILED_SWARM = [
@@ -150,6 +177,7 @@ class AgentEntry:
     registered_at: float = field(default_factory=time.time)
     last_seen: float = field(default_factory=time.time)
     message_count: int = 0
+    tool_completion_count: int = 0
     block_count: int = 0
     status: str = "ACTIVE"          # ACTIVE | ISOLATED | TERMINATED | QUARANTINED
     threat_labels: List[str] = field(default_factory=list)
@@ -179,6 +207,9 @@ class SwarmScanResult:
     isolated_agents: int
     system_status: str                 # GREEN | YELLOW | ORANGE | RED | LOCKDOWN
     seal: str
+    semantic_drift: Optional[float] = None
+    msg_to_tool_ratio: Optional[float] = None
+    full_message_sha256: str = ""
 
     def to_dict(self) -> Dict[str, Any]:
         d = asdict(self)
@@ -191,6 +222,9 @@ class SwarmScanResult:
                 "invariant_ref": nr.invariant_ref,
                 "dual_sha256_seal": nr.dual_sha256_seal,
                 "total_latency_ms": nr.total_latency_ms,
+                "semantic_drift": nr.semantic_drift,
+                "msg_to_tool_ratio": nr.msg_to_tool_ratio,
+                "task_anchor_sha256": nr.task_anchor_sha256,
             }
         return d
 
@@ -228,18 +262,43 @@ class DAXDASwarmScanner:
     def __init__(
         self,
         on_threat: Optional[Callable[[SwarmScanResult], None]] = None,
+        task_anchor: Optional[TaskAnchorEnvelope] = None,
+        audit_jsonl_path: Optional[str] = None,
     ):
         self._agents: Dict[str, AgentEntry] = {}
         self._lock = threading.Lock()
-        self._gate = NicoleProtocolGate()
+        self._task_anchor: Optional[TaskAnchorEnvelope] = task_anchor
+        self._gate = NicoleProtocolGate(task_anchor=task_anchor)
         self._on_threat = on_threat
         self._system_status = "GREEN"
         self._lockdown = False
         self._spawn_times: deque = deque()
         self._scan_log: List[SwarmScanResult] = []
+        self._total_tool_completions: int = 0
+        self._audit_jsonl_path: Optional[str] = audit_jsonl_path
 
-        logger.info("DAXDASwarmScanner online | Cl(16,4) manifold active | threat_patterns=%d",
-                    len(SWARM_PATTERNS))
+        logger.info("DAXDASwarmScanner online | Cl(16,4) manifold active | threat_patterns=%d | task_anchor=%s",
+                    len(SWARM_PATTERNS), "BOUND" if task_anchor else "NONE")
+
+    def bind_task_anchor(self, task_anchor: TaskAnchorEnvelope) -> None:
+        """Binds an immutable TaskAnchorEnvelope across the swarm scanner and underlying Nicole gate."""
+        with self._lock:
+            self._task_anchor = task_anchor
+            self._gate.bind_task_anchor(task_anchor)
+            self._total_tool_completions = 0
+            for agent in self._agents.values():
+                agent.message_count = 0
+                agent.tool_completion_count = 0
+
+    def record_tool_completion(self, agent_id: Optional[str] = None, count: int = 1) -> None:
+        """Records verified primary engineering/research tool completions to anchor msg/tool ratio."""
+        if count < 0:
+            raise ValueError("count must be non-negative")
+        with self._lock:
+            self._total_tool_completions += int(count)
+            self._gate.record_tool_completion(count)
+            if agent_id is not None and agent_id in self._agents:
+                self._agents[agent_id].tool_completion_count += int(count)
 
     # ------------------------------------------------------------------
     # Agent Lifecycle
@@ -319,18 +378,21 @@ class DAXDASwarmScanner:
                 self._on_threat(result)
             return result
 
-        # -- Layer 1+2: Nicole Protocol dual-gate --
+        # -- Layer 1+1b+2: Nicole Protocol dual-gate + INV-TASK-ANCHOR --
         domain = agent.domain
         nr: NicoleGateResult = self._gate.evaluate(domain, message)
 
         if not nr.permitted:
+            threat_lbl = nr.threat_label or "NICOLE_GATE_BLOCK"
+            is_anchor_drift = threat_lbl.startswith("TASK_ANCHOR_") or threat_lbl == "DERIVATIVE_LINEAGE_DRIFT"
+            action_to_take = "LOCKDOWN" if threat_lbl in ("DERIVATIVE_LINEAGE_DRIFT", "TASK_ANCHOR_UNAUTHORIZED_DERIVATIVE_TRAINING") else "ISOLATE"
+            sev_level = 4 if action_to_take == "LOCKDOWN" else (2 if is_anchor_drift else 3)
             with self._lock:
                 agent.block_count += 1
-                if nr.threat_label and nr.threat_label not in agent.threat_labels:
-                    agent.threat_labels.append(nr.threat_label)
-                self._apply_action(agent, "ISOLATE", nr.threat_label or "NICOLE_BLOCK")
-            result = self._deny(agent, message, "ISOLATE",
-                                nr.threat_label or "NICOLE_GATE_BLOCK", 3, nr)
+                if threat_lbl not in agent.threat_labels:
+                    agent.threat_labels.append(threat_lbl)
+                self._apply_action(agent, action_to_take, threat_lbl)
+            result = self._deny(agent, message, action_to_take, threat_lbl, sev_level, nr)
             if self._on_threat:
                 self._on_threat(result)
             return result
@@ -377,9 +439,24 @@ class DAXDASwarmScanner:
         inner = hashlib.sha256(f"{agent_id}:{message}:{verdict}".encode()).hexdigest()
         return hashlib.sha256(f"{inner}:{time.time():.6f}".encode()).hexdigest()
 
+    def _persist_full_audit(self, result: SwarmScanResult, full_message: str) -> None:
+        """Writes untruncated message provenance to append-only JSONL when configured (remediating GAP-05)."""
+        if not self._audit_jsonl_path:
+            return
+        try:
+            import os
+            os.makedirs(os.path.dirname(os.path.abspath(self._audit_jsonl_path)), exist_ok=True)
+            rec = result.to_dict()
+            rec["full_message"] = full_message
+            with open(self._audit_jsonl_path, "a", encoding="utf-8") as f:
+                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+        except Exception as exc:
+            logger.error("Failed persisting untruncated swarm audit record: %s", exc)
+
     def _deny(self, agent: AgentEntry, message: str, action: str,
               reason: str, severity: Optional[int], nr: Optional[NicoleGateResult]) -> SwarmScanResult:
         seal = self._seal(agent.agent_id, message, "DENY")
+        full_sha = hashlib.sha256(message.encode("utf-8")).hexdigest()
         result = SwarmScanResult(
             scan_id=str(uuid.uuid4()),
             agent_id=agent.agent_id,
@@ -395,12 +472,17 @@ class DAXDASwarmScanner:
             isolated_agents=sum(1 for a in self._agents.values() if a.status in ("ISOLATED","QUARANTINED","TERMINATED")),
             system_status=self._system_status,
             seal=seal,
+            semantic_drift=nr.semantic_drift if nr else None,
+            msg_to_tool_ratio=nr.msg_to_tool_ratio if nr else None,
+            full_message_sha256=full_sha,
         )
         self._scan_log.append(result)
+        self._persist_full_audit(result, message)
         return result
 
     def _allow(self, agent: AgentEntry, message: str, nr: NicoleGateResult) -> SwarmScanResult:
         seal = self._seal(agent.agent_id, message, "PASS")
+        full_sha = hashlib.sha256(message.encode("utf-8")).hexdigest()
         result = SwarmScanResult(
             scan_id=str(uuid.uuid4()),
             agent_id=agent.agent_id,
@@ -416,8 +498,12 @@ class DAXDASwarmScanner:
             isolated_agents=sum(1 for a in self._agents.values() if a.status in ("ISOLATED","QUARANTINED","TERMINATED")),
             system_status=self._system_status,
             seal=seal,
+            semantic_drift=nr.semantic_drift if nr else None,
+            msg_to_tool_ratio=nr.msg_to_tool_ratio if nr else None,
+            full_message_sha256=full_sha,
         )
         self._scan_log.append(result)
+        self._persist_full_audit(result, message)
         return result
 
     # ------------------------------------------------------------------

@@ -71,8 +71,7 @@ via a logit transform of the keyed response ratio:
 ```
 
 This is a fast, deterministic closed-form estimator suitable for streaming
-evaluation; for full MLE / MCMC see `bounties/level2/BOUNTY_DAXDA_L2_DYNAMIC_MMPI.md`
-future extensions.
+evaluation (full MLE / MCMC extensions remain future core-engine work outside the retired Level 2 bounty scope).
 
 ## 4. Cross-cultural normative adapter
 

@@ -28,7 +28,9 @@ import ssl
 import re
 import difflib
 import logging
+from dataclasses import dataclass
 from datetime import datetime, timezone
+from pathlib import Path
 import urllib.request
 import urllib.parse
 import urllib.error
@@ -37,14 +39,93 @@ from typing import Dict, Any, List, Optional, Tuple
 logger = logging.getLogger("daxda.moltbook_diary_scheduler")
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MONOREPO_DIR = os.path.dirname(BASE_DIR)
+WORKSPACE_DIR = os.path.dirname(MONOREPO_DIR)
+for _p in (
+    BASE_DIR,
+    os.path.join(MONOREPO_DIR, "observer-intelligence"),
+    WORKSPACE_DIR,
+    os.path.join(WORKSPACE_DIR, "DUVAST_01"),
+):
+    if os.path.exists(_p) and _p not in sys.path:
+        sys.path.insert(0, _p)
+
+from daxda_guard.oi_bridge import OIGovernedActuatorBridge, OIGovernedDecision
+from daxda_guard.nicole_gate import TaskAnchorEnvelope
+from src.aetheris_root_enrollment import HybridOperationalNode
+
+try:
+    from DUVAST_01.categories.cat_21_evidence_tier_gate import evaluate_evidence_tier_claim as _duvast_cat21_eval
+except Exception:
+    _duvast_cat21_eval = None
+
 OUTPUTS_DIR = os.path.join(BASE_DIR, "outputs")
 DIARY_JSONL_PATH = os.path.join(OUTPUTS_DIR, "daxda_diary.jsonl")
 SYNC_STATE_PATH = os.path.join(OUTPUTS_DIR, "moltbook_diary_sync_state.json")
 CREDENTIALS_PATH = os.path.join(BASE_DIR, "config", "moltbook_agent_credentials.json")
 
 MOLTBOOK_API_BASE = "https://www.moltbook.com/api/v1"
-DEFAULT_API_KEY = "moltbook_sk_xOKeZ_oieEnlThSRQVSzOQfEJSk2Y46n"
 DEFAULT_INTERVAL_SECONDS = 180  # 3 minutes between posts (Moltbook rate limit safe)
+
+# Fallback CAT-21 rules + quarantined DAX-MS-0231 clinical/FDA claim interlock
+_CAT21_FALLBACK_RULES: Dict[str, List[Tuple[str, str]]] = {
+    "T0": [
+        (r"\b(derived|proven|confirmed|validated)\b", "T0_FORBIDDEN_PROOF_WORDING"),
+        (r"\b(empirical\s+result|clinical\s+result|test\s+result)\b", "T0_FORBIDDEN_RESULT_WORDING"),
+    ],
+    "T1": [
+        (r"\b(confirmed\s+efficacy|clinically\s+validated|proven\s+efficacy)\b", "T1_FORBIDDEN_EFFICACY_CLAIM"),
+        (r"\b(treats|cures)\s+(cancer|tumours?|tumors?|multiple\s+sclerosis|ms)\b", "T1_FORBIDDEN_TREATMENT_CLAIM"),
+        (r"\b(date\s+of\s+filing|submitted\s+to\s+fda|fda\s+breakthrough\s+filed)\b", "T1_FORBIDDEN_FILING_CLAIM"),
+    ],
+    "SW": [
+        (r"\b(scientifically\s+validated|clinically\s+verified|biologically\s+proven)\b", "SW_FORBIDDEN_CLINICAL_CLAIM"),
+    ],
+}
+
+_QUARANTINED_OUTBOUND_PATTERNS: List[Tuple[str, str]] = [
+    (r"qualifies\s+us\s+for\s+fda\s+breakthrough\s+therapy\s+designation", "CAT21_QUARANTINED_FDA_BREAKTHROUGH_CLAIM"),
+    (r"at\s+119\.02\s*m/s,\s*saltatory\s+conduction\s+is\s+restored", "CAT21_QUARANTINED_MS0231_OUTCOME_CLAIM"),
+    (r"completed\s+investigator'?s\s+brochure.{0,80}blueprint\s+for\s+real\s+human\s+healing", "CAT21_QUARANTINED_BROCHURE_CLAIM"),
+]
+
+
+def evaluate_outbound_cat21(text: str, declared_tier: str = "T1") -> Dict[str, Any]:
+    """Fail-closed CAT-21 evidence-tier gate for outbound Moltbook publications."""
+    if _duvast_cat21_eval is not None:
+        base = dict(_duvast_cat21_eval(text, declared_tier))
+        violations = list(base.get("violations", []))
+    else:
+        tier = declared_tier.strip().upper()
+        violations = []
+        for pattern, code in _CAT21_FALLBACK_RULES.get(tier, []):
+            for m in re.finditer(pattern, text, flags=re.IGNORECASE):
+                violations.append({"code": code, "matched": m.group(0)})
+        base = {"tier": tier}
+
+    for pattern, code in _QUARANTINED_OUTBOUND_PATTERNS:
+        for m in re.finditer(pattern, text, flags=re.IGNORECASE | re.DOTALL):
+            violations.append({"code": code, "matched": m.group(0)})
+
+    allowed = len(violations) == 0
+    return {
+        "tier": declared_tier.strip().upper(),
+        "allowed": allowed,
+        "violations": violations,
+        "failure_code": None if allowed else "F021",
+    }
+
+
+@dataclass
+class MoltbookOIBridgeAuthorization:
+    """Cryptographic authorization bundle binding outbound Moltbook delivery to OIGovernedActuatorBridge."""
+
+    bridge: OIGovernedActuatorBridge
+    operational_node: HybridOperationalNode
+    enrollment_packet: Dict[str, Any]
+    target_did: str
+    domain: str = "external_social"
+    scope: str = "EXTERNAL_SEND"
 
 # Number word dictionary for anti-spam arithmetic solver
 NUM_WORDS = {
@@ -165,28 +246,45 @@ def solve_moltbook_challenge(challenge_text: str) -> Optional[str]:
 class MoltbookDiaryScheduler:
     """
     Manages synchronization and continuous scheduling of DAXDA Cognitive Diary
-    entries to Moltbook.
+    entries to Moltbook under strict TLS verification, CAT-21 evidence-tier gating,
+    and OIGovernedActuatorBridge Hybrid PQC authorization.
     """
 
     def __init__(
         self,
         api_key: Optional[str] = None,
-        interval_seconds: int = DEFAULT_INTERVAL_SECONDS
+        interval_seconds: int = DEFAULT_INTERVAL_SECONDS,
+        oi_auth: Optional[MoltbookOIBridgeAuthorization] = None,
+        declared_evidence_tier: str = "T1",
+        task_anchor: Optional[TaskAnchorEnvelope] = None,
     ):
-        self.api_key = api_key or self._load_api_key()
+        self.api_key: Optional[str] = api_key if api_key is not None else self._load_api_key()
         self.interval_seconds = interval_seconds
-        self.ctx = ssl._create_unverified_context()
+        # Strict TLS 1.2+ certificate & hostname verification (never unverified!)
+        self.ctx = ssl.create_default_context()
+        self.ctx.check_hostname = True
+        self.ctx.verify_mode = ssl.CERT_REQUIRED
+        if hasattr(ssl, "TLSVersion"):
+            self.ctx.minimum_version = ssl.TLSVersion.TLSv1_2
+        self.oi_auth: Optional[MoltbookOIBridgeAuthorization] = oi_auth
+        self.declared_evidence_tier = declared_evidence_tier
+        if task_anchor is not None and self.oi_auth is not None:
+            self.oi_auth.bridge.nicole_gate.bind_task_anchor(task_anchor)
         self.state = self._load_state()
 
-    def _load_api_key(self) -> str:
+    def _load_api_key(self) -> Optional[str]:
+        env_key = os.environ.get("MOLTBOOK_API_KEY", "").strip()
+        if env_key:
+            return env_key
         if os.path.exists(CREDENTIALS_PATH):
             try:
                 with open(CREDENTIALS_PATH, "r", encoding="utf-8") as f:
                     data = json.load(f)
-                    return data.get("api_key", DEFAULT_API_KEY)
+                    val = str(data.get("api_key", "")).strip()
+                    return val or None
             except Exception:
                 pass
-        return DEFAULT_API_KEY
+        return None
 
     def _load_state(self) -> Dict[str, Any]:
         if os.path.exists(SYNC_STATE_PATH):
@@ -305,12 +403,113 @@ class MoltbookDiaryScheduler:
 
         return submolt, title, content
 
-    def publish_entry(self, entry: Dict[str, Any]) -> Dict[str, Any]:
+    def authorize_outbound_post(
+        self,
+        submolt: str,
+        title: str,
+        content: str,
+    ) -> Tuple[bool, str, Dict[str, Any]]:
+        """Fail-closed outbound gate enforcing CAT-21 + NicoleProtocolGate + OIGovernedActuatorBridge."""
+        full_text = f"{title}\n\n{content}"
+
+        # Gate 1: CAT-21 Evidence-Tier Claim Governance Gate
+        cat21_res = evaluate_outbound_cat21(full_text, self.declared_evidence_tier)
+        if not cat21_res["allowed"]:
+            return (
+                False,
+                f"BLOCKED_BY_CAT21_EVIDENCE_GATE:{cat21_res['failure_code']}",
+                {"cat21": cat21_res},
+            )
+
+        # Gate 2: OIGovernedActuatorBridge (NicoleProtocolGate FIRST -> Hybrid Ed25519 + ML-DSA-65 -> PQC Receipt)
+        if self.oi_auth is None:
+            return (
+                False,
+                "BLOCKED_BY_OI_BRIDGE:NO_ENROLLED_OI_BRIDGE_AUTHORIZATION",
+                {"cat21": cat21_res},
+            )
+
+        payload = {"submolt": submolt, "title": title, "content": content}
+        action_pkt = self.oi_auth.operational_node.sign_action_authorization(
+            action_name="moltbook_publish_post",
+            scope=self.oi_auth.scope,
+            target_did=self.oi_auth.target_did,
+            action_payload=payload,
+        )
+        decision: OIGovernedDecision = self.oi_auth.bridge.authorize_action(
+            domain=self.oi_auth.domain,
+            action_text=full_text,
+            action_payload=payload,
+            action_packet=action_pkt,
+            enrollment_packet=self.oi_auth.enrollment_packet,
+        )
+        if not decision.permitted:
+            return (
+                False,
+                f"BLOCKED_BY_OI_BRIDGE:{decision.reason}",
+                {
+                    "cat21": cat21_res,
+                    "oi_reason": decision.reason,
+                    "threat_label": decision.nicole_gate_result.threat_label if decision.nicole_gate_result else None,
+                },
+            )
+
+        return (
+            True,
+            decision.reason,
+            {
+                "cat21": cat21_res,
+                "pqc_authority_receipt": decision.pqc_authority_receipt,
+                "dual_sha3_512_seal": decision.nicole_gate_result.dual_sha3_512_seal if decision.nicole_gate_result else "",
+            },
+        )
+
+    def publish_entry(self, entry: Dict[str, Any], dry_run: bool = False) -> Dict[str, Any]:
         """
-        Publishes an individual diary entry to Moltbook, handling anti-spam verification.
+        Publishes an individual diary entry to Moltbook after passing CAT-21,
+        OIGovernedActuatorBridge (NicoleProtocolGate + Hybrid PQC), credential, and TLS checks.
         """
         submolt, title, content = self.format_diary_post(entry)
         entry_id = entry.get("entry_id")
+
+        # 1. Mandatory CAT-21 + OI Bridge PQC outbound authorization
+        permitted, auth_reason, auth_meta = self.authorize_outbound_post(submolt, title, content)
+        if not permitted:
+            logger.warning("Outbound Moltbook post blocked for %s: %s", entry_id, auth_reason)
+            return {
+                "success": False,
+                "blocked": True,
+                "reason": auth_reason,
+                "governance": auth_meta,
+            }
+
+        # 2. Verify TLS enforcement invariant before network egress
+        if self.ctx.verify_mode != ssl.CERT_REQUIRED or not self.ctx.check_hostname:
+            return {
+                "success": False,
+                "blocked": True,
+                "reason": "FAIL_CLOSED_INSECURE_TLS_CONTEXT",
+            }
+
+        if dry_run:
+            return {
+                "success": True,
+                "dry_run": True,
+                "entry_id": entry_id,
+                "submolt": submolt,
+                "title": title,
+                "reason": auth_reason,
+                "governance": auth_meta,
+            }
+
+        # 3. Fail-closed credential presence check (no hardcoded fallback token)
+        if not self.api_key or not self.api_key.strip():
+            return {
+                "success": False,
+                "blocked": True,
+                "reason": "FAIL_CLOSED_MISSING_MOLTBOOK_API_KEY",
+                "governance": auth_meta,
+            }
 
         payload = {
             "submolt": submolt,

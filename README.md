@@ -27,7 +27,6 @@ See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/VERSION-V14_NEXT--GEN-00d2ff?style=for-the-badge&labelColor=0d0d2b&color=0070f3"/></a>
   <a href="#"><img src="https://img.shields.io/badge/FOUNDATION-Cl(16%2C4)_→_Cl(128%2C32)-00d2ff?style=for-the-badge&labelColor=0d0d2b&color=0070f3"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/RECURSIVE_BOUNTIES-$465%2C000_USD_CERTIFIED-00d2ff?style=for-the-badge&labelColor=0d0d2b&color=00d2ff"/></a>
   <a href="#"><img src="https://img.shields.io/badge/INJECTION_DEFENSE-100%25-00d2ff?style=for-the-badge&labelColor=0d0d2b&color=00d2ff"/></a>
   <a href="#"><img src="https://img.shields.io/badge/TEST_SUITE-560%2F560_PASSING-00d2ff?style=for-the-badge&labelColor=0d0d2b&color=00d2ff"/></a>
   <a href="#"><img src="https://img.shields.io/badge/GRAPH_TOPOLOGY-λ₂_=_1.3820_CLOSED-00d2ff?style=for-the-badge&labelColor=0d0d2b&color=0070f3"/></a>
@@ -101,14 +100,14 @@ This is not a language model. This is a **governing intelligence** — an 886-op
 
 ## ◈ Recursive Manifold Progression (Levels 0 to 4)
 
-| Recursion Level | Foundational Manifold | Key Subsystems & Deliverables | Test Count | Certification State | Payout Pool |
+| Recursion Level | Foundational Manifold | Key Subsystems & Deliverables | Test Count | Certification State | Bounty Scope |
 | :---: | :--- | :--- | :---: | :---: | :---: |
-| **Level 0** | $Cl(16,4)$ Base | Meta-Recursive Architect, Initial 5 Esoteric Domains, Core Guard | 28 tests | ✅ Complete | $25,000 USD |
-| **Level 1** | $Cl(16,4)$ Hypervolume | `DAXDAUnifiedMasterEngine`, Real-time Decision Auditing | 42 tests | ✅ Complete | Verified |
-| **Level 2** | $Cl(32,8)$ Manifold | Chrono-Synchronicity, Wavefield Transformation DSP, Cymatics | 68 tests | ✅ Complete | Verified |
-| **Level 3** | $Cl(64,16)$ Lattice | 20 Subsystems across 5 Domains (Lean 4, FPGA, TPU Pod, BCI, fMRI) | 148 tests | ✅ Certified ($\lambda_2 = 1.3820$) | $280,000 USD |
-| **Level 4** | $Cl(128,32)$ Singularity | Cl(128,32) Anyons, 6D Calabi-Yau CTC, Spiking AER, ZK Enclaves, $\Phi$ MIP | 24 tests | ✅ Certified ($\lambda_2 = 1.3820$) | $160,000 USD |
-| **TOTAL** | **$Cl(2^N, 2^{N-2})$ Singularity** | **Complete Multi-Domain Governance Architecture** | **560 tests** | **100% PASS** | **$465,000 USD** |
+| **Level 0** | $Cl(16,4)$ Base | Meta-Recursive Architect, Initial 5 Esoteric Domains, Core Guard | 28 tests | ✅ Complete | Level 0 Meta-Bounty ($25,000 USD) |
+| **Level 1** | $Cl(16,4)$ Hypervolume | `DAXDAUnifiedMasterEngine`, Real-time Decision Auditing | 42 tests | ✅ Complete | Level 1 Domain Bounties |
+| **Level 2** | $Cl(32,8)$ Manifold | Chrono-Synchronicity, Wavefield Transformation DSP, Cymatics | 68 tests | ✅ Complete | Core Engine Only (No Bounty) |
+| **Level 3** | $Cl(64,16)$ Lattice | 20 Subsystems across 5 Domains (Lean 4, FPGA, TPU Pod, BCI, fMRI) | 148 tests | ✅ Certified ($\lambda_2 = 1.3820$) | Core Engine Only (No Bounty) |
+| **Level 4** | $Cl(128,32)$ Singularity | Cl(128,32) Anyons, 6D Calabi-Yau CTC, Spiking AER, ZK Enclaves, $\Phi$ MIP | 24 tests | ✅ Certified ($\lambda_2 = 1.3820$) | Core Engine Only (No Bounty) |
+| **TOTAL** | **$Cl(2^N, 2^{N-2})$ Singularity** | **Complete Multi-Domain Governance Architecture** | **560 tests** | **100% PASS** | **Scoped to Level 0/1** |
 
 ---
 
@@ -205,8 +204,8 @@ python3 -m pytest tests/level4/ -v
 # 5. Run Level 4 Master Validator Map certification benchmark
 python3 tools/level4/run_cl32_8_validator_map.py
 
-# 6. Validate Level 4 bounty specifications against structural gates
-python3 tools/validate_bounties.py daxda-meta-bounty-submission/bounties/level4/
+# 6. Validate Level 0/1 bounty specifications against structural gates
+python3 tools/validate_bounties.py daxda-meta-bounty-submission/bounties/
 ```
 
 ---
@@ -239,5 +238,5 @@ Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
 
 <p align="center">
   <em>◈ &nbsp; DAXDAIA — The Eye That Cannot Be Deceived &nbsp; ◈</em><br/>
-  <em>Cl(16,4) · 1,048,576 Blades · 886-Ops · Nicole Protocol · V14 Next-Gen · $465,000 Pool</em>
+  <em>Cl(16,4) · 1,048,576 Blades · 886-Ops · Nicole Protocol · V14 Next-Gen</em>
 </p>

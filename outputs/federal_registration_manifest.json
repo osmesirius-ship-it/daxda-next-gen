@@ -1,6 +1,6 @@
 {
   "title": "DAXDA AI, LLC Federal Entity Registration & DARPA QBI / BAA Package Manifest",
-  "timestamp_utc": "2026-11-24T16:42:37.044899+00:00",
+  "timestamp_utc": "2026-12-22T03:27:12.567307+00:00",
   "prime_awardee_partner": {
     "entity_name": "AMERICAN MILESTONE INC",
     "authorized_representative": "Nicholas Hartman",
@@ -86,8 +86,8 @@
       "category": "Defense / DARPA QBI Proposal Package",
       "path": "docs/proposals/DARPA_QBIT_STAGE_A_PROPOSAL_MASTER.md",
       "exists": true,
-      "size_bytes": 32658,
-      "sha256": "43daf9940dbb9ef2881c0d0f85d1182806ad0093714b4456e75b6a4fee3140f5",
+      "size_bytes": 33422,
+      "sha256": "b40fe61553e4d1b2198de6e59205acffe618e0c686bfabd88b8933d75cf1cf5d",
       "status": "\u2705 CERTIFIED"
     },
     {
@@ -96,8 +96,8 @@
       "category": "Defense / DARPA QBI Proposal Package",
       "path": "docs/proposals/DARPA_QBIT_ATTACHMENT_A_SUMMARY_SLIDE.md",
       "exists": true,
-      "size_bytes": 3356,
-      "sha256": "1977b691a4af06a40819db3c7f5855b2cd19bf8f37eb8969af065bf5fab18286",
+      "size_bytes": 3698,
+      "sha256": "c0db7036cd8d999209f30d124b4159a7b6b2e4b2d2c6fdd28d189eade1afd333",
       "status": "\u2705 CERTIFIED"
     },
     {
@@ -106,8 +106,8 @@
       "category": "Federal SAM.gov & Governance Charter",
       "path": "docs/compliance/DAXDA_FEDERAL_ENTITY_REGISTRATION_DOSSIER.md",
       "exists": true,
-      "size_bytes": 15417,
-      "sha256": "7884acca5c03d9c8e69492810d0c76fcd3049e90db3991301f32cd8ab7a7e263",
+      "size_bytes": 15995,
+      "sha256": "0441d83cabb85ac9ceafb84c45c158f11800faf01a0e8cbcdeb38a48be9dc94f",
       "status": "\u2705 CERTIFIED"
     },
     {
@@ -116,8 +116,8 @@
       "category": "Defense / DARPA Proposal Package",
       "path": "docs/proposals/DARPA_BAA_AI_GOVERNANCE_PROPOSAL.md",
       "exists": true,
-      "size_bytes": 9856,
-      "sha256": "7b026166d7ee6454998b4ac1a32a4842295651f75d63b684a142c3f1dc200b2b",
+      "size_bytes": 10198,
+      "sha256": "694b5f148b81f7694d393bff8cbb5c38ce342ef882a93c92b4b09c53e46a2645",
       "status": "\u2705 CERTIFIED"
     },
     {
@@ -126,18 +126,8 @@
       "category": "Standards & Compliance Submission",
       "path": "docs/compliance/NIST_AI_200_2_TEVV_ATHLON_PUBLIC_COMMENT_OCTOBER_2026.md",
       "exists": true,
-      "size_bytes": 16779,
-      "sha256": "354014caaf1c11a74f7427d107116c0bcecd962aa61d4a44b09363fd4f1e9326",
-      "status": "\u2705 CERTIFIED"
-    },
-    {
-      "id": "L4_MASTER_PAYOUT",
-      "name": "Level 4 Master Payout Claim & 5-Cycle Manifold",
-      "category": "Evidentiary Baseline & Verification",
-      "path": "daxda-meta-bounty-submission/solutions/level4/DAXDA_L4_MASTER_PAYOUT_CLAIM.md",
-      "exists": true,
-      "size_bytes": 8392,
-      "sha256": "591d20df141e55a5adbcaf679b8bd30728f73f060df5d4140491892d39bc4816",
+      "size_bytes": 17121,
+      "sha256": "09167f2f1d29273cb2554686a6689e8f3570d19084538083b24ec5d616549d5a",
       "status": "\u2705 CERTIFIED"
     },
     {
@@ -156,8 +146,8 @@
       "category": "Federal Space Academy & Training Package",
       "path": "docs/proposals/DAXDA_USSA_EO14423_CURRICULUM_PROPOSAL_MASTER.md",
       "exists": true,
-      "size_bytes": 56044,
-      "sha256": "8b8e2e29f1e345c52f83429e9072a30a75238e4a38142b8ed96f420e9a261041",
+      "size_bytes": 87129,
+      "sha256": "6fdf907a63b434e8e6a85e6e03184fb563f11463eead798f6548b557111e92ca",
       "status": "\u2705 CERTIFIED"
     },
     {
@@ -166,8 +156,8 @@
       "category": "Federal Treasury & Disbursement Governance",
       "path": "docs/compliance/FEDERAL_EFT_DISBURSEMENT_AUTHORIZATION_AGREEMENT.md",
       "exists": true,
-      "size_bytes": 5846,
-      "sha256": "1f2a3088c78415b444203438b5819eaca834d0bb585b4a18737a7c3439bd3dd7",
+      "size_bytes": 6610,
+      "sha256": "6dff575077f7ec89ce0e34b802614c4045a587f7aa061b408739d9e5e0724ab9",
       "status": "\u2705 CERTIFIED"
     },
     {
@@ -176,8 +166,8 @@
       "category": "State Charter & Tax Compliance Dossier",
       "path": "docs/compliance/OHIO_SECRETARY_OF_STATE_AND_IRS_RECORDS_VERIFICATION.md",
       "exists": true,
-      "size_bytes": 4042,
-      "sha256": "aadf546ddfa00a767433aaa0612b24986b43568b0a5d05a29948f624c05bf95f",
+      "size_bytes": 4385,
+      "sha256": "d810f8723be3ab765da4b20233ad4e81c6b3a32354938be4befb6494420863d8",
       "status": "\u2705 CERTIFIED"
     },
     {
@@ -186,8 +176,8 @@
       "category": "Federal Electronic Submission Authorization",
       "path": "docs/compliance/DARPA_EPS_AND_GRANTS_GOV_AOR_DESIGNATION.md",
       "exists": true,
-      "size_bytes": 6498,
-      "sha256": "bbd17fe54617f13a2e4b56d1927d72fea81683b3aea37959528859d4a7f2ae12",
+      "size_bytes": 7262,
+      "sha256": "8e7387c1253f09c115cb878bd87e791aff5d07d424a7df998dcf39715d29d329",
       "status": "\u2705 CERTIFIED"
     },
     {
@@ -196,8 +186,8 @@
       "category": "Federal Space Academy & Training Package",
       "path": "docs/proposals/USSA_APST_RESEARCH_VALIDATION_AND_TEVV_SUBMISSION.md",
       "exists": true,
-      "size_bytes": 12749,
-      "sha256": "19925d6ee0821e23e44c63ef85a2bc97afc46af7bef8a103c16caa3cda0c1f15",
+      "size_bytes": 15684,
+      "sha256": "35baef990c2909efa1aee1358da19d34a121ae337d2a7ce0552d0b290361506a",
       "status": "\u2705 CERTIFIED"
     },
     {
@@ -206,8 +196,8 @@
       "category": "Federal Space Academy & Training Package",
       "path": "docs/proposals/USSA_APEP_FEDERAL_ACQUISITION_AND_PILOT_SUBMISSION.md",
       "exists": true,
-      "size_bytes": 9361,
-      "sha256": "c7c4d73260bed03f636376c2e762146a045064ff2b3c6907b38d143674729679",
+      "size_bytes": 9703,
+      "sha256": "d5e94512d88bad9322c65c227c6d2d55c47b131daa60ec4830e2b2b03985a919",
       "status": "\u2705 CERTIFIED"
     },
     {
@@ -216,8 +206,8 @@
       "category": "Federal Space Academy & Analog Overlay Package",
       "path": "docs/compliance/NASA_HERA_CHAPEA_ANALOG_CLIENT_SPECIFICATION.md",
       "exists": true,
-      "size_bytes": 8662,
-      "sha256": "f812bfe9819ad7ffe3562865dad7df496a1e514c9a41c583e6c5a6c0748b2b57",
+      "size_bytes": 9004,
+      "sha256": "900fed162d3872502e85f736784bc704ca40f9c39f0ba261b275ef95b69284aa",
       "status": "\u2705 CERTIFIED"
     }
   ]

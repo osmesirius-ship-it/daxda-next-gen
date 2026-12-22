@@ -64,12 +64,6 @@ def main():
             "rel_path": "docs/compliance/NIST_AI_200_2_TEVV_ATHLON_PUBLIC_COMMENT_OCTOBER_2026.md",
         },
         {
-            "id": "L4_MASTER_PAYOUT",
-            "name": "Level 4 Master Payout Claim & 5-Cycle Manifold",
-            "category": "Evidentiary Baseline & Verification",
-            "rel_path": "daxda-meta-bounty-submission/solutions/level4/DAXDA_L4_MASTER_PAYOUT_CLAIM.md",
-        },
-        {
             "id": "QBIT_PROTOCOL_JSON",
             "name": "QBIT FTQC Quantum Stabilizer Protocol & Empirical Telemetry",
             "category": "Quantum Benchmarking Evidence",

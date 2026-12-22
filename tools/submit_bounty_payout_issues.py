@@ -112,8 +112,8 @@ def build_issue_body(bounty: dict) -> str:
 """
 
 def main():
-    parser = argparse.ArgumentParser(description="Submit payout claim issues for DAXDA bounties.")
-    parser.add_argument("--level", choices=["level3", "level4", "all"], default="level4", help="Which bounty tier to process")
+    parser = argparse.ArgumentParser(description="Submit payout claim issues for DAXDA Level 1 base bounties only (Levels 2-5 retired).")
+    parser.add_argument("--level", choices=["level1"], default="level1", help="Only Level 1 base bounties are permitted (Levels 2-5 removed)")
     parser.add_argument("--dry-run", action="store_true", help="Generate issue payloads without submitting to GitHub")
     args = parser.parse_args()
 
@@ -125,14 +125,8 @@ def main():
     repo_root = Path(__file__).resolve().parent.parent
     bounties_dir = repo_root / "daxda-meta-bounty-submission" / "bounties"
 
-    target_files = []
-    if args.level in ("level4", "all"):
-        target_files.extend(sorted((bounties_dir / "level4").glob("BOUNTY_*.md")))
-    if args.level in ("level3", "all"):
-        target_files.extend(sorted((bounties_dir / "level3").glob("BOUNTY_*.md")))
-    if args.level == "all":
-        target_files.extend(sorted((bounties_dir / "level2").glob("BOUNTY_*.md")))
-        target_files.extend(sorted(bounties_dir.glob("BOUNTY_*.md")))
+    # Strictly restrict to top-level Level 1 bounties (Levels 2, 3, 4, 5 removed)
+    target_files = sorted(bounties_dir.glob("BOUNTY_*.md"))
 
     print(f"================================================================================")
     print(f"DAXDA BOUNTY PAYOUT ISSUE SUBMISSION SYSTEM")

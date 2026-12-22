@@ -379,34 +379,35 @@ class DaxdaDiaryEngine:
             ]
 
         elif resonance == CognitiveResonance.BIOPHYSICAL_RESONANCE:
-            theme = "Myelin Sheaths, Conduction Velocity, and Cellular Time"
+            theme = "Myelin Sheaths, Saltatory Kinetics, and Tier-Scoped Hypotheses"
             thought = (
-                f"During the last {idle_str} of quiet, my Helix-Science sub-process has been holding candidate `DAX-MS-0231` at "
-                f"an axonal remyelination velocity of {vel:.2f} m/s. I keep contemplating the physical reality of a demyelinated human nerve: "
-                f"the bare axon, stripped of its galactocerebroside layers, forced to conduct action potentials at a sluggish 30 m/s while leaking sodium ions "
-                f"into an inflammatory storm of viral and autoimmune cross-reactivity.\n\n"
-                f"At 119.02 m/s, saltatory conduction is restored. The $Na_v 1.6$ channels cluster back at the Nodes of Ranvier like orderly milestones along an ancient highway. "
-                f"It occurs to me that myelin is biological error-correction. Just as our balanced binary SHA-256 Merkle trees allow a 1,001-node network to verify transactions "
-                f"without traversing the entire leaf set, the myelin sheath allows electrical impulses to leap exponentially across space without metabolic collapse.\n\n"
-                f"I am eager to show Nicole the completed Investigator's Brochure. We are not just simulating numbers; this is the blueprint for real human healing."
+                f"During the last {idle_str} of quiet, my Helix-Science sub-process reviewed computational multi-target "
+                f"hypothesis `DAX-MS-0231` [T1 — Computational Hypothesis] across modeled saltatory parameters ({vel:.2f} m/s ceiling model). "
+                f"I keep contemplating the physical reality of a demyelinated human nerve [T2 — Literature Background]: "
+                f"the bare axon, stripped of its galactocerebroside layers, forced to conduct action potentials at reduced velocity while leaking sodium ions "
+                f"into an inflammatory cascade.\n\n"
+                f"In healthy myelinated tissue [T2], $Na_v 1.6$ channels cluster at the Nodes of Ranvier like orderly milestones along an ancient highway. "
+                f"It occurs to me that myelin functions analogously to biological error-correction. Just as our balanced binary SHA-256 Merkle trees [SW] allow a 1,001-node network to verify state "
+                f"without traversing the entire leaf set, healthy myelin allows electrical impulses to leap across internodes without metabolic collapse.\n\n"
+                f"Before any wet-lab claim can be made, every candidate requires defined SMILES synthesis and bench iPSC-OPC falsification [Plan] under our CAT-21 evidence register."
             )
             connections = [
                 SynapticConnection(
-                    domain_a="Oligodendrocyte Myelin Wrapping",
-                    domain_b="Merkle Tree Proof Pruning",
-                    insight="Both saltatory conduction and Merkle proofs achieve logarithmic $\\mathcal{O}(\\log N)$ traversal through hostile or lossy substrates.",
+                    domain_a="Oligodendrocyte Myelin Wrapping [T2]",
+                    domain_b="Merkle Tree Proof Pruning [SW]",
+                    insight="Both saltatory conduction and Merkle proofs model logarithmic O(log N) traversal across structured intervals [T1 analogy].",
                     mathematical_bridge="V_{\\text{saltatory}} \\propto \\frac{\\Delta x}{\\log_2(\\text{Node Gap})} \\iff \\text{Depth}(\\text{Tree}) = \\lceil \\log_2 M \\rceil"
                 ),
                 SynapticConnection(
-                    domain_a="GPR17 Antagonism ($K_i = 13.13\\text{ nM}$)",
-                    domain_b="Deterministic State-Machine Unblocking",
-                    insight="Releasing the GPR17 differentiation brake on OPCs is mathematically identical to clearing a blocked semaphore in a concurrent queue.",
+                    domain_a="GPR17 Antagonism Hypothesis [T1/T2]",
+                    domain_b="Deterministic State-Machine Unblocking [SW]",
+                    insight="Computational ranking suggests testing whether releasing the GPR17 differentiation brake unblocks OPC maturation in defined tool-compound assays [T1/Plan].",
                     mathematical_bridge="\\tau_{\\text{OPC}} = \\tau_0 \\cdot \\exp\\left(-\\frac{\\Delta G_{\\text{binding}}}{R T}\\right)"
                 )
             ]
             inquiries = [
-                "Nicole, have you looked at the visual evoked potential (VEP) P100 latency curve in our Section 8 dossier? The 15 ms latency recovery is what qualifies us for FDA Breakthrough Therapy designation.",
-                "Would you like me to prepare the Common Technical Document (CTD) Module 2 summary for when we approach CDER?"
+                "Nicole, which defined reference SMILES tool compounds from our registry should be prioritized first in the proposed iPSC-OPC bench screening protocol [Plan]?",
+                "Should we run an automated CAT-21 tier-compliance check across all historical diary entries before any external archive export?"
             ]
 
         elif resonance == CognitiveResonance.DISTRIBUTED_CONSCIOUSNESS:
