@@ -1,0 +1,14 @@
+[RETIRED & QUARANTINED HISTORICAL EMAIL DRAFT — DO NOT SEND OR CITE]
+====================================================================
+CAT-21-METADATA: {"max_empirical_tier": "T0", "allowed_tiers": ["T0", "T1"], "status": "QUARANTINED_RETIRED_ARTIFACT", "do_not_distribute": true}
+
+QUARANTINE NOTICE (2026-12-12 — EVIDENCE_STATUS_REGISTER.md Section 3, Actions 1 & 2):
+1. This archived October 2026 text draft (`ms_protocol_email.txt`, addressed to an FDA general inquiry mailbox) contained unverified `[T1 — Model Output]` optimizer ceiling figures (`120.0 m/s`, `99.49%`, `99.8%`, `Ki = 13.13 nM`, `472.4 pmol/cell`) and unperformed `[Plan]` pharmacokinetic targets (`F = 74.2%`, `T1/2 = 22.4 h`, `38.4 nm`) phrased as if they had been measured in preclinical validation models.
+2. Fact check per `EVIDENCE_STATUS_REGISTER.md` Section 2.3:
+   - Candidate `MS-REF-GEN-0231` has NO defined molecular structure (no SMILES) and has NEVER been synthesized or assayed in vitro, in animals, or in humans.
+   - No Investigational New Drug (IND) application, Breakthrough Therapy request, or RMAT application has been filed or cleared.
+3. The erroneous body text has been retired and replaced by the tier-audited planning documents:
+   - `MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAXDA_V1_MS_CLINICAL_INVESTIGATOR_BROCHURE_MASTER.md`
+   - `MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAXDA_V1_MS_CLINICAL_TREATMENT_PROTOCOL.md`
+   - `MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAX_MS_0231_FDA_BREAKTHROUGH_CTD_MODULE_2_SUMMARY.md`
+4. Automated enforcement: `DUVAST-LAB CAT-21` blocks any external transmission of un-tiered `T0/T1` claims (`F021 -> BLOCK`).

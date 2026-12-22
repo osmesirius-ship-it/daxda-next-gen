@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "NaN/Inf in coefficient e1",
+  "contradiction_detected": true
+}

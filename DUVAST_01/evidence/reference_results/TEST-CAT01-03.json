@@ -1,0 +1,9 @@
+{
+  "test_id": "TEST-CAT01-03",
+  "ref_sha256": "683bb5484508c5bf1a26c52d5e9db3556e61d69ae468617f327db7ee88b1d940",
+  "reference": {
+    "oracle": "Cl7Oracle",
+    "trials": 10,
+    "tolerance": 1e-10
+  }
+}

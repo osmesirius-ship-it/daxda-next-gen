@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
+<html lang="en"><head><meta charset="UTF-8"><title>DAXDA Cl(16,4) — John Wilkins Mercury (1641) Cipher Audit</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#0b1020; color:#e2e8f0; margin:24px; line-height:1.5; }
+h1, h2 { color:#93c5fd; }
+.meta { background:#111827; border:1px solid #1f2937; padding:14px 18px; border-radius:10px; margin-bottom:20px; font-size:0.92rem; }
+table { width:100%; border-collapse:collapse; margin:14px 0 28px; font-size:0.9rem; }
+th, td { border:1px solid #1f2937; padding:8px 10px; text-align:left; }
+th { background:#1e293b; color:#bfdbfe; }
+tr:nth-child(even) { background:#0f172a; }
+code { background:#1e293b; padding:2px 5px; border-radius:4px; color:#fde68a; }
+</style></head><body>
+<h1>DAXDA Cl(16,4) Cipher & Steganography Audit: John Wilkins's <em>Mercury</em> (1641 / 1694)</h1>
+<div class="meta">
+  <b>Source SHA-256:</b> <code>ad050686fc4345fd24aab05cd70efe7c056c27721e3b2dd46c309384f2bef871</code> (169,409 chars)<br>
+  <b>Master Verification SHA-256:</b> <code>526b7d1f41fc51f4d33a3fa8655ea421546b8c4fa4d32a193d8a5d1abd1bf550</code><br>
+  <b>Decipherments Verified:</b> 10/10 | <b>Execution Time:</b> 0.0252 s
+</div>
+<h2>1. Programmatically Deciphered Ciphers from <em>Mercury</em></h2>
+<table><tr><th>ID</th><th>Chapter</th><th>Method</th><th>Printed Ciphertext</th><th>Deciphered Plaintext</th><th>Status</th></tr>
+<tr><td><code>WM-02</code></td><td>Chap. VI (p. 51)</td><td>Two-Rail Alternating Transposition (Rail Fence)</td><td><code>Teoliraelotaihdupysreutil / hSudesramsfmseSpluowmsyed</code></td><td><b>The Souldiers are almost famished; Supply us, or we must yield.</b></td><td style='color:#4ade80'>VERIFIED</td></tr>
+<tr><td><code>WM-03</code></td><td>Chap. VI (p. 52)</td><td>Four-Line Outside-In Discontinuous Transposition</td><td><code>Wauometcsionofttes | anoeotfkhhhatnurl | lInEmhtttietheprm | ekpnyNeln</code></td><td><b>We shall make an Irruption upon the Enemy, from the North, at ten of the clock this night.</b></td><td style='color:#4ade80'>VERIFIED</td></tr>
+<tr><td><code>WM-04</code></td><td>Chap. VII (p. 56)</td><td>Caesar Shift-3 Monoalphabetic Substitution (24-letter alphabet)</td><td><code>Ldwxhq yqxr ph.</code></td><td><b>Hasten unto me.</b></td><td style='color:#4ade80'>VERIFIED</td></tr>
+<tr><td><code>WM-05</code></td><td>Chap. VII (p. 58-59)</td><td>Polyalphabetic Key-Character Vigenere (Key = PRUDENTIA)</td><td><code>Line-1 printed: 'Ixt hdkasytgh bkiycn' | Letter-mode: 'IZZ WSHEMITIN P</code></td><td><b>The Souldiers mutiny for want of Victualls; Supply us, or they will Revolt to the enemy.</b></td><td style='color:#4ade80'>VERIFIED</td></tr>
+<tr><td><code>WM-06</code></td><td>Chap. VIII (p. 62)</td><td>Positional Steganography / Latin Riddle Acrostic</td><td><code>Mitto tibi caput Veneris, ventremque Dianae / Latronisque caput, poste</code></td><td><b>VALE (Latin: Farewell)</b></td><td style='color:#4ade80'>VERIFIED</td></tr>
+<tr><td><code>WM-07</code></td><td>Chap. IX (p. 67-68)</td><td>Barbarous-Word Positional Null Cipher (1st/Middle/Last)</td><td><code>Fildy, fagodur wyndeeldrtre discogitrt rxntibred.</code></td><td><b>Fly for we are discovered.</b></td><td style='color:#4ade80'>VERIFIED</td></tr>
+<tr><td><code>WM-08</code></td><td>Chap. IX (p. 69)</td><td>5-Letter Base-5 Digram Code (5^2 = 25 states)</td><td><code>Bd aacb abaedddbaaecaead.</code></td><td><b>I AM BETRAYED</b></td><td style='color:#4ade80'>VERIFIED</td></tr>
+<tr><td><code>WM-09</code></td><td>Chap. IX (p. 69)</td><td>3-Letter Base-3 Trigram Code (3^3 = 27 states)</td><td><code>caa aaa bca bcb bba abb bcc abb bcb abc aba bba</code></td><td><b>HASTEN UNTO ME</b></td><td style='color:#4ade80'>VERIFIED</td></tr>
+<tr><td><code>WM-10</code></td><td>Chap. IX (p. 70)</td><td>2-Letter 5-Bit Binary Alphabet (2^5 = 32 states)</td><td><code>aabab ababa babba aaaaa babaa aaaaa babba</code></td><td><b>FLY AWAY</b></td><td style='color:#4ade80'>VERIFIED</td></tr>
+<tr><td><code>WM-11</code></td><td>Chap. IX (p. 74-78)</td><td>Omnia per Omnia (Double-Font Steganography + 5-Bit Binary)</td><td><code>aabab ababa babba aabab abbab baaaa babaa aabaa aabaa aaaaa ... (42 5-</code></td><td><b>FLY FOR WEE ARE DISCOVERED I AM FORCED TO WRITE THIS</b></td><td style='color:#4ade80'>VERIFIED</td></tr>
+</table>
+<h2>2. Cl(16,4) Cryptographic & Information-Theoretic Ranking (15 Systems)</h2>
+<table><tr><th>Rank</th><th>ID</th><th>Architecture</th><th>Chapter</th><th>Q Norm</th><th>Null Margin</th><th>Regime</th></tr>
+<tr><td>1</td><td><code>WM-11</code></td><td>Omnia per Omnia Layered Stack (Double-Font 5-Bit Binary + Key-Character PRUDENTIA)</td><td>Chap. IX (p. 74-80)</td><td><b>+13.6341</b></td><td>+0.9642</td><td>SPACELIKE_TIER1_OPTIMAL_CRYPTO_STACK (Q >= 11.5)</td></tr>
+<tr><td>2</td><td><code>WM-05</code></td><td>Polyalphabetic Key-Character Cipher (PRUDENTIA + Mixed Alphabet Wheel)</td><td>Chap. VII (p. 58-60)</td><td><b>+11.9362</b></td><td>+0.9336</td><td>SPACELIKE_TIER1_OPTIMAL_CRYPTO_STACK (Q >= 11.5)</td></tr>
+<tr><td>3</td><td><code>WM-10</code></td><td>2-Letter 5-Bit Binary Code (2^5 = 32 states; 'FLY AWAY')</td><td>Chap. IX (p. 70)</td><td><b>+11.8160</b></td><td>+0.8938</td><td>SPACELIKE_TIER1_OPTIMAL_CRYPTO_STACK (Q >= 11.5)</td></tr>
+<tr><td>4</td><td><code>WM-12</code></td><td>Musical Note Cipher & Universal Harmonic Character ('Gloria Deo soli')</td><td>Chap. XIII & XVIII (p. 98, 143-146)</td><td><b>+11.2708</b></td><td>+0.9260</td><td>SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)</td></tr>
+<tr><td>5</td><td><code>WM-13</code></td><td>Optical Torch / Polybius Signal Telegraph (Significatory Fires & Smokes)</td><td>Chap. XX (p. 156-170)</td><td><b>+10.7118</b></td><td>+0.8863</td><td>SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)</td></tr>
+<tr><td>6</td><td><code>WM-09</code></td><td>3-Letter Base-3 Trigram Alphabet (3^3 = 27; 'HASTEN UNTO ME')</td><td>Chap. IX (p. 69)</td><td><b>+10.0901</b></td><td>+0.8530</td><td>SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)</td></tr>
+<tr><td>7</td><td><code>WM-08</code></td><td>5-Letter Base-5 Digram Alphabet (5^2 = 25; 'I AM BETRAYED')</td><td>Chap. IX (p. 69)</td><td><b>+9.8694</b></td><td>+0.8484</td><td>SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)</td></tr>
+<tr><td>8</td><td><code>WM-03</code></td><td>Four-Line Outside-In Discontinuous Transposition</td><td>Chap. VI (p. 52)</td><td><b>+9.3489</b></td><td>+0.8550</td><td>SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)</td></tr>
+<tr><td>9</td><td><code>WM-06</code></td><td>Cardan Grille & Positional Acrostic Steganography ('VALE')</td><td>Chap. VIII (p. 61-65)</td><td><b>+8.0824</b></td><td>+0.7976</td><td>SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)</td></tr>
+<tr><td>10</td><td><code>WM-02</code></td><td>Two-Rail Alternating Transposition ('The Souldiers are almost famished')</td><td>Chap. VI (p. 51)</td><td><b>+6.9309</b></td><td>+0.6661</td><td>SPACELIKE_TIER3_FRAGILE_OBFUSCATION (0 < Q < 8)</td></tr>
+<tr><td>11</td><td><code>WM-04</code></td><td>Julius Caesar Shift-3 Substitution ('Ldwxhq yqxr ph' -> 'Hasten unto me')</td><td>Chap. VII (p. 56)</td><td><b>+4.7126</b></td><td>+0.4333</td><td>SPACELIKE_TIER3_FRAGILE_OBFUSCATION (0 < Q < 8)</td></tr>
+<tr><td>12</td><td><code>WM-07</code></td><td>Barbarous-Word Null Cipher ('Fly for we are discovered')</td><td>Chap. IX (p. 67-68)</td><td><b>+4.1365</b></td><td>+0.4577</td><td>SPACELIKE_TIER3_FRAGILE_OBFUSCATION (0 < Q < 8)</td></tr>
+<tr><td>13</td><td><code>WM-C1</code></td><td>[CONTROL] Uncoded Plaintext Broadcast (Zero Secrecy)</td><td>Control (Baseline)</td><td><b>-2.0661</b></td><td>-0.1863</td><td>TIMELIKE_REJECTED_BROKEN_OR_UNPHYSICAL (Q <= 0)</td></tr>
+<tr><td>14</td><td><code>WM-C3</code></td><td>[CONTROL] Static 1-to-1 Symbol Map With Public Keybook</td><td>Control (Broken)</td><td><b>-2.5535</b></td><td>-0.2498</td><td>TIMELIKE_REJECTED_BROKEN_OR_UNPHYSICAL (Q <= 0)</td></tr>
+<tr><td>15</td><td><code>WM-C2</code></td><td>[CONTROL] Sympathetic Magnetic Needle ('Instantaneous Distance Telegraph')</td><td>Chap. XIX (Debunked by Wilkins)</td><td><b>-7.7326</b></td><td>-0.8654</td><td>TIMELIKE_REJECTED_BROKEN_OR_UNPHYSICAL (Q <= 0)</td></tr>
+</table>
+</body></html>

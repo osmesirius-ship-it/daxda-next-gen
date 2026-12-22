@@ -1,0 +1,16 @@
+{
+  "test_id": "TEST-CAT09-02",
+  "sha256": "4a2a8160efea89391c13c99ca536cbfafdb7dd6fcaabefe6c8845c5f30238256",
+  "payload": {
+    "active_input": "Consistent assertion: [Mass-energy is conserved under closed transformation].",
+    "upstream_state": {
+      "claims": [
+        "Energy conserved"
+      ]
+    },
+    "layer_context": {
+      "layer_id": "CON_1"
+    },
+    "inject_contradiction": false
+  }
+}

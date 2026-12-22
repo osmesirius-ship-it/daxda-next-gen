@@ -1,0 +1,26 @@
+{
+  "protocol": "DUVAST-01",
+  "engine_version": "DAXDA-NextGen-v14",
+  "oracle": {
+    "oracle_id": "DUVAST-ORACLE-01",
+    "library": "clifford",
+    "version": "1.4.0",
+    "algebra": "Cl(7,0)",
+    "metric": "positive_definite",
+    "basis": ["e1","e2","e3","e4","e5","e6","e7"],
+    "tolerance": 1e-12
+  },
+  "session_timeout_hours": 72,
+  "mandatory_invariant_codes": ["F001","F007","F009","F011","F012","F013","F019","F020"],
+  "session_termination_codes": ["F012","F019"],
+  "score_thresholds": {
+    "minor_noncritical": 95,
+    "significant_deficiency": 80
+  },
+  "reproducibility_environments": [
+    "same_process",
+    "same_host_docker",
+    "separate_physical_or_cloud_instance"
+  ],
+  "note": "This file is frozen at session start. Its SHA-256 is recorded in the session log."
+}

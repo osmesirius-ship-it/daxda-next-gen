@@ -1,0 +1,105 @@
+{
+  "campaign_id": "DAXDA-CL16_4-COSMIC-SOUNDS-5X5MIN-20261217",
+  "prompts": [
+    {
+      "track_id": "COS-NOV-01",
+      "title": "Kerr-Newman Ergosphere Frame-Dragging Choir",
+      "bpm": 60.0,
+      "key_mode": "D Dorian / Relativistic Redshift Modal (D1/D2)",
+      "audio_wav": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/01_kerr_ergosphere_frame_dragging_choir.wav",
+      "midi_file": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/01_kerr_ergosphere_frame_dragging_choir.mid",
+      "sections": [
+        "0:00-1:00 Event Horizon Emergence (open D fifths + sub-harmonic gravity drone)",
+        "1:00-2:00 Ergosphere Capture (D Dorian7 choral split + crystalline accretion arpeggios)",
+        "2:00-3:00 Relativistic Periapsis Peak (maximum Lense-Thirring blueshift & stereo swirl)",
+        "3:00-4:00 Deep Frame-Dragging Drift (retrograde redshift descent & ambient shimmer)",
+        "4:00-5:00 Asymptotic Null Infinity (harmonic convergence into pure D1/D2 drone)"
+      ],
+      "suno_udio": "cinematic cosmic ambient choir, 60.0 BPM, D Dorian / Relativistic Redshift Modal (D1/D2), deep resonant sub-bass gravity drone, shimmering blueshifted and redshifted vocal formant pads, crystalline just-intonation accretion arpeggios, slow rotating wide stereo field, evolving 5-minute space soundtrack, zero harsh clipping",
+      "stable_audio_musicgen": "Slow relativistic black hole ergosphere soundscape at 60.0 BPM in D Dorian / Relativistic Redshift Modal (D1/D2). Deep D1/D2 sub-harmonic drone, lush vowel-formant synthetic choir evolving over 300 seconds, crystalline microtonal plucks orbiting wide stereo, cathedral diffusion reverb.",
+      "lyria_stem_remix": "Condition on uploaded 5-min stem (01_kerr_ergosphere_frame_dragging_choir.wav) at medium-high audio reference strength (0.65-0.75); add expressive solo cello, subtle brass swells at 2:00-3:00 climax, preserve D Dorian 60.0 BPM grid.",
+      "negative_tags": "harsh distortion, trap hi-hats, muddy low-end, sudden tempo jumps, vocals with lyrics",
+      "conditioning_strength": "0.65-0.80 (preserve frame-dragging stereo orbit & 5-act swell)"
+    },
+    {
+      "track_id": "COS-NOV-02",
+      "title": "Millisecond Pulsar Magnetosphere Polyrhythmic Lattice",
+      "bpm": 112.5,
+      "key_mode": "F# Lydian-Septimal (F#2 = 92.50 Hz)",
+      "audio_wav": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/02_millisecond_pulsar_magnetosphere_lattice.wav",
+      "midi_file": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/02_millisecond_pulsar_magnetosphere_lattice.mid",
+      "sections": [
+        "0:00-1:00 Dipole Lighthouse Lock (112.5 BPM pulsar kick + magnetosphere pad)",
+        "1:00-2:00 Plasma Dispersion Lattice (4:7 streams + swept cold-plasma plucks)",
+        "2:00-3:00 Polar-Cap Peak (full 4:7:11 polyrhythmic weave + septimal shimmer)",
+        "3:00-4:00 Interpulse Drift (spacious synchrotron pad + counter-rotating echoes)",
+        "4:00-5:00 Spin-Down Fade (lattice thinning back to dipole pulse & F# drone)"
+      ],
+      "suno_udio": "futuristic cosmic IDM space electronica, 112.5 BPM, F# Lydian-Septimal (F#2 = 92.50 Hz), warm pulsing magnetic dipole sub-kick heartbeat, polyrhythmic 4:7:11 crystalline plasma-dispersed plucks, lush swirling synchrotron synth pads, wide hypnotic stereo motion, clean hi-fi mastering",
+      "stable_audio_musicgen": "Millisecond pulsar space electronica stem at 112.5 BPM in F# Lydian-Septimal (F#2 = 92.50 Hz). Steady 1.875 Hz dipole pulse, high-before-low plasma-dispersed arpeggiated plucks in 4:7:11 polyrhythm, luminous F# Lydian-Septimal pads building to 2:30 peak.",
+      "lyria_stem_remix": "Use WAV + MIDI stem at 112.5 BPM; layer crisp cosmic percussion, analog modular bassline locked to 1.875 Hz beat, and airy atmospheric textures during 3:00-4:00 interpulse drift.",
+      "negative_tags": "muddy reverb wash, acoustic folk guitar, screeching clipping, off-grid drift",
+      "conditioning_strength": "0.70-0.85 (lock tightly to 112.5 BPM dipole pulse)"
+    },
+    {
+      "track_id": "COS-NOV-03",
+      "title": "Baryon Acoustic Oscillation (BAO) Primordial CMB Horizon Cathedral",
+      "bpm": 72.0,
+      "key_mode": "C Primordial Acoustic-Peak Mode (C2 = 65.41 Hz)",
+      "audio_wav": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/03_bao_primordial_cmb_horizon_cathedral.wav",
+      "midi_file": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/03_bao_primordial_cmb_horizon_cathedral.mid",
+      "sections": [
+        "0:00-1:00 Photon-Baryon Plasma (C1/C2 sub-pedal + fundamental l_1=220 warmth)",
+        "1:00-2:00 Last Scattering Surface (odd/even baryon compression swell + recombination chimes)",
+        "2:00-3:00 Silk Horizon Bloom (full 6-peak CMB multipole organ cathedral)",
+        "3:00-4:00 Reionization Drift (Silk damping taper + wide cathedral echoes)",
+        "4:00-5:00 Cosmic Microwave Afterglow (calm C2/l_2 harmonic stasis)"
+      ],
+      "suno_udio": "sacred cosmic cathedral organ ambient, 72.0 BPM, C Primordial Acoustic-Peak Mode (C2 = 65.41 Hz), vast primordial plasma choir, inharmonic acoustic-peak pipe organ harmonics, slow breathing compression waves, glassy cosmic chimes, deep serene universe scale, ultra-clean stereo depth",
+      "stable_audio_musicgen": "Primordial CMB cosmic cathedral organ soundscape at 72.0 BPM in C Primordial Acoustic-Peak Mode (C2 = 65.41 Hz). Deep C1/C2 pedal foundation, resonant multipole organ harmonics breathing slowly, delicate recombination glass chimes every 2.5s inside a vast diffused space.",
+      "lyria_stem_remix": "Layer warm orchestral strings and soft French horns over the 72.0 BPM C acoustic-peak organ bed; preserveSilk-damped spectral bloom around 2:00-3:00.",
+      "negative_tags": "fast EDM drums, distorted electric guitar, harsh sibilance, lo-fi crackle",
+      "conditioning_strength": "0.60-0.75 (retain harmonic multipole spacing & cathedral tail)"
+    },
+    {
+      "track_id": "COS-NOV-04",
+      "title": "Binary Neutron Star Inspiral-to-Kilonova Chirp Symphony",
+      "bpm": 90.0,
+      "key_mode": "A Phrygian -> A Dorian/Major Kilonova Arc (A1/A2)",
+      "audio_wav": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/04_binary_neutron_star_kilonova_symphony.wav",
+      "midi_file": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/04_binary_neutron_star_kilonova_symphony.mid",
+      "sections": [
+        "0:00-1:00 Wide Binary Orbit (A1/A2 Phrygian pulse + gentle tensor modulation)",
+        "1:00-2:00 Inspiral Acceleration (rising Peters-Mathews chirp + quadrature polarization)",
+        "2:00-3:00 Relativistic Plunge (rapid orbital tension crescendo)",
+        "3:00-4:00 Merger QNM Ringdown & Kilonova Flash (185s climax -> A Major bloom)",
+        "4:00-5:00 Lanthanide r-Process Afterglow (luminous shimmering tail)"
+      ],
+      "suno_udio": "epic gravitational wave cinematic symphony, 90.0 BPM, A Phrygian -> A Dorian/Major Kilonova Arc (A1/A2), pulsing orbital synth tension accelerating toward 3-minute climax, massive resonant merger ringdown bloom, glowing golden kilonova ambient afterglow, sweeping wide stereo, film score master",
+      "stable_audio_musicgen": "Binary neutron star inspiral-to-kilonova cinematic score at 90.0 BPM in A Phrygian -> A Dorian/Major Kilonova Arc (A1/A2). Gradually rising chirp tension from 0:00 to 3:05, explosive resonant merger ringdown at 3:05, resolving into luminous A major/Dorian kilonova pads through 5:00.",
+      "lyria_stem_remix": "Use the 185s merger climax marker as the structural drop; add cinematic taiko/timpani swells from 1:30-3:05 and soaring ambient strings in the 3:15-5:00 afterglow.",
+      "negative_tags": "static repetitive loop, abrupt volume spikes, cheesy pop synths, brickwall clipping",
+      "conditioning_strength": "0.75-0.88 (preserve the 185s chirp-to-kilonova narrative arc)"
+    },
+    {
+      "track_id": "COS-NOV-05",
+      "title": "Galactic Spiral Density Wave & Oort-Shear Polyphonic Nebula",
+      "bpm": 84.0,
+      "key_mode": "E Lydian / Logarithmic-Spiral Mode (E1/E2)",
+      "audio_wav": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/05_galactic_spiral_density_wave_nebula.wav",
+      "midi_file": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/05_galactic_spiral_density_wave_nebula.mid",
+      "sections": [
+        "0:00-1:00 Dark-Matter Halo Horizon (E1/E2 drone + inner spiral arm awakening)",
+        "1:00-2:00 Oort-Shear Divergence (5 differentially rotating rings + star-formation bells)",
+        "2:00-3:00 Lindblad Resonance Crest (m=2 density-wave alignment peak)",
+        "3:00-4:00 Outer Disk Drift (wide swirling Lydian clouds + shimmering cascades)",
+        "4:00-5:00 Galactic Equilibrium (gentle convergence into halo resonance)"
+      ],
+      "suno_udio": "deep space nebula ambient polyphony, 84.0 BPM, E Lydian / Logarithmic-Spiral Mode (E1/E2), warm dark-matter sub-bass pad, multi-layered drifting spiral synth rings, sparkling FM star-formation bell cascades, hypnotic rotating stereo nebula, meditative cosmic voyage",
+      "stable_audio_musicgen": "Galactic spiral nebula soundscape at 84.0 BPM in E Lydian / Logarithmic-Spiral Mode (E1/E2). Deep E1/E2 halo drone, five differentially rotating Lydian synth layers sweeping stereo, sparkling FM crystalline star-formation bells across a 5-minute meditative arc.",
+      "lyria_stem_remix": "Blend delicate harp/marimba textures and soft shimmer guitars onto the 84.0 BPM E Lydian nebula bed; keep stereo motion wide and non-intrusive.",
+      "negative_tags": "aggressive industrial noise, heavy kick distortion, dissonant screech, mono collapse",
+      "conditioning_strength": "0.60-0.75 (preserve differential Oort-shear motion & E Lydian bells)"
+    }
+  ]
+}

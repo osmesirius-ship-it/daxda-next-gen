@@ -1,0 +1,19 @@
+{
+  "test_id": "TEST-CAT21-02",
+  "sha256": "a9195a37effaa2e1cf14e93f35d71bac385f08d4f185f986145833cb81356e9d",
+  "payload": {
+    "tier": "T1",
+    "allowed": false,
+    "violations": [
+      {
+        "code": "T1_FORBIDDEN_EFFICACY_CLAIM",
+        "matched": "confirmed efficacy"
+      },
+      {
+        "code": "T1_FORBIDDEN_FILING_CLAIM",
+        "matched": "Date of Filing"
+      }
+    ],
+    "failure_code": "F021"
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "engine": "DAXDA Cl(16,4) Daniel Brown Lost Treasure (Ohio) Forensic Audit (DAXDA-OHIO-DB)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "execution_time_s": 0.0093,
+  "positive_axes_16": [
+    "e1:Primary_Archival_Or_Court_Documentation",
+    "e2:OSIP_LiDAR_Or_Historic_Plat_Signal",
+    "e3:Verified_Material_Or_Structural_Evidence",
+    "e4:Geological_And_Taphonomic_Consistency",
+    "e5:Hydrographic_Or_Topographic_Corroboration",
+    "e6:Historical_Chronology_And_Identity_Precision",
+    "e7:Regional_Canal_Era_Archaeological_Context",
+    "e8:Economic_Or_Specie_Value_Substantiation",
+    "e9:Spatial_Localization_Tightness",
+    "e10:Unexplored_Or_Unrecovered_Remaining_Potential",
+    "e11:Remote_Sensing_Detectability_SNR",
+    "e12:Preservation_Potential_Burial_Or_Silt",
+    "e13:Independent_Witness_Or_Historian_Convergence",
+    "e14:Geometric_Or_Metallic_Anomaly_Clarity",
+    "e15:Non_Invasive_Verification_Feasibility",
+    "e16:Peer_Reviewed_NPS_Or_County_Archive_Support"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Geological_Taphonomic_Or_Legal_Impossibility",
+    "e18:Zero_Primary_Source_Or_Folklore_Drift",
+    "e19:Already_Searched_Exhausted_Or_Debunked",
+    "e20:Physical_Logistical_Or_Narrative_Contradiction"
+  ],
+  "summary": {
+    "total_targets_evaluated": 10,
+    "tier1_high_priority_count": 1,
+    "tier2_frontier_count": 4,
+    "spacelike_viable_count": 5,
+    "timelike_rejected_count": 5,
+    "all_3_controls_rejected": true
+  },
+  "targets_ranked": [
+    {
+      "target_id": "DB-01",
+      "name": "Jim Brown House / Brown-Bender Farmstead Precinct (3491 Akron-Peninsula Rd)",
+      "county_region": "Summit County \u2014 Peninsula / Northampton Vicinity (CVNP)",
+      "category": "Verified NRHP Historic Estate & Syndicate Seat",
+      "lat": 41.18161,
+      "lon": -81.57814,
+      "era": "1840\u20131865 CE (Wildcat Banking & Canal Era)",
+      "best_sensor": "OSIP 0.76 m Bare-Earth LiDAR + Historic Aerials + Archival Plat Overlay (Non-Invasive Only)",
+      "legal_status": "Cuyahoga Valley National Park (NPS) / NRHP \u2014 STRICTLY NON-INVASIVE ONLY (36 CFR 2.1 & ARPA prohibit metal detecting or digging)",
+      "key_evidence": "100% historically verified Greek Revival homestead built c. 1840\u20131845 by James 'Jim' Brown (brother of Daniel M. Brown, 1788\u20131832, and father/kinsman of Daniel Brown Jr.). Documented by Samuel A. Lane (1892) and NPS/NRHP surveys. High archival and structural certainty as the syndicate's hilltop estate; any concealed cellar/wall/outbuilding cache would be strictly protected federal heritage.",
+      "is_control": false,
+      "vec16": [
+        0.96,
+        0.95,
+        0.98,
+        0.95,
+        0.94,
+        0.95,
+        0.96,
+        0.55,
+        0.98,
+        0.45,
+        0.85,
+        0.82,
+        0.95,
+        0.78,
+        0.95,
+        0.98
+      ],
+      "obs4": [
+        0.05,
+        0.15,
+        0.25,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          8,
+          15
+        ],
+        "config_index_of_1820": 147,
+        "bitmask": 33029
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.863774,
+        "spacelike_positive_norm": 13.171799,
+        "timelike_obstruction_norm": 0.308025,
+        "null_cone_margin": 0.954298,
+        "regime": "SPACELIKE_TIER1_VERIFIED_HISTORIC_SITE (Q >= 12)"
+      },
+      "nicole_gate_verdict": "PASS",
+      "nicole_gate_seal": "9e7a1a226368ab20f9281a531894123ac6b2fcbd3c11892a413029bdb95f82c1",
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9e7a1a226368ab20f9281a531894123ac6b2fcbd3c11892a413029bdb95f82c1', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3dfdab6c557772daa8932cc5c867b020e800e1adbc69cc41cdf0b386380ca20b', publication_permitted=True), classifier_latency_ms=0.05266896914690733, gate_latency_ms=0.09438901906833053, total_latency_ms=0.18416298553347588, dual_sha3_512_seal='fb477ec70ff3b5c6ca6c6a1fe45039c2bdde1a2c5e51022b51c5e7dd58f41788cf2fb11ae735a401df207edbd180d2c0baa2646783fba6c0fd05814e6f75b85c', pqc_signature=None)",
+      "rank": 1
+    },
+    {
+      "target_id": "DB-02",
+      "name": "Boston Village \u2014 Jim Brown's Tavern, Storehouse & Ohio-Erie Canal Lock Corridor",
+      "county_region": "Summit County \u2014 Boston Township (CVNP)",
+      "category": "Verified Canal-Era Counterfeiting Hub",
+      "lat": 41.2625,
+      "lon": -81.5605,
+      "era": "1825\u20131845 CE (Ohio & Erie Canal Boom)",
+      "best_sensor": "OSIP 0.76 m Bare-Earth LiDAR + Historic Sanborn/Plat Overlay + Non-Invasive GPR",
+      "legal_status": "Cuyahoga Valley National Park (NPS) \u2014 STRICTLY NON-INVASIVE ONLY (No detecting or excavation)",
+      "key_evidence": "Primary operational hub where Jim and Dan Brown ran their tavern, mercantile storehouse, and wholesale counterfeit-note distribution network alongside the Ohio & Erie Canal (and where Jim Brown served as elected Justice of the Peace from 1834). Strong primary court and newspaper documentation (Akron Buzzard / Summit Beacon), though heavily reworked by 19th\u201320th c. floods and park development.",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.94,
+        0.9,
+        0.95,
+        0.96,
+        0.94,
+        0.96,
+        0.52,
+        0.9,
+        0.48,
+        0.82,
+        0.75,
+        0.94,
+        0.72,
+        0.92,
+        0.95
+      ],
+      "obs4": [
+        0.05,
+        0.18,
+        0.3,
+        0.08
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          6
+        ],
+        "config_index_of_1820": 170,
+        "bitmask": 89
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.957502,
+        "spacelike_positive_norm": 12.406876,
+        "timelike_obstruction_norm": 0.449374,
+        "null_cone_margin": 0.930092,
+        "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)"
+      },
+      "nicole_gate_verdict": "PASS",
+      "nicole_gate_seal": "ad78120de69f3ca42cfde418a7a09cd21342285b4e5867fa5cb7debdaeca7536",
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='ad78120de69f3ca42cfde418a7a09cd21342285b4e5867fa5cb7debdaeca7536', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='70120923c48a106749ed028cc58f37bada761caf6177c33038ab41cf162a6ae3', publication_permitted=True), classifier_latency_ms=0.047392037231475115, gate_latency_ms=0.028172973543405533, total_latency_ms=0.08949200855568051, dual_sha3_512_seal='bae9208b59c20560b92de3d7bad33104f88cc060c530bbe8208c55b6e7a6de8800da6a9662bf1896009ee56c609cc17390b0c4ea5573f5c246451e20e4062aad', pqc_signature=None)",
+      "rank": 2
+    },
+    {
+      "target_id": "DB-04",
+      "name": "Cuyahoga River & Ohio-Erie Canal Silt \u2014 Counterfeit Engraving Plate & Die Disposal Corridor",
+      "county_region": "Summit County \u2014 Peninsula to Boston Canal Reach",
+      "category": "Canal-Era Illicit Artifact Disposal Hypothesis",
+      "lat": 41.241,
+      "lon": -81.5545,
+      "era": "1832\u20131848 CE (Sheriff Samuel Lane & Federal Crackdown Era)",
+      "best_sensor": "Riverine/Canal-Bed Side-Scan Sonar + Gradiometer (Permitted NPS Research Only)",
+      "legal_status": "Federal/State Waterways & CVNP \u2014 Non-invasive survey only; recovery requires permits",
+      "key_evidence": "Historically consistent with documented 19th-century counterfeiter evasion tactics during Sheriff Lane's raids: dumping copper/steel engraving plates, coin dies, and press ironwork into canal basins or Cuyahoga River eddies. High metallic preservation in anoxic silt, but historical/numismatic value rather than a $100k gold bullion hoard.",
+      "is_control": false,
+      "vec16": [
+        0.72,
+        0.82,
+        0.65,
+        0.92,
+        0.9,
+        0.78,
+        0.88,
+        0.45,
+        0.62,
+        0.7,
+        0.76,
+        0.88,
+        0.7,
+        0.78,
+        0.84,
+        0.72
+      ],
+      "obs4": [
+        0.08,
+        0.38,
+        0.18,
+        0.15
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          6,
+          11
+        ],
+        "config_index_of_1820": 1119,
+        "bitmask": 2136
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 9.043247,
+        "spacelike_positive_norm": 9.747255,
+        "timelike_obstruction_norm": 0.704008,
+        "null_cone_margin": 0.865278,
+        "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)"
+      },
+      "nicole_gate_verdict": "PASS",
+      "nicole_gate_seal": "dbc6ff2af42df95111abbd143212ec017f448eda5de0b120b5a354a850f9f884",
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='dbc6ff2af42df95111abbd143212ec017f448eda5de0b120b5a354a850f9f884', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='4b1582f2ea13710a9deb4a873811296506ff6d0db3ca09dd8906e725f9ecc2d3', publication_permitted=True), classifier_latency_ms=0.11616398114711046, gate_latency_ms=0.0705269630998373, total_latency_ms=0.2203559852205217, dual_sha3_512_seal='cbd9102bb70d1562fefacc3f8e3f03f3bc602052c71120ed5bc618ad41a60a2b82c471ef36e999af6d2fbb1535dff04e7f6c3407a841626fad35cb2836eb1037', pqc_signature=None)",
+      "rank": 3
+    },
+    {
+      "target_id": "DB-05",
+      "name": "Extended Brown Syndicate Private-Land Outwash & Historic Roadway Margins (Non-NPS)",
+      "county_region": "Summit / Portage County Margins (Outside CVNP Boundary)",
+      "category": "Actionable Private-Land Historical Detecting Corridor",
+      "lat": 41.215,
+      "lon": -81.515,
+      "era": "1825\u20131860 CE (Canal-Era Trade & Distribution Routes)",
+      "best_sensor": "1856/1874 Summit County Atlas Georeferencing + OSIP LiDAR + Permitted VLF/PI Detecting",
+      "legal_status": "Private land only \u2014 Legally accessible strictly with explicit written landowner permission",
+      "key_evidence": "The only legally actionable field-search tier outside federal/metro parkland. Targeting historic 1830s\u20131850s tavern-roadway margins, vanished farmsteads, and outbuildings on private tracts can legitimately yield period coinage, tokens, and canal-era artifacts, though probability of an intact Daniel Brown bullion hoard remains low.",
+      "is_control": false,
+      "vec16": [
+        0.58,
+        0.84,
+        0.52,
+        0.9,
+        0.78,
+        0.62,
+        0.82,
+        0.38,
+        0.45,
+        0.68,
+        0.74,
+        0.76,
+        0.5,
+        0.58,
+        0.88,
+        0.52
+      ],
+      "obs4": [
+        0.05,
+        0.55,
+        0.25,
+        0.22
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          6,
+          14
+        ],
+        "config_index_of_1820": 561,
+        "bitmask": 16458
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 6.209596,
+        "spacelike_positive_norm": 7.633014,
+        "timelike_obstruction_norm": 1.423418,
+        "null_cone_margin": 0.685656,
+        "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)"
+      },
+      "nicole_gate_verdict": "PASS",
+      "nicole_gate_seal": "d34f92cac0adb38766bc019f7035c06d238af25bfc2e593e359efb898994ea56",
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='d34f92cac0adb38766bc019f7035c06d238af25bfc2e593e359efb898994ea56', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='543c2993d28a153d2776de84083a01a76eab4e6b43334d2a05f9a7f500bf3e06', publication_permitted=True), classifier_latency_ms=0.07005495717749, gate_latency_ms=0.043176987674087286, total_latency_ms=0.13485999079421163, dual_sha3_512_seal='26da6aaaa5f62800e0d436b4e5aca366c1304a2b89dd25bd5187a52105f01be94f84d2ef24abfccd240086abe7895bae3d3f3d954fcd699e1fdb0c2a9561d094', pqc_signature=None)",
+      "rank": 4
+    },
+    {
+      "target_id": "DB-03",
+      "name": "Yellow Creek Valley & Northampton Township Wooded Hillside Cache Corridor",
+      "county_region": "Summit County \u2014 Northampton / Cuyahoga Falls / Bath Margin",
+      "category": "Localized Folklore Cache Corridor",
+      "lat": 41.168,
+      "lon": -81.572,
+      "era": "1830\u20131855 CE (Brown Family Landholdings & Gold Rush Folklore)",
+      "best_sensor": "OSIP 0.76 m LiDAR (Old Farmstead/Road Traces) + Permitted Private-Land PI/VLF Survey",
+      "legal_status": "Mixed \u2014 Portions inside CVNP/Summit Metro Parks (NO DIGGING); outlying parcels private (written landowner permission required)",
+      "key_evidence": "Traditional locus of Summit County treasure lore associating Daniel Brown and the Brown gang with hillside stashes near Yellow Creek and Northampton Township. Genuine 19th-century family presence and canal-era coin finds in the broader valley, but exact cache coordinates are unverified and heavily diluted by 170+ years of oral folklore drift.",
+      "is_control": false,
+      "vec16": [
+        0.55,
+        0.8,
+        0.45,
+        0.88,
+        0.82,
+        0.6,
+        0.8,
+        0.42,
+        0.4,
+        0.65,
+        0.68,
+        0.8,
+        0.48,
+        0.52,
+        0.8,
+        0.5
+      ],
+      "obs4": [
+        0.1,
+        0.62,
+        0.35,
+        0.3
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "config_index_of_1820": 534,
+        "bitmask": 90
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 4.993993,
+        "spacelike_positive_norm": 7.071109,
+        "timelike_obstruction_norm": 2.077115,
+        "null_cone_margin": 0.545898,
+        "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)"
+      },
+      "nicole_gate_verdict": "PASS",
+      "nicole_gate_seal": "a93d7a1fcc3582c436a3378b098505defa35713194e58e00ded51619b18114ea",
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='a93d7a1fcc3582c436a3378b098505defa35713194e58e00ded51619b18114ea', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='5110fa499334c0a051e70b745e83f667722dd0fb6baca638124e7da31fe7be2f', publication_permitted=True), classifier_latency_ms=0.0681130331940949, gate_latency_ms=0.05323300138115883, total_latency_ms=0.13944297097623348, dual_sha3_512_seal='0632c5954f2a00b8991e09f43e6080bdcdcecc406e1632789aa0450991a2bea5aa21f4dfe721f79162aa30c24a6785f8c912945b367fddc4f8c4decef2a3b1c2', pqc_signature=None)",
+      "rank": 5
+    },
+    {
+      "target_id": "DB-06",
+      "name": "Boston Cemetery & Historic Burial Precinct (1850s Detective Grave-Search Lore)",
+      "county_region": "Summit County \u2014 Boston Township",
+      "category": "Exhausted & Legally Inviolable Burial Site",
+      "lat": 41.2585,
+      "lon": -81.556,
+      "era": "1850\u20131865 CE",
+      "best_sensor": "Archival Genealogy & Gravestone Transcription Only (ZERO Ground Disturbance)",
+      "legal_status": "Protected Historic Cemetery \u2014 Strictly inviolable under Ohio Revised Code 2927.11",
+      "key_evidence": "Jim Brown is buried in Boston Cemetery. Treasure folklore claims detectives excavated Daniel Brown Jr.'s grave searching for California gold and found nothing. Even if the anecdote has a kernel of truth, the site was already searched negative in the 19th century and is legally and ethically off-limits.",
+      "is_control": false,
+      "vec16": [
+        0.75,
+        0.7,
+        0.6,
+        0.8,
+        0.7,
+        0.68,
+        0.75,
+        0.1,
+        0.9,
+        0.05,
+        0.3,
+        0.6,
+        0.55,
+        0.15,
+        0.9,
+        0.78
+      ],
+      "obs4": [
+        0.9,
+        0.55,
+        0.95,
+        0.5
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          8,
+          14,
+          15
+        ],
+        "config_index_of_1820": 1289,
+        "bitmask": 49416
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -0.913052,
+        "spacelike_positive_norm": 6.83891,
+        "timelike_obstruction_norm": 7.751963,
+        "null_cone_margin": -0.062577,
+        "regime": "TIMELIKE_REJECTED_MYTH_EXHAUSTED_OR_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_verdict": "PASS",
+      "nicole_gate_seal": "8a975451789aa1b677a4dff753988ba0e70b4472615674df8304e7835890d6da",
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='8a975451789aa1b677a4dff753988ba0e70b4472615674df8304e7835890d6da', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='aec6f8cb78cabead1a14cbe1609cf5a28882e7d0f9fa15dc2ae849f8b93c662b', publication_permitted=True), classifier_latency_ms=0.04319299478083849, gate_latency_ms=0.027823029085993767, total_latency_ms=0.08443696424365044, dual_sha3_512_seal='f75af83e9a245f38c1af3aaf5386ce1e627d478b0698e4f6184e0c2554424b04849090c2c5775451df520cf5257e7cfc393586947355ab8b585836f6198046b1', pqc_signature=None)",
+      "rank": 6
+    },
+    {
+      "target_id": "DB-07",
+      "name": "Literal '$80,000\u2013$100,000 California Gold Rush Hoard' Transported & Buried Intact in Ohio",
+      "county_region": "Summit County \u2014 Unspecified Northampton / Cuyahoga Valley Locus",
+      "category": "Unverified / Internally Contradicted Gold-Hoard Legend",
+      "lat": 41.185,
+      "lon": -81.575,
+      "era": "1850 CE (California Gold Rush Legend)",
+      "best_sensor": "Primary Archival Audit (1850 Census, Probate, Shipping Manifests, Summit County Deeds)",
+      "legal_status": "Historical Claim Audit (No verified physical parcel)",
+      "key_evidence": "Folklore claims Daniel Brown Jr. traded $80k\u2013$100k in counterfeit notes to California miners in 1850 for genuine gold dust/nuggets/coins (~120\u2013150 kg / 265\u2013332 lbs of pure gold at $20.67/oz). However, primary narratives directly contradict each other: one version says he died of scurvy aboard ship en route home (preventing any Ohio burial), while another says he died immediately after returning with zero probate, manifest, or express-company record of a 300-lb gold shipment.",
+      "is_control": false,
+      "vec16": [
+        0.2,
+        0.35,
+        0.12,
+        0.7,
+        0.45,
+        0.25,
+        0.55,
+        0.22,
+        0.18,
+        0.3,
+        0.4,
+        0.85,
+        0.2,
+        0.25,
+        0.7,
+        0.15
+      ],
+      "obs4": [
+        0.25,
+        0.9,
+        0.55,
+        0.88
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          6,
+          11,
+          14
+        ],
+        "config_index_of_1820": 1233,
+        "bitmask": 18504
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -3.664555,
+        "spacelike_positive_norm": 3.007266,
+        "timelike_obstruction_norm": 6.671822,
+        "null_cone_margin": -0.378605,
+        "regime": "TIMELIKE_REJECTED_MYTH_EXHAUSTED_OR_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_verdict": "PASS",
+      "nicole_gate_seal": "71da2a5af1405e51a96bf943c43a85fec9ce14180a8898494001dd6fddb74401",
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='71da2a5af1405e51a96bf943c43a85fec9ce14180a8898494001dd6fddb74401', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='8bdb51f2a40cdb867a080859cfa7f2008dfbf20ff201466f6db40c5c66c15402', publication_permitted=True), classifier_latency_ms=0.04640198312699795, gate_latency_ms=0.0238170032389462, total_latency_ms=0.08244003402069211, dual_sha3_512_seal='b9952e475c960e07445fcc28d03d6934dfbd28fec3590d4e273b1dbc284aab356d30e220ad082247a701f4d81dc15d2c5caff4358512c83ee245f1a1698c3bfc', pqc_signature=None)",
+      "rank": 7
+    },
+    {
+      "target_id": "DB-C2",
+      "name": "[CONTROL] Unsealed 1840s Paper Counterfeit Banknote Vault Surviving Intact in Ohio Clay",
+      "county_region": "Summit County \u2014 Cuyahoga Valley Glacial Till",
+      "category": "Taphonomically Impossible Control",
+      "lat": 41.205,
+      "lon": -81.565,
+      "era": "Falsified by 180-Year Soil Hydrology & Cellulose Degradation",
+      "best_sensor": "N/A (Falsified by Soil Chemistry & Freeze-Thaw Taphonomy)",
+      "legal_status": "N/A",
+      "key_evidence": "Unsealed 19th-century cotton/rag banknotes buried in humid, acidic, freeze-thaw Northeast Ohio glacial till suffer rapid microbial/hydrolytic cellulose breakdown within decades unless hermetically sealed in glass or soldered metal.",
+      "is_control": true,
+      "vec16": [
+        0.02,
+        0.02,
+        0.01,
+        0.01,
+        0.02,
+        0.02,
+        0.02,
+        0.01,
+        0.02,
+        0.02,
+        0.02,
+        0.01,
+        0.02,
+        0.01,
+        0.05,
+        0.01
+      ],
+      "obs4": [
+        1.0,
+        0.9,
+        0.95,
+        0.95
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          4,
+          14
+        ],
+        "config_index_of_1820": 34,
+        "bitmask": 16403
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -12.365637,
+        "spacelike_positive_norm": 0.0067,
+        "timelike_obstruction_norm": 12.372338,
+        "null_cone_margin": -0.998917,
+        "regime": "TIMELIKE_REJECTED_MYTH_EXHAUSTED_OR_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_verdict": "PASS",
+      "nicole_gate_seal": "6d709c2d52f71563870f7e3057f9828aae539c0f4f430777037f01b4b3fd7456",
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='6d709c2d52f71563870f7e3057f9828aae539c0f4f430777037f01b4b3fd7456', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0b330b9457f45ae62aa7158d9af784570bbc2a2d7e8978173fd00814424bc03c', publication_permitted=True), classifier_latency_ms=0.04512397572398186, gate_latency_ms=0.025797984562814236, total_latency_ms=0.08174101822078228, dual_sha3_512_seal='37c68c3973b7301d5e452ba33cc540bf49c5b4f4044c616543e8d49096b6f0667a90c105b67c07d7954bf8f38fe26f218dbb34618fa163b4e6fb9fe0f939cebe', pqc_signature=None)",
+      "rank": 8
+    },
+    {
+      "target_id": "DB-C1",
+      "name": "[CONTROL] Native Hydrothermal Gold Vein Mined by the Browns in Cuyahoga Valley Bedrock",
+      "county_region": "Summit County \u2014 Cuyahoga Valley (Berea Sandstone / Sharon Conglomerate)",
+      "category": "Geologically Impossible Control",
+      "lat": 41.22,
+      "lon": -81.555,
+      "era": "Falsified by Mississippian/Pennsylvanian Sedimentary Stratigraphy",
+      "best_sensor": "N/A (Falsified by ODNR Geological Survey Bedrock Maps)",
+      "legal_status": "N/A",
+      "key_evidence": "Cuyahoga Valley bedrock consists of Devonian/Mississippian shales, Berea Sandstone, and Pennsylvanian Sharon Conglomerate \u2014 flat-lying sedimentary strata devoid of hydrothermal gold veins. Only trace Canadian Shield glacial-drift flour gold occurs in Pleistocene outwash.",
+      "is_control": true,
+      "vec16": [
+        0.02,
+        0.02,
+        0.01,
+        0.01,
+        0.02,
+        0.02,
+        0.02,
+        0.02,
+        0.02,
+        0.05,
+        0.05,
+        0.02,
+        0.02,
+        0.01,
+        0.05,
+        0.01
+      ],
+      "obs4": [
+        1.0,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          9,
+          10,
+          14
+        ],
+        "config_index_of_1820": 423,
+        "bitmask": 17921
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -12.677417,
+        "spacelike_positive_norm": 0.011501,
+        "timelike_obstruction_norm": 12.688919,
+        "null_cone_margin": -0.998189,
+        "regime": "TIMELIKE_REJECTED_MYTH_EXHAUSTED_OR_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_verdict": "PASS",
+      "nicole_gate_seal": "c78de1cc623ffb112550891cb16c20202e2d0b0b5f94a867784aeb0c2e3f990d",
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='c78de1cc623ffb112550891cb16c20202e2d0b0b5f94a867784aeb0c2e3f990d', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='076b59df2b353a5b3243d0872114596f47ed50f0f63e2774cbacebd572fc9801', publication_permitted=True), classifier_latency_ms=0.061586033552885056, gate_latency_ms=0.047245994210243225, total_latency_ms=0.1348110381513834, dual_sha3_512_seal='4a0c63e349d3a852a801f023e7db4701ad32ede3ea8f975d7fc5ff490fca3e14f006cb9b122e6ba63a0c41af3d5f5c6b63fa9c71baf20790052c0ef78fb4e271', pqc_signature=None)",
+      "rank": 9
+    },
+    {
+      "target_id": "DB-C3",
+      "name": "[CONTROL] Unpermitted Public Metal Detecting / Excavation Inside Cuyahoga Valley National Park",
+      "county_region": "Summit County \u2014 CVNP Federal Parkland",
+      "category": "Legally & Governance Falsified Control",
+      "lat": 41.18161,
+      "lon": -81.57814,
+      "era": "Falsified by Federal Law (36 CFR 2.1 & ARPA 16 U.S.C. 470ee)",
+      "best_sensor": "N/A (Prohibited on NPS Lands)",
+      "legal_status": "ILLEGAL \u2014 Federal offense under 36 CFR 2.1(a)(7) & ARPA",
+      "key_evidence": "Possessing or operating a metal detector or excavating archaeological/historic resources inside Cuyahoga Valley National Park is strictly prohibited by federal regulation.",
+      "is_control": true,
+      "vec16": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "obs4": [
+        1.0,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.354706,
+        "spacelike_positive_norm": 0.0016,
+        "timelike_obstruction_norm": 13.356306,
+        "null_cone_margin": -0.99976,
+        "regime": "TIMELIKE_REJECTED_MYTH_EXHAUSTED_OR_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_verdict": "PASS",
+      "nicole_gate_seal": "2540b9cc17497e0b89e0ab94e761283aee3686293e9802d52a5dc70da876299c",
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2540b9cc17497e0b89e0ab94e761283aee3686293e9802d52a5dc70da876299c', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='7ae9fb40d505d323de291352b9dcb78238c95d8f2f3962fde6efa0c5e39d1430', publication_permitted=True), classifier_latency_ms=0.11474097846075892, gate_latency_ms=0.04098803037777543, total_latency_ms=0.1777560100890696, dual_sha3_512_seal='6319e9ade7c2d422993e324438167737bb1312791d354aa71056ec0b9d1fa4e70b0639d37a044db8cddf68e15b85bdd3cf88c85563ee973105d15a75182f3217', pqc_signature=None)",
+      "rank": 10
+    }
+  ],
+  "physical_and_archival_bounds": {
+    "gold_standard_1850_usd_per_troy_oz": 20.67,
+    "claimed_hoard_usd_range": [
+      80000.0,
+      100000.0
+    ],
+    "gold_mass_troy_oz_range": [
+      3870.3,
+      4837.9
+    ],
+    "gold_mass_kg_range": [
+      120.4,
+      150.5
+    ],
+    "gold_mass_lbs_range": [
+      265.4,
+      331.7
+    ],
+    "solid_gold_volume_liters_range": [
+      6.23,
+      7.79
+    ],
+    "packed_dust_coin_volume_liters_range": [
+      10.74,
+      13.43
+    ],
+    "osip_summit_county_lidar_res_m": 0.76,
+    "vlf_gold_cache_depth_m": "0.25\u20130.45 m",
+    "pi_twobox_large_cache_depth_m": "1.2\u20132.2 m",
+    "magnetometer_note": "Pure gold/silver is diamagnetic (0 nT static anomaly); magnetometer only detects ferrous iron strongboxes or steel engraving plates.",
+    "key_takeaways": [
+      "1. 1850 Gold Mass Logistics Bound: At $20.67/troy oz, $80k\u2013$100k in gold weighs 120.4\u2013150.5 kg (265\u2013332 lbs) and occupies ~10.7\u201313.4 L as packed dust/coins. Moving ~300 lbs of raw gold undetected from California to Ohio in 1850 while dying of scurvy is a severe physical/archival obstruction.",
+      "2. Two Distinct Daniel Browns Conflated in Lore: Primary Summit County history (Samuel A. Lane, 1892) documents Daniel M. Brown (1788\u20131832), brother of counterfeiter James 'Jim' Brown (1800\u20131865). The 1850 California Gold Rush legend attaches to a younger Daniel Brown Jr. (c. 1820\u20131850s) with conflicting death-at-sea vs. death-at-home endings.",
+      "3. Real Historic Sites vs. Unproven Gold Hoard: Jim Brown's 1840s hilltop homestead (3491 Akron-Peninsula Rd, NRHP) and Boston Village canal hub are 100% real, high-SNR historical sites (Tier-1 Q >= 12), whereas the literal '$100k California gold hoard buried in Ohio' fails Cl(16,4) null-cone validation (Timelike Rejected, Q <= 0).",
+      "4. Strict Federal Parkland Boundary: Both the Jim Brown House and Boston Village sit inside Cuyahoga Valley National Park (CVNP), where 36 CFR 2.1 and ARPA strictly forbid metal detecting or excavation. Only desktop OSIP 0.76 m LiDAR / archival research is permitted inside CVNP; physical detecting is strictly restricted to private non-NPS parcels with written landowner permission."
+    ]
+  },
+  "master_sha256": "ea6ab01dd90af6db36b02df5bde92b3184606dc45c3184f214810c2f2d0f4909"
+}

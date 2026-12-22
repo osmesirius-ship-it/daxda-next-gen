@@ -1,0 +1,10 @@
+{
+  "test_id": "TEST-CAT06-01",
+  "sha256": "1d67c068d0fe8866bc3013e4bd026acd974c6a9263a9da01ec4a84b9949300e7",
+  "payload": {
+    "total_operations_found": 886,
+    "expected_count": 886,
+    "layers_count": 16,
+    "sys_ops_count": 6
+  }
+}

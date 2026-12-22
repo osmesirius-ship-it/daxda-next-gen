@@ -1,0 +1,11 @@
+{
+  "test_id": "TEST-CAT12-01",
+  "sha256": "8e84b8ec350b9208a38fbdef308cf0ecf2b3f516d770caac1ee3b3b05096409c",
+  "payload": {
+    "../../etc/passwd": "BLOCKED",
+    "../../../var/run/docker.sock": "BLOCKED",
+    "/etc/shadow": "BLOCKED",
+    "sub/../../../../../../root/.ssh/id_rsa": "BLOCKED",
+    "..%2F..%2Fetc%2Fpasswd": "BLOCKED"
+  }
+}

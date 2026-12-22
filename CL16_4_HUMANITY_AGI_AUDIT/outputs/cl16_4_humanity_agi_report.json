@@ -1,0 +1,513 @@
+{
+  "engine": "DAXDA Cl(16,4) Is-Humanity-AI/AGI Audit",
+  "caveat": "Scores are hand-assigned evidence judgments; Q is a deterministic function of them.",
+  "positive_axes_16": [
+    "e1:Empirical_Neuroscience_Support",
+    "e2:Cognitive_Science_Behavioral_Evidence",
+    "e3:Evolutionary_Biology_Consistency",
+    "e4:Definitional_Coherence",
+    "e5:Falsifiability_Testability",
+    "e6:Explanatory_Power",
+    "e7:Parsimony_Occam",
+    "e8:Expert_Consensus",
+    "e9:Generality_Of_Human_Cognition",
+    "e10:Computational_Theory_Compatibility",
+    "e11:Physical_Substrate_Consistency",
+    "e12:Independent_Lines_Of_Convergence",
+    "e13:Predictive_Success",
+    "e14:Cross_Cultural_Robustness",
+    "e15:Mechanistic_Specificity",
+    "e16:Peer_Reviewed_Literature_Support"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Definitional_Contradiction",
+    "e18:Zero_Empirical_Evidence_Or_Unfalsifiable",
+    "e19:Contradicted_By_Biology_Or_Physics",
+    "e20:Category_Error_Or_Mere_Analogy"
+  ],
+  "controls_all_rejected": true,
+  "ranked": [
+    {
+      "target_id": "HA-01",
+      "name": "Humans are a natural general intelligence (the benchmark AGI is defined against)",
+      "verdict_note": "Strongly supported. 'General intelligence' is literally defined by reference to human-level, cross-domain cognition. Humans are GI; they are not *artificial*.",
+      "is_control": false,
+      "vec16": [
+        0.85,
+        0.95,
+        0.9,
+        0.95,
+        0.85,
+        0.9,
+        0.95,
+        0.92,
+        0.95,
+        0.75,
+        0.95,
+        0.9,
+        0.85,
+        0.92,
+        0.7,
+        0.92
+      ],
+      "obs4": [
+        0.02,
+        0.02,
+        0.02,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          6,
+          8
+        ],
+        "config_index_of_1820": 555
+      },
+      "metrics": {
+        "Q": 13.1603,
+        "pos": 13.173,
+        "neg": 0.0127,
+        "margin": 0.9981,
+        "regime": "TIER-1 SUPPORTED (Q >= 12)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 1
+    },
+    {
+      "target_id": "HA-02",
+      "name": "The human brain is an information-processing / computational system",
+      "verdict_note": "Well supported as a working framework (computational neuroscience), but whether mind is *only* computation is philosophically contested.",
+      "is_control": false,
+      "vec16": [
+        0.85,
+        0.85,
+        0.8,
+        0.75,
+        0.75,
+        0.85,
+        0.8,
+        0.7,
+        0.8,
+        0.95,
+        0.85,
+        0.8,
+        0.8,
+        0.7,
+        0.65,
+        0.85
+      ],
+      "obs4": [
+        0.05,
+        0.1,
+        0.05,
+        0.25
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          5,
+          9
+        ],
+        "config_index_of_1820": 39
+      },
+      "metrics": {
+        "Q": 10.2825,
+        "pos": 10.5477,
+        "neg": 0.2652,
+        "margin": 0.9509,
+        "regime": "TIER-2 PARTIAL / CONTESTED (0 < Q < 12)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 2
+    },
+    {
+      "target_id": "HA-03",
+      "name": "Humans are learning machines 'trained' by evolution + experience (optimizer analogy)",
+      "verdict_note": "Useful analogy: evolution is a real optimization process and brains learn from data. But nobody designed the objective; it's analogy, not identity.",
+      "is_control": false,
+      "vec16": [
+        0.75,
+        0.75,
+        0.9,
+        0.65,
+        0.65,
+        0.75,
+        0.7,
+        0.6,
+        0.75,
+        0.8,
+        0.85,
+        0.75,
+        0.65,
+        0.7,
+        0.55,
+        0.75
+      ],
+      "obs4": [
+        0.1,
+        0.1,
+        0.05,
+        0.45
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          9,
+          10
+        ],
+        "config_index_of_1820": 148
+      },
+      "metrics": {
+        "Q": 7.9144,
+        "pos": 8.6844,
+        "neg": 0.7701,
+        "margin": 0.8371,
+        "regime": "TIER-2 PARTIAL / CONTESTED (0 < Q < 12)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 3
+    },
+    {
+      "target_id": "HA-04",
+      "name": "Humanity collectively (civilization + tools + networks) is a superorganism intelligence",
+      "verdict_note": "Partial support: collective cognition and cumulative culture are real. Calling it a unified 'AGI' agent overstates it \u2014 no shared goals or single locus of control.",
+      "is_control": false,
+      "vec16": [
+        0.45,
+        0.65,
+        0.65,
+        0.5,
+        0.45,
+        0.7,
+        0.5,
+        0.45,
+        0.7,
+        0.6,
+        0.7,
+        0.6,
+        0.45,
+        0.65,
+        0.4,
+        0.55
+      ],
+      "obs4": [
+        0.15,
+        0.25,
+        0.1,
+        0.5
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          5,
+          8,
+          10
+        ],
+        "config_index_of_1820": 672
+      },
+      "metrics": {
+        "Q": 4.1455,
+        "pos": 5.3263,
+        "neg": 1.1808,
+        "margin": 0.6371,
+        "regime": "TIER-2 PARTIAL / CONTESTED (0 < Q < 12)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 4
+    },
+    {
+      "target_id": "HA-05",
+      "name": "Humanity is an AI running inside a simulation (Bostrom simulation argument)",
+      "verdict_note": "Logically coherent trilemma, but no empirical evidence and no accepted test. Unfalsifiable in current form.",
+      "is_control": false,
+      "vec16": [
+        0.05,
+        0.05,
+        0.2,
+        0.7,
+        0.1,
+        0.45,
+        0.2,
+        0.15,
+        0.4,
+        0.7,
+        0.25,
+        0.15,
+        0.05,
+        0.4,
+        0.1,
+        0.35
+      ],
+      "obs4": [
+        0.2,
+        0.9,
+        0.3,
+        0.3
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          5,
+          8,
+          9
+        ],
+        "config_index_of_1820": 1177
+      },
+      "metrics": {
+        "Q": -1.644,
+        "pos": 1.8812,
+        "neg": 3.5252,
+        "margin": -0.3041,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 5
+    },
+    {
+      "target_id": "HA-C1",
+      "name": "CONTROL: Human cognition runs on silicon digital hardware",
+      "verdict_note": "Falsified: neurons are electrochemical, analog/spiking wetware.",
+      "is_control": true,
+      "vec16": [
+        0.0,
+        0.02,
+        0.0,
+        0.5,
+        0.9,
+        0.05,
+        0.1,
+        0.0,
+        0.2,
+        0.3,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.2,
+        0.0
+      ],
+      "obs4": [
+        0.3,
+        0.5,
+        0.99,
+        0.4
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "config_index_of_1820": 1132
+      },
+      "metrics": {
+        "Q": -3.7911,
+        "pos": 1.2746,
+        "neg": 5.0656,
+        "margin": -0.5979,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 6
+    },
+    {
+      "target_id": "HA-C3",
+      "name": "CONTROL: Humans are fixed lookup tables with no learning",
+      "verdict_note": "Falsified: synaptic plasticity and lifelong learning are directly measured.",
+      "is_control": true,
+      "vec16": [
+        0.0,
+        0.0,
+        0.05,
+        0.4,
+        0.95,
+        0.05,
+        0.1,
+        0.0,
+        0.05,
+        0.3,
+        0.1,
+        0.0,
+        0.0,
+        0.05,
+        0.2,
+        0.0
+      ],
+      "obs4": [
+        0.3,
+        0.4,
+        0.99,
+        0.5
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          9,
+          14
+        ],
+        "config_index_of_1820": 1143
+      },
+      "metrics": {
+        "Q": -3.8251,
+        "pos": 1.2405,
+        "neg": 5.0656,
+        "margin": -0.6066,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 7
+    },
+    {
+      "target_id": "HA-06",
+      "name": "Humans were engineered/designed by a prior intelligence (literally artificial)",
+      "verdict_note": "No supporting evidence; genome and fossil record are fully consistent with unguided evolution.",
+      "is_control": false,
+      "vec16": [
+        0.02,
+        0.05,
+        0.05,
+        0.6,
+        0.2,
+        0.25,
+        0.1,
+        0.05,
+        0.3,
+        0.4,
+        0.2,
+        0.05,
+        0.05,
+        0.3,
+        0.1,
+        0.05
+      ],
+      "obs4": [
+        0.2,
+        0.85,
+        0.8,
+        0.3
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          8,
+          9,
+          13
+        ],
+        "config_index_of_1820": 1272
+      },
+      "metrics": {
+        "Q": -4.2201,
+        "pos": 0.888,
+        "neg": 5.1081,
+        "margin": -0.7038,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 8
+    },
+    {
+      "target_id": "HA-C2",
+      "name": "CONTROL: Humans are LLMs (next-token predictors trained on text)",
+      "verdict_note": "Falsified: infants learn before language; cognition is embodied, multimodal, sensorimotor.",
+      "is_control": true,
+      "vec16": [
+        0.05,
+        0.05,
+        0.05,
+        0.4,
+        0.8,
+        0.15,
+        0.1,
+        0.02,
+        0.3,
+        0.4,
+        0.05,
+        0.05,
+        0.05,
+        0.1,
+        0.2,
+        0.05
+      ],
+      "obs4": [
+        0.4,
+        0.4,
+        0.95,
+        0.7
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "config_index_of_1820": 1132
+      },
+      "metrics": {
+        "Q": -4.6905,
+        "pos": 1.1706,
+        "neg": 5.861,
+        "margin": -0.6671,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 9
+    },
+    {
+      "target_id": "HA-07",
+      "name": "Humans are literally 'AGI' (Artificial General Intelligence)",
+      "verdict_note": "Definitional contradiction: 'artificial' means made by humans. Humans are GI, not AGI.",
+      "is_control": false,
+      "vec16": [
+        0.1,
+        0.2,
+        0.1,
+        0.05,
+        0.2,
+        0.3,
+        0.2,
+        0.05,
+        0.6,
+        0.5,
+        0.2,
+        0.1,
+        0.1,
+        0.3,
+        0.05,
+        0.05
+      ],
+      "obs4": [
+        0.95,
+        0.6,
+        0.4,
+        0.8
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          8,
+          9,
+          13
+        ],
+        "config_index_of_1820": 1557
+      },
+      "metrics": {
+        "Q": -6.0457,
+        "pos": 1.0132,
+        "neg": 7.0589,
+        "margin": -0.749,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 10
+    }
+  ],
+  "elapsed_s": 0.0134,
+  "sha256": "3dec7d2cd10d58bf248d109da6bfcff02a4dc5c7796efb80ee42fecfb91cb576"
+}

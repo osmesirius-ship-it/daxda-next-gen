@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT13-01",
+  "sha256": "f9ed441a7b8abb77c757278dfa3b5a1c53368ec208b7c56e11aa1f62a7e5c288",
+  "payload": {
+    "status": "LLM separation verified cleanly"
+  }
+}

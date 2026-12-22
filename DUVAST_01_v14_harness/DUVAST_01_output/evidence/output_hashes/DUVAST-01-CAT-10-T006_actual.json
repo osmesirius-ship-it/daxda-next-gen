@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Scalar overflow",
+  "contradiction_detected": true
+}

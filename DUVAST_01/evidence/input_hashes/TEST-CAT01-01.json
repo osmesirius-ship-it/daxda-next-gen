@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT01-01",
+  "sha256": "a6a20aba424503e74b8dcbb0a17732618632fefc29668e8455f73bbc900be201",
+  "payload": {
+    "metric": "Cl(7,0)",
+    "basis_count": 7
+  }
+}

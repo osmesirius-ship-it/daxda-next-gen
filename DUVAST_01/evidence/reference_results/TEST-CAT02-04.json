@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT02-04",
+  "ref_sha256": "f31bdb2f26651e46859b0f5d22777861e990b679e5a0958525eb6dae8773a38c",
+  "reference": {
+    "target_basis": "e2",
+    "expected_diff": 0.0
+  }
+}

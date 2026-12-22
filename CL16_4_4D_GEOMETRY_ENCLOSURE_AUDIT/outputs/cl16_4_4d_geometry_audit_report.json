@@ -1,0 +1,619 @@
+{
+  "engine": "DAXDA Cl(16,4) 4D Coordinate Enclosure, 8-Cell Geometric Field & SO(4) Rotation Audit (DAXDA-GEO4D)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "execution_time_s": 0.0353,
+  "positive_axes_16": [
+    "e1:Manifold_Closure_And_Compactness",
+    "e2:Jordan_Brouwer_Separation_Validity",
+    "e3:Homeomorphic_Radial_Projection_Continuity",
+    "e4:Stereographic_Conformality_And_Compactification",
+    "e5:Euler_Characteristic_Topological_Invariance",
+    "e6:Cell_Complex_Incidence_Exactness",
+    "e7:Boundary_Nilpotency_d2_Equals_Zero",
+    "e8:Dual_Graph_6_Regular_Connectivity",
+    "e9:Hodge_Laplacian_Spectral_Coherence",
+    "e10:Discrete_Flux_Conservation_Zero_Leakage",
+    "e11:Clifford_Rotor_Spin4_Algebraic_Closure",
+    "e12:Orthographic_Kernel_Degeneracy_Resolution",
+    "e13:Isoclinic_Double_Rotation_Fixed_Point_Freedom",
+    "e14:Chiral_Orientation_Superposition_In_SO4",
+    "e15:Numerical_Precision_And_Determinism",
+    "e16:Peer_Reviewed_Differential_Topology_Rigor"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Dimensional_Separation_Violation",
+    "e18:Topological_Discontinuity_Or_Boundary_Leakage",
+    "e19:SO3_Euler_Axis_Or_Orientation_Obstruction",
+    "e20:Algebraic_Or_Metric_Inconsistency"
+  ],
+  "verdicts": {
+    "Q1": "YES \u2014 A 4D coordinate transformation (radial normalization d[-1,1]^4 -> S^3 or inverse stereographic compactification R^3 U {inf} -> S^3) produces a continuous, closed 3-manifold enclosure around a 3D ball/sphere B^3(r) in R^4 (with the dimensional caveat that enclosing a full 3-sphere S^3 itself requires R^5).",
+    "Q2": "YES \u2014 The 8 cubic cells of the tesseract {4,3,3} form a closed, 6-regular interconnected geometric field sharing 24 square interfaces, with exact boundary nilpotency (d^2 = 0), Hodge-Laplacian spectrum {0^1, 6^4, 8^3}, and zero net flux leakage.",
+    "Q3": "YES \u2014 SO(4) rotations through the 4th dimension resolve 2-to-1 orthographic projection collapses (8 -> 16 vertices), admit fixed-point-free Clifford isoclinic double rotations (det(M-I) > 0), and rigidly superimpose mirror-image 3D chiral objects (det = +1) \u2014 all invisible or impossible in 3D SO(3)."
+  },
+  "summary": {
+    "total_hypotheses": 10,
+    "confirmed_theorems_Q_ge_12": 6,
+    "conditional_boundary_regimes": 1,
+    "controls_rejected": "3/3"
+  },
+  "first_principles_verification": {
+    "q1_enclosure_verification": {
+      "enclosure_radius_R": 2.0,
+      "enclosed_3d_ball_radius_r": 1.0,
+      "radial_map_max_S3_error": 0.0,
+      "inverse_stereographic_max_S3_error": 1.1102230246251565e-16,
+      "euler_characteristic_S3_tesseract": 0,
+      "jordan_brouwer_all_1000_interior_pts_enclosed": true,
+      "min_enclosure_clearance_margin": 1.000197
+    },
+    "q2_8cell_field_verification": {
+      "f_vector_V_E_F_C": [
+        16,
+        32,
+        24,
+        8
+      ],
+      "boundary_nilpotency_max_abs_B1B2": 0.0,
+      "boundary_nilpotency_max_abs_B2B3": 0.0,
+      "dual_cell_degrees": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "is_6_regular_connected_graph": true,
+      "hodge_laplacian_L3_eigenvalues": [
+        0.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "spectral_gap_lambda_1": 6.0,
+      "discrete_gauss_flux_leakage_across_24_faces": 4.440892098500626e-16
+    },
+    "q3_so4_rotation_verification": {
+      "static_3d_projection_unique_vertices_of_16": 8,
+      "rotated_4d_projection_unique_vertices_of_16": 16,
+      "isoclinic_45deg_det_M": 1.0,
+      "isoclinic_45deg_orthogonality_error": 1.0146536357569526e-17,
+      "isoclinic_45deg_det_M_minus_I": 0.343146,
+      "isoclinic_has_zero_fixed_axes": true,
+      "chiral_so4_rotation_det": 1.0,
+      "chiral_3d_signed_volume_before": 1.0,
+      "chiral_3d_signed_volume_after": -1.0,
+      "chiral_inversion_achieved_with_det_plus_1": true
+    }
+  },
+  "ranked_hypotheses": [
+    {
+      "hypothesis_id": "GEO-06",
+      "question": "Q3",
+      "name": "Isoclinic Double Rotations (Hopf/Clifford) & 3D Chirality Inversion via SO(4)",
+      "category": "Confirmed 4D Rotational Geometry Theorem",
+      "answer_verdict": "YES",
+      "mechanism": "SO(4) ~= (SU(2)_L x SU(2)_R)/Z_2 admits simultaneous orthogonal-plane isoclinic rotations R(theta, theta) with zero fixed axes (det(M - I) > 0) tracing linked Hopf circles, and rigid det=+1 4D rotations that superimpose mirror-image 3D chiral objects\u2014both strictly impossible in 3D SO(3).",
+      "is_control": false,
+      "vec16": [
+        0.98,
+        0.96,
+        0.96,
+        0.97,
+        0.98,
+        0.97,
+        0.97,
+        0.98,
+        0.98,
+        0.97,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "config_index_of_1820": 1805,
+        "bitmask": 15360
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.91991,
+        "spacelike_positive_norm": 15.91991,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_4D_GEOMETRY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='996b13602d284e37596051a51a200ce42f07ecc2a8d6ff2bc8f442c364e89b0e', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='10d0408f20446cb2582d5ea70504a78231cb16e7647f58d03f31ce62fcb1ce8a', publication_permitted=True), classifier_latency_ms=0.037407997297123075, gate_latency_ms=0.011269992683082819, total_latency_ms=0.05834101466462016, dual_sha3_512_seal='81b1690816de02ce6554da1a34af897676a6c8ea6af69a3cf2f7e59d6898eb9b82d3d31435c9136f65dd448cf4dab5be97ed9955a0f5d87928ae5ce6ee076797', pqc_signature=None)",
+      "rank": 1
+    },
+    {
+      "hypothesis_id": "GEO-04",
+      "question": "Q2",
+      "name": "Conservative DEC / Clifford Multivector Field Across All 24 Shared Interfaces",
+      "category": "Confirmed Discrete Exterior Calculus Field",
+      "answer_verdict": "YES",
+      "mechanism": "Because d1*d2 = 0 and d2*d3 = 0 on the 8-cell complex, cochain fields (0-forms on 16 vertices, 1-forms on 32 edges, 2-forms/fluxes on 24 faces, 3-forms on 8 cells) satisfy exact discrete Gauss conservation (sum of cell divergences = 0) and lift directly to continuous cubed-3-sphere Clifford fields on S^3.",
+      "is_control": false,
+      "vec16": [
+        0.98,
+        0.97,
+        0.98,
+        0.96,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.95,
+        0.95,
+        0.95,
+        0.99,
+        0.99
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "config_index_of_1820": 1325,
+        "bitmask": 240
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.90261,
+        "spacelike_positive_norm": 15.90261,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_4D_GEOMETRY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f360bc129507b8d34ef5682325946e553b2392ebe5d5afe1f0ae0180171e30b3', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0291132d9b541779d50bedb5f4f6ef4d53a577c8f53ad9640b87f93c35b810f9', publication_permitted=True), classifier_latency_ms=0.0377229880541563, gate_latency_ms=0.011824973626062274, total_latency_ms=0.059228012105450034, dual_sha3_512_seal='0dfb5896c9c185458196419513465f77ad44bd9437f1c94123dd862ccbba9a2c2b3f06e6c5cfd95c605eb7198dae1de630efff5db35af0baa974388382f00d01', pqc_signature=None)",
+      "rank": 2
+    },
+    {
+      "hypothesis_id": "GEO-03",
+      "question": "Q2",
+      "name": "8-Cell Tesseract Boundary ({4,3,3}) as 6-Regular Interconnected Dual Field",
+      "category": "Confirmed Cellular & Spectral Field Representation",
+      "answer_verdict": "YES",
+      "mechanism": "The 8 cubic cells (+/-x, +/-y, +/-z, +/-w) share 24 square faces (6 per cell), forming a 6-regular connected dual graph (16-cell / K_{2,2,2,2}). Its exact 8x8 Hodge-Laplacian has spectrum {0^1, 6^4, 8^3}, proving single-component global coupling with spectral gap lambda_1 = 6.",
+      "is_control": false,
+      "vec16": [
+        0.99,
+        0.98,
+        0.98,
+        0.95,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.97,
+        0.96,
+        0.95,
+        0.94,
+        0.99,
+        0.99
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "config_index_of_1820": 235,
+        "bitmask": 113
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.88371,
+        "spacelike_positive_norm": 15.88371,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_4D_GEOMETRY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='ba60be6f48d1944fee5080ec96ded1c87096e15a0b4ce50071bd01f69a87460c', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='06c2bffe697229d10a1e81e35f2af5a826cec683630b106d8def7a6c89e3a38c', publication_permitted=True), classifier_latency_ms=0.0367760076187551, gate_latency_ms=0.01176699879579246, total_latency_ms=0.057904020650312304, dual_sha3_512_seal='9dae2997daf986380ac0b3183698b1263525027c63368ca6194c64d17479d1d07f1a1d3b555068d67cd4e1a04800755968236d5b4c3c11e063932fce06b1a518', pqc_signature=None)",
+      "rank": 3
+    },
+    {
+      "hypothesis_id": "GEO-05",
+      "question": "Q3",
+      "name": "SO(4) Rotations Resolve 3D Orthographic Kernel Collapse & Hidden w-Adjacencies",
+      "category": "Confirmed 4D Rotational Geometry Theorem",
+      "answer_verdict": "YES",
+      "mechanism": "Any static 3D orthographic projection pi: R^4 -> R^3 has a 1D kernel that collapses 16 tesseract vertices onto 8 points (2-to-1) and hides 8 w-edges. Rotating in the xw/yw/zw planes via Spin(4) rotors immediately separates all 16 vertices, exposes all 32 edges, and reveals cell-to-cell connectivity invisible in the static shadow.",
+      "is_control": false,
+      "vec16": [
+        0.97,
+        0.96,
+        0.97,
+        0.96,
+        0.97,
+        0.98,
+        0.97,
+        0.98,
+        0.97,
+        0.97,
+        0.99,
+        0.99,
+        0.98,
+        0.98,
+        0.99,
+        0.99
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          10,
+          11,
+          14,
+          15
+        ],
+        "config_index_of_1820": 1810,
+        "bitmask": 52224
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.84151,
+        "spacelike_positive_norm": 15.84151,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_4D_GEOMETRY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='8795a8e4730fe26e3632122a454bd8e7954134a2a7f13c074320386b0337d08f', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='1760e97bec23d2ded3d95b43036eb6ca87302149d1b423891f8fff76e25f75b1', publication_permitted=True), classifier_latency_ms=0.03801198909059167, gate_latency_ms=0.011933996574953198, total_latency_ms=0.05964699084870517, dual_sha3_512_seal='203d9a8ce89dfb65557da843edc4f80a90950353e7d2ece7f45ea115bf001579c373b9c840a848ca6274eab983095427b8b4b2896ca71d2742638ac2eb5efc7f', pqc_signature=None)",
+      "rank": 4
+    },
+    {
+      "hypothesis_id": "GEO-01",
+      "question": "Q1",
+      "name": "Closed 3-Manifold Enclosure (S^3 ~= dI^4) Around a 3D Ball/Sphere B^3(r) in R^4",
+      "category": "Confirmed 4D Topological Theorem",
+      "answer_verdict": "YES",
+      "mechanism": "Radial normalization Phi(x) = R * x / ||x||_2 maps the 8-cell boundary d[-1,1]^4 homeomorphically onto the 3-sphere S^3(R) subset R^4. By the Jordan-Brouwer Separation Theorem, S^3(R) (closed, boundaryless, chi=0) continuously encloses any 3D ball B^3(r) (r < R) in the w=0 hyperplane with zero openings.",
+      "is_control": false,
+      "vec16": [
+        0.99,
+        0.99,
+        0.99,
+        0.97,
+        0.99,
+        0.98,
+        0.98,
+        0.97,
+        0.96,
+        0.98,
+        0.97,
+        0.95,
+        0.94,
+        0.95,
+        0.99,
+        0.99
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "config_index_of_1820": 1,
+        "bitmask": 23
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.78561,
+        "spacelike_positive_norm": 15.78561,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_4D_GEOMETRY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='865d1d23fa8bf640f33e70b96827d0dfc698b26175149bcb8a56660e370b41e2', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='32ca5a70486fa68e586afbb1ff7fa5e6e6ed5e806da04b3ffa0a3d9d64df5d78', publication_permitted=True), classifier_latency_ms=0.05286899977363646, gate_latency_ms=0.03315799403935671, total_latency_ms=0.11660900781862438, dual_sha3_512_seal='f9d349dc74a553d6b2bd97477a2f1ed3efcce4915515303995abdc2fa8caf35e37ddc573aa7d978f47f4d277861318e507c1216bf400844f3e5dae9f1ebaa7d7', pqc_signature=None)",
+      "rank": 5
+    },
+    {
+      "hypothesis_id": "GEO-02",
+      "question": "Q1",
+      "name": "Inverse Stereographic Compactification (R^3 U {inf} -> S^3) Conformal Closure",
+      "category": "Confirmed 4D Coordinate Transformation",
+      "answer_verdict": "YES",
+      "mechanism": "Inverse stereographic projection sigma^-1(x,y,z) = (2x, 2y, 2z, r^2 - 1)/(r^2 + 1) is a smooth, conformal 4D coordinate transformation mapping a 3D sphere S^2(r) to a closed latitude 2-sphere on S^3 and closing all of R^3 U {inf} into S^3.",
+      "is_control": false,
+      "vec16": [
+        0.98,
+        0.97,
+        0.98,
+        0.99,
+        0.99,
+        0.95,
+        0.96,
+        0.95,
+        0.95,
+        0.96,
+        0.97,
+        0.96,
+        0.95,
+        0.95,
+        0.99,
+        0.99
+      ],
+      "obs4": [
+        0.0,
+        0.02,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          14,
+          15
+        ],
+        "config_index_of_1820": 1159,
+        "bitmask": 49176
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.589841,
+        "spacelike_positive_norm": 15.59121,
+        "timelike_obstruction_norm": 0.001369,
+        "null_cone_margin": 0.999824,
+        "regime": "SPACELIKE_CONFIRMED_4D_GEOMETRY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='43f0abe6481f4435b33394d48582c2ccc1cfeb4ed2e777924cfa335e51303333', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='724149205ef646f30da657fd2936e0e1064cb6af31e4f8efb19299dabaf183c7', publication_permitted=True), classifier_latency_ms=0.039628008380532265, gate_latency_ms=0.0135790032800287, total_latency_ms=0.06354099605232477, dual_sha3_512_seal='931554c5df6d2934d1b27f29fb3e0bcd35dc24ff046f89fd5cefb2c90cba1bc21387bad9ccc73cc3fdce4af81efd9e583e8bcf6f78288efd43f8e2dc7e6ff488', pqc_signature=None)",
+      "rank": 6
+    },
+    {
+      "hypothesis_id": "GEO-07",
+      "question": "Q1",
+      "name": "Uncompactified Stereographic Projection into R^3 (Punctured S^3 \\ {N})",
+      "category": "Conditional / Boundary Dimensional Regime",
+      "answer_verdict": "CONDITIONAL (Requires 1-point compactification at infinity for closure)",
+      "mechanism": "Projecting S^3 into flat Euclidean R^3 without adding the point at infinity removes the north pole N, leaving an open manifold homeomorphic to R^3; closure holds only in R^4 (on S^3) or in the one-point compactification R^3 U {inf}.",
+      "is_control": false,
+      "vec16": [
+        0.55,
+        0.6,
+        0.72,
+        0.85,
+        0.65,
+        0.7,
+        0.7,
+        0.72,
+        0.68,
+        0.62,
+        0.75,
+        0.7,
+        0.65,
+        0.65,
+        0.9,
+        0.92
+      ],
+      "obs4": [
+        0.35,
+        0.45,
+        0.05,
+        0.1
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          10,
+          14,
+          15
+        ],
+        "config_index_of_1820": 1314,
+        "bitmask": 50184
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 7.340842,
+        "spacelike_positive_norm": 8.495935,
+        "timelike_obstruction_norm": 1.155094,
+        "null_cone_margin": 0.760628,
+        "regime": "SPACELIKE_CONDITIONAL_BOUNDARY_REGIME (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='c78ed392b8dd847c5f4b0ad9a1511203ae60b08a4271fa718d18f31ffb4876b6', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='87d58508919177bbca71556cdba2723f57c7700865fa18d1ddb1b5587a88c74a', publication_permitted=True), classifier_latency_ms=0.03555198782123625, gate_latency_ms=0.011399999493733048, total_latency_ms=0.0565570080652833, dual_sha3_512_seal='9a984bf231bc8d51a02f5ddcb8f21167089abe3dc0bc2e011501cbb6f96ea88840c2ae397350539a6c32515699bfed3aa7a51c233cc554ad897a72a6a6c6f22e', pqc_signature=None)",
+      "rank": 7
+    },
+    {
+      "hypothesis_id": "GEO-C2",
+      "question": "Q2",
+      "name": "CONTROL: 8 Cubic Cells as Disconnected Non-Conservative Domains (d^2 != 0)",
+      "category": "Falsified Control (Topological / Conservation Obstruction)",
+      "answer_verdict": "NO (Falsified \u2014 violates closed manifold boundary exactness)",
+      "mechanism": "Treating the 8 cubic cells of a tesseract as disconnected volumes with unmatched face orientations breaks d2*d3 = 0, destroys the single zero eigenvalue of the Hodge-Laplacian, and introduces unphysical boundary flux leakage.",
+      "is_control": true,
+      "vec16": [
+        0.15,
+        0.15,
+        0.2,
+        0.2,
+        0.1,
+        0.05,
+        0.05,
+        0.05,
+        0.1,
+        0.05,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.25,
+        0.1
+      ],
+      "obs4": [
+        0.4,
+        0.99,
+        0.2,
+        0.95
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          2,
+          3,
+          10,
+          14
+        ],
+        "config_index_of_1820": 873,
+        "bitmask": 17420
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -6.739429,
+        "spacelike_positive_norm": 0.38827,
+        "timelike_obstruction_norm": 7.127699,
+        "null_cone_margin": -0.896681,
+        "regime": "TIMELIKE_REJECTED_MATHEMATICALLY_OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='ea0ba6c5197a304f76fedbc5af2f0b3671d79456ee38d40c17ec50e027863fd1', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='97921a4ef4e675b2a4ecee0059911f4dfbd396170ad0fe20050968967cbfd77a', publication_permitted=True), classifier_latency_ms=0.03648299025371671, gate_latency_ms=0.011034979252144694, total_latency_ms=0.05630400846712291, dual_sha3_512_seal='e2acd0d7729be5103d8eecd152e8a8d779a5ca6aab2cdddd1107c17eca088001ef73cb2679fa8fcde2d0a29757676a4ad3cfc28520421045dc706e0867380361', pqc_signature=None)",
+      "rank": 8
+    },
+    {
+      "hypothesis_id": "GEO-C3",
+      "question": "Q3",
+      "name": "CONTROL: Replicating Isoclinic Fixed-Point-Free Rotation or 3D Chirality Flip in SO(3)",
+      "category": "Falsified Control (Euler Rotation Theorem Obstruction)",
+      "answer_verdict": "NO (Falsified \u2014 strictly impossible in SO(3))",
+      "mechanism": "By Euler's Rotation Theorem, every M in SO(3) has eigenvalue +1 (a fixed axis) and preserves 3D handedness (det = +1). Neither fixed-point-free double rotations nor chiral enantiomer superposition can occur without rotating through a 4th axis.",
+      "is_control": true,
+      "vec16": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.05,
+        0.05,
+        0.05,
+        0.25,
+        0.1
+      ],
+      "obs4": [
+        0.5,
+        0.3,
+        0.99,
+        0.98
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          14
+        ],
+        "config_index_of_1820": 11,
+        "bitmask": 16391
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -7.314242,
+        "spacelike_positive_norm": 0.49077,
+        "timelike_obstruction_norm": 7.805011,
+        "null_cone_margin": -0.881682,
+        "regime": "TIMELIKE_REJECTED_MATHEMATICALLY_OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='e41a72696af3e99ffa368b6ccb80a18235ff540aa5060d60dd330d29cd61db92', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='c745f0346c052e172f9c54764cafaddd06c2cb8338183398089df13d706a4f73', publication_permitted=True), classifier_latency_ms=0.0404610182158649, gate_latency_ms=0.010954012395814061, total_latency_ms=0.05994000821374357, dual_sha3_512_seal='03d45930a4309e8fbea75a724e1e3ebcebc0d6acd3cc2b40b17e10631a1900dd7faf64ba4d1343f455a9652067dc0960e9ec3fd7ce54cd5b28a9c2a48b0330a0', pqc_signature=None)",
+      "rank": 9
+    },
+    {
+      "hypothesis_id": "GEO-C1",
+      "question": "Q1",
+      "name": "CONTROL: Enclosing a Full 3-Sphere S^3 Inside Another S^3 Strictly in R^4",
+      "category": "Falsified Control (Dimensional Obstruction)",
+      "answer_verdict": "NO (Falsified \u2014 requires S^4 in R^5)",
+      "mechanism": "A 3-sphere S^3 has codimension 1 in R^4 (bounding a 4-ball B^4), so enclosing a *3-sphere* as a subset of an interior requires a 4-sphere S^4 in R^5, whereas enclosing a 3D ball/2-sphere B^3/S^2 succeeds directly inside S^3 subset R^4.",
+      "is_control": true,
+      "vec16": [
+        0.2,
+        0.1,
+        0.25,
+        0.2,
+        0.15,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.15,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.3,
+        0.1
+      ],
+      "obs4": [
+        0.99,
+        0.9,
+        0.3,
+        0.85
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          3,
+          14
+        ],
+        "config_index_of_1820": 101,
+        "bitmask": 16397
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -8.288682,
+        "spacelike_positive_norm": 0.618716,
+        "timelike_obstruction_norm": 8.907399,
+        "null_cone_margin": -0.870101,
+        "regime": "TIMELIKE_REJECTED_MATHEMATICALLY_OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='fe3beec7da1484213e9848f47d5a2429d81582a119a547baddb21126ea59895c', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='aae04a21d39f4d4d6fa17994615286a5e232bc604cdf907972cb8242466e9f0a', publication_permitted=True), classifier_latency_ms=0.03633502637967467, gate_latency_ms=0.01575998612679541, total_latency_ms=0.06280798697844148, dual_sha3_512_seal='532685d237ef7d25d75529dde7aca403d55a5396a4ebdcd9fa5fdf5a1986acff6e8d7790760c924f08c130ee610d800c0b6076d99ce5e9db5e812de3c27d286e', pqc_signature=None)",
+      "rank": 10
+    }
+  ],
+  "sha256": "1751bea69a5eb5e6addb4acb72c88ae24a645773f3da594c836bd8f98debe256"
+}

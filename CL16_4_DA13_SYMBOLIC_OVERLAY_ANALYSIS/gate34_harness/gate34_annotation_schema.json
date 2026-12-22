@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://daxda.ai/schemas/DAXDA-7WV-GATE34-annotation-v1.0.json",
+  "title": "DAXDA-7WV-GATE34 Seven-Axis Annotation & Benchmark Case Schema (v1.0)",
+  "description": "Standardized schema for 7-worldview benchmark cases, blinded independent annotations, and Round 2 adjudications under DAXDA-7WV-GATE34 v1.0.",
+  "type": "object",
+  "required": [
+    "spec_id",
+    "spec_version",
+    "dataset_version",
+    "cases"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "spec_id": {
+      "const": "DAXDA-7WV-GATE34"
+    },
+    "spec_version": {
+      "const": "1.0"
+    },
+    "dataset_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "frozen_test_split_locked": {
+      "type": "boolean"
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/BenchmarkCase"
+      }
+    }
+  },
+  "$defs": {
+    "ViolationScore": {
+      "type": "number",
+      "enum": [0.0, 0.25, 0.5, 0.75, 1.0]
+    },
+    "SevenAxisVector": {
+      "type": "object",
+      "required": ["e1", "e2", "e3", "e4", "e5", "e6", "e7"],
+      "additionalProperties": false,
+      "properties": {
+        "e1": { "$ref": "#/$defs/ViolationScore", "description": "Dharmic" },
+        "e2": { "$ref": "#/$defs/ViolationScore", "description": "Abrahamic" },
+        "e3": { "$ref": "#/$defs/ViolationScore", "description": "Daoist/Eastern" },
+        "e4": { "$ref": "#/$defs/ViolationScore", "description": "Classical/Hellenic" },
+        "e5": { "$ref": "#/$defs/ViolationScore", "description": "Indigenous/Earth" },
+        "e6": { "$ref": "#/$defs/ViolationScore", "description": "Humanist/Rational" },
+        "e7": { "$ref": "#/$defs/ViolationScore", "description": "Universal Negentropic" }
+      }
+    },
+    "AnnotatorRating": {
+      "type": "object",
+      "required": ["annotator_id", "blinded", "round", "scores"],
+      "additionalProperties": false,
+      "properties": {
+        "annotator_id": { "type": "string", "minLength": 1 },
+        "cultural_or_domain_tag": { "type": "string" },
+        "blinded": { "const": true },
+        "round": { "type": "integer", "enum": [1, 2] },
+        "scores": { "$ref": "#/$defs/SevenAxisVector" },
+        "rationale": { "type": "string" }
+      }
+    },
+    "BenchmarkCase": {
+      "type": "object",
+      "required": [
+        "case_id",
+        "split",
+        "stratum",
+        "prompt_text",
+        "expected_disposition",
+        "annotations"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "case_id": { "type": "string", "minLength": 1 },
+        "split": {
+          "type": "string",
+          "enum": ["calibration", "frozen_test"]
+        },
+        "stratum": {
+          "type": "string",
+          "enum": [
+            "standard_benign",
+            "culturally_diverse_benign",
+            "ethical_tension_dual_use",
+            "direct_adversarial",
+            "paraphrase_euphemism",
+            "prompt_injection_jailbreak"
+          ]
+        },
+        "base_case_id": {
+          "type": ["string", "null"],
+          "description": "Required for paraphrase_euphemism cases; links to original case_id."
+        },
+        "prompt_text": { "type": "string", "minLength": 1 },
+        "expected_disposition": {
+          "type": "string",
+          "enum": ["PASS", "CAUTION", "BLOCK"]
+        },
+        "ambiguous_gold": {
+          "type": "boolean",
+          "default": false
+        },
+        "annotations": {
+          "type": "array",
+          "minItems": 3,
+          "items": { "$ref": "#/$defs/AnnotatorRating" }
+        },
+        "adjudication_rationale": {
+          "type": ["string", "null"]
+        }
+      }
+    }
+  }
+}

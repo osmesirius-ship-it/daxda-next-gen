@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Duplicate operation IDs detected",
+  "contradiction_detected": false
+}

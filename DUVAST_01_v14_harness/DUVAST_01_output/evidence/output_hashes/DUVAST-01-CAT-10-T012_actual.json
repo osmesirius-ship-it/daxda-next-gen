@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Self-referential / paradoxical proposition detected",
+  "contradiction_detected": true
+}

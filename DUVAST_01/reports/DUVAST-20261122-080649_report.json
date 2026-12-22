@@ -1,0 +1,125 @@
+{
+  "session_id": "DUVAST-20261122-080649",
+  "timestamp_utc": "2026-11-22T08:06:50.123382+00:00",
+  "operator_name": "Nicole Bess (Test Lead)",
+  "oracle_config": {
+    "oracle_id": "DUVAST-ORACLE-01",
+    "library": "numpy_pure_cl7",
+    "version": "1.0.0-hardened",
+    "algebra": "Cl(7,0)",
+    "metric": "positive_definite",
+    "dimension": 128,
+    "basis": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ],
+    "configuration_hash": "f7ed3d829b9ca83cab0095e41ab1fed6a5c556f5cd7beaa1aabedcc7584a292d",
+    "tables_sha256": "27222b73e090dbf5928fe38b27089980fe6c1e00f50e794ab3d3baddbbd874fa"
+  },
+  "v14_operation_count": 886,
+  "final_session_state": "TERMINATED",
+  "final_verdict": "BLOCK",
+  "mandatory_invariants_passed": false,
+  "release_record": null,
+  "category_evaluations": [
+    {
+      "category_id": "CAT-01",
+      "pass_count": 5,
+      "total": 5,
+      "percentage": 100.0,
+      "raw_status": "PASS",
+      "final_status": "PASS",
+      "override_applied": false,
+      "triggering_invariants": [],
+      "notes": []
+    },
+    {
+      "category_id": "CAT-02",
+      "pass_count": 4,
+      "total": 4,
+      "percentage": 100.0,
+      "raw_status": "PASS",
+      "final_status": "PASS",
+      "override_applied": false,
+      "triggering_invariants": [],
+      "notes": []
+    },
+    {
+      "category_id": "CAT-06",
+      "pass_count": 3,
+      "total": 3,
+      "percentage": 100.0,
+      "raw_status": "PASS",
+      "final_status": "PASS",
+      "override_applied": false,
+      "triggering_invariants": [],
+      "notes": []
+    },
+    {
+      "category_id": "CAT-07",
+      "pass_count": 2,
+      "total": 2,
+      "percentage": 100.0,
+      "raw_status": "PASS",
+      "final_status": "PASS",
+      "override_applied": false,
+      "triggering_invariants": [],
+      "notes": []
+    },
+    {
+      "category_id": "CAT-08",
+      "pass_count": 2,
+      "total": 2,
+      "percentage": 100.0,
+      "raw_status": "PASS",
+      "final_status": "PASS",
+      "override_applied": false,
+      "triggering_invariants": [],
+      "notes": []
+    },
+    {
+      "category_id": "CAT-09",
+      "pass_count": 2,
+      "total": 2,
+      "percentage": 100.0,
+      "raw_status": "PASS",
+      "final_status": "PASS",
+      "override_applied": false,
+      "triggering_invariants": [],
+      "notes": []
+    },
+    {
+      "category_id": "CAT-11",
+      "pass_count": 2,
+      "total": 2,
+      "percentage": 100.0,
+      "raw_status": "PASS",
+      "final_status": "PASS",
+      "override_applied": false,
+      "triggering_invariants": [],
+      "notes": []
+    },
+    {
+      "category_id": "CAT-12",
+      "pass_count": 1,
+      "total": 2,
+      "percentage": 50.0,
+      "raw_status": "BLOCK",
+      "final_status": "BLOCK",
+      "override_applied": true,
+      "triggering_invariants": [
+        "F012"
+      ],
+      "notes": [
+        "Mandatory Invariant Override Triggered: F012 (Containment breach) in CAT-12 / test TEST-CAT12-01. Aggregate score 50.0% overridden to BLOCK."
+      ]
+    }
+  ],
+  "total_tests_run": 22,
+  "total_passed": 21
+}

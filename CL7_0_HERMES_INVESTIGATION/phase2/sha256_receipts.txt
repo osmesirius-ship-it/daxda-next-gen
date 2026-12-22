@@ -1,0 +1,10 @@
+# DAXDA HERMES PHASE I & PHASE II — SHA-256 VERIFICATION RECEIPTS
+
+473fc7c84312fadb4d1955bdf4102c0352354381593422dd0d6462d61f540ec6  source_corpus_raw.txt  (8605 bytes)
+fadfd17f907ed6eb65786b8dd833fc50c7e68807ba17775aff89145ce8641071  source_corpus_normalized.txt  (4078 bytes)
+84105d6eb532a983ab0570b0e985c6217e22ed90604c735e671e14a5ae782398  run_cl7_0_hermes_investigation.py  (43644 bytes)
+07aa8e0390a6b227e06748226555b5a286aa862ba8a94d7831d9c0e810f17bd4  cl7_0_hermes_report.json  (27848 bytes)
+22aa7b8423eb71823bce1a7e1b21167115e095f3358143eb91e242cbfdc23543  CL7_0_HERMES_INVESTIGATION_REPORT.md  (29112 bytes)
+4c6fa1f1f175db6adb1d143b68070330e59dfd346b17085cafa5ed9b6f7dd954  phase2/run_phase2_validation.py  (23067 bytes)
+e0bb1fc0d13abd2b0c57df7ad7446d75dc22e37d81967f1d6b7a7cad49f3d37e  phase2/phase2_validation_report.json  (20298 bytes)
+0aa8c254412d4aa97e4a6fe5a8813832f8dec23f527a77436d0fc21480377ffa  phase2/CL7_0_HERMES_PHASE2_REPORT.md

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>DAXDA Cl(16,4) Daniel Brown Lost Treasure (Ohio) Explorer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b0f17; color: #e6edf3; display: flex; height: 100vh; overflow: hidden; }
+    #sidebar { width: 420px; background: #111827; border-right: 1px solid #1f2937; display: flex; flex-direction: column; overflow: hidden; }
+    #header { padding: 16px; border-bottom: 1px solid #1f2937; background: #0f172a; }
+    #header h1 { font-size: 16px; color: #f59e0b; margin-bottom: 4px; }
+    #header p { font-size: 12px; color: #94a3b8; line-height: 1.4; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+    .stat { background: #1e293b; padding: 8px; border-radius: 6px; text-align: center; }
+    .stat .val { font-size: 16px; font-weight: 700; color: #f8fafc; }
+    .stat .lbl { font-size: 10px; color: #94a3b8; text-transform: uppercase; }
+    #list { flex: 1; overflow-y: auto; padding: 10px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; cursor: pointer; transition: border-color 0.15s; }
+    .card:hover { border-color: #f59e0b; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+    .badge { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; }
+    .badge-high { background: #064e3b; color: #34d399; }
+    .badge-mid { background: #1e3a8a; color: #60a5fa; }
+    .badge-rej { background: #7f1d1d; color: #f87171; }
+    .card h3 { font-size: 13px; color: #f1f5f9; margin-bottom: 3px; }
+    .card .meta { font-size: 11px; color: #94a3b8; }
+    #map { flex: 1; height: 100%; }
+    .leaflet-popup-content { color: #0f172a; font-size: 12px; line-height: 1.45; max-width: 340px; }
+    .leaflet-popup-content h4 { font-size: 13px; margin-bottom: 4px; color: #b45309; }
+  </style>
+</head>
+<body>
+  <div id="sidebar">
+    <div id="header">
+      <h1>DAXDA Cl(16,4) Daniel Brown Lost Treasure (Ohio)</h1>
+      <p>Summit County / Cuyahoga Valley forensic audit (10 hypotheses &amp; controls in Cl(16,4) [2^20 blades; C(16,4)=1,820]). Click any card to fly to site.</p>
+      <div class="stats">
+        <div class="stat"><div class="val">1</div><div class="lbl">Tier-1 (Q&ge;12)</div></div>
+        <div class="stat"><div class="val">4</div><div class="lbl">Tier-2 (0&lt;Q&lt;12)</div></div>
+        <div class="stat"><div class="val">5</div><div class="lbl">Rejected (Q&le;0)</div></div>
+      </div>
+    </div>
+    <div id="list"></div>
+  </div>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const TARGETS = [
+  {
+    "rank": 1,
+    "id": "DB-01",
+    "name": "Jim Brown House / Brown-Bender Farmstead Precinct (3491 Akron-Peninsula Rd)",
+    "county_region": "Summit County \u2014 Peninsula / Northampton Vicinity (CVNP)",
+    "category": "Verified NRHP Historic Estate & Syndicate Seat",
+    "lat": 41.18161,
+    "lon": -81.57814,
+    "era": "1840\u20131865 CE (Wildcat Banking & Canal Era)",
+    "best_sensor": "OSIP 0.76 m Bare-Earth LiDAR + Historic Aerials + Archival Plat Overlay (Non-Invasive Only)",
+    "legal_status": "Cuyahoga Valley National Park (NPS) / NRHP \u2014 STRICTLY NON-INVASIVE ONLY (36 CFR 2.1 & ARPA prohibit metal detecting or digging)",
+    "key_evidence": "100% historically verified Greek Revival homestead built c. 1840\u20131845 by James 'Jim' Brown (brother of Daniel M. Brown, 1788\u20131832, and father/kinsman of Daniel Brown Jr.). Documented by Samuel A. Lane (1892) and NPS/NRHP surveys. High archival and structural certainty as the syndicate's hilltop estate; any concealed cellar/wall/outbuilding cache would be strictly protected federal heritage.",
+    "Q": 12.863774,
+    "margin": 0.954298,
+    "regime": "SPACELIKE_TIER1_VERIFIED_HISTORIC_SITE (Q >= 12)",
+    "is_control": false
+  },
+  {
+    "rank": 2,
+    "id": "DB-02",
+    "name": "Boston Village \u2014 Jim Brown's Tavern, Storehouse & Ohio-Erie Canal Lock Corridor",
+    "county_region": "Summit County \u2014 Boston Township (CVNP)",
+    "category": "Verified Canal-Era Counterfeiting Hub",
+    "lat": 41.2625,
+    "lon": -81.5605,
+    "era": "1825\u20131845 CE (Ohio & Erie Canal Boom)",
+    "best_sensor": "OSIP 0.76 m Bare-Earth LiDAR + Historic Sanborn/Plat Overlay + Non-Invasive GPR",
+    "legal_status": "Cuyahoga Valley National Park (NPS) \u2014 STRICTLY NON-INVASIVE ONLY (No detecting or excavation)",
+    "key_evidence": "Primary operational hub where Jim and Dan Brown ran their tavern, mercantile storehouse, and wholesale counterfeit-note distribution network alongside the Ohio & Erie Canal (and where Jim Brown served as elected Justice of the Peace from 1834). Strong primary court and newspaper documentation (Akron Buzzard / Summit Beacon), though heavily reworked by 19th\u201320th c. floods and park development.",
+    "Q": 11.957502,
+    "margin": 0.930092,
+    "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)",
+    "is_control": false
+  },
+  {
+    "rank": 3,
+    "id": "DB-04",
+    "name": "Cuyahoga River & Ohio-Erie Canal Silt \u2014 Counterfeit Engraving Plate & Die Disposal Corridor",
+    "county_region": "Summit County \u2014 Peninsula to Boston Canal Reach",
+    "category": "Canal-Era Illicit Artifact Disposal Hypothesis",
+    "lat": 41.241,
+    "lon": -81.5545,
+    "era": "1832\u20131848 CE (Sheriff Samuel Lane & Federal Crackdown Era)",
+    "best_sensor": "Riverine/Canal-Bed Side-Scan Sonar + Gradiometer (Permitted NPS Research Only)",
+    "legal_status": "Federal/State Waterways & CVNP \u2014 Non-invasive survey only; recovery requires permits",
+    "key_evidence": "Historically consistent with documented 19th-century counterfeiter evasion tactics during Sheriff Lane's raids: dumping copper/steel engraving plates, coin dies, and press ironwork into canal basins or Cuyahoga River eddies. High metallic preservation in anoxic silt, but historical/numismatic value rather than a $100k gold bullion hoard.",
+    "Q": 9.043247,
+    "margin": 0.865278,
+    "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)",
+    "is_control": false
+  },
+  {
+    "rank": 4,
+    "id": "DB-05",
+    "name": "Extended Brown Syndicate Private-Land Outwash & Historic Roadway Margins (Non-NPS)",
+    "county_region": "Summit / Portage County Margins (Outside CVNP Boundary)",
+    "category": "Actionable Private-Land Historical Detecting Corridor",
+    "lat": 41.215,
+    "lon": -81.515,
+    "era": "1825\u20131860 CE (Canal-Era Trade & Distribution Routes)",
+    "best_sensor": "1856/1874 Summit County Atlas Georeferencing + OSIP LiDAR + Permitted VLF/PI Detecting",
+    "legal_status": "Private land only \u2014 Legally accessible strictly with explicit written landowner permission",
+    "key_evidence": "The only legally actionable field-search tier outside federal/metro parkland. Targeting historic 1830s\u20131850s tavern-roadway margins, vanished farmsteads, and outbuildings on private tracts can legitimately yield period coinage, tokens, and canal-era artifacts, though probability of an intact Daniel Brown bullion hoard remains low.",
+    "Q": 6.209596,
+    "margin": 0.685656,
+    "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)",
+    "is_control": false
+  },
+  {
+    "rank": 5,
+    "id": "DB-03",
+    "name": "Yellow Creek Valley & Northampton Township Wooded Hillside Cache Corridor",
+    "county_region": "Summit County \u2014 Northampton / Cuyahoga Falls / Bath Margin",
+    "category": "Localized Folklore Cache Corridor",
+    "lat": 41.168,
+    "lon": -81.572,
+    "era": "1830\u20131855 CE (Brown Family Landholdings & Gold Rush Folklore)",
+    "best_sensor": "OSIP 0.76 m LiDAR (Old Farmstead/Road Traces) + Permitted Private-Land PI/VLF Survey",
+    "legal_status": "Mixed \u2014 Portions inside CVNP/Summit Metro Parks (NO DIGGING); outlying parcels private (written landowner permission required)",
+    "key_evidence": "Traditional locus of Summit County treasure lore associating Daniel Brown and the Brown gang with hillside stashes near Yellow Creek and Northampton Township. Genuine 19th-century family presence and canal-era coin finds in the broader valley, but exact cache coordinates are unverified and heavily diluted by 170+ years of oral folklore drift.",
+    "Q": 4.993993,
+    "margin": 0.545898,
+    "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)",
+    "is_control": false
+  },
+  {
+    "rank": 6,
+    "id": "DB-06",
+    "name": "Boston Cemetery & Historic Burial Precinct (1850s Detective Grave-Search Lore)",
+    "county_region": "Summit County \u2014 Boston Township",
+    "category": "Exhausted & Legally Inviolable Burial Site",
+    "lat": 41.2585,
+    "lon": -81.556,
+    "era": "1850\u20131865 CE",
+    "best_sensor": "Archival Genealogy & Gravestone Transcription Only (ZERO Ground Disturbance)",
+    "legal_status": "Protected Historic Cemetery \u2014 Strictly inviolable under Ohio Revised Code 2927.11",
+    "key_evidence": "Jim Brown is buried in Boston Cemetery. Treasure folklore claims detectives excavated Daniel Brown Jr.'s grave searching for California gold and found nothing. Even if the anecdote has a kernel of truth, the site was already searched negative in the 19th century and is legally and ethically off-limits.",
+    "Q": -0.913052,
+    "margin": -0.062577,
+    "regime": "TIMELIKE_REJECTED_MYTH_EXHAUSTED_OR_IMPOSSIBLE (Q <= 0)",
+    "is_control": false
+  },
+  {
+    "rank": 7,
+    "id": "DB-07",
+    "name": "Literal '$80,000\u2013$100,000 California Gold Rush Hoard' Transported & Buried Intact in Ohio",
+    "county_region": "Summit County \u2014 Unspecified Northampton / Cuyahoga Valley Locus",
+    "category": "Unverified / Internally Contradicted Gold-Hoard Legend",
+    "lat": 41.185,
+    "lon": -81.575,
+    "era": "1850 CE (California Gold Rush Legend)",
+    "best_sensor": "Primary Archival Audit (1850 Census, Probate, Shipping Manifests, Summit County Deeds)",
+    "legal_status": "Historical Claim Audit (No verified physical parcel)",
+    "key_evidence": "Folklore claims Daniel Brown Jr. traded $80k\u2013$100k in counterfeit notes to California miners in 1850 for genuine gold dust/nuggets/coins (~120\u2013150 kg / 265\u2013332 lbs of pure gold at $20.67/oz). However, primary narratives directly contradict each other: one version says he died of scurvy aboard ship en route home (preventing any Ohio burial), while another says he died immediately after returning with zero probate, manifest, or express-company record of a 300-lb gold shipment.",
+    "Q": -3.664555,
+    "margin": -0.378605,
+    "regime": "TIMELIKE_REJECTED_MYTH_EXHAUSTED_OR_IMPOSSIBLE (Q <= 0)",
+    "is_control": false
+  },
+  {
+    "rank": 8,
+    "id": "DB-C2",
+    "name": "[CONTROL] Unsealed 1840s Paper Counterfeit Banknote Vault Surviving Intact in Ohio Clay",
+    "county_region": "Summit County \u2014 Cuyahoga Valley Glacial Till",
+    "category": "Taphonomically Impossible Control",
+    "lat": 41.205,
+    "lon": -81.565,
+    "era": "Falsified by 180-Year Soil Hydrology & Cellulose Degradation",
+    "best_sensor": "N/A (Falsified by Soil Chemistry & Freeze-Thaw Taphonomy)",
+    "legal_status": "N/A",
+    "key_evidence": "Unsealed 19th-century cotton/rag banknotes buried in humid, acidic, freeze-thaw Northeast Ohio glacial till suffer rapid microbial/hydrolytic cellulose breakdown within decades unless hermetically sealed in glass or soldered metal.",
+    "Q": -12.365637,
+    "margin": -0.998917,
+    "regime": "TIMELIKE_REJECTED_MYTH_EXHAUSTED_OR_IMPOSSIBLE (Q <= 0)",
+    "is_control": true
+  },
+  {
+    "rank": 9,
+    "id": "DB-C1",
+    "name": "[CONTROL] Native Hydrothermal Gold Vein Mined by the Browns in Cuyahoga Valley Bedrock",
+    "county_region": "Summit County \u2014 Cuyahoga Valley (Berea Sandstone / Sharon Conglomerate)",
+    "category": "Geologically Impossible Control",
+    "lat": 41.22,
+    "lon": -81.555,
+    "era": "Falsified by Mississippian/Pennsylvanian Sedimentary Stratigraphy",
+    "best_sensor": "N/A (Falsified by ODNR Geological Survey Bedrock Maps)",
+    "legal_status": "N/A",
+    "key_evidence": "Cuyahoga Valley bedrock consists of Devonian/Mississippian shales, Berea Sandstone, and Pennsylvanian Sharon Conglomerate \u2014 flat-lying sedimentary strata devoid of hydrothermal gold veins. Only trace Canadian Shield glacial-drift flour gold occurs in Pleistocene outwash.",
+    "Q": -12.677417,
+    "margin": -0.998189,
+    "regime": "TIMELIKE_REJECTED_MYTH_EXHAUSTED_OR_IMPOSSIBLE (Q <= 0)",
+    "is_control": true
+  },
+  {
+    "rank": 10,
+    "id": "DB-C3",
+    "name": "[CONTROL] Unpermitted Public Metal Detecting / Excavation Inside Cuyahoga Valley National Park",
+    "county_region": "Summit County \u2014 CVNP Federal Parkland",
+    "category": "Legally & Governance Falsified Control",
+    "lat": 41.18161,
+    "lon": -81.57814,
+    "era": "Falsified by Federal Law (36 CFR 2.1 & ARPA 16 U.S.C. 470ee)",
+    "best_sensor": "N/A (Prohibited on NPS Lands)",
+    "legal_status": "ILLEGAL \u2014 Federal offense under 36 CFR 2.1(a)(7) & ARPA",
+    "key_evidence": "Possessing or operating a metal detector or excavating archaeological/historic resources inside Cuyahoga Valley National Park is strictly prohibited by federal regulation.",
+    "Q": -13.354706,
+    "margin": -0.99976,
+    "regime": "TIMELIKE_REJECTED_MYTH_EXHAUSTED_OR_IMPOSSIBLE (Q <= 0)",
+    "is_control": true
+  }
+];
+    const map = L.map('map').setView([41.215, -81.560], 12);
+    const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+      attribution: 'Esri World Imagery | DAXDA Cl(16,4)',
+      maxZoom: 18
+    }).addTo(map);
+    const topo = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}', {
+      attribution: 'Esri Topographic',
+      maxZoom: 18
+    });
+    L.control.layers({ 'Satellite': sat, 'Topographic': topo }).addTo(map);
+
+    function colorFor(t) {
+      if (t.Q <= 0) return '#ef4444';
+      if (t.Q >= 12.0) return '#10b981';
+      return '#3b82f6';
+    }
+    function badgeClass(t) {
+      if (t.Q <= 0) return 'badge-rej';
+      if (t.Q >= 12.0) return 'badge-high';
+      return 'badge-mid';
+    }
+
+    const listEl = document.getElementById('list');
+    TARGETS.forEach(t => {
+      const marker = L.circleMarker([t.lat, t.lon], {
+        radius: t.Q >= 12 ? 9 : (t.Q > 0 ? 7 : 6),
+        fillColor: colorFor(t),
+        color: '#ffffff',
+        weight: 1.5,
+        opacity: 1,
+        fillOpacity: 0.9
+      }).addTo(map);
+
+      marker.bindPopup(`
+        <h4>#${t.rank} [${t.id}] ${t.name}</h4>
+        <b>Cl(16,4) Q-Norm:</b> ${t.Q >= 0 ? '+' : ''}${t.Q.toFixed(4)} (Margin: ${t.margin.toFixed(4)})<br/>
+        <b>Region:</b> ${t.county_region}<br/>
+        <b>Coords:</b> ${t.lat.toFixed(5)}, ${t.lon.toFixed(5)} | <b>Era:</b> ${t.era}<br/>
+        <b>Sensor:</b> ${t.best_sensor}<br/>
+        <b>Legal:</b> ${t.legal_status}<br/>
+        <hr style="margin:6px 0;border:none;border-top:1px solid #cbd5e1;"/>
+        <span>${t.key_evidence}</span>
+      `);
+
+      const card = document.createElement('div');
+      card.className = 'card';
+      card.innerHTML = `
+        <div class="card-top">
+          <span style="font-size:11px;color:#94a3b8;font-weight:600;">#${t.rank} &middot; ${t.id}</span>
+          <span class="badge ${badgeClass(t)}">Q = ${t.Q >= 0 ? '+' : ''}${t.Q.toFixed(2)}</span>
+        </div>
+        <h3>${t.name}</h3>
+        <div class="meta">${t.category} &middot; (${t.lat.toFixed(4)}, ${t.lon.toFixed(4)})</div>
+      `;
+      card.onclick = () => {
+        map.flyTo([t.lat, t.lon], 14, { duration: 1.0 });
+        marker.openPopup();
+      };
+      listEl.appendChild(card);
+    });
+  </script>
+</body>
+</html>

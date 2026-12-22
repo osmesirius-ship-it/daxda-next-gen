@@ -1,0 +1,107 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: DAXDA metered chat API backed by Amazon Bedrock and DynamoDB.
+
+Parameters:
+  AllowedOrigins:
+    Type: String
+    Default: https://daxda-next-gen.amplify.app,https://preview-ftjk--daxda-next-gen.amplify.app
+    Description: Comma-separated exact HTTPS origins of the Amplify-hosted frontend.
+  StripeWebhookSecretArn:
+    Type: String
+    Default: ""
+    Description: Optional ARN of the Secrets Manager secret containing the Stripe signing secret.
+
+Conditions:
+  HasStripeWebhookSecret: !Not [!Equals [!Ref StripeWebhookSecretArn, ""]]
+
+Resources:
+  ApiKeysTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: pk
+          AttributeType: S
+      KeySchema:
+        - AttributeName: pk
+          KeyType: HASH
+
+  ChatApi:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .
+      Handler: chat_billing_lambda.lambda_handler
+      Runtime: python3.12
+      Timeout: 60
+      MemorySize: 256
+      Environment:
+        Variables:
+          DAXDA_KEYS_TABLE: !Ref ApiKeysTable
+          ALLOWED_ORIGINS: !Ref AllowedOrigins
+          STRIPE_WEBHOOK_SECRET_ARN: !Ref StripeWebhookSecretArn
+      Policies:
+        - AWSLambdaBasicExecutionRole
+        - Version: "2012-10-17"
+          Statement:
+            - Sid: ReadWriteApiKeyLedger
+              Effect: Allow
+              Action:
+                - dynamodb:GetItem
+                - dynamodb:PutItem
+                - dynamodb:UpdateItem
+              Resource: !GetAtt ApiKeysTable.Arn
+            - Sid: InvokeDaxdaModels
+              Effect: Allow
+              Action:
+                - bedrock:InvokeModel
+              Resource:
+                - !Sub arn:${AWS::Partition}:bedrock:*::foundation-model/amazon.nova-lite-v1:0
+                - !Sub arn:${AWS::Partition}:bedrock:*::foundation-model/amazon.nova-pro-v1:0
+                - !Sub arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.amazon.nova-lite-v1:0
+                - !Sub arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.amazon.nova-pro-v1:0
+            - !If
+              - HasStripeWebhookSecret
+              - Sid: ReadStripeWebhookSecret
+                Effect: Allow
+                Action:
+                  - secretsmanager:GetSecretValue
+                Resource: !Ref StripeWebhookSecretArn
+              - !Ref AWS::NoValue
+  ChatApiUrl:
+    Type: AWS::Lambda::Url
+    Properties:
+      AuthType: NONE
+      TargetFunctionArn: !GetAtt ChatApi.Arn
+
+  ChatApiUrlPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      Action: lambda:InvokeFunctionUrl
+      FunctionName: !Ref ChatApi
+      FunctionUrlAuthType: NONE
+      Principal: "*"
+
+  ChatApiInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      Action: lambda:InvokeFunction
+      FunctionName: !Ref ChatApi
+      InvokedViaFunctionUrl: true
+      Principal: "*"
+
+Outputs:
+  HealthEndpoint:
+    Description: Public health check endpoint.
+    Value: !Sub ${ChatApiUrl.FunctionUrl}/health
+  ChatEndpoint:
+    Description: Paste into DAXDA's API settings or set as DAXDA_CHAT_API_URL in Amplify.
+    Value: !Sub ${ChatApiUrl.FunctionUrl}/chat
+  StripeWebhookEndpoint:
+    Description: Configure this URL for Stripe checkout.session.completed events.
+    Value: !Sub ${ChatApiUrl.FunctionUrl}/stripe/webhook
+  CreditsEndpoint:
+    Description: Endpoint for checking API key credit balances.
+    Value: !Sub ${ChatApiUrl.FunctionUrl}/credits

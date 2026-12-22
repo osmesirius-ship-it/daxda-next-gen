@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT01-05",
+  "ref_sha256": "917cdd74d0e81a4bbd685eacd6f3c460f58c5730a032be186a5606a42d956996",
+  "reference": {
+    "oracle_property": "~(AB) = ~B~A",
+    "tolerance": 1e-10
+  }
+}

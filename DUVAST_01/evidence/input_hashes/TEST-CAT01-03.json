@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT01-03",
+  "sha256": "687749c65272fc87bb0ca8d3e9dde48455c225e0422b47be438a09c80017f46e",
+  "payload": {
+    "trials": 10,
+    "dimension": 128
+  }
+}

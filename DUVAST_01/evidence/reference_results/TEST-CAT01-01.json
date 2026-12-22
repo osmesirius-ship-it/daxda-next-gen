@@ -1,0 +1,16 @@
+{
+  "test_id": "TEST-CAT01-01",
+  "ref_sha256": "384327c314f56844b57ca7cc631e23625c757fc8248cf3e3cd9480cfbf1cb30e",
+  "reference": {
+    "expected_basis_squares": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metric": "positive_definite"
+  }
+}

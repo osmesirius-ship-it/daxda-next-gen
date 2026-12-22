@@ -1,0 +1,393 @@
+{
+ "identity_string_reproducing_layer1": "'Nicole Bess \u2013 1996-03-06T17:46 Phoenix, AZ'",
+ "cascade_all_13_match": true,
+ "cascade_matches": 13,
+ "overlay_agreement_with_earlier_table_(of_13)": {
+  "tarot": 13,
+  "element_order_FWAE": 13,
+  "G": 0,
+  "num": 0,
+  "first6": 13,
+  "last6_6char": 1,
+  "last6_matches_table": 12,
+  "prod": 1,
+  "gem": 0
+ },
+ "gematria_rule_variants_matching_table": {
+  "(b1+b2)%26": 13,
+  "(256a+b)%26": 0,
+  "(a xor b)%26": 0,
+  "single bytes%26": 0
+ },
+ "overlay_recomputed": [
+  {
+   "layer": 1,
+   "tarot": "Hermit",
+   "element": "Water",
+   "G": 49,
+   "digital_root": 5,
+   "entropy_hex_distinct/16": 1.0,
+   "first6": "43bdd6",
+   "last6": "82f4ca",
+   "prod%1000": 0,
+   "byte_sum": 4145,
+   "table_says": {
+    "tarot": "Hermit",
+    "element": "Water",
+    "G": 217,
+    "num": 9,
+    "last6": "2f4ca",
+    "prod": 784,
+    "gem": "WKAIWR"
+   }
+  },
+  {
+   "layer": 2,
+   "tarot": "Hermit",
+   "element": "Earth",
+   "G": 247,
+   "digital_root": 5,
+   "entropy_hex_distinct/16": 1.0,
+   "first6": "57bc68",
+   "last6": "ec5ac0",
+   "prod%1000": 0,
+   "byte_sum": 4343,
+   "table_says": {
+    "tarot": "Hermit",
+    "element": "Earth",
+    "G": 214,
+    "num": 7,
+    "last6": "c5ac0",
+    "prod": 832,
+    "gem": "PNTAPV"
+   }
+  },
+  {
+   "layer": 3,
+   "tarot": "Fool",
+   "element": "Fire",
+   "G": 144,
+   "digital_root": 9,
+   "entropy_hex_distinct/16": 1.0,
+   "first6": "edb4aa",
+   "last6": "27f5e4",
+   "prod%1000": 0,
+   "byte_sum": 4752,
+   "table_says": {
+    "tarot": "Fool",
+    "element": "Fire",
+    "G": 237,
+    "num": 3,
+    "last6": "7f5e4",
+    "prod": 853,
+    "gem": "BMQFJB"
+   }
+  },
+  {
+   "layer": 4,
+   "tarot": "Fool",
+   "element": "Air",
+   "G": 54,
+   "digital_root": 6,
+   "entropy_hex_distinct/16": 1.0,
+   "first6": "47b976",
+   "last6": "8330ff",
+   "prod%1000": 0,
+   "byte_sum": 3894,
+   "table_says": {
+    "tarot": "Fool",
+    "element": "Air",
+    "G": 136,
+    "num": 8,
+    "last6": "330ff",
+    "prod": 224,
+    "gem": "WBMJAP"
+   }
+  },
+  {
+   "layer": 5,
+   "tarot": "Judgement",
+   "element": "Air",
+   "G": 214,
+   "digital_root": 8,
+   "entropy_hex_distinct/16": 1.0,
+   "first6": "55e34c",
+   "last6": "5d0fba",
+   "prod%1000": 0,
+   "byte_sum": 4310,
+   "table_says": {
+    "tarot": "Judgement",
+    "element": "Air",
+    "G": 165,
+    "num": 5,
+    "last6": "f5d0f",
+    "prod": 305,
+    "gem": "AISCWV"
+   }
+  },
+  {
+   "layer": 6,
+   "tarot": "Judgement",
+   "element": "Fire",
+   "G": 44,
+   "digital_root": 1,
+   "entropy_hex_distinct/16": 1.0,
+   "first6": "e8d09e",
+   "last6": "651809",
+   "prod%1000": 0,
+   "byte_sum": 3628,
+   "table_says": {
+    "tarot": "Judgement",
+    "element": "Fire",
+    "G": 144,
+    "num": 8,
+    "last6": "651809",
+    "prod": 608,
+    "gem": "YWWBFP"
+   }
+  },
+  {
+   "layer": 7,
+   "tarot": "Fool",
+   "element": "Fire",
+   "G": 64,
+   "digital_root": 5,
+   "entropy_hex_distinct/16": 1.0,
+   "first6": "888772",
+   "last6": "a85bd9",
+   "prod%1000": 800,
+   "byte_sum": 4928,
+   "table_says": {
+    "tarot": "Fool",
+    "element": "Fire",
+    "G": 242,
+    "num": 7,
+    "last6": "5bd9",
+    "prod": 471,
+    "gem": "LYNJTD"
+   }
+  },
+  {
+   "layer": 8,
+   "tarot": "Magician",
+   "element": "Water",
+   "G": 245,
+   "digital_root": 4,
+   "entropy_hex_distinct/16": 0.875,
+   "first6": "45c950",
+   "last6": "e95efb",
+   "prod%1000": 0,
+   "byte_sum": 3829,
+   "table_says": {
+    "tarot": "Magician",
+    "element": "Water",
+    "G": 190,
+    "num": 6,
+    "last6": "5efb",
+    "prod": 160,
+    "gem": "KGPIDX"
+   }
+  },
+  {
+   "layer": 9,
+   "tarot": "Sun",
+   "element": "Water",
+   "G": 65,
+   "digital_root": 4,
+   "entropy_hex_distinct/16": 1.0,
+   "first6": "c71de4",
+   "last6": "01d824",
+   "prod%1000": 0,
+   "byte_sum": 3649,
+   "table_says": {
+    "tarot": "Sun",
+    "element": "Water",
+    "G": 225,
+    "num": 9,
+    "last6": "1d824",
+    "prod": 611,
+    "gem": "UVUJXP"
+   }
+  },
+  {
+   "layer": 10,
+   "tarot": "Death",
+   "element": "Earth",
+   "G": 199,
+   "digital_root": 7,
+   "entropy_hex_distinct/16": 1.0,
+   "first6": "cf8e2a",
+   "last6": "324fe4",
+   "prod%1000": 0,
+   "byte_sum": 4039,
+   "table_says": {
+    "tarot": "Death",
+    "element": "Earth",
+    "G": 228,
+    "num": 4,
+    "last6": "24fe4",
+    "prod": 432,
+    "gem": "LTLWYZ"
+   }
+  },
+  {
+   "layer": 11,
+   "tarot": "Empress",
+   "element": "Earth",
+   "G": 211,
+   "digital_root": 1,
+   "entropy_hex_distinct/16": 0.9375,
+   "first6": "243217",
+   "last6": "4a5fcd",
+   "prod%1000": 0,
+   "byte_sum": 4051,
+   "table_says": {
+    "tarot": "Empress",
+    "element": "Earth",
+    "G": 115,
+    "num": 7,
+    "last6": "5fcd",
+    "prod": 935,
+    "gem": "IEDXUJ"
+   }
+  },
+  {
+   "layer": 12,
+   "tarot": "Wheel of Fortune",
+   "element": "Air",
+   "G": 122,
+   "digital_root": 7,
+   "entropy_hex_distinct/16": 0.9375,
+   "first6": "9c7bb2",
+   "last6": "2699a1",
+   "prod%1000": 0,
+   "byte_sum": 3706,
+   "table_says": {
+    "tarot": "Wheel of Fortune",
+    "element": "Air",
+    "G": 166,
+    "num": 6,
+    "last6": "699a1",
+    "prod": 784,
+    "gem": "TRRRSQ"
+   }
+  },
+  {
+   "layer": 13,
+   "tarot": "Star",
+   "element": "Earth",
+   "G": 183,
+   "digital_root": 3,
+   "entropy_hex_distinct/16": 1.0,
+   "first6": "7443ec",
+   "last6": "bb9e0b",
+   "prod%1000": 0,
+   "byte_sum": 4791,
+   "table_says": {
+    "tarot": "Star",
+    "element": "Earth",
+    "G": 11,
+    "num": 6,
+    "last6": "9e0b",
+    "prod": 0,
+    "gem": "BIHQFP"
+   }
+  }
+ ],
+ "rule_(L%N)+1_for_L13": {
+  "CorpusHermeticum": 14,
+  "ChymicalWedding": 7,
+  "SepherYetzirah": 14,
+  "MutusLiber": 14,
+  "Hall(~50)": 14
+ },
+ "hall_chapters_present_in_candidate_sequences": {
+  "layer_index_L": [
+   7,
+   13
+  ],
+  "byte_sum%37+1": [
+   7
+  ],
+  "first_byte%37+1": [
+   33,
+   37
+  ]
+ },
+ "activation_code_search": {
+  "substring_in_concat_layers": false,
+  "substring_in_any_layer": false,
+  "reversed_in_concat": false,
+  "xor_of_all_layers": "0ae815fe66fb6c5f6fbce90be93ea0c58d3263e69d9badba330f95aba857b627",
+  "code_in_xor": false,
+  "first_hex_char_of_each_layer": "45e45e84cc297",
+  "digest_hits_for_candidate_inputs": []
+ },
+ "activation_code_chance_note": "a specific 13-hex string (52 bits) appearing by chance in 832 hex positions has probability ~1.8e-13; no hit found => code was not taken from these layers",
+ "legacy_L2_equals_sha256_of_legacy_L1_hex": false,
+ "legacy_L2_equals_sha256_of_legacy_L1_bytes": false,
+ "legacy_L1_reproduced_by_simple_identity_variants": [],
+ "real_layer_stats": {
+  "distinct_hex_per_layer": [
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   14,
+   16,
+   16,
+   15,
+   15,
+   16
+  ],
+  "digits_hex_freq_total": {
+   "0": 45,
+   "1": 53,
+   "2": 48,
+   "3": 35,
+   "4": 57,
+   "5": 60,
+   "6": 45,
+   "7": 61,
+   "8": 57,
+   "9": 65,
+   "a": 44,
+   "b": 52,
+   "c": 60,
+   "d": 43,
+   "e": 51,
+   "f": 56
+  },
+  "prod_zero_layers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "tarot_repeats": [
+   [
+    "Hermit",
+    "Hermit"
+   ],
+   [
+    "Fool",
+    "Fool"
+   ],
+   [
+    "Judgement",
+    "Judgement"
+   ]
+  ]
+ }
+}

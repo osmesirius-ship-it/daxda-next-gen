@@ -1,0 +1,587 @@
+{
+  "elapsed_s": 78.16,
+  "targets": [
+    {
+      "id": "TTI-01_little_rock_pond_vt",
+      "cl_id": "TTI-01",
+      "Q": 14.8247,
+      "book": "There's Treasure Inside (2024)",
+      "title": "Appalachian Footpath Box \u2014 Little Rock Pond Loop (VT)",
+      "subtitle": "Green Mountain NF, VT \u2014 Bare-Earth LiDAR of Pond Loop, Ridges & Trail Nooks",
+      "center": [
+        43.3685,
+        -72.9565
+      ],
+      "bbox": [
+        -72.976,
+        43.354,
+        -72.937,
+        43.383
+      ],
+      "size": [
+        640,
+        520
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 245.75,
+        "max_elev_m": 744.49,
+        "relief_m": 498.74
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 43.36613,
+          "lon": -72.97362,
+          "row": 302,
+          "col": 39,
+          "elev_ft": 1900.9,
+          "lrm_m": 31.54
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 43.36132,
+          "lon": -72.97392,
+          "row": 388,
+          "col": 34,
+          "elev_ft": 1586.9,
+          "lrm_m": 30.16
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 43.36305,
+          "lon": -72.96733,
+          "row": 357,
+          "col": 142,
+          "elev_ft": 1428.1,
+          "lrm_m": 22.89
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 43.3659,
+          "lon": -72.96807,
+          "row": 306,
+          "col": 130,
+          "elev_ft": 1170.7,
+          "lrm_m": -34.53
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 43.35663,
+          "lon": -72.97191,
+          "row": 472,
+          "col": 67,
+          "elev_ft": 884.9,
+          "lrm_m": -32.25
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 43.36126,
+          "lon": -72.96898,
+          "row": 389,
+          "col": 115,
+          "elev_ft": 1015.8,
+          "lrm_m": -31.62
+        }
+      ],
+      "snapshot_file": "TTI-01_little_rock_pond_vt_4panel.png"
+    },
+    {
+      "id": "SEC-10_milwaukee_lake_park",
+      "cl_id": "SEC-10",
+      "Q": 14.0101,
+      "book": "The Secret (1982)",
+      "title": "Milwaukee Casque \u2014 Lake Park (Image 10 / Verse 8)",
+      "subtitle": "Milwaukee, WI \u2014 North Point Lighthouse, Lion Bridges & Ravine Bluff LiDAR",
+      "center": [
+        43.0688,
+        -87.8712
+      ],
+      "bbox": [
+        -87.884,
+        43.058,
+        -87.858,
+        43.079
+      ],
+      "size": [
+        640,
+        520
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 176.33,
+        "max_elev_m": 214.06,
+        "relief_m": 37.73
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 43.06569,
+          "lon": -87.86976,
+          "row": 329,
+          "col": 350,
+          "elev_ft": 656.0,
+          "lrm_m": 10.36
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 43.07471,
+          "lon": -87.86805,
+          "row": 106,
+          "col": 392,
+          "elev_ft": 664.2,
+          "lrm_m": 8.99
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 43.06945,
+          "lon": -87.86842,
+          "row": 236,
+          "col": 383,
+          "elev_ft": 660.3,
+          "lrm_m": 8.46
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 43.07605,
+          "lon": -87.86988,
+          "row": 73,
+          "col": 347,
+          "elev_ft": 627.7,
+          "lrm_m": -10.77
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 43.07479,
+          "lon": -87.88131,
+          "row": 104,
+          "col": 66,
+          "elev_ft": 651.2,
+          "lrm_m": -8.33
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 43.06718,
+          "lon": -87.87,
+          "row": 292,
+          "col": 344,
+          "elev_ft": 624.0,
+          "lrm_m": -8.1
+        }
+      ],
+      "snapshot_file": "SEC-10_milwaukee_lake_park_4panel.png"
+    },
+    {
+      "id": "TTI-02_fenn_box_taos_nm",
+      "cl_id": "TTI-02",
+      "Q": 13.7395,
+      "book": "There's Treasure Inside (2024)",
+      "title": "Forrest Fenn Box \u2014 Northern NM / Sangre de Cristo Corridor",
+      "subtitle": "Carson NF, NM (Non-Yellowstone, Non-AR-Adjacent) \u2014 High-Relief Bare-Earth LiDAR",
+      "center": [
+        36.685,
+        -105.425
+      ],
+      "bbox": [
+        -105.448,
+        36.668,
+        -105.402,
+        36.702
+      ],
+      "size": [
+        640,
+        520
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 2624.1,
+        "max_elev_m": 3442.35,
+        "relief_m": 818.25
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 36.69158,
+          "lon": -105.43821,
+          "row": 159,
+          "col": 136,
+          "elev_ft": 10458.6,
+          "lrm_m": 60.51
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 36.69276,
+          "lon": -105.43295,
+          "row": 141,
+          "col": 209,
+          "elev_ft": 10244.7,
+          "lrm_m": 54.4
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 36.67946,
+          "lon": -105.41935,
+          "row": 344,
+          "col": 398,
+          "elev_ft": 10691.8,
+          "lrm_m": 47.71
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 36.68824,
+          "lon": -105.43547,
+          "row": 210,
+          "col": 174,
+          "elev_ft": 9479.7,
+          "lrm_m": -59.11
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 36.69545,
+          "lon": -105.44433,
+          "row": 100,
+          "col": 51,
+          "elev_ft": 9143.7,
+          "lrm_m": -50.32
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 36.68883,
+          "lon": -105.40546,
+          "row": 201,
+          "col": 591,
+          "elev_ft": 9508.1,
+          "lrm_m": -49.14
+        }
+      ],
+      "snapshot_file": "TTI-02_fenn_box_taos_nm_4panel.png"
+    },
+    {
+      "id": "TTI-03_past_future_tahoe",
+      "cl_id": "TTI-03",
+      "Q": 13.199,
+      "book": "There's Treasure Inside (2024)",
+      "title": "Past & Future Box \u2014 North Lake Tahoe / Incline Corridor",
+      "subtitle": "Tahoe Basin (NV/CA) \u2014 Bare-Earth LiDAR of Rim Trails & Granite Outcrops",
+      "center": [
+        39.242,
+        -119.952
+      ],
+      "bbox": [
+        -119.976,
+        39.224,
+        -119.928,
+        39.26
+      ],
+      "size": [
+        640,
+        520
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 1897.49,
+        "max_elev_m": 2270.73,
+        "relief_m": 373.23
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 39.25639,
+          "lon": -119.9304,
+          "row": 52,
+          "col": 607,
+          "elev_ft": 7241.0,
+          "lrm_m": 20.76
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 39.24814,
+          "lon": -119.93078,
+          "row": 171,
+          "col": 602,
+          "elev_ft": 6728.8,
+          "lrm_m": 18.66
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 39.23218,
+          "lon": -119.93055,
+          "row": 401,
+          "col": 605,
+          "elev_ft": 6486.9,
+          "lrm_m": 18.16
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 39.24918,
+          "lon": -119.93063,
+          "row": 156,
+          "col": 604,
+          "elev_ft": 6592.9,
+          "lrm_m": -28.09
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 39.2308,
+          "lon": -119.93221,
+          "row": 421,
+          "col": 583,
+          "elev_ft": 6226.5,
+          "lrm_m": -22.03
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 39.25563,
+          "lon": -119.93769,
+          "row": 63,
+          "col": 510,
+          "elev_ft": 6552.4,
+          "lrm_m": -15.7
+        }
+      ],
+      "snapshot_file": "TTI-03_past_future_tahoe_4panel.png"
+    },
+    {
+      "id": "SEC-08_houston_hermann_park",
+      "cl_id": "SEC-08",
+      "Q": 12.9791,
+      "book": "The Secret (1982)",
+      "title": "Houston Casque \u2014 Hermann Park (Image 8 / Verse 1)",
+      "subtitle": "Houston, TX \u2014 Miller Theatre Hill, Reflecting Pool & Miniature Train Micro-DEM",
+      "center": [
+        29.7185,
+        -95.3895
+      ],
+      "bbox": [
+        -95.402,
+        29.708,
+        -95.377,
+        29.729
+      ],
+      "size": [
+        640,
+        520
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 1.32,
+        "max_elev_m": 23.51,
+        "relief_m": 22.19
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 29.7095,
+          "lon": -95.38619,
+          "row": 482,
+          "col": 404,
+          "elev_ft": 76.7,
+          "lrm_m": 10.48
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 29.71164,
+          "lon": -95.37919,
+          "row": 429,
+          "col": 583,
+          "elev_ft": 54.7,
+          "lrm_m": 6.65
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 29.71977,
+          "lon": -95.38944,
+          "row": 228,
+          "col": 321,
+          "elev_ft": 64.0,
+          "lrm_m": 4.59
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 29.70978,
+          "lon": -95.38549,
+          "row": 475,
+          "col": 422,
+          "elev_ft": 7.3,
+          "lrm_m": -8.59
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 29.71221,
+          "lon": -95.37825,
+          "row": 415,
+          "col": 607,
+          "elev_ft": 4.7,
+          "lrm_m": -8.37
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 29.71322,
+          "lon": -95.38259,
+          "row": 390,
+          "col": 496,
+          "elev_ft": 5.9,
+          "lrm_m": -8.1
+        }
+      ],
+      "snapshot_file": "SEC-08_houston_hermann_park_4panel.png"
+    },
+    {
+      "id": "SEC-01_sf_golden_gate_park",
+      "cl_id": "SEC-01",
+      "Q": 12.4991,
+      "book": "The Secret (1982)",
+      "title": "San Francisco Casque \u2014 Golden Gate Park West (Image 1 / Verse 7)",
+      "subtitle": "San Francisco, CA \u2014 Dutch Windmill, Stone Wall & Ocean Beach Bare-Earth LiDAR",
+      "center": [
+        37.7694,
+        -122.498
+      ],
+      "bbox": [
+        -122.515,
+        37.759,
+        -122.481,
+        37.78
+      ],
+      "size": [
+        640,
+        520
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": -3.08,
+        "max_elev_m": 115.91,
+        "relief_m": 118.99
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 37.77583,
+          "lon": -122.51234,
+          "row": 103,
+          "col": 50,
+          "elev_ft": 201.5,
+          "lrm_m": 25.03
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 37.77866,
+          "lon": -122.51314,
+          "row": 33,
+          "col": 35,
+          "elev_ft": 135.5,
+          "lrm_m": 14.77
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "RIDGE/MOUND",
+          "lat": 37.77777,
+          "lon": -122.4968,
+          "row": 55,
+          "col": 342,
+          "elev_ft": 318.4,
+          "lrm_m": 9.29
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 37.77555,
+          "lon": -122.51308,
+          "row": 110,
+          "col": 36,
+          "elev_ft": 10.7,
+          "lrm_m": -14.33
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 37.76705,
+          "lon": -122.48558,
+          "row": 320,
+          "col": 553,
+          "elev_ft": 146.2,
+          "lrm_m": -8.73
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "BASIN/RAVINE",
+          "lat": 37.76976,
+          "lon": -122.49329,
+          "row": 253,
+          "col": 408,
+          "elev_ft": 103.9,
+          "lrm_m": -8.22
+        }
+      ],
+      "snapshot_file": "SEC-01_sf_golden_gate_park_4panel.png"
+    }
+  ]
+}

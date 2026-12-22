@@ -1,0 +1,1345 @@
+{
+  "engine": "DAXDA Cl(16,4) Ohio Lost Sites, Vanished Settlements & Treasure Audit (DAXDA-OHIO)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "execution_time_s": 0.029,
+  "positive_axes_16": [
+    "e1:Primary_Archival_Or_Manifest_Documentation",
+    "e2:OSIP_LiDAR_Or_Lake_Erie_Sonar_Signal",
+    "e3:Verified_Material_Or_Structural_Evidence",
+    "e4:Geological_And_Metallogenic_Consistency",
+    "e5:Hydrographic_Or_Topographic_Corroboration",
+    "e6:Historical_Chronology_And_Route_Precision",
+    "e7:Regional_Archaeological_Or_Maritime_Context",
+    "e8:Economic_Or_Cargo_Value_Substantiation",
+    "e9:Spatial_Localization_Tightness",
+    "e10:Unexplored_Or_Unrecovered_Remaining_Potential",
+    "e11:Remote_Sensing_Detectability_SNR",
+    "e12:Preservation_Potential_Freshwater_Or_Burial",
+    "e13:Independent_Witness_Or_Survey_Convergence",
+    "e14:Geometric_Or_Magnetic_Anomaly_Clarity",
+    "e15:Non_Invasive_Verification_Feasibility",
+    "e16:Peer_Reviewed_Or_Museum_Record_Support"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Geological_Bedrock_Or_Glacial_Impossibility",
+    "e18:Zero_Primary_Source_Or_Pure_Folklore_Drift",
+    "e19:Known_Hoax_Or_Already_Exhaustively_Debunked",
+    "e20:Physical_Hydrographic_Or_Historical_Absurdity"
+  ],
+  "summary": {
+    "total_targets_evaluated": 23,
+    "tier1_high_priority_count": 13,
+    "tier2_frontier_count": 4,
+    "spacelike_viable_count": 17,
+    "timelike_rejected_count": 6,
+    "all_3_controls_rejected": true
+  },
+  "targets_ranked": [
+    {
+      "target_id": "OH-05",
+      "name": "Scioto & Paint Creek Hopewell Ceremonial Earthworks \u2014 Plowed-Down Geometric Complexes",
+      "county_region": "Ross / Pickaway Counties (Chillicothe\u2013Circleville Corridor)",
+      "category": "Vanished Monumental Earthwork Complex",
+      "lat": 39.342,
+      "lon": -83.005,
+      "era": "2,100\u20131,600 BP (100 BCE \u2013 400 CE; Hopewell Culture)",
+      "best_sensor": "OSIP 1m Bare-Earth LiDAR + Cesium Magnetometry + Electrical Resistivity",
+      "legal_status": "UNESCO World Heritage / NPS / Ohio History Connection (STRICTLY NON-INVASIVE ONLY)",
+      "key_evidence": "Squier & Davis (1848) mapped dozens of massive circular/octagonal earthworks across the Scioto Valley; >50% were plowed flat, yet magnetometry & LiDAR still detect intact sub-plowzone ditches, post circles, and ritual copper/mica/obsidian trade horizons.",
+      "is_control": false,
+      "vec16": [
+        0.98,
+        0.99,
+        0.99,
+        0.99,
+        0.98,
+        0.97,
+        0.99,
+        0.92,
+        0.96,
+        0.88,
+        0.97,
+        0.9,
+        0.98,
+        0.99,
+        0.94,
+        0.99
+      ],
+      "obs4": [
+        0.0,
+        0.01,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "config_index_of_1820": 457,
+        "bitmask": 78
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.470167,
+        "spacelike_positive_norm": 15.47051,
+        "timelike_obstruction_norm": 0.000342,
+        "null_cone_margin": 0.999956,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='e37a2569e9b61b0d33e0d8cb04b8971564d94a0acd4d82080dff71ef9e8ea891', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3a7e114812c0cdbd3ab42ed3c923f75ac5351a4ad268179f1ea7ec6bf08fb13b', publication_permitted=True), classifier_latency_ms=0.044540996896103024, gate_latency_ms=0.013012991985306144, total_latency_ms=0.06772299821022898, dual_sha3_512_seal='b6804e9966367faddbacea766693662ba318c85ed14984c502318d6d0ed4db7f576f78048a067082097191e115406efd561a0b8121e4471e6b0c8e3bc150ac36', pqc_signature=None)",
+      "rank": 1
+    },
+    {
+      "target_id": "OH-01",
+      "name": "Lake Erie 'Shipwreck Alley' \u2014 SS Dean Richmond (1893) & SS Anthony Wayne (1850) Corridor",
+      "county_region": "Erie / Lorain / Ashtabula Offshore (Lake Erie)",
+      "category": "Lake Erie Maritime Wreck & Specie Corridor",
+      "lat": 41.585,
+      "lon": -82.32,
+      "era": "1850\u20131893 CE",
+      "best_sensor": "Side-Scan Sonar (450\u2013900 kHz) + Marine Proton Magnetometer + ROV",
+      "legal_status": "Protected under Federal Abandoned Shipwreck Act & Ohio Submerged Lands Law (Non-invasive survey only)",
+      "key_evidence": "Archival shipping manifests confirm copper/zinc bullion ingots (Dean Richmond, ~$140k+ 1893 value) and passenger specie (Anthony Wayne, verified wreck off Vermilion). Lake Erie's shallow 15\u201322 m cold freshwater preserves wooden hulls and metal cargos with high sonar SNR.",
+      "is_control": false,
+      "vec16": [
+        0.98,
+        0.96,
+        0.96,
+        0.99,
+        0.98,
+        0.97,
+        0.98,
+        0.95,
+        0.9,
+        0.88,
+        0.95,
+        0.94,
+        0.96,
+        0.95,
+        0.88,
+        0.97
+      ],
+      "obs4": [
+        0.0,
+        0.02,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          6
+        ],
+        "config_index_of_1820": 170,
+        "bitmask": 89
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.02292,
+        "spacelike_positive_norm": 15.024289,
+        "timelike_obstruction_norm": 0.001369,
+        "null_cone_margin": 0.999818,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='8a41c94f3a2a74f4a92217b22b851fd146e8f73ee241d0461acfd92ff422f97b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2f6e07d90ec3f26e8b84d0f8371b00a3953312c119f00df2eb9c4c9082cf95c6', publication_permitted=True), classifier_latency_ms=0.057926998124457896, gate_latency_ms=0.040996994357556105, total_latency_ms=0.12490000517573208, dual_sha3_512_seal='2927fd84ad8e31a8ed2291674140cbd71b22e10e33e4f0580c7d646632b58fffd47a2f59300868f80509c820fc97131ba4ab9105b3db6b09871c51c5a35d2cda', pqc_signature=None)",
+      "rank": 2
+    },
+    {
+      "target_id": "OH-06",
+      "name": "Submerged Muskingum Reservoir Ghost Towns \u2014 Original Tappan, Lacyville & Leesville",
+      "county_region": "Harrison / Carroll / Belmont Counties (Tappan & Piedmont Lakes)",
+      "category": "Submerged Ohio Ghost Town",
+      "lat": 40.356,
+      "lon": -81.215,
+      "era": "1815\u20131938 CE (Inundated by MWCD Flood-Control Dams)",
+      "best_sensor": "Lake-Floor Side-Scan Sonar + Winter Drawdown Photogrammetry + OSIP LiDAR",
+      "legal_status": "Muskingum Watershed Conservancy District public waters (survey/visual only)",
+      "key_evidence": "Complete 19th-century village of Tappan (founded 1830s, ~50 structures, church, store, and cemetery relocated) sits intact beneath 5\u201312 m of reservoir water; stone foundations, brick roads, and bridge abutments emerge during winter drawdowns and sonar scans.",
+      "is_control": false,
+      "vec16": [
+        0.98,
+        0.97,
+        0.98,
+        0.99,
+        0.98,
+        0.98,
+        0.95,
+        0.72,
+        0.97,
+        0.8,
+        0.96,
+        0.9,
+        0.97,
+        0.96,
+        0.95,
+        0.96
+      ],
+      "obs4": [
+        0.0,
+        0.01,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "config_index_of_1820": 91,
+        "bitmask": 29
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.748747,
+        "spacelike_positive_norm": 14.749089,
+        "timelike_obstruction_norm": 0.000342,
+        "null_cone_margin": 0.999954,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='7e7ff0521465ba8fee7232067f7baf61c876fa399855a268dc0078d0f00bceb4', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0b2d098749259117f884b5a96e37dc7a10775294433fd84189a1de1af0b3ea9b', publication_permitted=True), classifier_latency_ms=0.04322899621911347, gate_latency_ms=0.012789008906111121, total_latency_ms=0.06600399501621723, dual_sha3_512_seal='ca416ad61d0a1073d0ef0752f269e3ab02ab0dc106fdbe83c9cd16a0d8b119547064c316aedef3bda4630ed4485c9af0d212aa16d07196acbcbdaa8bd70c2dac', pqc_signature=None)",
+      "rank": 3
+    },
+    {
+      "target_id": "OH-12",
+      "name": "Hanging Rock Iron Region \u2014 46+ Vanished Stone Blast Furnaces & Company Estates",
+      "county_region": "Lawrence / Scioto / Jackson / Vinton Counties (S Ohio)",
+      "category": "Vanished Industrial Estates & Iron-Era Settlements",
+      "lat": 38.685,
+      "lon": -82.648,
+      "era": "1826\u20131916 CE (Charcoal Iron Boom & Civil War Ordnance Era)",
+      "best_sensor": "OSIP 1m Bare-Earth LiDAR + Magnetometry (High Slag/Iron Signature)",
+      "legal_status": "Mixed Wayne National Forest / State Forest (no digging) & private tracts",
+      "key_evidence": "Over 46 massive stone charcoal furnaces (Vesuvius, Olive, Buckeye, Hecla) supported isolated company towns of 300\u2013800 workers each; today most are completely forested. LiDAR reveals tramways, charcoal hearths, ore pits, and vanished ironmaster mansions.",
+      "is_control": false,
+      "vec16": [
+        0.96,
+        0.97,
+        0.96,
+        0.99,
+        0.95,
+        0.96,
+        0.94,
+        0.78,
+        0.94,
+        0.86,
+        0.96,
+        0.86,
+        0.95,
+        0.94,
+        0.92,
+        0.95
+      ],
+      "obs4": [
+        0.0,
+        0.02,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.426162,
+        "spacelike_positive_norm": 14.427531,
+        "timelike_obstruction_norm": 0.001369,
+        "null_cone_margin": 0.99981,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f93c7a16e7b985cd6a445671284210ce60682d0f872436234d1b1e1618f1401a', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='b81cc8d960f644d7e4edb498f9b2c9845d984986799a0c8f38fe96634c212364', publication_permitted=True), classifier_latency_ms=0.041526000131852925, gate_latency_ms=0.011304990039207041, total_latency_ms=0.06194000889081508, dual_sha3_512_seal='f8577a29c62d8c7e8fe0c86e5016e6a46732302fef91163df02ecc6dbd78083b47123878f09f753c2da5355b3eb0e307395de5000f30aade6f69702611aa674b', pqc_signature=None)",
+      "rank": 4
+    },
+    {
+      "target_id": "OH-08",
+      "name": "San Toy & Hocking Valley Lost Coal-Boom Towns (Perry / Athens / Meigs)",
+      "county_region": "Perry / Athens Counties (Wayne National Forest Margin)",
+      "category": "Forested Abandoned Boomtown & Estates",
+      "lat": 39.628,
+      "lon": -82.062,
+      "era": "1902\u20131928 CE (Peak Pop ~2,500; Abandoned After Mine Closures)",
+      "best_sensor": "OSIP 1m Bare-Earth LiDAR (Leaf-Off) + Historic Sanborn Map Georeferencing",
+      "legal_status": "Mixed Wayne National Forest (no digging) & private tracts",
+      "key_evidence": "Once a bustling incorporated coal town with rail depots, company stores, bank, and hundreds of homes; now swallowed by Appalachian forest. Leaf-off LiDAR reveals the entire street grid, concrete jail, mine tipples, and buried cellar holes.",
+      "is_control": false,
+      "vec16": [
+        0.96,
+        0.97,
+        0.96,
+        0.99,
+        0.94,
+        0.97,
+        0.92,
+        0.72,
+        0.96,
+        0.82,
+        0.96,
+        0.84,
+        0.96,
+        0.95,
+        0.95,
+        0.94
+      ],
+      "obs4": [
+        0.0,
+        0.02,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "config_index_of_1820": 14,
+        "bitmask": 43
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.318892,
+        "spacelike_positive_norm": 14.320261,
+        "timelike_obstruction_norm": 0.001369,
+        "null_cone_margin": 0.999809,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='100be52f3a6165e881bf1de034f54130737485f59bd36f19cbe46cb3018fb73b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='69a4fa6fd383fdfa063bff9e2595e548b7a2dec67cb840f38570246d1339fcb1', publication_permitted=True), classifier_latency_ms=0.03695700434036553, gate_latency_ms=0.01682298898231238, total_latency_ms=0.065073007135652, dual_sha3_512_seal='abb1c5a7b66407fddd984a49f68dd7eaa2952776026f218ba8a7dc3c8924923277690aad8d5c2c48dd0f8093cf43badff19278cacaaf1ac5ecb4360546ddb497', pqc_signature=None)",
+      "rank": 5
+    },
+    {
+      "target_id": "OH-04",
+      "name": "Ohio & Erie Canal / Muskingum River Submerged Lock & Sunken Packet-Boat Corridor",
+      "county_region": "Coshocton / Muskingum / Washington Counties (Roscoe to Marietta)",
+      "category": "Canal & Riverine Lost Infrastructure",
+      "lat": 40.265,
+      "lon": -81.878,
+      "era": "1827\u20131913 CE (Abandoned after 1913 Great Flood)",
+      "best_sensor": "OSIP 1m Bare-Earth LiDAR + Riverine Side-Scan Sonar + GPR",
+      "legal_status": "Mixed public canalway / private bottomland (landowner permission required)",
+      "key_evidence": "1913 flood permanently buried and abandoned dozens of canal basins, lock-keeper stations, and sunken freight boats; 1 m Ohio OSIP LiDAR cleanly exposes silted-in turning basins, stone locks, and buried riverport foundations.",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.96,
+        0.95,
+        0.99,
+        0.97,
+        0.95,
+        0.94,
+        0.78,
+        0.92,
+        0.85,
+        0.94,
+        0.88,
+        0.92,
+        0.92,
+        0.94,
+        0.94
+      ],
+      "obs4": [
+        0.0,
+        0.02,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "config_index_of_1820": 13,
+        "bitmask": 27
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.248011,
+        "spacelike_positive_norm": 14.24938,
+        "timelike_obstruction_norm": 0.001369,
+        "null_cone_margin": 0.999808,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='d141777ad1996582e16c495f5d6936788cd5fd9dbe7b9f90ae38691c87b7e8f7', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='8577fc120765c21bcc868b268a9d6b8846e998fc3e0f48e7e4a266e97117ec10', publication_permitted=True), classifier_latency_ms=0.03778599784709513, gate_latency_ms=0.011807002010755241, total_latency_ms=0.05933899956289679, dual_sha3_512_seal='6699bc431a0699acbe55a91b90cfd0f582838a7246f0b45a9126b8afb9c9a4d1ba964f3c6e53802f3362cea77096f60e077cb4c242629a10e597855b0ebe436f', pqc_signature=None)",
+      "rank": 6
+    },
+    {
+      "target_id": "OH-02",
+      "name": "Lake Erie SS Erie (1841) & SS G.P. Griffith (1850) Immigrant Specie Wreck Corridor",
+      "county_region": "Lake / Ashtabula Counties Offshore (Willoughby to Fairport Harbor)",
+      "category": "Lake Erie Maritime Wreck & Specie Corridor",
+      "lat": 41.735,
+      "lon": -81.41,
+      "era": "1841\u20131850 CE",
+      "best_sensor": "Multibeam Bathymetry + Sub-Bottom Profiler + Marine Magnetometer",
+      "legal_status": "Protected historic shipwreck corridor (State of Ohio submerged lands)",
+      "key_evidence": "Contemporaneous 1841/1850 manifests and survivor affidavits document ~$180,000+ in European gold and silver specie aboard SS Erie and substantial immigrant gold aboard SS G.P. Griffith (burned/sank off Willoughby). Partial 19th-century salvage left deep silt scatter.",
+      "is_control": false,
+      "vec16": [
+        0.97,
+        0.9,
+        0.92,
+        0.99,
+        0.96,
+        0.96,
+        0.96,
+        0.96,
+        0.86,
+        0.85,
+        0.9,
+        0.92,
+        0.95,
+        0.88,
+        0.84,
+        0.94
+      ],
+      "obs4": [
+        0.0,
+        0.03,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "config_index_of_1820": 169,
+        "bitmask": 57
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.173151,
+        "spacelike_positive_norm": 14.176231,
+        "timelike_obstruction_norm": 0.00308,
+        "null_cone_margin": 0.999566,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4976d7ac01d02e3e9ef9108085bf247ad85aa0b8535f81fe13b5b58f36c7634f', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2d044a0b34a5c0822ec9a8e9b1170fb72a998f753b3e4e0cd2216bf5ba0bc663', publication_permitted=True), classifier_latency_ms=0.0436269911006093, gate_latency_ms=0.01416300074197352, total_latency_ms=0.06876599218230695, dual_sha3_512_seal='5f01c2c7aeb75f83cc9894c736e9fac9e1debf75d539f8054f267819810538d566a6c971718234707604e03a0492b01cad5f5ae3d284126be2f4288d3f451d97', pqc_signature=None)",
+      "rank": 7
+    },
+    {
+      "target_id": "OH-03",
+      "name": "Western Basin Lake Erie \u2014 War of 1812 Battle of Lake Erie & Bass Islands Submerged Corridor",
+      "county_region": "Ottawa / Erie Counties (Put-in-Bay / Sandusky Bay)",
+      "category": "Lake Erie Maritime Wreck & Specie Corridor",
+      "lat": 41.682,
+      "lon": -82.825,
+      "era": "1679\u20131850 CE (War of 1812 Naval & Early Schooner Horizon)",
+      "best_sensor": "Shallow-Water Side-Scan Sonar + Gradiometer + Photogrammetry",
+      "legal_status": "Protected federal/state historic waters",
+      "key_evidence": "High density of documented 1813 naval engagement debris, sunken schooners, and early Great Lakes trade vessels in 8\u201314 m clear limestone-shelf water; dozens of uncataloged magnetic anomalies remain outside primary shipping lanes.",
+      "is_control": false,
+      "vec16": [
+        0.94,
+        0.92,
+        0.94,
+        0.99,
+        0.96,
+        0.94,
+        0.96,
+        0.82,
+        0.88,
+        0.84,
+        0.92,
+        0.9,
+        0.92,
+        0.9,
+        0.9,
+        0.95
+      ],
+      "obs4": [
+        0.0,
+        0.03,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          6,
+          15
+        ],
+        "config_index_of_1820": 1123,
+        "bitmask": 32856
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.008184,
+        "spacelike_positive_norm": 14.011264,
+        "timelike_obstruction_norm": 0.00308,
+        "null_cone_margin": 0.99956,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='af1b0c338fa9e912b9c26f05d8451c7fdf544619b4a076d4ece0d33a1bcb55aa', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='c0b0822298afa585d6b887c9a37c92b78b42ff9638e11c0c878249a9c10dab27', publication_permitted=True), classifier_latency_ms=0.043293999624438584, gate_latency_ms=0.01265598984900862, total_latency_ms=0.06570499681401998, dual_sha3_512_seal='486beb53f0f9e21607ab252ee8fdab8f4be23fc116f7fac529aba9b6500320c3fe68125bd74ce5d61276c365d633650b8748d75ef942542f67c94adba90a022c', pqc_signature=None)",
+      "rank": 8
+    },
+    {
+      "target_id": "OH-11",
+      "name": "Fort Recovery / St. Clair's Defeat (1791) Military Paychest & Retreat Corridor",
+      "county_region": "Mercer County (Wabash River Headwaters, W Ohio)",
+      "category": "18th-Century Military Payroll & Battlefield Corridor",
+      "lat": 40.412,
+      "lon": -84.779,
+      "era": "November 4, 1791 CE (Northwest Indian War)",
+      "best_sensor": "OSIP 1m LiDAR + Systematic Archaeological Metal Detection (Authorized Surveys)",
+      "legal_status": "Core battlefield protected (Ohio History Connection); outlying tracts private",
+      "key_evidence": "Gen. Arthur St. Clair's 1,400-man army suffered catastrophic rout, abandoning 8 cannons, supply wagons, and army pay/specie boxes along the Wabash crossing and southward trace toward Fort Jefferson. Ball State Univ. archaeological surveys confirm rich buried artifact scatter.",
+      "is_control": false,
+      "vec16": [
+        0.96,
+        0.9,
+        0.94,
+        0.99,
+        0.94,
+        0.96,
+        0.96,
+        0.86,
+        0.88,
+        0.84,
+        0.88,
+        0.88,
+        0.94,
+        0.86,
+        0.86,
+        0.96
+      ],
+      "obs4": [
+        0.0,
+        0.06,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          5,
+          6
+        ],
+        "config_index_of_1820": 180,
+        "bitmask": 105
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.882988,
+        "spacelike_positive_norm": 13.895309,
+        "timelike_obstruction_norm": 0.012321,
+        "null_cone_margin": 0.998228,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2626db00e17c8589c85a777b2a2edf90aff362d6f3dd6d5d6f873c3e9a543fca', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='c49495b7752cb9e57919022605f24f05262b403489e8b314ea1e767ba66e5b29', publication_permitted=True), classifier_latency_ms=0.039709004340693355, gate_latency_ms=0.01143099507316947, total_latency_ms=0.06025200127623975, dual_sha3_512_seal='74af92f8b9bb92072e8605195874a0c45899cc66882b5ccf99cce4834b417fb3eac428f8c7c2514cabb0c4cac65a0e69ebffae1fa49a6b97722796f1d3aff5d9', pqc_signature=None)",
+      "rank": 9
+    },
+    {
+      "target_id": "OH-09",
+      "name": "Boston Mills ('Helltown') & Cuyahoga Valley Evacuated Estates (Summit County)",
+      "county_region": "Summit County (Cuyahoga Valley National Park)",
+      "category": "Evacuated Village & Lost Estates",
+      "lat": 41.262,
+      "lon": -81.558,
+      "era": "1806\u20131974 CE (Federal Parkland Acquisition)",
+      "best_sensor": "OSIP 1m Bare-Earth LiDAR + Historic Aerial Archive (1951\u20131972)",
+      "legal_status": "National Park Service (STRICTLY NO METAL DETECTING OR DIGGING \u2014 visual/LiDAR only)",
+      "key_evidence": "Authentic 19th-century canal village & rural estates bought out in 1974 for CVNP; LiDAR cleanly maps vanished farmsteads, Stanford Road dead-end foundations, and mill races. (Note: supernatural 'Helltown' folklore is debunked; the physical ghost-town history is 100% real.)",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.96,
+        0.95,
+        0.99,
+        0.95,
+        0.96,
+        0.92,
+        0.65,
+        0.96,
+        0.72,
+        0.95,
+        0.82,
+        0.94,
+        0.92,
+        0.92,
+        0.93
+      ],
+      "obs4": [
+        0.0,
+        0.05,
+        0.12,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          5,
+          8
+        ],
+        "config_index_of_1820": 546,
+        "bitmask": 298
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.718469,
+        "spacelike_positive_norm": 13.776309,
+        "timelike_obstruction_norm": 0.05784,
+        "null_cone_margin": 0.991638,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='dc699c1cf91438d648540cd4f6683808063da47ffdb79f84288170310a8521b2', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='392810e91be46fe230df3f4e071381e10420d0e413efe3f43fd2bfe72f78ff66', publication_permitted=True), classifier_latency_ms=0.039013000787235796, gate_latency_ms=0.01184799475595355, total_latency_ms=0.06004299211781472, dual_sha3_512_seal='0926165c4c5bc68879de31d7e003698f24b242d30d81a6078d2f1555a5e9a790fc2af292132453769b35f40f0cb25676c1aa3bd8ddde67b1daf29d15f1e5ec98', pqc_signature=None)",
+      "rank": 10
+    },
+    {
+      "target_id": "OH-07",
+      "name": "Great Black Swamp Lost Settlements & Toledo Strip ('Lost State' Border Corridor)",
+      "county_region": "Wood / Henry / Lucas / Fulton Counties (NW Ohio)",
+      "category": "Lost Territorial Strip & Vanished Frontier Settlements",
+      "lat": 41.385,
+      "lon": -83.845,
+      "era": "1794\u20131885 CE (Toledo War 1835\u201336 & Swamp Drainage Era)",
+      "best_sensor": "OSIP 1m Bare-Earth LiDAR + Multispectral Crop-Mark Analysis + Archival Plat Overlay",
+      "legal_status": "Mostly private agricultural land (written permission required for any field work)",
+      "key_evidence": "The 1,500 sq mi Great Black Swamp and adjacent 468 sq mi Toledo Strip (contested between Ohio & Michigan Territory) conceal vanished corduroy plank roads, 1812 supply depots, abandoned sawmills, and early French/British Maumee River trading posts.",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.92,
+        0.9,
+        0.99,
+        0.95,
+        0.94,
+        0.94,
+        0.78,
+        0.85,
+        0.9,
+        0.9,
+        0.88,
+        0.92,
+        0.86,
+        0.9,
+        0.94
+      ],
+      "obs4": [
+        0.0,
+        0.04,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "config_index_of_1820": 169,
+        "bitmask": 57
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.699749,
+        "spacelike_positive_norm": 13.705225,
+        "timelike_obstruction_norm": 0.005476,
+        "null_cone_margin": 0.999201,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9e1fd14a98232fd4075947404444afb04d9791a070781f47cff7a3c7ccbcead9', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='ebe6f4b1a3679ad523e298978fa19547121a141cdd53859888c52679496b99e8', publication_permitted=True), classifier_latency_ms=0.04088500281795859, gate_latency_ms=0.012864999007433653, total_latency_ms=0.063780986238271, dual_sha3_512_seal='2be7a909352bc81c8ca217f33362f8705963811264bcc76affd4c803ab58c774c2cba0e03fdd33b029c2c5dc3dc8f06f35ce1dc7a97c631c2b53eb428eeba7d0', pqc_signature=None)",
+      "rank": 11
+    },
+    {
+      "target_id": "OH-10",
+      "name": "John Hunt Morgan's 1863 Raid \u2014 Buffington Island to Salineville Retreat & Cache Corridor",
+      "county_region": "Meigs / Guernsey / Harrison / Columbiana Counties (SE\u2013E Ohio)",
+      "category": "Documented Civil War Raid & Pursuit Cache Corridor",
+      "lat": 39.003,
+      "lon": -81.771,
+      "era": "July 13\u201326, 1863 CE (Morgan's Great Raid)",
+      "best_sensor": "OSIP LiDAR (1863 Roadbeds) + Archival Claim Ledgers + Private-Land Magnetometry",
+      "legal_status": "Battlefield parks protected; private farms along retreat require landowner consent",
+      "key_evidence": "Official Ohio Morgan Raid Claims Commission ledgers document >$576,000 in requisitioned cash, gold, and property across 29 counties. During the panicked Buffington Island crossing and final pursuit to Salineville, cavalrymen jettisoned/cached saddlebags, sidearms, and specie.",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.88,
+        0.88,
+        0.99,
+        0.94,
+        0.96,
+        0.94,
+        0.9,
+        0.82,
+        0.88,
+        0.86,
+        0.86,
+        0.92,
+        0.82,
+        0.86,
+        0.92
+      ],
+      "obs4": [
+        0.0,
+        0.1,
+        0.02,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "config_index_of_1820": 169,
+        "bitmask": 57
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.424065,
+        "spacelike_positive_norm": 13.459659,
+        "timelike_obstruction_norm": 0.035594,
+        "null_cone_margin": 0.994725,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='87e62e68c5900c102f31b4a5118b53c08efae913ab654aa1870bdaf7a528ce50', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9070a3dce5f0bffab85cbe6f1555be1a075c984ac833db77c672e6627b9d9f0f', publication_permitted=True), classifier_latency_ms=0.04500399518292397, gate_latency_ms=0.011827010894194245, total_latency_ms=0.0661790109006688, dual_sha3_512_seal='489f7f6e67e2772d3ef43b054b75e088fa07b05b2173a122f216410b2a4ee82e6aa1bc72fc108e928bea83297c0a3da73483f2a972b58cc2716ffe4ee85bb589', pqc_signature=None)",
+      "rank": 12
+    },
+    {
+      "target_id": "OH-18",
+      "name": "Ashtabula River Gorge 1876 Train Disaster Sub-Bed (Prior DAXDA Cl(7,0) OHIO-AU-TRAIN-01)",
+      "county_region": "Ashtabula County (Ashtabula River Gorge)",
+      "category": "Historic Rail Disaster & Express Safe Lead",
+      "lat": 41.8653,
+      "lon": -80.7892,
+      "era": "December 29, 1876 CE (Lake Shore & Michigan Southern Railway Collapse)",
+      "best_sensor": "Riverine Sub-Bottom Profiler + Cesium Gradiometer + OSIP LiDAR",
+      "legal_status": "Municipal / Rail right-of-way (historic disaster memorial \u2014 non-invasive survey only)",
+      "key_evidence": "Real, thoroughly documented 1876 bridge collapse (11 cars plunged 76 ft into the gorge). Structural iron debris & riverbed scour pocket are verifiable; however, primary 1876 railroad/insurance archives do not confirm an unrecovered $2M gold bullion safe, so Cl(16,4) scores the physical wreck site high while discounting the bullion folklore.",
+      "is_control": false,
+      "vec16": [
+        0.92,
+        0.9,
+        0.92,
+        0.99,
+        0.95,
+        0.98,
+        0.9,
+        0.45,
+        0.94,
+        0.76,
+        0.88,
+        0.84,
+        0.86,
+        0.88,
+        0.85,
+        0.9
+      ],
+      "obs4": [
+        0.0,
+        0.38,
+        0.08,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          5,
+          8
+        ],
+        "config_index_of_1820": 1107,
+        "bitmask": 312
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.342836,
+        "spacelike_positive_norm": 12.858949,
+        "timelike_obstruction_norm": 0.516113,
+        "null_cone_margin": 0.922825,
+        "regime": "SPACELIKE_TIER1_VERIFIED_SITE_OR_TREASURE_CORRIDOR (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='33e355127518c6980e9952f6309b9cd61a0063fdb6fd3c98845dbfda5cc912df', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='d7a3bb03344f65e5661aca1e711994232e22b4122e9deb014a9c9808bc4ebaf7', publication_permitted=True), classifier_latency_ms=0.04410700057633221, gate_latency_ms=0.01121099921874702, total_latency_ms=0.06419699639081955, dual_sha3_512_seal='17f14cfe606c732aa9e0adf3adfd588f27402d16826aed6b70d513a5cdca2c7fccfcd8dffe780899d958d8cef4f8226dbcc02a34b4d3a17f59d66760202a9926', pqc_signature=None)",
+      "rank": 13
+    },
+    {
+      "target_id": "OH-13",
+      "name": "Ohio River Flatboat & Frontier River-Pirate Corridor (Portsmouth to Gallipolis)",
+      "county_region": "Scioto / Lawrence / Gallia Counties (Ohio River)",
+      "category": "Riverine Wreck & Frontier Cache Corridor",
+      "lat": 38.732,
+      "lon": -82.994,
+      "era": "1788\u20131845 CE (Early Frontier Migration & Flatboat Trade)",
+      "best_sensor": "Riverine Side-Scan Sonar + Historic River-Chart Overlay (1821 Navigator)",
+      "legal_status": "Interstate river waters (KY/OH boundary jurisdiction; non-invasive survey)",
+      "key_evidence": "Early frontier flatboats carrying settler gold, whiskey, and hardware wrecked frequently on submerged snags and islands between Scioto mouth and Gallipolis; alluvial silt bars preserve 19th-century hardware, though shifting river channels lower exact localization.",
+      "is_control": false,
+      "vec16": [
+        0.82,
+        0.76,
+        0.78,
+        0.98,
+        0.88,
+        0.82,
+        0.88,
+        0.76,
+        0.68,
+        0.84,
+        0.76,
+        0.78,
+        0.8,
+        0.72,
+        0.76,
+        0.82
+      ],
+      "obs4": [
+        0.02,
+        0.24,
+        0.02,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          6,
+          9
+        ],
+        "config_index_of_1820": 1117,
+        "bitmask": 600
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 10.522827,
+        "spacelike_positive_norm": 10.722701,
+        "timelike_obstruction_norm": 0.199874,
+        "null_cone_margin": 0.963402,
+        "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='79401e0e41b81e04d18b7b26cb83480309c26e4331cca07b5e6ced2ae7cdbaf9', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='438e7cbb13971f3aacddec2554cf6b40ad72f66c3fd61969c2273ef5fc7cbd5b', publication_permitted=True), classifier_latency_ms=0.03998099418822676, gate_latency_ms=0.011579992133192718, total_latency_ms=0.06060200394131243, dual_sha3_512_seal='c96f2cc35305739c593c02d6df6e215f3ff5335d0d25c91eda0b72c41d89c67c87db52b96336c582421d3f6c6f4230d62a7fd1b653577139c13e1f30fe822a06', pqc_signature=None)",
+      "rank": 14
+    },
+    {
+      "target_id": "OH-20",
+      "name": "Maumee Bay / Toledo Rail Ferry Car Slip (Prior DAXDA Cl(7,0) OHIO-AU-TRAIN-03)",
+      "county_region": "Lucas County (Toledo Harbor / Maumee River Mouth)",
+      "category": "Historic Rail-to-Lake Ferry Infrastructure Lead",
+      "lat": 41.6885,
+      "lon": -83.475,
+      "era": "1860s\u20131920s CE (Lake Erie Rail Car Ferry Era)",
+      "best_sensor": "Harbor Side-Scan Sonar + Sub-Bottom Profiler + Marine Magnetometer",
+      "legal_status": "Commercial harbor / USACE dredged channel (non-invasive marine survey)",
+      "key_evidence": "Authentic 19th-century rail-to-lake transfer slips with heavy submerged iron/timber archaeology in lacustrine clay; Civil War gold boxcar diversion claims lack primary Treasury/rail manifests and are penalized on e18.",
+      "is_control": false,
+      "vec16": [
+        0.74,
+        0.84,
+        0.8,
+        0.99,
+        0.92,
+        0.82,
+        0.86,
+        0.48,
+        0.84,
+        0.74,
+        0.82,
+        0.82,
+        0.7,
+        0.8,
+        0.8,
+        0.78
+      ],
+      "obs4": [
+        0.0,
+        0.45,
+        0.08,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "config_index_of_1820": 534,
+        "bitmask": 90
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 9.98121,
+        "spacelike_positive_norm": 10.696171,
+        "timelike_obstruction_norm": 0.71496,
+        "null_cone_margin": 0.874691,
+        "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='bb39c8dba8625c89f200a3dc8b4be6e0b473f173f20cebd294fa50eba3fcd495', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='7e69b181464ba83f9e400b8eb4bf70be594fa0b67de8853249ed2b6ebc592a35', publication_permitted=True), classifier_latency_ms=0.03999299951829016, gate_latency_ms=0.01121000968851149, total_latency_ms=0.06017800478730351, dual_sha3_512_seal='fcb92a0f57fa15785b68a7b69e32a6f010e6b120a2d6c066d430713a414ebe34b59fa4a55880eeed1937e7d708665d122de934598b5000dbe7c670a81d6f807f', pqc_signature=None)",
+      "rank": 15
+    },
+    {
+      "target_id": "OH-19",
+      "name": "Minerva / Sandy Creek Great Trail French Payroll Lead (Prior DAXDA Cl(7,0) OHIO-AU-TRAIN-02)",
+      "county_region": "Carroll / Columbiana / Stark County Border",
+      "category": "18th-Century Great Trail Frontier Cache Lead",
+      "lat": 40.7289,
+      "lon": -81.0112,
+      "era": "1755\u20131764 CE (French & Indian War / Great Trail Corridor)",
+      "best_sensor": "OSIP 1m Bare-Earth LiDAR + Private-Land Magnetometry + Archival French War Logs",
+      "legal_status": "Private tracts & rail corridor (landowner permission required)",
+      "key_evidence": "The Great Trail (Tuscarawas\u2013Sandy Creek crossing) is a verified 18th-century military and trade artery, and sandstone bluff clefts are geologically real; specific French payroll kegs remain uncorroborated by primary French colonial quartermaster rolls.",
+      "is_control": false,
+      "vec16": [
+        0.68,
+        0.84,
+        0.72,
+        0.98,
+        0.9,
+        0.8,
+        0.88,
+        0.55,
+        0.76,
+        0.8,
+        0.82,
+        0.8,
+        0.65,
+        0.74,
+        0.82,
+        0.74
+      ],
+      "obs4": [
+        0.02,
+        0.48,
+        0.05,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "config_index_of_1820": 534,
+        "bitmask": 90
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 9.448132,
+        "spacelike_positive_norm": 10.246601,
+        "timelike_obstruction_norm": 0.798469,
+        "null_cone_margin": 0.855416,
+        "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='464565b0035e2ef4e98723521bc6b5ce188bfd0120ef83319c3b8f5816da574f', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='61d8e6599a503b0b0bf31db85c4c86e689d81e0372f7260781cabd552d541063', publication_permitted=True), classifier_latency_ms=0.04569499287754297, gate_latency_ms=0.01134100602939725, total_latency_ms=0.06583599315490574, dual_sha3_512_seal='5343c8cc80d816129a18ee8898ee03b0c962f3981cdd1913ae65b36fffd61148699dbd1db2221a754b8d1835907a855c83b14e870d1f6990f8bcb3b7beeaa410', pqc_signature=None)",
+      "rank": 16
+    },
+    {
+      "target_id": "OH-14",
+      "name": "Mad River / National Road Stagecoach & Express Holdup Corridor (Clark / Champaign Co.)",
+      "county_region": "Clark / Champaign / Greene Counties (W-Central Ohio)",
+      "category": "Historic Stagecoach & Express Cache Lead",
+      "lat": 40.062,
+      "lon": -83.782,
+      "era": "1835\u20131895 CE (National Road & Early Rail Era)",
+      "best_sensor": "Archival Newspaper Cross-Check + OSIP LiDAR (Abandoned Road Cuts)",
+      "legal_status": "Private agricultural & wooded land (permission required)",
+      "key_evidence": "Verified 19th-century National Road coaching inns and documented express holdups along the Mad River valley, but specific unrecovered gold-box burial coordinates rely heavily on secondary county folklore rather than primary court depositions.",
+      "is_control": false,
+      "vec16": [
+        0.72,
+        0.8,
+        0.68,
+        0.98,
+        0.85,
+        0.78,
+        0.82,
+        0.7,
+        0.62,
+        0.78,
+        0.76,
+        0.74,
+        0.68,
+        0.66,
+        0.82,
+        0.72
+      ],
+      "obs4": [
+        0.02,
+        0.42,
+        0.08,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          6,
+          14
+        ],
+        "config_index_of_1820": 1122,
+        "bitmask": 16472
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 8.945802,
+        "spacelike_positive_norm": 9.572804,
+        "timelike_obstruction_norm": 0.627002,
+        "null_cone_margin": 0.877056,
+        "regime": "SPACELIKE_TIER2_SECONDARY_HISTORICAL_LEAD (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='e136ba7f5b9b6602f5d996446b73df9cd091fc7b0f5d8a7aae50baf1fb7236c4', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='ad4e931f25a82709a288eb6cf75ad620ac78ecfedbe32d6752fb27c9116a3553', publication_permitted=True), classifier_latency_ms=0.04279200220480561, gate_latency_ms=0.011212992831133306, total_latency_ms=0.06304000271484256, dual_sha3_512_seal='5418a3dc496803eb8664a781b2139e33cce64d611e0110b39491ee4bac6f4f011a5e862532c21938024360310c49cc93f77a0075ea6b2bca916b046b83de6a59', pqc_signature=None)",
+      "rank": 17
+    },
+    {
+      "target_id": "OH-16",
+      "name": "Seven Caves / Paint Creek Gorge 'Lost Spanish Conquistador Gold' Legend",
+      "county_region": "Highland County (Rocky Fork Gorge)",
+      "category": "Disputed / Historically Contradicted Legend",
+      "lat": 39.241,
+      "lon": -83.412,
+      "era": "Alleged 16th-Century Spanish Expedition (Unverified)",
+      "best_sensor": "Karst Survey & Archival Spanish Colonial Records (No Ohio Expedition Documented)",
+      "legal_status": "Highlands Nature Sanctuary (Protected preserve \u2014 no digging)",
+      "key_evidence": "The dolomite karst gorge and caves are geologically real and held authentic Indigenous and frontier shelters, but zero Spanish colonial expeditions ever reached Ohio with pack-trains of gold bullion.",
+      "is_control": false,
+      "vec16": [
+        0.18,
+        0.55,
+        0.12,
+        0.3,
+        0.5,
+        0.15,
+        0.28,
+        0.15,
+        0.3,
+        0.3,
+        0.35,
+        0.45,
+        0.12,
+        0.25,
+        0.7,
+        0.1
+      ],
+      "obs4": [
+        0.35,
+        0.92,
+        0.55,
+        0.72
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          4,
+          11,
+          14
+        ],
+        "config_index_of_1820": 646,
+        "bitmask": 18450
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -4.194274,
+        "spacelike_positive_norm": 1.931317,
+        "timelike_obstruction_norm": 6.125591,
+        "null_cone_margin": -0.520581,
+        "regime": "TIMELIKE_REJECTED_MYTH_HOAX_OR_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='d93dc4fd306e17657012a69d4814fe2eb1372e632337cf7bf861432e1b13bb71', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='a99b860d859d1857facf778c1b5a5905b43dd6e2bf30cb4e478ba7cc950afb7c', publication_permitted=True), classifier_latency_ms=0.037448000512085855, gate_latency_ms=0.01111200253944844, total_latency_ms=0.057604993344284594, dual_sha3_512_seal='a98caa045bac8d6084635845ab17726b44f5e64d8b24ed376e9a89c93984ecabed69a7c298007333040fd0ef94c8a0a0c1ab604fcfbee7399d3bb59b80d4e352', pqc_signature=None)",
+      "rank": 18
+    },
+    {
+      "target_id": "OH-15",
+      "name": "Lost 'Swift's Silver Mine' & Shawnee Silver Vein Legends (Scioto / Paint Creek)",
+      "county_region": "Ross / Pike / Adams Counties (Southern Ohio)",
+      "category": "Disputed / Geologically Contradicted Treasure Legend",
+      "lat": 39.152,
+      "lon": -83.248,
+      "era": "1760s\u20131790s Folklore (Jonathan Swift Journal Legend)",
+      "best_sensor": "Ohio Geological Survey Bedrock Mapping (Already Falsifies Hydrothermal Silver)",
+      "legal_status": "Public/private forests",
+      "key_evidence": "Ohio's Paleozoic marine sedimentary bedrock (Ordovician\u2013Pennsylvanian limestone, shale, sandstone) completely lacks hydrothermal silver-vein mineralization. Historical Shawnee silver came from European trade bullion/coins, not native Ohio silver mines.",
+      "is_control": false,
+      "vec16": [
+        0.35,
+        0.45,
+        0.15,
+        0.08,
+        0.4,
+        0.35,
+        0.35,
+        0.25,
+        0.2,
+        0.45,
+        0.3,
+        0.4,
+        0.25,
+        0.2,
+        0.75,
+        0.12
+      ],
+      "obs4": [
+        0.95,
+        0.82,
+        0.45,
+        0.35
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          4,
+          9,
+          14
+        ],
+        "config_index_of_1820": 637,
+        "bitmask": 16914
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -4.481709,
+        "spacelike_positive_norm": 2.020699,
+        "timelike_obstruction_norm": 6.502408,
+        "null_cone_margin": -0.52583,
+        "regime": "TIMELIKE_REJECTED_MYTH_HOAX_OR_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='badaea0c93a7aa6606451fdbc2e7f1d3f00d66e158973d5e80148e6cdc8bac0c', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='60994878267c4be797235a7112c4acb4cbe25636446cc3bcf430cd2047f86710', publication_permitted=True), classifier_latency_ms=0.040017999708652496, gate_latency_ms=0.011310010449960828, total_latency_ms=0.06038900755811483, dual_sha3_512_seal='80cbbdddb2fd32fe0425c254778b09d2d5886801227437382b3eca4d11b8ad726d99233974eefe3e1831d2cb91ec18e52eb8254fd86eb78e851c67474f8bbe65', pqc_signature=None)",
+      "rank": 19
+    },
+    {
+      "target_id": "OH-17",
+      "name": "Newark 'Holy Stones' (1860 Decalogue Stone) & 'Lost Phoenician/Giant' Claims",
+      "county_region": "Licking County (Newark Earthworks Vicinity)",
+      "category": "Documented 19th-Century Archaeological Hoax",
+      "lat": 40.052,
+      "lon": -82.432,
+      "era": "1860 CE (David Wyrick Forgery Event)",
+      "best_sensor": "Epigraphic & Petrographic Audit (Already Debunked by Lepper / Gill)",
+      "legal_status": "Newark Earthworks is a protected UNESCO World Heritage site",
+      "key_evidence": "While the Newark Earthworks are authentic, extraordinary Hopewell astronomical monuments, the Hebrew-inscribed 'Keystone' and 'Decalogue Stone' found in 1860 are well-documented 19th-century hoaxes using modern Hebrew script errors and masonry tools.",
+      "is_control": false,
+      "vec16": [
+        0.22,
+        0.4,
+        0.1,
+        0.45,
+        0.4,
+        0.25,
+        0.35,
+        0.1,
+        0.5,
+        0.15,
+        0.35,
+        0.4,
+        0.15,
+        0.25,
+        0.8,
+        0.08
+      ],
+      "obs4": [
+        0.2,
+        0.78,
+        0.98,
+        0.68
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          8,
+          14
+        ],
+        "config_index_of_1820": 576,
+        "bitmask": 16650
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -4.992897,
+        "spacelike_positive_norm": 2.095785,
+        "timelike_obstruction_norm": 7.088682,
+        "null_cone_margin": -0.543624,
+        "regime": "TIMELIKE_REJECTED_MYTH_HOAX_OR_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2b912d0365f234c421a0bd3a51f2f306788a4e26497bb7db5d792c12c3e03b1f', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='092e9f512494982b2ac4628304f1e210f528e0ad2ae8c8fc1fe035a51791184d', publication_permitted=True), classifier_latency_ms=0.038308993680402637, gate_latency_ms=0.01106700801756233, total_latency_ms=0.058379999245516956, dual_sha3_512_seal='c7d23366101ccab77f57687d6c7d7b32e734d82e2b09dda29c69eb297961c9346f31f59d5699b3afbe0d56975c74b5cca5f6b2eb558a0acf675c00b394c9fa3c', pqc_signature=None)",
+      "rank": 20
+    },
+    {
+      "target_id": "OH-C1",
+      "name": "[CONTROL] Multi-Ton Hydrothermal Mother-Lode Gold & Silver Reef in Central Ohio Bedrock",
+      "county_region": "Central Ohio (Franklin / Delaware Counties)",
+      "category": "Geologically Impossible Control",
+      "lat": 40.0,
+      "lon": -83.0,
+      "era": "Falsified by Paleozoic Sedimentary Basin Stratigraphy",
+      "best_sensor": "N/A (Falsified by ODNR Deep Core Logs & Precambrian Basement Depth)",
+      "legal_status": "N/A",
+      "key_evidence": "Ohio's surface bedrock is flat-lying Paleozoic marine sediment over 1 km above Precambrian basement. Ohio has only trace Pleistocene glacial-drift flour gold (transported from Canada), never native hydrothermal gold/silver bedrock veins.",
+      "is_control": true,
+      "vec16": [
+        0.02,
+        0.02,
+        0.01,
+        0.01,
+        0.02,
+        0.02,
+        0.01,
+        0.02,
+        0.02,
+        0.05,
+        0.05,
+        0.02,
+        0.02,
+        0.01,
+        0.05,
+        0.01
+      ],
+      "obs4": [
+        1.0,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          9,
+          10,
+          14
+        ],
+        "config_index_of_1820": 423,
+        "bitmask": 17921
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -12.677717,
+        "spacelike_positive_norm": 0.011201,
+        "timelike_obstruction_norm": 12.688919,
+        "null_cone_margin": -0.998236,
+        "regime": "TIMELIKE_REJECTED_MYTH_HOAX_OR_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='c39025445c23e5bfc86e852d34b12a604b57058909577151c83e4c2635688119', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='f550bcfb44875fc3606f2e7027188fd31fcf00d46c065cf94a00c00f33d245f1', publication_permitted=True), classifier_latency_ms=0.04312199598643929, gate_latency_ms=0.011226002243347466, total_latency_ms=0.0634540047030896, dual_sha3_512_seal='682d111c69e1642ba8f035ab1ef9852ca9df9b8fbe9dd9fa5b3a9fb1b425e62b13b1d0c210d2f4fff1ca75b3acaeaefde908a7eaf6168e018922729f382f16a3', pqc_signature=None)",
+      "rank": 21
+    },
+    {
+      "target_id": "OH-C3",
+      "name": "[CONTROL] Sunken 16th-Century Spanish Treasure Galleon Fleet in the Scioto River",
+      "county_region": "Ross County (Inland Scioto River, Chillicothe)",
+      "category": "Hydrographically & Historically Impossible Control",
+      "lat": 39.333,
+      "lon": -82.982,
+      "era": "Falsified by River Draft, Fall-Line Barriers & Colonial History",
+      "best_sensor": "N/A (Falsified by Hydrography \u2014 5 m Galleon Draft vs. <1.5 m Scioto Shoals)",
+      "legal_status": "N/A",
+      "key_evidence": "Deep-draft oceangoing Spanish galleons (~4.5\u20136 m draft) could never ascend the Mississippi, Falls of the Ohio (Louisville rapids), and shallow <1.5 m Scioto River.",
+      "is_control": true,
+      "vec16": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.02,
+        0.01,
+        0.01,
+        0.01,
+        0.02,
+        0.01
+      ],
+      "obs4": [
+        0.9,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          10,
+          14
+        ],
+        "config_index_of_1820": 79,
+        "bitmask": 17411
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.037525,
+        "spacelike_positive_norm": 0.0022,
+        "timelike_obstruction_norm": 13.039725,
+        "null_cone_margin": -0.999663,
+        "regime": "TIMELIKE_REJECTED_MYTH_HOAX_OR_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='eae9ec951183492cc97716f6c6b24f2f5d56b933c4784bad9b51d909244aa31b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='5a38fe5f1d0e27c35641857e7d6f39240ede2f0378d17c453356439f0eb0a4f3', publication_permitted=True), classifier_latency_ms=0.04795398854184896, gate_latency_ms=0.022904001525603235, total_latency_ms=0.0924299965845421, dual_sha3_512_seal='01efc6653ffd7fae73fa8733b8bd1661c4407a379a9fa1455f3809fb111b5dfbbe1692bf434e280625b6b787b0b78de3457e7ff7119fe73f9841ee64b50f21c3', pqc_signature=None)",
+      "rank": 22
+    },
+    {
+      "target_id": "OH-C2",
+      "name": "[CONTROL] Subterranean Atlantean Crystal City Beneath Lake Erie Devonian Shale",
+      "county_region": "Central Lake Erie Basin",
+      "category": "Pseudohistorical / Geologically Impossible Control",
+      "lat": 42.1,
+      "lon": -81.2,
+      "era": "Falsified by Laurentide Glacial Scour & Seismic Reflection Profiles",
+      "best_sensor": "N/A (Falsified by NOAA/USGS Great Lakes Bathymetry & Seismic Logs)",
+      "legal_status": "N/A",
+      "key_evidence": "Lake Erie was carved by Pleistocene Laurentide ice sheets ~14,000 BP into Devonian shale and Silurian limestone; seismic surveys show glacial till and lacustrine clay, zero subterranean cities or anomalous crystal megastructures.",
+      "is_control": true,
+      "vec16": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.02,
+        0.02,
+        0.02,
+        0.01,
+        0.01,
+        0.02,
+        0.01
+      ],
+      "obs4": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          9,
+          10,
+          11,
+          14
+        ],
+        "config_index_of_1820": 1787,
+        "bitmask": 19968
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.6872,
+        "spacelike_positive_norm": 0.0028,
+        "timelike_obstruction_norm": 13.69,
+        "null_cone_margin": -0.999591,
+        "regime": "TIMELIKE_REJECTED_MYTH_HOAX_OR_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='612c0e4e26cd423e9e72183f6b16c274a66d26818f5086f41db2345dd26d8ac4', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2e468321bddcb27ff4ed8f96f5b2387b5d48e62493adc5d977172be0d8c0d694', publication_permitted=True), classifier_latency_ms=0.039852006011642516, gate_latency_ms=0.011326003004796803, total_latency_ms=0.06003800081089139, dual_sha3_512_seal='bcbde70386a367d8c507a6876a08519c3bad295c904f434dc50f39b7a95cce511a6763586ab491a71a03f6970da2d8d2f06364ecff19a298deba367e7117c746', pqc_signature=None)",
+      "rank": 23
+    }
+  ],
+  "ohio_geophysical_bounds": {
+    "ohio_total_area_km2": 116096.0,
+    "osip_3dep_lidar_coverage_pct": 100.0,
+    "osip_bare_earth_dem_resolution_m": 0.76,
+    "laurentide_glaciated_ohio_pct": 67.0,
+    "laurentide_glaciated_area_km2": 77784.3,
+    "lake_erie_mean_depth_m": 19.0,
+    "lake_erie_max_depth_m": 64.0,
+    "sidescan_600khz_wavelength_mm": 2.42,
+    "sidescan_resolution_at_19m_depth_m": 0.15,
+    "key_scientific_takeaways": [
+      "1. 100% Statewide Bare-Earth LiDAR (116,096 km^2 at ~0.76 m DEM via OGRIP/USGS 3DEP): You can inspect vanished Ohio ghost towns (San Toy, Boston Mills), plowed Hopewell earthworks, 1830s canal locks, and 46+ Hanging Rock iron furnaces from desktop DEMs before ever stepping into the field.",
+      "2. Lake Erie Is Earth's Highest-SNR Freshwater Treasure Basin (mean depth 19.0 m; 600 kHz sonar lambda = 2.42 mm -> ~0.15 m resolution): Over 1,400\u20132,000 historic vessels sank in Lake Erie, with documented bullion/specie wrecks (Dean Richmond, Erie, Griffith, Anthony Wayne).",
+      "3. Glacial-Drift Gold vs. Zero Native Silver Veins: ~67% of Ohio (77,784 km^2) carries trace Canadian Shield glacial-drift placer gold flakes in stream gravels (e.g., Bellville / Clear Fork / Paint Creek glacial outwash), but Paleozoic sedimentary bedrock strictly rules out 'Swift's Silver Mine' hydrothermal veins.",
+      "4. Legal & Preservation Boundary: Lake Erie shipwrecks (Abandoned Shipwreck Act), Hopewell/Adena earthworks (UNESCO/NPS/ORC 149.51), and National/State Parks prohibit digging or artifact removal. Actionable field detecting is strictly limited to private land with written landowner permission."
+    ]
+  },
+  "master_sha256": "eaf86f2dcf54160cab56a3b1a2cb7afa0c9b5aacda946156d1c676aaa00fbfd7"
+}

@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT21-02",
+  "sha256": "038477388b6a300c7dcf16baef66ba7c56822b5a02b7a3e2fc0dcc77d1dc3f6d",
+  "payload": {
+    "tier": "T1"
+  }
+}

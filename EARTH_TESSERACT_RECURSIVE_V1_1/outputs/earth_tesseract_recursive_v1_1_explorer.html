@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EARTH-TESSERACT-RECURSIVE-V1.1 — Interactive 4D-to-3D Projection Explorer</title>
+<style>
+  :root {
+    --bg: #070b14; --panel: #0f172a; --border: #1e293b;
+    --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --ok: #22c55e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, monospace; }
+  body { background: var(--bg); color: var(--text); display: flex; height: 100vh; overflow: hidden; }
+  #sidebar {
+    width: 340px; background: var(--panel); border-right: 1px solid var(--border);
+    padding: 16px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px;
+  }
+  h1 { font-size: 14px; color: var(--accent); letter-spacing: 0.5px; }
+  .sub { font-size: 11px; color: var(--muted); line-height: 1.4; }
+  .badge { display: inline-block; padding: 2px 7px; border-radius: 4px; background: rgba(34,197,94,0.15); color: var(--ok); font-size: 11px; font-weight: 600; }
+  .card { background: rgba(15,23,42,0.7); border: 1px solid var(--border); border-radius: 8px; padding: 10px; }
+  .card h2 { font-size: 11px; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; letter-spacing: 0.6px; }
+  label { display: flex; justify-content: space-between; font-size: 12px; margin: 6px 0 2px; }
+  input[type=range] { width: 100%; accent-color: var(--accent); }
+  .row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  button {
+    flex: 1; padding: 6px 8px; background: #1e293b; color: var(--text);
+    border: 1px solid #334155; border-radius: 6px; cursor: pointer; font-size: 11px;
+  }
+  button:hover { border-color: var(--accent); color: var(--accent); }
+  button.active { background: rgba(56,189,248,0.2); border-color: var(--accent); color: var(--accent); }
+  .toggle { display: flex; align-items: center; gap: 8px; font-size: 12px; margin: 4px 0; cursor: pointer; }
+  #stage { flex: 1; position: relative; }
+  canvas { width: 100%; height: 100%; display: block; cursor: grab; }
+  canvas:active { cursor: grabbing; }
+  #hud {
+    position: absolute; top: 14px; right: 14px; background: rgba(7,11,20,0.82);
+    border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px;
+    font-size: 11px; color: var(--muted); pointer-events: none; line-height: 1.5;
+  }
+  #hud strong { color: var(--text); }
+</style>
+</head>
+<body>
+<div id="sidebar">
+  <div>
+    <h1>EARTH-TESSERACT-RECURSIVE-V1.1</h1>
+    <p class="sub">T = (E, H, R, P, V) &bull; H<sub>0</sub> = [-2R<sub>E</sub>, 2R<sub>E</sub>]<sup>4</sup> &bull; L<sub>0</sub> = 12,742 km</p>
+    <div style="margin-top:6px;"><span class="badge">VERIFIED 14/14 INVARIANTS</span></div>
+  </div>
+
+  <div class="card">
+    <h2>4D Rotations (SO(4))</h2>
+    <label><span>&theta;<sub>xw</sub> (East-West &harr; W)</span><span id="v_xw">25&deg;</span></label>
+    <input type="range" id="xw" min="0" max="360" value="25" />
+    <label><span>&theta;<sub>yw</sub> (North-South &harr; W)</span><span id="v_yw">15&deg;</span></label>
+    <input type="range" id="yw" min="0" max="360" value="15" />
+    <label><span>&theta;<sub>zw</sub> (Vertical &harr; W)</span><span id="v_zw">0&deg;</span></label>
+    <input type="range" id="zw" min="0" max="360" value="0" />
+    <div class="row">
+      <button id="btnAnim" class="active">Pause 4D Spin</button>
+      <button id="btnReset">Reset Angles</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>3D Projection Mode</h2>
+    <div class="row">
+      <button id="btnPersp" class="active">Perspective P<sub>d</sub></button>
+      <button id="btnOrtho">Orthographic P</button>
+    </div>
+    <label><span>Projection Distance d (in R<sub>E</sub>)</span><span id="v_d">6.0 R<sub>E</sub></span></label>
+    <input type="range" id="distD" min="3.2" max="14.0" step="0.2" value="6.0" />
+  </div>
+
+  <div class="card">
+    <h2>Geometric Layers</h2>
+    <label class="toggle"><input type="checkbox" id="chkEarth" checked /> Earth Sphere E (r = 1 R<sub>E</sub>, w = 0)</label>
+    <label class="toggle"><input type="checkbox" id="chkCells" checked /> 8 Cubic Boundary Cells (shaded)</label>
+    <label class="toggle"><input type="checkbox" id="chkNested" /> Nested Envelope H<sub>1</sub> (L<sub>1</sub> = 4 R<sub>E</sub>)</label>
+    <label class="toggle"><input type="checkbox" id="chkSubdiv" /> Depth-1 Subdivision Axes (16 sub-cells)</label>
+  </div>
+
+  <div class="card">
+    <h2>Highlight One of 8 Cubic Cells</h2>
+    <div class="row" id="cellButtons"></div>
+  </div>
+
+  <div class="sub">
+    Drag canvas to orbit 3D camera. Scroll to zoom.<br/>
+    <em>Pure mathematical visualization — not a physical force field.</em>
+  </div>
+</div>
+
+<div id="stage">
+  <canvas id="cv"></canvas>
+  <div id="hud">
+    <div><strong>V=16</strong> &bull; <strong>E=32</strong> &bull; <strong>F=24</strong> &bull; <strong>C=8</strong> &bull; <strong>&chi;=0</strong></div>
+    <div><strong>||X'||<sup>2</sup> = ||X||<sup>2</sup></strong> &bull; <strong>det(R) = +1</strong></div>
+    <div id="hudState">Projection: Perspective (d = 6.0 R_E)</div>
+  </div>
+</div>
+
+<script>
+const DATA = {"vertices": [[-2.0, -2.0, -2.0, -2.0], [-2.0, -2.0, -2.0, 2.0], [-2.0, -2.0, 2.0, -2.0], [-2.0, -2.0, 2.0, 2.0], [-2.0, 2.0, -2.0, -2.0], [-2.0, 2.0, -2.0, 2.0], [-2.0, 2.0, 2.0, -2.0], [-2.0, 2.0, 2.0, 2.0], [2.0, -2.0, -2.0, -2.0], [2.0, -2.0, -2.0, 2.0], [2.0, -2.0, 2.0, -2.0], [2.0, -2.0, 2.0, 2.0], [2.0, 2.0, -2.0, -2.0], [2.0, 2.0, -2.0, 2.0], [2.0, 2.0, 2.0, -2.0], [2.0, 2.0, 2.0, 2.0]], "edges": [[0, 8], [0, 4], [0, 2], [0, 1], [1, 9], [1, 5], [1, 3], [2, 10], [2, 6], [2, 3], [3, 11], [3, 7], [4, 12], [4, 6], [4, 5], [5, 13], [5, 7], [6, 14], [6, 7], [7, 15], [8, 12], [8, 10], [8, 9], [9, 13], [9, 11], [10, 14], [10, 11], [11, 15], [12, 14], [12, 13], [13, 15], [14, 15]], "cells": [{"id": "C_-x", "axis": "x", "sign": -1, "edges": [1, 2, 3, 5, 6, 8, 9, 11, 13, 14, 16, 18], "faces": [[0, 4, 6, 2], [1, 5, 7, 3], [0, 4, 5, 1], [2, 6, 7, 3], [0, 2, 3, 1], [4, 6, 7, 5]]}, {"id": "C_+x", "axis": "x", "sign": 1, "edges": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31], "faces": [[8, 12, 14, 10], [9, 13, 15, 11], [8, 12, 13, 9], [10, 14, 15, 11], [8, 10, 11, 9], [12, 14, 15, 13]]}, {"id": "C_-y", "axis": "y", "sign": -1, "edges": [0, 2, 3, 4, 6, 7, 9, 10, 21, 22, 24, 26], "faces": [[0, 8, 10, 2], [1, 9, 11, 3], [0, 8, 9, 1], [2, 10, 11, 3], [0, 2, 3, 1], [8, 10, 11, 9]]}, {"id": "C_+y", "axis": "y", "sign": 1, "edges": [12, 13, 14, 15, 16, 17, 18, 19, 28, 29, 30, 31], "faces": [[4, 12, 14, 6], [5, 13, 15, 7], [4, 12, 13, 5], [6, 14, 15, 7], [4, 6, 7, 5], [12, 14, 15, 13]]}, {"id": "C_-z", "axis": "z", "sign": -1, "edges": [0, 1, 3, 4, 5, 12, 14, 15, 20, 22, 23, 29], "faces": [[0, 8, 12, 4], [1, 9, 13, 5], [0, 8, 9, 1], [4, 12, 13, 5], [0, 4, 5, 1], [8, 12, 13, 9]]}, {"id": "C_+z", "axis": "z", "sign": 1, "edges": [7, 8, 9, 10, 11, 17, 18, 19, 25, 26, 27, 31], "faces": [[2, 10, 14, 6], [3, 11, 15, 7], [2, 10, 11, 3], [6, 14, 15, 7], [2, 6, 7, 3], [10, 14, 15, 11]]}, {"id": "C_-w", "axis": "w", "sign": -1, "edges": [0, 1, 2, 7, 8, 12, 13, 17, 20, 21, 25, 28], "faces": [[0, 8, 12, 4], [2, 10, 14, 6], [0, 8, 10, 2], [4, 12, 14, 6], [0, 4, 6, 2], [8, 12, 14, 10]]}, {"id": "C_+w", "axis": "w", "sign": 1, "edges": [4, 5, 6, 10, 11, 15, 16, 19, 23, 24, 27, 30], "faces": [[1, 9, 13, 5], [3, 11, 15, 7], [1, 9, 11, 3], [5, 13, 15, 7], [1, 5, 7, 3], [9, 13, 15, 11]]}], "R_E_m": 6371000.0, "L0_m": 12742000.0, "passed_tests": "14/14"};
+const cv = document.getElementById("cv");
+const ctx = cv.getContext("2d");
+
+let projMode = "perspective";
+let animating = true;
+let activeCell = -1;
+let camYaw = 0.65, camPitch = 0.42, camZoom = 1.0;
+let dragging = false, lastX = 0, lastY = 0;
+
+const cellColors = [
+  "#38bdf8", "#818cf8", "#34d399", "#fbbf24",
+  "#f472b6", "#fb7185", "#a78bfa", "#2dd4bf"
+];
+
+// Build cell selector buttons
+const cellBtnsDiv = document.getElementById("cellButtons");
+const allBtn = document.createElement("button");
+allBtn.textContent = "All 8";
+allBtn.className = "active";
+allBtn.onclick = () => { activeCell = -1; updateCellBtns(); };
+cellBtnsDiv.appendChild(allBtn);
+
+DATA.cells.forEach((c, idx) => {
+  const b = document.createElement("button");
+  b.textContent = c.id.replace("C_", "");
+  b.onclick = () => { activeCell = idx; updateCellBtns(); };
+  cellBtnsDiv.appendChild(b);
+});
+
+function updateCellBtns() {
+  [...cellBtnsDiv.children].forEach((b, i) => {
+    b.classList.toggle("active", (i === 0 && activeCell === -1) || (i - 1 === activeCell));
+  });
+}
+
+function resize() {
+  cv.width = cv.clientWidth * devicePixelRatio;
+  cv.height = cv.clientHeight * devicePixelRatio;
+}
+window.addEventListener("resize", resize);
+resize();
+
+cv.addEventListener("mousedown", e => { dragging = true; lastX = e.clientX; lastY = e.clientY; });
+window.addEventListener("mouseup", () => dragging = false);
+window.addEventListener("mousemove", e => {
+  if (!dragging) return;
+  camYaw += (e.clientX - lastX) * 0.007;
+  camPitch = Math.max(-1.4, Math.min(1.4, camPitch + (e.clientY - lastY) * 0.007));
+  lastX = e.clientX; lastY = e.clientY;
+});
+cv.addEventListener("wheel", e => {
+  e.preventDefault();
+  camZoom = Math.max(0.35, Math.min(2.6, camZoom * (e.deltaY > 0 ? 0.92 : 1.08)));
+}, { passive: false });
+
+document.getElementById("btnAnim").onclick = function() {
+  animating = !animating;
+  this.textContent = animating ? "Pause 4D Spin" : "Resume 4D Spin";
+  this.classList.toggle("active", animating);
+};
+document.getElementById("btnReset").onclick = () => {
+  document.getElementById("xw").value = 0;
+  document.getElementById("yw").value = 0;
+  document.getElementById("zw").value = 0;
+};
+document.getElementById("btnPersp").onclick = () => {
+  projMode = "perspective";
+  document.getElementById("btnPersp").classList.add("active");
+  document.getElementById("btnOrtho").classList.remove("active");
+};
+document.getElementById("btnOrtho").onclick = () => {
+  projMode = "orthographic";
+  document.getElementById("btnOrtho").classList.add("active");
+  document.getElementById("btnPersp").classList.remove("active");
+};
+
+function rot4(p, axw, ayw, azw) {
+  let [x, y, z, w] = p;
+  let c, s, nx, nw, ny, nz;
+  // xw
+  c = Math.cos(axw); s = Math.sin(axw);
+  nx = x * c - w * s; nw = x * s + w * c; x = nx; w = nw;
+  // yw
+  c = Math.cos(ayw); s = Math.sin(ayw);
+  ny = y * c - w * s; nw = y * s + w * c; y = ny; w = nw;
+  // zw
+  c = Math.cos(azw); s = Math.sin(azw);
+  nz = z * c - w * s; nw = z * s + w * c; z = nz; w = nw;
+  return [x, y, z, w];
+}
+
+function proj4to3(p4, d) {
+  if (projMode === "orthographic") return [p4[0], p4[1], p4[2]];
+  const scale = d / (d - p4[3]);
+  return [p4[0] * scale, p4[1] * scale, p4[2] * scale];
+}
+
+function proj3to2(p3, w, h) {
+  const cy = Math.cos(camYaw), sy = Math.sin(camYaw);
+  const cp = Math.cos(camPitch), sp = Math.sin(camPitch);
+  let x = p3[0] * cy - p3[1] * sy;
+  let y = p3[0] * sy + p3[1] * cy;
+  let z = p3[2];
+  let y2 = y * cp - z * sp;
+  let z2 = y * sp + z * cp;
+  const f = Math.min(w, h) * 0.16 * camZoom;
+  const camD = 12.0;
+  const persp = camD / (camD - y2);
+  return [w * 0.5 + x * f * persp, h * 0.5 - z2 * f * persp, y2];
+}
+
+function drawEarth(w, h, d, axw, ayw, azw) {
+  // Draw latitude & longitude circles of Earth sphere (r = 1.0, w = 0)
+  ctx.lineWidth = 1.1 * devicePixelRatio;
+  // Parallels
+  for (let lat = -60; lat <= 60; lat += 30) {
+    const phi = lat * Math.PI / 180;
+    ctx.beginPath();
+    for (let i = 0; i <= 48; i++) {
+      const lam = (i / 48) * Math.PI * 2;
+      const p4 = [Math.cos(phi)*Math.cos(lam), Math.cos(phi)*Math.sin(lam), Math.sin(phi), 0];
+      const p2 = proj3to2(proj4to3(p4, d), w, h);
+      if (i === 0) ctx.moveTo(p2[0], p2[1]); else ctx.lineTo(p2[0], p2[1]);
+    }
+    ctx.strokeStyle = lat === 0 ? "rgba(56,189,248,0.85)" : "rgba(56,189,248,0.38)";
+    ctx.stroke();
+  }
+  // Meridians
+  for (let lon = 0; lon < 180; lon += 30) {
+    const lam = lon * Math.PI / 180;
+    ctx.beginPath();
+    for (let i = 0; i <= 48; i++) {
+      const phi = (i / 48) * Math.PI * 2;
+      const p4 = [Math.cos(phi)*Math.cos(lam), Math.cos(phi)*Math.sin(lam), Math.sin(phi), 0];
+      const p2 = proj3to2(proj4to3(p4, d), w, h);
+      if (i === 0) ctx.moveTo(p2[0], p2[1]); else ctx.lineTo(p2[0], p2[1]);
+    }
+    ctx.strokeStyle = "rgba(34,197,94,0.40)";
+    ctx.stroke();
+  }
+}
+
+function frame() {
+  const xwEl = document.getElementById("xw");
+  const ywEl = document.getElementById("yw");
+  const zwEl = document.getElementById("zw");
+  const dEl  = document.getElementById("distD");
+
+  if (animating) {
+    xwEl.value = (parseFloat(xwEl.value) + 0.35) % 360;
+    ywEl.value = (parseFloat(ywEl.value) + 0.18) % 360;
+  }
+
+  const axw = parseFloat(xwEl.value) * Math.PI / 180;
+  const ayw = parseFloat(ywEl.value) * Math.PI / 180;
+  const azw = parseFloat(zwEl.value) * Math.PI / 180;
+  const d   = parseFloat(dEl.value);
+
+  document.getElementById("v_xw").textContent = Math.round(xwEl.value) + "°";
+  document.getElementById("v_yw").textContent = Math.round(ywEl.value) + "°";
+  document.getElementById("v_zw").textContent = Math.round(zwEl.value) + "°";
+  document.getElementById("v_d").textContent  = d.toFixed(1) + " R_E";
+  document.getElementById("hudState").textContent =
+    `Projection: ${projMode === "perspective" ? "Perspective P_d (d=" + d.toFixed(1) + " R_E)" : "Orthographic P(x,y,z)"}`;
+
+  const w = cv.width, h = cv.height;
+  ctx.clearRect(0, 0, w, h);
+
+  // Transform 16 vertices of H_0
+  const rotV = DATA.vertices.map(v => rot4(v, axw, ayw, azw));
+  const p2V  = rotV.map(v => proj3to2(proj4to3(v, d), w, h));
+
+  // Optional Nested Envelope H_1 (L_1 = 4 R_E -> 2x H_0)
+  if (document.getElementById("chkNested").checked) {
+    const p2H1 = DATA.vertices.map(v => proj3to2(proj4to3(rot4(v.map(c => c * 2.0), axw, ayw, azw), d * 2.0), w, h));
+    ctx.strokeStyle = "rgba(148,163,184,0.22)";
+    ctx.lineWidth = 1.0 * devicePixelRatio;
+    for (const [u, v] of DATA.edges) {
+      ctx.beginPath(); ctx.moveTo(p2H1[u][0], p2H1[u][1]); ctx.lineTo(p2H1[v][0], p2H1[v][1]); ctx.stroke();
+    }
+  }
+
+  // Optional Depth-1 Subdivision Bisectors (16 sub-tesseracts)
+  if (document.getElementById("chkSubdiv").checked) {
+    ctx.strokeStyle = "rgba(251,191,36,0.35)";
+    ctx.lineWidth = 1.0 * devicePixelRatio;
+    for (let ax = 0; ax < 4; ax++) {
+      const pA = [0,0,0,0], pB = [0,0,0,0];
+      pA[ax] = -2.0; pB[ax] = 2.0;
+      const qA = proj3to2(proj4to3(rot4(pA, axw, ayw, azw), d), w, h);
+      const qB = proj3to2(proj4to3(rot4(pB, axw, ayw, azw), d), w, h);
+      ctx.beginPath(); ctx.moveTo(qA[0], qA[1]); ctx.lineTo(qB[0], qB[1]); ctx.stroke();
+    }
+  }
+
+  // Shaded faces of highlighted or all 8 cubic cells
+  if (document.getElementById("chkCells").checked) {
+    DATA.cells.forEach((cell, cIdx) => {
+      if (activeCell !== -1 && activeCell !== cIdx) return;
+      const col = cellColors[cIdx % cellColors.length];
+      ctx.fillStyle = activeCell === cIdx ? col + "33" : col + "12";
+      cell.faces.forEach(quad => {
+        ctx.beginPath();
+        quad.forEach((vi, k) => {
+          if (k === 0) ctx.moveTo(p2V[vi][0], p2V[vi][1]);
+          else ctx.lineTo(p2V[vi][0], p2V[vi][1]);
+        });
+        ctx.closePath();
+        ctx.fill();
+      });
+    });
+  }
+
+  // Draw Earth Sphere at center (w=0)
+  if (document.getElementById("chkEarth").checked) {
+    drawEarth(w, h, d, axw, ayw, azw);
+  }
+
+  // Draw 32 Edges of H_0
+  const activeEdges = activeCell === -1 ? null : new Set(DATA.cells[activeCell].edges);
+  DATA.edges.forEach(([u, v], eIdx) => {
+    const isHi = activeEdges === null || activeEdges.has(eIdx);
+    ctx.strokeStyle = isHi
+      ? (activeCell === -1 ? "rgba(226,232,240,0.75)" : cellColors[activeCell % cellColors.length])
+      : "rgba(100,116,139,0.20)";
+    ctx.lineWidth = (isHi ? 1.8 : 0.9) * devicePixelRatio;
+    ctx.beginPath();
+    ctx.moveTo(p2V[u][0], p2V[u][1]);
+    ctx.lineTo(p2V[v][0], p2V[v][1]);
+    ctx.stroke();
+  });
+
+  // Draw 16 Vertices
+  p2V.forEach((pt, idx) => {
+    ctx.fillStyle = rotV[idx][3] >= 0 ? "#38bdf8" : "#f472b6";
+    ctx.beginPath();
+    ctx.arc(pt[0], pt[1], 3.2 * devicePixelRatio, 0, Math.PI * 2);
+    ctx.fill();
+  });
+
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

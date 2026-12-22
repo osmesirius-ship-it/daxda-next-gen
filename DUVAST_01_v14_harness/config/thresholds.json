@@ -1,0 +1,23 @@
+{
+  "category_scores": {
+    "PASS_full": 100,
+    "PASS_minor_noncritical": [95, 99],
+    "HOLD_FOR_REVIEW": [80, 94],
+    "BLOCK_below": 80
+  },
+  "performance": {
+    "max_wall_clock_ms": 5000,
+    "max_cpu_ms": 4000,
+    "max_memory_peak_mb": 512
+  },
+  "determinism": {
+    "required_runs_p1": 10,
+    "required_runs_p2": 100,
+    "required_runs_p3": 1000
+  },
+  "reproducibility": {
+    "environments_required": 3,
+    "max_reconstruction_error": 1e-12
+  },
+  "oracle_tolerance": 1e-12
+}

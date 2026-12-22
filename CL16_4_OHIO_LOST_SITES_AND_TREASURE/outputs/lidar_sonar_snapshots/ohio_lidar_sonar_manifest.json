@@ -1,0 +1,1010 @@
+{
+  "engine": "DAXDA Cl(16,4) Ohio Bare-Earth LiDAR & Sonar Snapshot Scanner",
+  "elapsed_s": 103.09,
+  "total_targets": 10,
+  "total_pinpoints": 60,
+  "contact_sheet": "ohio_master_contact_sheet.png",
+  "gallery_html": "ohio_lidar_sonar_gallery.html",
+  "targets": [
+    {
+      "id": "OH-05_hopewell_scioto",
+      "cl_id": "OH-05",
+      "Q": 15.4702,
+      "title": "Scioto Valley Hopewell Earthworks (Mound City & Hopeton)",
+      "subtitle": "Ross County, OH \u2014 Bare-Earth LiDAR Exposes Geometric Enclosures & Mounds",
+      "mode": "lidar",
+      "center": [
+        39.3765,
+        -83.0035
+      ],
+      "bbox": [
+        -83.025,
+        39.358,
+        -82.978,
+        39.394
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 184.36,
+        "max_elev_m": 281.36,
+        "relief_m": 96.99,
+        "lrm_p97_m": 4.86
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 39.37728,
+          "lon": -83.02162,
+          "row": 241,
+          "col": 46,
+          "elev_m": 250.12,
+          "elev_ft": 820.6,
+          "lrm_m": 13.71
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 39.36251,
+          "lon": -83.02029,
+          "row": 454,
+          "col": 64,
+          "elev_m": 257.93,
+          "elev_ft": 846.2,
+          "lrm_m": 13.32
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 39.3897,
+          "lon": -82.9905,
+          "row": 62,
+          "col": 469,
+          "elev_m": 201.75,
+          "elev_ft": 661.9,
+          "lrm_m": 11.04
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 39.36341,
+          "lon": -83.02066,
+          "row": 441,
+          "col": 59,
+          "elev_m": 222.52,
+          "elev_ft": 730.1,
+          "lrm_m": -11.77
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 39.36043,
+          "lon": -83.015,
+          "row": 484,
+          "col": 136,
+          "elev_m": 196.79,
+          "elev_ft": 645.6,
+          "lrm_m": -11.6
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 39.37555,
+          "lon": -83.02198,
+          "row": 266,
+          "col": 41,
+          "elev_m": 216.42,
+          "elev_ft": 710.0,
+          "lrm_m": -8.89
+        }
+      ],
+      "snapshot_file": "OH-05_hopewell_scioto_4panel.png"
+    },
+    {
+      "id": "OH-18_ashtabula_gorge",
+      "cl_id": "OH-18",
+      "Q": 12.3428,
+      "title": "Ashtabula River Gorge 1876 Train Disaster (OHIO-AU-TRAIN-01)",
+      "subtitle": "Ashtabula County, OH \u2014 76-ft Shale Gorge, Bridge Abutments & Scour Pocket",
+      "mode": "lidar",
+      "center": [
+        41.8653,
+        -80.7892
+      ],
+      "bbox": [
+        -80.802,
+        41.856,
+        -80.776,
+        41.874
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 175.53,
+        "max_elev_m": 238.2,
+        "relief_m": 62.68,
+        "lrm_p97_m": 8.55
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 41.85843,
+          "lon": -80.77738,
+          "row": 449,
+          "col": 605,
+          "elev_m": 220.42,
+          "elev_ft": 723.2,
+          "lrm_m": 14.11
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 41.86349,
+          "lon": -80.77881,
+          "row": 303,
+          "col": 570,
+          "elev_m": 214.8,
+          "elev_ft": 704.7,
+          "lrm_m": 13.58
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 41.85832,
+          "lon": -80.78223,
+          "row": 452,
+          "col": 486,
+          "elev_m": 218.3,
+          "elev_ft": 716.2,
+          "lrm_m": 13.45
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 41.85714,
+          "lon": -80.77913,
+          "row": 486,
+          "col": 562,
+          "elev_m": 182.11,
+          "elev_ft": 597.5,
+          "lrm_m": -19.98
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 41.85822,
+          "lon": -80.78182,
+          "row": 455,
+          "col": 496,
+          "elev_m": 182.44,
+          "elev_ft": 598.5,
+          "lrm_m": -17.53
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 41.86124,
+          "lon": -80.78349,
+          "row": 368,
+          "col": 455,
+          "elev_m": 184.17,
+          "elev_ft": 604.2,
+          "lrm_m": -13.6
+        }
+      ],
+      "snapshot_file": "OH-18_ashtabula_gorge_4panel.png"
+    },
+    {
+      "id": "OH-08_san_toy_ghost_town",
+      "cl_id": "OH-08",
+      "Q": 14.3189,
+      "title": "San Toy Forested Coal-Boom Ghost Town (1902\u20131928)",
+      "subtitle": "Perry County, OH \u2014 Canopy-Stripped Bare-Earth LiDAR of Vanished Town & Mine Cuts",
+      "mode": "lidar",
+      "center": [
+        39.628,
+        -82.062
+      ],
+      "bbox": [
+        -82.082,
+        39.613,
+        -82.042,
+        39.643
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 224.11,
+        "max_elev_m": 326.52,
+        "relief_m": 102.41,
+        "lrm_p97_m": 14.49
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 39.62849,
+          "lon": -82.07405,
+          "row": 251,
+          "col": 127,
+          "elev_m": 302.5,
+          "elev_ft": 992.5,
+          "lrm_m": 22.41
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 39.62572,
+          "lon": -82.06435,
+          "row": 299,
+          "col": 282,
+          "elev_m": 287.07,
+          "elev_ft": 941.8,
+          "lrm_m": 21.2
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 39.63184,
+          "lon": -82.05884,
+          "row": 193,
+          "col": 370,
+          "elev_m": 296.48,
+          "elev_ft": 972.7,
+          "lrm_m": 21.11
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 39.61907,
+          "lon": -82.06015,
+          "row": 414,
+          "col": 349,
+          "elev_m": 257.6,
+          "elev_ft": 845.1,
+          "lrm_m": -22.58
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 39.62647,
+          "lon": -82.05464,
+          "row": 286,
+          "col": 437,
+          "elev_m": 271.89,
+          "elev_ft": 892.0,
+          "lrm_m": -20.09
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 39.61531,
+          "lon": -82.07543,
+          "row": 479,
+          "col": 105,
+          "elev_m": 249.09,
+          "elev_ft": 817.2,
+          "lrm_m": -19.84
+        }
+      ],
+      "snapshot_file": "OH-08_san_toy_ghost_town_4panel.png"
+    },
+    {
+      "id": "OH-06_tappan_submerged_town",
+      "cl_id": "OH-06",
+      "Q": 14.7487,
+      "title": "Submerged Tappan Lake Ghost Town (Original Tappan Village)",
+      "subtitle": "Harrison County, OH \u2014 Drowned 1938 Valley Basin, Road Approaches & Dam Relief",
+      "mode": "lidar",
+      "center": [
+        40.356,
+        -81.215
+      ],
+      "bbox": [
+        -81.242,
+        40.338,
+        -81.188,
+        40.374
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 262.24,
+        "max_elev_m": 384.25,
+        "relief_m": 122.01,
+        "lrm_p97_m": 19.46
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 40.34958,
+          "lon": -81.20651,
+          "row": 352,
+          "col": 420,
+          "elev_m": 325.85,
+          "elev_ft": 1069.0,
+          "lrm_m": 36.88
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 40.35936,
+          "lon": -81.21639,
+          "row": 211,
+          "col": 303,
+          "elev_m": 325.35,
+          "elev_ft": 1067.4,
+          "lrm_m": 34.77
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 40.3457,
+          "lon": -81.22189,
+          "row": 408,
+          "col": 238,
+          "elev_m": 346.26,
+          "elev_ft": 1136.0,
+          "lrm_m": 33.02
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 40.34341,
+          "lon": -81.22594,
+          "row": 441,
+          "col": 190,
+          "elev_m": 295.9,
+          "elev_ft": 970.8,
+          "lrm_m": -24.03
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 40.37171,
+          "lon": -81.20423,
+          "row": 33,
+          "col": 447,
+          "elev_m": 314.03,
+          "elev_ft": 1030.3,
+          "lrm_m": -23.77
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 40.3629,
+          "lon": -81.22544,
+          "row": 160,
+          "col": 196,
+          "elev_m": 288.75,
+          "elev_ft": 947.3,
+          "lrm_m": -23.4
+        }
+      ],
+      "snapshot_file": "OH-06_tappan_submerged_town_4panel.png"
+    },
+    {
+      "id": "OH-12_hanging_rock_vesuvius",
+      "cl_id": "OH-12",
+      "Q": 14.4262,
+      "title": "Hanging Rock Iron Region \u2014 Vesuvius Furnace Gorge",
+      "subtitle": "Lawrence County, OH \u2014 1833 Stone Blast Furnace Basin & Appalachian Canopy Strip",
+      "mode": "lidar",
+      "center": [
+        38.6105,
+        -82.6305
+      ],
+      "bbox": [
+        -82.652,
+        38.594,
+        -82.608,
+        38.627
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 168.21,
+        "max_elev_m": 280.0,
+        "relief_m": 111.79,
+        "lrm_p97_m": 20.94
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 38.59864,
+          "lon": -82.62687,
+          "row": 446,
+          "col": 365,
+          "elev_m": 245.9,
+          "elev_ft": 806.7,
+          "lrm_m": 37.41
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 38.6202,
+          "lon": -82.61957,
+          "row": 107,
+          "col": 471,
+          "elev_m": 257.49,
+          "elev_ft": 844.8,
+          "lrm_m": 31.72
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 38.60163,
+          "lon": -82.61537,
+          "row": 399,
+          "col": 532,
+          "elev_m": 252.3,
+          "elev_ft": 827.8,
+          "lrm_m": 31.55
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 38.60023,
+          "lon": -82.63609,
+          "row": 421,
+          "col": 231,
+          "elev_m": 184.66,
+          "elev_ft": 605.8,
+          "lrm_m": -29.17
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 38.62408,
+          "lon": -82.63148,
+          "row": 46,
+          "col": 298,
+          "elev_m": 211.16,
+          "elev_ft": 692.8,
+          "lrm_m": -27.61
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 38.62382,
+          "lon": -82.62535,
+          "row": 50,
+          "col": 387,
+          "elev_m": 206.23,
+          "elev_ft": 676.6,
+          "lrm_m": -26.95
+        }
+      ],
+      "snapshot_file": "OH-12_hanging_rock_vesuvius_4panel.png"
+    },
+    {
+      "id": "OH-04_ohio_erie_canal_roscoe",
+      "cl_id": "OH-04",
+      "Q": 14.248,
+      "title": "Ohio & Erie Canal Locks & Roscoe Basin (Coshocton)",
+      "subtitle": "Coshocton County, OH \u2014 Bare-Earth Canal Prism, Turning Basins & Muskingum Fork",
+      "mode": "lidar",
+      "center": [
+        40.278,
+        -81.872
+      ],
+      "bbox": [
+        -81.894,
+        40.262,
+        -81.85,
+        40.294
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 222.86,
+        "max_elev_m": 327.78,
+        "relief_m": 104.92,
+        "lrm_p97_m": 11.27
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 40.26558,
+          "lon": -81.87706,
+          "row": 461,
+          "col": 246,
+          "elev_m": 300.04,
+          "elev_ft": 984.4,
+          "lrm_m": 22.9
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 40.27032,
+          "lon": -81.87892,
+          "row": 384,
+          "col": 219,
+          "elev_m": 291.04,
+          "elev_ft": 954.8,
+          "lrm_m": 20.43
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 40.28068,
+          "lon": -81.87727,
+          "row": 216,
+          "col": 243,
+          "elev_m": 268.67,
+          "elev_ft": 881.5,
+          "lrm_m": 19.04
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 40.27741,
+          "lon": -81.89166,
+          "row": 269,
+          "col": 34,
+          "elev_m": 251.47,
+          "elev_ft": 825.0,
+          "lrm_m": -23.1
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 40.2879,
+          "lon": -81.8909,
+          "row": 99,
+          "col": 45,
+          "elev_m": 256.82,
+          "elev_ft": 842.6,
+          "lrm_m": -22.73
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 40.26595,
+          "lon": -81.88264,
+          "row": 455,
+          "col": 165,
+          "elev_m": 259.43,
+          "elev_ft": 851.1,
+          "lrm_m": -21.29
+        }
+      ],
+      "snapshot_file": "OH-04_ohio_erie_canal_roscoe_4panel.png"
+    },
+    {
+      "id": "OH-09_boston_mills_helltown",
+      "cl_id": "OH-09",
+      "Q": 13.7185,
+      "title": "Boston Mills ('Helltown') & Cuyahoga Valley Estates",
+      "subtitle": "Summit County, OH \u2014 Evacuated 1974 Village, Canal Locks & Ravine Terraces",
+      "mode": "lidar",
+      "center": [
+        41.262,
+        -81.558
+      ],
+      "bbox": [
+        -81.578,
+        41.247,
+        -81.538,
+        41.277
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 194.67,
+        "max_elev_m": 298.97,
+        "relief_m": 104.3,
+        "lrm_p97_m": 13.3
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 41.26151,
+          "lon": -81.56648,
+          "row": 268,
+          "col": 184,
+          "elev_m": 264.82,
+          "elev_ft": 868.8,
+          "lrm_m": 23.56
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 41.27162,
+          "lon": -81.56792,
+          "row": 93,
+          "col": 161,
+          "elev_m": 248.34,
+          "elev_ft": 814.8,
+          "lrm_m": 22.29
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 41.25006,
+          "lon": -81.54639,
+          "row": 466,
+          "col": 505,
+          "elev_m": 265.01,
+          "elev_ft": 869.5,
+          "lrm_m": 20.05
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 41.26295,
+          "lon": -81.56755,
+          "row": 243,
+          "col": 167,
+          "elev_m": 209.11,
+          "elev_ft": 686.1,
+          "lrm_m": -25.73
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 41.25324,
+          "lon": -81.54144,
+          "row": 411,
+          "col": 584,
+          "elev_m": 219.02,
+          "elev_ft": 718.6,
+          "lrm_m": -22.45
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 41.25925,
+          "lon": -81.57237,
+          "row": 307,
+          "col": 90,
+          "elev_m": 237.46,
+          "elev_ft": 779.1,
+          "lrm_m": -20.55
+        }
+      ],
+      "snapshot_file": "OH-09_boston_mills_helltown_4panel.png"
+    },
+    {
+      "id": "OH-11_fort_recovery_1791",
+      "cl_id": "OH-11",
+      "Q": 13.883,
+      "title": "Fort Recovery / 1791 St. Clair's Defeat Wabash Crossing",
+      "subtitle": "Mercer County, OH \u2014 Wabash River Ford & 1791 Retreat Corridor Micro-DEM",
+      "mode": "lidar",
+      "center": [
+        40.412,
+        -84.779
+      ],
+      "bbox": [
+        -84.8,
+        40.397,
+        -84.758,
+        40.427
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 272.52,
+        "max_elev_m": 300.05,
+        "relief_m": 27.53,
+        "lrm_p97_m": 3.26
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 40.42503,
+          "lon": -84.79652,
+          "row": 34,
+          "col": 53,
+          "elev_m": 291.87,
+          "elev_ft": 957.6,
+          "lrm_m": 7.78
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 40.42515,
+          "lon": -84.79152,
+          "row": 32,
+          "col": 129,
+          "elev_m": 294.27,
+          "elev_ft": 965.4,
+          "lrm_m": 7.53
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 40.41544,
+          "lon": -84.79652,
+          "row": 200,
+          "col": 53,
+          "elev_m": 290.12,
+          "elev_ft": 951.8,
+          "lrm_m": 6.31
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 40.42174,
+          "lon": -84.79362,
+          "row": 91,
+          "col": 97,
+          "elev_m": 277.79,
+          "elev_ft": 911.4,
+          "lrm_m": -6.21
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 40.4148,
+          "lon": -84.79711,
+          "row": 211,
+          "col": 44,
+          "elev_m": 275.67,
+          "elev_ft": 904.4,
+          "lrm_m": -6.11
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 40.41347,
+          "lon": -84.77062,
+          "row": 234,
+          "col": 447,
+          "elev_m": 277.21,
+          "elev_ft": 909.5,
+          "lrm_m": -5.92
+        }
+      ],
+      "snapshot_file": "OH-11_fort_recovery_1791_4panel.png"
+    },
+    {
+      "id": "OH-10_buffington_island_1863",
+      "cl_id": "OH-10",
+      "Q": 13.4241,
+      "title": "Buffington Island 1863 Morgan's Raid Ford & Bluffs",
+      "subtitle": "Meigs County, OH \u2014 Civil War Cavalry Crossing, Island Shoals & Retreat Ravines",
+      "mode": "lidar",
+      "center": [
+        38.995,
+        -81.772
+      ],
+      "bbox": [
+        -81.8,
+        38.976,
+        -81.744,
+        39.014
+      ],
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 170.68,
+        "max_elev_m": 284.8,
+        "relief_m": 114.12,
+        "lrm_p97_m": 19.49
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 39.00939,
+          "lon": -81.7589,
+          "row": 63,
+          "col": 469,
+          "elev_m": 229.3,
+          "elev_ft": 752.3,
+          "lrm_m": 30.97
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 38.99064,
+          "lon": -81.75101,
+          "row": 319,
+          "col": 559,
+          "elev_m": 236.07,
+          "elev_ft": 774.5,
+          "lrm_m": 30.51
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "MOUND / WALL / RIDGE",
+          "lat": 38.97929,
+          "lon": -81.76258,
+          "row": 474,
+          "col": 427,
+          "elev_m": 241.65,
+          "elev_ft": 792.8,
+          "lrm_m": 29.89
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 39.0069,
+          "lon": -81.7539,
+          "row": 97,
+          "col": 526,
+          "elev_m": 185.3,
+          "elev_ft": 607.9,
+          "lrm_m": -25.61
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 39.00316,
+          "lon": -81.74794,
+          "row": 148,
+          "col": 594,
+          "elev_m": 192.6,
+          "elev_ft": 631.9,
+          "lrm_m": -24.99
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "PIT / CANAL / GORGE",
+          "lat": 38.98069,
+          "lon": -81.76249,
+          "row": 455,
+          "col": 428,
+          "elev_m": 181.45,
+          "elev_ft": 595.3,
+          "lrm_m": -24.11
+        }
+      ],
+      "snapshot_file": "OH-10_buffington_island_1863_4panel.png"
+    },
+    {
+      "id": "OH-01_lake_erie_shipwreck_sonar",
+      "cl_id": "OH-01",
+      "Q": 15.0229,
+      "title": "Lake Erie 'Shipwreck Alley' Bathymetry & Sonar Relief",
+      "subtitle": "Erie / Ottawa Offshore, OH \u2014 NOAA Bathymetric Seafloor Relief (Vermilion\u2013Bass Islands)",
+      "mode": "sonar",
+      "center": [
+        41.585,
+        -82.32
+      ],
+      "bbox": [
+        -82.95,
+        41.36,
+        -81.85,
+        41.88
+      ],
+      "dem_source": "NOAA NCEI Bathymetry DEM",
+      "stats": {
+        "min_elev_m": -24.0,
+        "max_elev_m": 332.97,
+        "relief_m": 356.97,
+        "lrm_p97_m": 79.88
+      },
+      "anomalies": [
+        {
+          "label": "H1",
+          "polarity": "HIGH",
+          "kind": "SHOAL / RIDGE",
+          "lat": 41.73372,
+          "lon": -82.8536,
+          "row": 146,
+          "col": 56,
+          "elev_m": 170.2,
+          "elev_ft": 558.4,
+          "lrm_m": 178.81
+        },
+        {
+          "label": "H2",
+          "polarity": "HIGH",
+          "kind": "SHOAL / RIDGE",
+          "lat": 41.63653,
+          "lon": -82.83638,
+          "row": 243,
+          "col": 66,
+          "elev_m": 191.32,
+          "elev_ft": 627.7,
+          "lrm_m": 174.13
+        },
+        {
+          "label": "H3",
+          "polarity": "HIGH",
+          "kind": "SHOAL / RIDGE",
+          "lat": 41.65757,
+          "lon": -82.68662,
+          "row": 222,
+          "col": 153,
+          "elev_m": 168.17,
+          "elev_ft": 551.7,
+          "lrm_m": 173.44
+        },
+        {
+          "label": "L1",
+          "polarity": "LOW",
+          "kind": "SCOUR / BASIN",
+          "lat": 41.5694,
+          "lon": -82.81745,
+          "row": 310,
+          "col": 77,
+          "elev_m": -0.05,
+          "elev_ft": -0.2,
+          "lrm_m": -111.14
+        },
+        {
+          "label": "L2",
+          "polarity": "LOW",
+          "kind": "SCOUR / BASIN",
+          "lat": 41.54636,
+          "lon": -81.9464,
+          "row": 333,
+          "col": 583,
+          "elev_m": -0.1,
+          "elev_ft": -0.3,
+          "lrm_m": -102.3
+        },
+        {
+          "label": "L3",
+          "polarity": "LOW",
+          "kind": "SCOUR / BASIN",
+          "lat": 41.50428,
+          "lon": -82.35955,
+          "row": 375,
+          "col": 343,
+          "elev_m": -0.85,
+          "elev_ft": -2.8,
+          "lrm_m": -102.09
+        }
+      ],
+      "snapshot_file": "OH-01_lake_erie_shipwreck_sonar_4panel.png"
+    }
+  ]
+}

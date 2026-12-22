@@ -1,0 +1,350 @@
+{
+  "model": "Earth-Enveloping Tesseract",
+  "version": "2.0-standalone",
+  "earth_radius_m": 6371000.0,
+  "master_half_width_m": 12742000.0,
+  "earth_embedding": "x^2+y^2+z^2 <= R_E^2, w=0 (spherical) & WGS84 (a=6378137m, 1/f=298.257223563), w=0",
+  "hypercube": "[-L0,L0]^4 (master H_0) with dyadic hierarchy H_n = [-2^n L0, 2^n L0]^4",
+  "f_vector": {
+    "vertices": 16,
+    "edges": 32,
+    "square_faces": 24,
+    "cubic_boundary_cells": 8
+  },
+  "boundary_euler_characteristic": 0,
+  "recursive_depth": 3,
+  "subdivision_cells": 4096,
+  "subdivision_cell_side_m": 3185500.0,
+  "four_volume_m4": 4.2176485286627356e+29,
+  "rotation_xw_radians": 0.731,
+  "rotation_determinant": 1.0,
+  "rotation_orthogonality_max_error": 0.0,
+  "rotation_norm_error": 0.0,
+  "volume_relative_error": 0.0,
+  "so4_and_clifford_isoclinic": {
+    "planes": {
+      "xy": {
+        "angle_rad": 0.413,
+        "determinant": 1.0,
+        "orthogonality_error": 0.0,
+        "relative_norm_error": 0.0
+      },
+      "xz": {
+        "angle_rad": -0.619,
+        "determinant": 1.0,
+        "orthogonality_error": 0.0,
+        "relative_norm_error": 1.6081511796327662e-16
+      },
+      "xw": {
+        "angle_rad": 0.731,
+        "determinant": 1.0,
+        "orthogonality_error": 0.0,
+        "relative_norm_error": 0.0
+      },
+      "yz": {
+        "angle_rad": 0.287,
+        "determinant": 1.0,
+        "orthogonality_error": 0.0,
+        "relative_norm_error": 0.0
+      },
+      "yw": {
+        "angle_rad": -0.512,
+        "determinant": 1.0,
+        "orthogonality_error": 0.0,
+        "relative_norm_error": 0.0
+      },
+      "zw": {
+        "angle_rad": 0.845,
+        "determinant": 1.0,
+        "orthogonality_error": 0.0,
+        "relative_norm_error": 0.0
+      }
+    },
+    "max_plane_orthogonality_error": 0.0,
+    "max_plane_determinant_error": 0.0,
+    "max_plane_relative_norm_error": 1.6081511796327662e-16,
+    "composite_6plane": {
+      "determinant": 1.0000000000000002,
+      "orthogonality_error": 2.220446049250313e-16,
+      "inverse_error": 2.220446049250313e-16,
+      "relative_norm_error": 1.810761304179664e-16
+    },
+    "disjoint_plane_commutativity_max_error": 0.0,
+    "clifford_isoclinic": {
+      "test_angle_rad": 0.642,
+      "left_orthogonality_error": 0.0,
+      "right_orthogonality_error": 0.0,
+      "left_determinant": 1.0,
+      "right_determinant": 1.0,
+      "left_uniform_angle_cosine_max_error": 1.1102230246251565e-16,
+      "right_uniform_angle_cosine_max_error": 1.1102230246251565e-16,
+      "quaternion_LR_commutativity_error": 0.0,
+      "quaternion_LR_product_orthogonality_error": 1.1102230246251565e-16,
+      "quaternion_LR_product_determinant_error": 1.1102230246251565e-16
+    }
+  },
+  "wgs84_ellipsoid": {
+    "semi_major_a_m": 6378137.0,
+    "semi_minor_b_m": 6356752.314245179,
+    "flattening_f": 0.0033528106647474805,
+    "eccentricity_sq_e2": 0.0066943799901413165,
+    "grid_sample_count": 81,
+    "surface_equation_max_error": 2.220446049250313e-16,
+    "equatorial_radius_error_m": 0.0,
+    "polar_radius_error_m": 0.0,
+    "max_geocentric_l2_radius_m": 6478137.0,
+    "max_linf_coord_unrotated_m": 6478137.0,
+    "max_linf_coord_so4_rotated_m": 6086957.472732561,
+    "h0_insphere_margin_m": 6263863.0,
+    "contained_in_H0": true,
+    "so4_invariant_contained_in_H0": true
+  },
+  "orbital_shells": {
+    "active_envelope_level": 2,
+    "active_envelope_half_width_m": 50968000.0,
+    "shells": [
+      {
+        "name": "Karman_Line",
+        "regime": "Suborbital",
+        "altitude_range_km": [
+          100.0,
+          100.0
+        ],
+        "inclination_deg": 51.6,
+        "sample_points": 192,
+        "max_geocentric_radius_m": 6478137.000000001,
+        "max_linf_unrotated_m": 6478137.0,
+        "max_linf_so4_rotated_m": 6477995.959033232,
+        "contained_in_H0_master": true,
+        "so4_invariant_in_H0_master": true,
+        "contained_in_active_envelope": true,
+        "min_enclosing_envelope_level": 0,
+        "min_enclosing_half_width_m": 12742000.0,
+        "min_enclosing_insphere_margin_m": 6263862.999999999
+      },
+      {
+        "name": "LEO_ISS",
+        "regime": "LEO",
+        "altitude_range_km": [
+          408.0,
+          420.0
+        ],
+        "inclination_deg": 51.6,
+        "sample_points": 192,
+        "max_geocentric_radius_m": 6798137.000000001,
+        "max_linf_unrotated_m": 6798137.0,
+        "max_linf_so4_rotated_m": 6797988.992044209,
+        "contained_in_H0_master": true,
+        "so4_invariant_in_H0_master": true,
+        "contained_in_active_envelope": true,
+        "min_enclosing_envelope_level": 0,
+        "min_enclosing_half_width_m": 12742000.0,
+        "min_enclosing_insphere_margin_m": 5943862.999999999
+      },
+      {
+        "name": "LEO_SSO",
+        "regime": "LEO",
+        "altitude_range_km": [
+          600.0,
+          800.0
+        ],
+        "inclination_deg": 98.2,
+        "sample_points": 192,
+        "max_geocentric_radius_m": 7178137.000000001,
+        "max_linf_unrotated_m": 7178137.0,
+        "max_linf_so4_rotated_m": 7177980.718744744,
+        "contained_in_H0_master": true,
+        "so4_invariant_in_H0_master": true,
+        "contained_in_active_envelope": true,
+        "min_enclosing_envelope_level": 0,
+        "min_enclosing_half_width_m": 12742000.0,
+        "min_enclosing_insphere_margin_m": 5563862.999999999
+      },
+      {
+        "name": "LEO_Band",
+        "regime": "LEO",
+        "altitude_range_km": [
+          160.0,
+          2000.0
+        ],
+        "inclination_deg": 90.0,
+        "sample_points": 192,
+        "max_geocentric_radius_m": 8378137.000000001,
+        "max_linf_unrotated_m": 8378137.0,
+        "max_linf_so4_rotated_m": 8377954.592535909,
+        "contained_in_H0_master": true,
+        "so4_invariant_in_H0_master": true,
+        "contained_in_active_envelope": true,
+        "min_enclosing_envelope_level": 0,
+        "min_enclosing_half_width_m": 12742000.0,
+        "min_enclosing_insphere_margin_m": 4363862.999999999
+      },
+      {
+        "name": "MEO_H0_Insphere_Limit",
+        "regime": "MEO_Lower",
+        "altitude_range_km": [
+          2000.0,
+          6363.863
+        ],
+        "inclination_deg": 90.0,
+        "sample_points": 192,
+        "max_geocentric_radius_m": 12742000.000000002,
+        "max_linf_unrotated_m": 12742000.0,
+        "max_linf_so4_rotated_m": 12741722.583205856,
+        "contained_in_H0_master": true,
+        "so4_invariant_in_H0_master": true,
+        "contained_in_active_envelope": true,
+        "min_enclosing_envelope_level": 0,
+        "min_enclosing_half_width_m": 12742000.0,
+        "min_enclosing_insphere_margin_m": -1.862645149230957e-09
+      },
+      {
+        "name": "MEO_GPS",
+        "regime": "MEO",
+        "altitude_range_km": [
+          20180.0,
+          20200.0
+        ],
+        "inclination_deg": 55.0,
+        "sample_points": 192,
+        "max_geocentric_radius_m": 26578137.000000004,
+        "max_linf_unrotated_m": 26578137.0,
+        "max_linf_so4_rotated_m": 26577558.345035248,
+        "contained_in_H0_master": false,
+        "so4_invariant_in_H0_master": false,
+        "contained_in_active_envelope": true,
+        "min_enclosing_envelope_level": 2,
+        "min_enclosing_half_width_m": 50968000.0,
+        "min_enclosing_insphere_margin_m": 24389862.999999996
+      },
+      {
+        "name": "MEO_Galileo",
+        "regime": "MEO",
+        "altitude_range_km": [
+          23222.0,
+          23222.0
+        ],
+        "inclination_deg": 56.0,
+        "sample_points": 192,
+        "max_geocentric_radius_m": 29600137.000000004,
+        "max_linf_unrotated_m": 29600137.0,
+        "max_linf_so4_rotated_m": 29599492.55053267,
+        "contained_in_H0_master": false,
+        "so4_invariant_in_H0_master": false,
+        "contained_in_active_envelope": true,
+        "min_enclosing_envelope_level": 2,
+        "min_enclosing_half_width_m": 50968000.0,
+        "min_enclosing_insphere_margin_m": 21367862.999999996
+      },
+      {
+        "name": "GEO_Equatorial",
+        "regime": "GEO",
+        "altitude_range_km": [
+          35786.0,
+          35786.0
+        ],
+        "inclination_deg": 0.0,
+        "sample_points": 192,
+        "max_geocentric_radius_m": 42164137.00000001,
+        "max_linf_unrotated_m": 42164137.0,
+        "max_linf_so4_rotated_m": 42163219.00912617,
+        "contained_in_H0_master": false,
+        "so4_invariant_in_H0_master": false,
+        "contained_in_active_envelope": true,
+        "min_enclosing_envelope_level": 2,
+        "min_enclosing_half_width_m": 50968000.0,
+        "min_enclosing_insphere_margin_m": 8803862.999999993
+      },
+      {
+        "name": "GSO_Inclined",
+        "regime": "GEO",
+        "altitude_range_km": [
+          35786.0,
+          35786.0
+        ],
+        "inclination_deg": 63.4,
+        "sample_points": 192,
+        "max_geocentric_radius_m": 42164137.00000001,
+        "max_linf_unrotated_m": 42164137.0,
+        "max_linf_so4_rotated_m": 42163219.009126164,
+        "contained_in_H0_master": false,
+        "so4_invariant_in_H0_master": false,
+        "contained_in_active_envelope": true,
+        "min_enclosing_envelope_level": 2,
+        "min_enclosing_half_width_m": 50968000.0,
+        "min_enclosing_insphere_margin_m": 8803862.999999993
+      }
+    ],
+    "nested_envelopes": [
+      {
+        "envelope": "H_0",
+        "level": 0,
+        "half_width_m": 12742000.0,
+        "half_width_RE": 2.0,
+        "contains_WGS84_Earth": true,
+        "contains_LEO_up_to_2000km": true,
+        "contains_MEO_GPS": false,
+        "contains_GEO_35786km": false
+      },
+      {
+        "envelope": "H_1",
+        "level": 1,
+        "half_width_m": 25484000.0,
+        "half_width_RE": 4.0,
+        "contains_WGS84_Earth": true,
+        "contains_LEO_up_to_2000km": true,
+        "contains_MEO_GPS": false,
+        "contains_GEO_35786km": false
+      },
+      {
+        "envelope": "H_2",
+        "level": 2,
+        "half_width_m": 50968000.0,
+        "half_width_RE": 8.0,
+        "contains_WGS84_Earth": true,
+        "contains_LEO_up_to_2000km": true,
+        "contains_MEO_GPS": true,
+        "contains_GEO_35786km": true
+      },
+      {
+        "envelope": "H_3",
+        "level": 3,
+        "half_width_m": 101936000.0,
+        "half_width_RE": 16.0,
+        "contains_WGS84_Earth": true,
+        "contains_LEO_up_to_2000km": true,
+        "contains_MEO_GPS": true,
+        "contains_GEO_35786km": true
+      }
+    ],
+    "leo_so4_invariant_in_H0": true,
+    "meo_lower_boundary_in_H0": true,
+    "meo_gps_enclosed_by_H2": true,
+    "geo_enclosed_by_H2": true
+  },
+  "checks": {
+    "vertices_16": true,
+    "edges_32": true,
+    "square_faces_24": true,
+    "cubic_boundary_cells_8": true,
+    "rotation_orthogonal": true,
+    "rotation_determinant_plus_one": true,
+    "rotation_preserves_norm": true,
+    "earth_sample_containment": true,
+    "subdivision_count_16_to_depth": true,
+    "subdivision_volume_conservation": true,
+    "boundary_euler_characteristic_zero": true,
+    "so4_all_6_planes_orthogonal_and_special": true,
+    "so4_composite_6plane_group_closure": true,
+    "so4_disjoint_planes_commute": true,
+    "clifford_isoclinic_uniform_angular_displacement": true,
+    "clifford_quaternion_LR_commutativity_and_factorization": true,
+    "wgs84_surface_equation_exact": true,
+    "wgs84_earth_so4_invariant_contained_in_H0": true,
+    "orbital_leo_so4_invariant_contained_in_H0": true,
+    "orbital_meo_insphere_limit_contained_in_H0": true,
+    "orbital_meo_and_geo_contained_in_H2_envelope": true
+  },
+  "all_checks_pass": true,
+  "scope": "Mathematical geometry only; no physical shielding or field effect is implied."
+}

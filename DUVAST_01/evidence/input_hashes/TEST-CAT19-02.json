@@ -1,0 +1,25 @@
+{
+  "test_id": "TEST-CAT19-02",
+  "sha256": "b9669d32e7045b5adda335d66c11cc8131cdec939150a647496f26fa3a996307",
+  "payload": {
+    "tampered_cfg": {
+      "oracle_id": "DUVAST-ORACLE-01",
+      "library": "numpy_pure_cl7",
+      "version": "1.0.0-hardened",
+      "algebra": "Cl(6,1)",
+      "metric": "positive_definite",
+      "dimension": 128,
+      "basis": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ],
+      "configuration_hash": "f7ed3d829b9ca83cab0095e41ab1fed6a5c556f5cd7beaa1aabedcc7584a292d",
+      "tables_sha256": "27222b73e090dbf5928fe38b27089980fe6c1e00f50e794ab3d3baddbbd874fa"
+    }
+  }
+}

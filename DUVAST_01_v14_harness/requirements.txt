@@ -1,0 +1,4 @@
+numpy>=1.24
+# clifford==1.4.0 is NOT required — oracle uses pure numpy
+# Install only if you want the optional galgebra cross-check:
+# galgebra>=0.6.0

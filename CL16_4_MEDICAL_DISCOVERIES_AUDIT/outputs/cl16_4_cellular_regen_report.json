@@ -1,0 +1,356 @@
+{
+  "code": "DAXDA-CRC",
+  "title": "Cellular Regeneration Chamber (PBM + Bioelectric + SQUID) Feasibility Audit",
+  "engine": "DAXDA Cl(16,4) Cellular Regeneration Chamber (PBM + Bioelectric + SQUID) Feasibility Audit (DAXDA-CRC)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "source_workspace_file": "docs/grand_challenge_suites/daxda_cellular_regeneration_chamber.md",
+  "nicole_gate": "ACTIVE",
+  "epistemic_status": "COMPUTATIONAL LITERATURE AUDIT. Evidence scores are human-assigned; Q ranks them. Confirmed vs hypothesis status comes from the documented evidence level, not from Q. No new experimental evidence is produced. Not medical advice; not a treatment protocol.",
+  "verdict": "Superficial 670/810 nm photobiomodulation (e.g., oral mucositis, wound care) and hyperbaric oxygen (specific indications) are real clinical tools, and SQUIDs are established passive magnetometers. The 'Elysium Bed' combining simultaneous SQUID mapping + active phase-conjugate RF + 670 nm LEDs to drive >400% ATP and >200% V_mem reversal in 60 min is physically obstructed (670 nm penetration ~2.3 mm; active RF quenches/saturates SQUIDs; zero experimental data).",
+  "summary": {
+    "total_evaluated": 6,
+    "strong_band_count": 1,
+    "developing_band_count": 3,
+    "obstructed_count": 2,
+    "all_controls_rejected": true,
+    "confirmed_by_documented_evidence": [
+      "CRC-02",
+      "CRC-01"
+    ]
+  },
+  "hypotheses_ranked": [
+    {
+      "hypothesis_id": "CRC-02",
+      "name": "Hyperbaric oxygen therapy (HBOT) for cleared ischemic/radiation-injury indications",
+      "evidence_level": "CONFIRMED - FDA-cleared for 14 specific indications (not general anti-aging)",
+      "rationale": "Dissolved plasma oxygen supports hypoxic wound repair; systemic anti-aging claims remain unproven.",
+      "is_control": false,
+      "vec16": [
+        0.92,
+        0.95,
+        0.92,
+        0.65,
+        0.7,
+        0.88,
+        0.9,
+        0.9,
+        0.94,
+        0.9,
+        0.8,
+        0.85,
+        0.95,
+        0.98,
+        0.7,
+        0.95
+      ],
+      "obs4": [
+        0.05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          12,
+          13,
+          15
+        ],
+        "config_index_of_1820": 816,
+        "bitmask": 45058
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.696877,
+        "evidence_norm": 12.705433,
+        "obstruction_norm": 0.008556,
+        "regime": "STRONG EVIDENCE BAND (Q >= 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 1
+    },
+    {
+      "hypothesis_id": "CRC-01",
+      "name": "Superficial 670/810 nm photobiomodulation (PBM) for oral mucositis and wound healing",
+      "evidence_level": "CONFIRMED (clinical guidelines for oral mucositis) - superficial tissue only",
+      "rationale": "Multiple RCTs support red/NIR PBM for superficial mucosal/skin inflammation; depth is limited to millimetres.",
+      "is_control": false,
+      "vec16": [
+        0.85,
+        0.85,
+        0.88,
+        0.82,
+        0.78,
+        0.9,
+        0.9,
+        0.86,
+        0.8,
+        0.85,
+        0.72,
+        0.94,
+        0.92,
+        0.96,
+        0.55,
+        0.94
+      ],
+      "obs4": [
+        0.15,
+        0.05,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          11,
+          12,
+          13,
+          15
+        ],
+        "config_index_of_1820": 1816,
+        "bitmask": 47104
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.937917,
+        "evidence_norm": 12.023479,
+        "obstruction_norm": 0.085563,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 2
+    },
+    {
+      "hypothesis_id": "CRC-03",
+      "name": "Transcranial / deep-tissue 810 nm PBM modulating mitochondrial ATP in shallow cortex",
+      "evidence_level": "HYPOTHESIS - preclinical + small human pilot studies; optical attenuation limits depth",
+      "rationale": "810 nm penetrates deeper than 670 nm (~4.6 mm 1/e), reaching superficial cortex at low fluence; clinical benefit remains under study.",
+      "is_control": false,
+      "vec16": [
+        0.72,
+        0.55,
+        0.55,
+        0.6,
+        0.7,
+        0.82,
+        0.75,
+        0.45,
+        0.15,
+        0.5,
+        0.6,
+        0.9,
+        0.8,
+        0.92,
+        0.45,
+        0.8
+      ],
+      "obs4": [
+        0.4,
+        0.25,
+        0.3,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          11,
+          12,
+          13
+        ],
+        "config_index_of_1820": 1600,
+        "bitmask": 14368
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 6.383482,
+        "evidence_norm": 7.461569,
+        "obstruction_norm": 1.078088,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 3
+    },
+    {
+      "hypothesis_id": "CRC-04",
+      "name": "Time-division passive bio-magnetic sensing + calibrated PBM/electrical stimulation in vitro",
+      "evidence_level": "HYPOTHESIS - testable bench engineering concept (requires separation of read/write)",
+      "rationale": "Measuring cell-monolayer/organoid ATP and V_mem (via voltage-sensitive dyes) under controlled 670/810 nm light and DC/pulsed fields is clean, falsifiable bench science.",
+      "is_control": false,
+      "vec16": [
+        0.75,
+        0.8,
+        0.75,
+        0.75,
+        0.55,
+        0.6,
+        0.2,
+        0.0,
+        0.0,
+        0.25,
+        0.78,
+        0.8,
+        0.7,
+        0.94,
+        0.3,
+        0.5
+      ],
+      "obs4": [
+        0.15,
+        0.2,
+        0.55,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          10,
+          11,
+          13
+        ],
+        "config_index_of_1820": 800,
+        "bitmask": 11266
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 5.030339,
+        "evidence_norm": 6.288107,
+        "obstruction_norm": 1.257769,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 4
+    },
+    {
+      "hypothesis_id": "CRC-C1",
+      "name": "Simultaneous SQUID mapping + active phase-conjugate RF emitters in one chamber",
+      "evidence_level": "REJECTED - 6-10 order-of-magnitude dynamic-range clash saturates/quenches SQUIDs",
+      "rationale": "SQUIDs operate at fT-pT in shielded rooms; active uT-mT RF transmission destroys flux lock unless strictly separated.",
+      "is_control": true,
+      "vec16": [
+        0.15,
+        0.1,
+        0.05,
+        0.1,
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.1,
+        0.05,
+        0.1,
+        0.0,
+        0.0
+      ],
+      "obs4": [
+        1.0,
+        0.95,
+        1.0,
+        0.95
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          3,
+          10
+        ],
+        "config_index_of_1820": 19,
+        "bitmask": 1035
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -12.942552,
+        "evidence_norm": 0.080061,
+        "obstruction_norm": 13.022613,
+        "regime": "OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 5
+    },
+    {
+      "hypothesis_id": "CRC-C2",
+      "name": "670 nm light + conjugate RF drives >400% whole-body ATP surge and >200% V_mem reversal in 60 min",
+      "evidence_level": "REJECTED - 670 nm depth is ~2.3 mm; >200% V_mem reversal is physiologically ill-posed/toxic",
+      "rationale": "External 670 nm cannot illuminate deep organs (~0.02% at 2 cm), and healthy cells cannot safely sustain a 4x ATP surge or 200% membrane potential inversion.",
+      "is_control": true,
+      "vec16": [
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.05,
+        0.0,
+        0.0
+      ],
+      "obs4": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.677498,
+        "evidence_norm": 0.012502,
+        "obstruction_norm": 13.69,
+        "regime": "OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 6
+    }
+  ],
+  "first_principles_physics": {
+    "optical_penetration": [
+      {
+        "wavelength_nm": 670,
+        "note": "Red PBM (cytochrome c oxidase band)",
+        "mu_eff_per_mm": 0.4299,
+        "penetration_1e_mm": 2.33,
+        "fraction_remaining_at_2cm": 0.0001845
+      },
+      {
+        "wavelength_nm": 810,
+        "note": "NIR optical window (deeper tissue penetration)",
+        "mu_eff_per_mm": 0.2137,
+        "penetration_1e_mm": 4.68,
+        "fraction_remaining_at_2cm": 0.01392
+      },
+      {
+        "wavelength_nm": 1064,
+        "note": "NIR-II",
+        "mu_eff_per_mm": 0.2218,
+        "penetration_1e_mm": 4.51,
+        "fraction_remaining_at_2cm": 0.01184
+      }
+    ],
+    "squid_vs_rf_compatibility": {
+      "typical_brain_heart_field_T": "1e-13 to 1e-10 T (fT to pT)",
+      "active_therapeutic_rf_field_T": "1e-6 to 1e-3 T (uT to mT)",
+      "dynamic_range_clash_orders_of_magnitude": "6 to 10 orders of magnitude",
+      "interpretation": "Superconducting SQUIDs require magnetically shielded rooms and saturate or lose flux lock under active RF transmission; simultaneous read-write in one chamber requires strict time-division gating and shielding, not continuous co-operation."
+    },
+    "key_finding": "670 nm light has a ~2.3 mm 1/e penetration depth (only ~0.02% reaches 2 cm depth), so external 670 nm LEDs/diodes reach superficial tissues, not deep organs. Claimed >400% ATP surge and '>200% V_mem reversal in 60 min' are unmeasured and physiologically ill-posed."
+  },
+  "literature_to_verify": [
+    "Zadik et al., MASCC/ISOO clinical practice guidelines for photobiomodulation in cancer-therapy oral mucositis, Support. Care Cancer 27, 3969-3983 (2019).",
+    "Jacques, 'Optical properties of biological tissues: a review', Phys. Med. Biol. 58, R37-R61 (2013).",
+    "Hamblin, 'Mechanisms and mitochondrial redox signaling in photobiomodulation', Photochem. Photobiol. 94(2), 199-212 (2018).",
+    "FDA-cleared indications for Hyperbaric Oxygen Therapy (HBOT)."
+  ],
+  "master_sha256": "15e01c21f7486906b2311c312e6e2f04019d887d3272e3de8cb4e1d9c2646be2"
+}

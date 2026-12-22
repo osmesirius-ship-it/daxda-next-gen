@@ -1,0 +1,392 @@
+Egyptian Oracle Story Board
+Updated 01/31/11 –Jeffrey Jacobson, jeff@publicvr
+See  HYPERLINK "http://publicvr.org/html/pro_oracle.html" http://publicvr.org/html/pro_oracle.html for a full explanation of the project. 
+See  HYPERLINK "http://egyptianoracle.wikispaces.com/" http://egyptianoracle.wikispaces.com/ for the application and the source code.
+Definitions:
+Storyboard – this document.
+Priest –  high priest of the temple, the star of the show.  He is distinguished from the other priests by wearing a leopard skin over one shoulder.  Otherwise, he wears the same long pleated kilt and sandals as the others.
+Live Actor – a human in the role of lower-ranking priest.  We have a female actor, so she will be the lead musician in the temple. A bit of a back story in case of a question.
+Boat – A ceremonial boat, carried by eight priests.  The boat bears a shrine containing the divine image of the God. The whole thing (shrine, quote, and priests) functions as a single puppet, also under the puppeteer’s control.
+Temple – the Virtual Egyptian temple, which exists in a virtual space. 
+Screen – the main projection screen or surface.  We project the temple onto it with the digital projector  driven by PC. 
+Virtual Camera – the point in vitual space  witch serves as the “eye” of the audience.   It determines what view of the temple is shown on screen.
+Mixed Reality Space – The virtual space of the temple and the priest added to the physical space of the live actor and the audience. The screen is the inteface between them.
+Scene –  much the same as in a standard play:  A particular  arrangement of the priests, boat, audience, and live actor in the mixed reality space.
+Event – a major action,which must be pre-scripted. For example, focusing the Virtual Camera on the offering table in the Festival Hall. Part of Scene 3. 
+Scene Transition – an entirely pre-scripted movement of everything, bringing everyone into position for the next scene.
+
+
+This storyboard  describes:
+the rote (required) dialogues for the Egyptian Oracle performance
+frames the improvisational elements
+names informational resources needed for the improvisation
+names of needed resources such as animations and props in each scene 
+locations of the actors, puppets, audience members, and the virtual camera in the space. 
+the track or course of the priest, boat, and virtual camera during each scene change. 
+Priest dialogue is in green, Live Actor dialogue is in blue.  Directives to ourselves and editorial comments are red. Things they are supposed to paraprhase, rather than say verbatim, are in italics.
+Big Facts
+The software keeps all scene transitions and events in an  ordered list. The narrative (below) describes their sequence. When the puppeteer presses the “forward” button on his controller or computer keyboard, the next event or transition happens. When he presses the “backward” button, the previous one occurs.  We expect to go backward during rehearsals, but not performances. 
+We will have one performance each at Puppet Showplace theater, AXIOM Gallery,  Boston College, the Carnegie Museum of Natural History (CMNH), and York University. CMNH and York have their own actors and puppeteers.
+We have an alternative “mode” in mind for the live actor.  He or she can be a modern-day person, like a tour guide or an educator. This would change the dialogue and interaction High Priest, somewhat. Probably the CMNH performances would be the best venue.
+Floorplan of the Temple
+
+Narrative Bits
+Maps and Other Spatial Information
+Resources 
+Scene 0:  Outside the Theater Proper (e.g. lobby)
+
+Depict audience members as Egyptian townsfolk. Give them something to hold and/or do to reinforce the idea:
+Hand out role cards and explain how they work (separate sheet)
+Give the “current mayor” his/her mark of office.
+Give the priest cards to three males, musician cards to thee females.
+Hand out other gifts or props. Nothing fake for Children 4th-6th grade.
+
+Have a big poster out front, in the lobby area, which gives context. Possibly have a live person facilitating, answering questions.
+399 BC, festival of the New Year.
+The temple is the cultural and economic heart of the town.
+
+
+After setup is complete, the temple is left in 
+this view during scenes 0 and 1:
+
+
+Role Cards
+(see RoleCards.doc)
+
+Mark of office for new mayor, a garland of flowers. 
+
+Big Poster
+Use image from the Digital Egypt for Universities site of the temple of Set physically dominating its town. 
+Scene 1:  Pylon 
+
+Live Actor:   Hello everyone, and welcome to the Temple of Horus! My name is Artemeis, and I am the chief musician of the temple.  It is our custom as Egyptians to greet each other by raising both hands in the air, like this. Let's all give it a try! Both hands in the air, like this.  It is just like     a hand shake or a bow. Today, I will be your guide through the temple, because it is a very special day! Does anyone know what special day it is today? Well! I am very excited, because  today we are celebrating the New Year, my absolute most favorite holiday of all time! Who else thinks that it is fun to celebrate the New Year? Awesome! What are some other holidays that people like to celebrate?  These are all wonderful celebrations!  But remember, we are here  today to celebrate the New Year.  This is also a time when we celebrate the generosity of the gods, and the rising of the Nile to water our crops.
+
+Ad-lib with audience to get them talking about holidays, focus on community/family gathering - make community/family stronger.
+
+Live Actor:   I think it is a little awkward to start with this (At the temple of Horus, as part of the New year festivities, the priests will bring the god out on his boat from the sanctuary.  They ask that the spirit of the god live in the boat ) We all know that Horus is the god kingship, who gives our king, Paraoh ,the power to rule.  Horus is also the god of the sky,  and his form is the Hawk. Let's take a look at the very large front of the temple, called the pylon.  Everyone say, “Pylon”.  It is gigantic and colorfully decorated with perfect images and embellishments.  Over  there is  Horus, you can tell that it's him because his head  is in the shape of a hawk.  And who do you think this is? (gesture to Pharaoh) Yes, that's right! It's Pharaoh! These images on the temple tell a story, what do you think is happening in this story? Here, Horus grants Pharaoh the power and authority to defeat the enemies of egypt.  This power is represented by a sword.  What are some other things that look interesting?
+
+Live Actor Improv With Audience:  
+(Use some of the presenter/audience interaction from existing tours at the museum to set up expectation for participation by audience. The most likely points of interest are flag poles, pharaoh smiting scene, and hawk statues )
+
+For example:  Pharaoh smites the enemies of Egypt, overcoming the forces of Chaos. The celebration of the new year is about the same thing, restarting time itself. 
+
+
+
+
+
+
+ 
+Ambient sounds for the temple exterior.
+Transition from Scene 1 to Scene 2:  
+Live Actor: Alright! Now, who is ready to go into the courtyard of the temple? Here we go! 
+The puppeteer presses the key which advances the scene/event. 
+
+
+A simple transition. The Virtual Camera moves forward, through the  main gate, stopping just past it, revealing the courtyard.  
+
+Sound transitions from temple exterior to courtyard.
+Scene 2:  Courtyard
+
+Live Actor:  Here is the courtyard of the temple of Horus.  It is a wide open space.  And look, there is no roof over head! The open sky over the courtyard reminds us of the connection between heaven and earth.  People come here in large crowds for religious celebrations and rituals.  Everyone comes to these events dressed in the same, simple clothes to show that they are humble before the gods.  What do you like to do/have when you celebrate something fun but important? Where do people gather  together to celebrate? What kind of activities do you do together to celebrate? (Food, drink, music, etc..)
+
+Live Actor Improv With Audience:  
+Converse with the audience on food, drink, games, music, entertainment, etc.
+
+Live Actor Improv:   Since we are all here today to celebrate together, let's give a round of applause like Egyptians do!  First, raise one fist in the air like this, now raise the other, and then pound on your chest like this! Let's try that one more time, all together.  Right arm up! Left arm up! Now let's celebrate! (pounds chest) Now every time we see something or someone important, we celebrate together in this way.
+
+
+
+ 
+? Should we pass around candy or something?  For child audiences, there could be liability issues. Inclined not to.
+
+Ambient sounds and music for the Courtyard. 
+
+Transition from Scene 2 to Scene 3: 
+Live Actor: (quietly - sharing a secret)
+O.K. So now let us leave the bright sunny and hot courtyard to enter the cool and quiet Festival Hall.  It is a hall full of columns.
+puppeteer presses the key which advances the scene/event. 
+
+
+A simple transition. The Virtual Camera moves forward, through the  main gate, stopping just past it, revealing the courtyard.  
+
+
+Traveling sound/music.  Area to area blending 
+
+
+Scene 3:   Festival Hall: 
+
+Live Actor:   The Festival Hall is the most sacred space that Egyptian citizens who are other than priests or Pharaoh would see, and Important things are done here.  Let’s take a look.
+
+Puppeteer presses a button which causes the view to focus on the offering table with the Hyun’s kneeling statue behind it. 
+
+Each one of these offering tables is a shrine to a family’s ancestors.  People bring food and gifts to the shrine.
+
+Live Actor:   “What food and gifts do you see at this shrine here”
+(draw out answers of eggs, fish, wine etc and comment on what a great meal for ancestor in afterlife)  
+
+Live Actor Improv:   Refer to the benefits of sharing offerings with the gods instead of relying on your descendants. See background information, below.
+ 
+
+
+
+
+
+We arranged a set of offerings that should be easy to “read.”  This needs review. See screenshots.
+
+Note that scenes 3 and 4 both take place in the Festival Hall.
+
+Ambient sound and music for the Festival Hall.
+Background info on the Family Shrine (Stelae) Offerings:  The son or the eldest child of a wealthy family would officiate at the parent’s funeral, and set up a foundation to supply the offerings to the family shrine in perpetuity. The offerings were redistributed to the people after being placed in/at the shrine. Unfortunately, private tombs where often despoiled.
+
+Having a statue or Stela in a temple was much safer, guaranteeing offerings would keep coming so long as the temple and the family’s  foundation lasted. In this case, the spirit becomes a client of the god, and the family offerings were distributed to everyone working in/on the god’s estate. People would remember the person’s name and repeat it. There would be extra special offerings to the family shrines and to the god of the  temple on a festival day.  (This may be cut.)
+
+Optional (Use only if you need to stall for time.) The story written here on this wall is about a great engineer who lived generations ago. The canals he planned even worked in years the Nile was very low and kept the fields watered and the people fed. His descendants bring offerings here on festival days.
+
+
+Transition, Scene 3 to Scene 4:   Festival Hall
+
+Live Actor:  Oh, there is a very interesting story that I wanted to tell you! One day...
+Actor is interrupted by processional music from the sanctuary.
+
+The audience view point swings to one side, until it is perpendicular to the axis of the temple.  At the same time the procession (the boat and the priest) move into the position shown.  The priest is careful never to turn his back on the divine image of the god in the ceremonial boat.  
+
+Live Actor:  Here is our leader, the chief priest Petiese. He takes care of the temple and is in charge of the other priests.  Pharaoh  himself appointed Petiese to the regional council, so he is a very important guy.(pause) The spirit of the great god, Horus, is on that  boat, right there.  I can hardly believe it! Let's greet the Chief Priest, Petiese, and the spirit of Horus with a round of Egyptian applause.  Do you remember how to do that? Right fist up in the air, left fist in the air! Now applause! (pounds chest) Should there be a better description about what is about the happen here?  Horus will now address the needs of the town. 
+
+As the procession enters, chief priest recites part of “the Wisdom of Ani”. http://forum.publicvr.info/viewtopic.php?p=927#p927 
+
+Chief Priest:
+Do not raise your voice in the house of god, He abhors shouting;
+Pray by yourself with a loving heart, Whose every word is hidden. 
+He will grant your needs, 
+He will hear your words, 
+He will accept your offerings. 
+Offer to your god, (CUT)
+Beware of offending him. (CUT)
+Do not question his images, (CUT)
+Do not accost him when he appears. 
+Do not jostle him in order to carry him, Do not disturb the oracles 
+Be careful, help to protect him, 
+Let your eye watch out for his wrath, And kiss the ground in his name. 
+He gives power in a million forms, (CUT)
+He who magnifies him is magnified. (CUT)
+
+
+
+
+Audience viewpoint move
+Boat moves forward.
+Priest moves forward
+Priest turns to face audience
+
+Ambient sound and music for the Festival Hall.
+
+Music for the procession and transition.
+
+
+Scene 4:
+
+Live Actor to the High Priest:  O Honored Servant of the God, what great matters will be brought before  Horus, on this great festival day?
+
+High Priest:  “The town mayor served honorably for a long time, and has now has decided to step down. Let him come forward to receive your thanks.”
+
+Live Actor  The mayor is here today! Will he please stand and receive thanks from the community! Everyone, right fist up, now left! And applause!  helps the audience member with Mayor’s Mark of Office (garland of flowers) and the “Retiring Mayor” come forth, and leads the audience in Egyptian style applause.  
+High Priest: “Now the time has come for a new mayor to be chosen. Will the candidates place their resumes before Horus!”  
+Live Actor Facilitates:  Who here wishes to be the new Mayor? If you have brought your resume, a card that looks like...please come forward.    Place your resumes before Horus, and stand over here to await his decision. Choose three audience members to put their role cards at three specific locations at the front of the stage (“Strike Points”).
+
+High Priest: (explains how it is the god's decision who the next mayor will be, and how we know who Horus has chosen)
+
+Live Actor: We will know when Horus has made his decision, because the boat will dip and point to the new mayor of the town.
+
+The Boat:  Picks a resume by moving to it and pointing down at it.  
+
+Chief Priest:  Horus has chosen you for a great honor!  You are now responsible for the welfare of the people. Let us all celebrate.
+
+Live Actor Facilitates:  Congratulations to the new Mayor of the town, what is your name? Let us celebrate our new mayor, Joe Smith! Egyptian style audience applause. The outgoing Mayor hands the garland of flowers to the incoming one. Everyone puts one hand in the air and beats their chest with the other.  
+
+High Priest:  “In addition to the change in the town’s leadership, members of our community will now receive a great honor.  Will all of the young acolytes and musicians please stand. 
+
+Live Actor:  Now, where are the priests and musicians who have important business before the great Horus? Please stand!  Horus will now determine if you are ready and worthy of a promotion.  Live actor chooses one of the standing audience members to come forward. 
+
+High Priest (priest of audience member is male, musician if female)
+The spirit of the god is in the sacred boat. O’ mighty Horus, do you approve this young priest/musician to rise higher in your service?
+
+The god approves very vigorously. 
+
+High Priest: “Congratulations!  You are now a senior priest/musician.  Live Actor conducts him back to his seat. 
+
+Live Actor: How exciting! Let's congratulate the priests and musicians with Egyptian applause! Right arm up!<We have a similar transaction to promote a female musician.>
+
+
+ADD STRIKE POINTS
+
+
+Role cards for:
+    oncoming mayor
+    outgoing mayor
+    musician
+    promoted priest
+    
+Three strike points on the stage.
+
+Animation for boat choosing one strike point. 
+
+The mark of mayoral office, a garland of flowers. 
+
+Special music for the god approving of something.
+
+
+Transition From Scene 4 to Scene 5:
+
+High Priest:  Now we will move to the courtyard where another crucial public matter awaits us.”
+
+The priest and boat move to the courtyard, turning leftward
+
+The audience viewpoint follows, then swings around to face the shrine.
+
+Live Actor: Alright everybody, lets follow the High Priest into the court yard.  This is so exciting, I love the festival of the New year! 
+
+
+
+
+
+Scene 5: 
+
+High Priest:  “Who has an audience before Horus?”
+
+Live Actor:  Well, I believe that there are two neighbors here today who have been fighter over the same thing for a long time.  Both of their houses share a common wall, and now there is a great big whole in that wall!   Neither of the neighbors thinks it's their job to fix it! Today, Horus will decide who will be the one to fix the wall.  Can the two neighbors who are here please come forward so we can settle this dispute. The Live Actor herds two people to the two most widely separated strike points. A single person represents each side, with their family/supporters in the crowds. 
+
+Chief Priest (to everyone):  “The common wall between two houses has collapsed. Both occupants claim the other didn’t maintain it and is thus responsible for repairing it.”
+ (to one person) 
+“What do you have to say?”
+(wait, if no answer) 
+“Did you keep your side of the wall in good repair?”
+(to other person) adlib something similar based on previous answer
+(to Horus) “Great Horus, we await your decision.”
+
+Live Actor: We will know who Horus thinks is the responsible one, because the boat will point to them.
+
+The boat chooses a person by moving or pointing towards him or her. The live actor emphasizes the action of the boat. 
+
+High Priest: “The great god Horus has ruled the you will repair the wall. and pay damages. Everyone in the community will check their walls for weakness or damage.  By the divine principle of MAAT, the harmony of all things, we must each and follow the law and contribute to the community.”
+
+Live Actor:  Next, we have a very serious matter to figure out.  Someone here has been  accused of stealing water from their neighbor to water their own crops! This is a very serious crime in a desert nation!  He who steals water, steals life. Who has a card with the water symbol on it?. 
+
+High Priest: “Let the accused up!  What do you have to say?”
+
+Live Actor: Is is true? Did you steal water from your neighbor for your own crops?
+
+High Priest:  Does Horus agree with the statement?  Did the accused steal the water? 
+Boat answers yes
+
+Live Actor: Oh, no! Since this is such a serious matter, could we ask Horus again?
+High Priest:  As this is of the greatest importance, we ask for confirmation!  Is the accused innocent?
+Boat answers no
+High Priest:  And with a divided answer, we request a final judgment!  Did the accused speak truthfully of their innocence?
+Boat answers yes
+
+High Priest:  Horus has vindicated you!  Go in peace, knowing that the gods see you for the good citizen you are. We honor you Horus, thank you for your wisdom, we will look elsewhere for the criminal who so endangers our society…….
+
+
+
+
+
+
+
+We will have the audience move first, sometimes, then the boat+priest. Or vice versa.  We’ll change it around.
+
+
+
+Transition Scene 5 to 6:
+
+High Priest:  Let us now leave these dire matters behind us and go meet the people.
+
+
+
+
+Scene 6:
+
+Live Actor:  “Horus will sometimes answer personal questions, about important matters such as marriage, children, or career.  You see, I would like to ask one thing first:  O’ Pediase, my teacher and mentor, please ask the god if Bakennefi (Ba-ken-nefee) will ever marry me?”  
+
+High Priest Ad-Lib:  <Chuckle, maybe banter.> O’ great Horus, will Bakennefi and Artemedis ever marry?
+
+Horus will reply with “yes” or “no” by moving the boat.
+
+Live Actor Ad-Lib (to the audience): Now we can ask Horus any question that we want! Is there anyone else here who would like to ask a question? Maybe there is something that you are having a hard time making a decision about?  Encourage the audience to ask questions important to them.  Give some examples, like whether to take Latin or French next year.  (Talk to the teacher and find out what questions the kids are likely to.)  e.g. Take that job?  Buy that house? Root for that sports team?  High Priest Ad-Lib:  Pose the questions in yes/no form to Horus.
+
+High Priest:  “Now is the time for blessings! Does anyone wish to approach Horus?”
+
+Live Actor: Who wants to be blessed by the god? Great, then stand up to receive your blessing!
+
+Audience member in the role of a parent (set up in advance by the Live Actor):  “I would request a blessing for my child.”
+
+-BASKET OH BLESSINGS? So everyone who wants one has it?
+
+High Priest (reads a blessing written on a piece of paper held by the live actor):  “Make the bread sweet, the water sweet, protect this child against wrath of gods and all evil magic.  Life prosperity and health through great and goodly old age.”
+
+The live actor folds the paper, puts it into a locket, and gives it to the child.  If there are no adults in the audience, a doll will do.
+
+Chief Priest:  “Now Horus will choose a young lady to play the part of Isis in the festival of the Resurrection of Osiris, next season. This is a play, you are acting the parts of gods…  We need someone who is smart, etc., etc. 
+
+Live Actor: How exciting! I this is my most favorite part of the ceremony of all! Last year, I had the honor of playing the part of Isis in the festival play.  Where my single ladies at? All the single ladies, put your hands up! Horus will not choose one of you to play the part of Isis in the resurrection play!
+
+The boat chooses someone by moving towards them.  The live actor will have to disambiguate. 
+
+Chief Priest:  “Now Horus will return to the inner sanctuary. We are a stronger community in the eyes of the god, we are in harmony, which is MAAT, balance and harmony in all things.” 
+Boat retreats to inner sanctuary.
+
+Live Actor:  Now that this part of the ceremony is over,  It is our sacred duty to show our gratitude by celebrating! So, let's  Eat!  Dance!  Play and Sing! 
+
+
+Paper and locket for baby/child
+
+We want to have the priest hand the paper through the fourth wall to the live actor, but we may not have time to put that in.  
+Notes
+We should probably have fewer vignettes (e.g. a promotion, a fortune told) so we can spend more time with the remaining ones.
+Ask for funding for an incense burner for the priest to carry.
+We probably have to elaborate the interactions a bit, and cut a few.
+We want a lot cards.
+Possibly hand out replicas of Walton Hall objects and other transitional objects.
+Plastic fruit
+Pita bread
+Baskets
+Simple mallets
+Eggs 
+We could hand out prizes for participation.  For example, the museum makes scarab beetles as a prize.
+Hand them out as rewards for interactions.
+We can get cheap foamy stickers for all sorts of Egyptian stuff.
+Alternative for Scene 6:  Have a general session for blessings for all sorts of things, like players of the local sports team.
+We will definitely film the performance for later evaluation.  
+Some aspects of performance could be done on the web. We should think about proposing an online version of Egyptian Oracle, perhaps one we could do in second life or some other online virtual environment.
+We have to put together a package of information for the performance giving background on the Egyptian Oracle, Egyptian life, and the Temple.   The  my vector in the puppeteer will study’s materials to give them  some ability to answer questions from the crowd. We have a lot of experience with this already at the Carnegie Museum.
+We should give the teachers something they can take away. At the very least, we could give them a copy of the actors information packet.
+The priests didn’t eat beans to keep the farting down. Maybe mention it at the very end of the scene or the show
+
+
+
+
+
+
+
+
+
+© PublicVR 2011			Use is subject to the End User License Agreement distributed with the software.
+
+
+
+
+
+
+
+PAGE  
+
+
+PAGE  2
+
+
+
+
+
+ PAGE 1
+
+
+

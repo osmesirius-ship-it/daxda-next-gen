@@ -1,0 +1,735 @@
+{
+  "engine": "DAXDA Dexter (886-Ops / NicoleProtocolGate) + Cl(16,4) Agent Engine + Cl(7,0) V13 \u2014 8-Planet Solar System Audit",
+  "subject": "True Cosmic Geometric Representation of the Other 8 Planets (Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto)",
+  "timestamp_utc": "2026-12-14T06:15:07.009280+00:00",
+  "execution_time_s": 0.0248,
+  "summary": {
+    "planets_evaluated": 8,
+    "planets_confirmed_Q_ge_12": "8/8",
+    "cl16_4_controls_rejected": "3/3",
+    "dexter_aog1_controls_blocked": "3/3",
+    "all_gates_consistent": true
+  },
+  "ranked_results": [
+    {
+      "id": "SOL-04",
+      "name": "Jupiter",
+      "class": "Gas Giant",
+      "is_control": false,
+      "geometric_signature": "Pronouncedly oblate gas giant (4,638 km equatorial bulge, J2 = 0.0147) dominating interplanetary space with a colossal rotation-driven magnetodisk (standoff 50-100 R_J, magnetotail >650 million km past Saturn's orbit), a 50.6M km Hill lobe, and a 2.82 m Schwarzschild curvature well.",
+      "invariants": {
+        "geodesy": {
+          "equatorial_radius_km": 71492.0,
+          "polar_radius_km": 66854.0,
+          "equatorial_bulge_km": 4638.0,
+          "flattening_f": 0.06487,
+          "obliquity_deg": 3.13,
+          "ring_extent_Rp": 3.1
+        },
+        "magnetosphere": {
+          "type": "Colossal Rotation-Dominated Magnetodisk & Io Plasma Torus (Tail Past Saturn)",
+          "dayside_standoff_Rp": 75.0,
+          "tail_length_Rp": 9100.0,
+          "dipole_tilt_deg": 9.6,
+          "dipole_offset_Rp": 0.12
+        },
+        "gravity_and_gr": {
+          "hill_sphere_mean_km": 53152614.5,
+          "hill_sphere_perihelion_km": 50553451.7,
+          "hill_sphere_mean_Rp": 759.91,
+          "schwarzschild_radius_mm": 2819.1635,
+          "surface_potential_phi_over_c2": 2.0152e-08,
+          "surface_grav_time_dilation_ms_yr": 635.9623,
+          "kerr_spin_parameter_a_m": 728.9297
+        },
+        "spacetime_4d_helix": {
+          "orbital_velocity_kms": 13.068,
+          "cmb_drift_kms": 369.82,
+          "helical_pitch_per_orbit_AU": 925.39,
+          "helical_pitch_angle_deg": 87.976,
+          "frenet_curvature_kappa_inv_m": 1.6018e-15,
+          "frenet_torsion_tau_inv_m": 4.533e-14,
+          "torsion_to_curvature_ratio": 28.299
+        },
+        "tesseract_envelope_H_levels": {
+          "solid_body_H": 0,
+          "dayside_magnetopause_H": 6,
+          "hill_sphere_H": 9
+        }
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "config_index_of_1820": 91,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 16.11631,
+        "spacelike_positive_norm": 16.11631,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_PLANETARY_GEOMETRY (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='b2a9fcdb5ae93712ed08a52fd02119467aae4b8d2a9c75320af16600d8831d76', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='7ed4a1ad6aa79ac0e72bde04e8fbf875e27784cfc3c963628af96f3967020a8c', publication_permitted=True), classifier_latency_ms=0.039522070437669754, gate_latency_ms=0.02537097316235304, total_latency_ms=0.08088897448033094, dual_sha3_512_seal='8c3abc7ea304d7ad1eb386741f32a162a9915ba26a6128fc74103cf76374e98f4a6c984444b13d9e5b0888b1a2e5524ffac1c775d1887c257660b96626935ecd', pqc_signature=None)"
+      },
+      "rank": 1
+    },
+    {
+      "id": "SOL-05",
+      "name": "Saturn",
+      "class": "Gas Giant",
+      "is_control": false,
+      "geometric_signature": "Most oblate planet in the Solar System (f = 0.098, 5,904 km equatorial bulge) bisected by a razor-thin (~10 m thick) equatorial ring disk (main rings to 2.3 R_S, Phoebe ring to ~270 R_S) inside a uniquely axisymmetric magnetosphere (<0.06 deg dipole tilt) and 61.7M km Hill sphere.",
+      "invariants": {
+        "geodesy": {
+          "equatorial_radius_km": 60268.0,
+          "polar_radius_km": 54364.0,
+          "equatorial_bulge_km": 5904.0,
+          "flattening_f": 0.09796,
+          "obliquity_deg": 26.73,
+          "ring_extent_Rp": 2.3
+        },
+        "magnetosphere": {
+          "type": "Uniquely Axisymmetric Dipole (<0.06 deg Tilt) + Enceladus Neutral/Plasma Torus",
+          "dayside_standoff_Rp": 22.0,
+          "tail_length_Rp": 1200.0,
+          "dipole_tilt_deg": 0.06,
+          "dipole_offset_Rp": 0.04
+        },
+        "gravity_and_gr": {
+          "hill_sphere_mean_km": 65473377.8,
+          "hill_sphere_perihelion_km": 61774132.0,
+          "hill_sphere_mean_Rp": 1123.04,
+          "schwarzschild_radius_mm": 844.1168,
+          "surface_potential_phi_over_c2": 7.2394e-09,
+          "surface_grav_time_dilation_ms_yr": 228.4588,
+          "kerr_spin_parameter_a_m": 389.9589
+        },
+        "spacetime_4d_helix": {
+          "orbital_velocity_kms": 9.689,
+          "cmb_drift_kms": 369.82,
+          "helical_pitch_per_orbit_AU": 2298.04,
+          "helical_pitch_angle_deg": 88.499,
+          "frenet_curvature_kappa_inv_m": 4.7853e-16,
+          "frenet_torsion_tau_inv_m": 1.8264e-14,
+          "torsion_to_curvature_ratio": 38.168
+        },
+        "tesseract_envelope_H_levels": {
+          "solid_body_H": 0,
+          "dayside_magnetopause_H": 4,
+          "hill_sphere_H": 10
+        }
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          5,
+          9
+        ],
+        "config_index_of_1820": 117,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 16.07631,
+        "spacelike_positive_norm": 16.07631,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_PLANETARY_GEOMETRY (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='80515b454c10f8c16a6fbe36ac2dcb2a3b3ef1859ab0f15c4abee32976e09d34', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='03620e31771bc126de26d4671d88c96327ae0f4375d559bd6dfb380b8f699ca2', publication_permitted=True), classifier_latency_ms=0.03890693187713623, gate_latency_ms=0.024838955141603947, total_latency_ms=0.07840304169803858, dual_sha3_512_seal='76c0e76859b499cfd224a83e084d236278b33e7aa933e5cb09bf9c50b33d3aca8bdc13b95ab8daf09e22432567dd98175674202c844e7df0583c6602235e50e1', pqc_signature=None)"
+      },
+      "rank": 2
+    },
+    {
+      "id": "SOL-01",
+      "name": "Mercury",
+      "class": "Terrestrial Planet",
+      "is_control": false,
+      "geometric_signature": "Nearly spherical dense iron-core world inside a tiny, solar-wind-crushed magnetosphere (standoff 1.45 R_M) trailing a >1,000 R_M sodium exospheric comet tail, tracing the tightest, fastest (47.36 km/s), most relativistically precessing (43\"/cy) 4D helix in the Solar System.",
+      "invariants": {
+        "geodesy": {
+          "equatorial_radius_km": 2439.7,
+          "polar_radius_km": 2437.5,
+          "equatorial_bulge_km": 2.196,
+          "flattening_f": 0.0009,
+          "obliquity_deg": 0.034,
+          "ring_extent_Rp": 0.0
+        },
+        "magnetosphere": {
+          "type": "Ultra-Compressed Miniature Intrinsic Dipole + Sodium Exospheric Comet Tail",
+          "dayside_standoff_Rp": 1.45,
+          "tail_length_Rp": 1000.0,
+          "dipole_tilt_deg": 0.8,
+          "dipole_offset_Rp": 0.2
+        },
+        "gravity_and_gr": {
+          "hill_sphere_mean_km": 220674.7,
+          "hill_sphere_perihelion_km": 175297.3,
+          "hill_sphere_mean_Rp": 90.48,
+          "schwarzschild_radius_mm": 0.4903,
+          "surface_potential_phi_over_c2": 1.0051e-10,
+          "surface_grav_time_dilation_ms_yr": 3.1719,
+          "kerr_spin_parameter_a_m": 0.0085
+        },
+        "spacetime_4d_helix": {
+          "orbital_velocity_kms": 47.872,
+          "cmb_drift_kms": 369.82,
+          "helical_pitch_per_orbit_AU": 18.79,
+          "helical_pitch_angle_deg": 82.624,
+          "frenet_curvature_kappa_inv_m": 2.8459e-13,
+          "frenet_torsion_tau_inv_m": 2.1985e-12,
+          "torsion_to_curvature_ratio": 7.725
+        },
+        "tesseract_envelope_H_levels": {
+          "solid_body_H": 0,
+          "dayside_magnetopause_H": 0,
+          "hill_sphere_H": 6
+        }
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          6,
+          8,
+          9,
+          13
+        ],
+        "config_index_of_1820": 1641,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.78501,
+        "spacelike_positive_norm": 15.78501,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_PLANETARY_GEOMETRY (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='e36bd03a65f7319404a18924fe73349a79f188cc48994b96e05f1cbb74db18ff', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='6c279f49dfd7f87c1cec3a82cf472aea4b50e4b7a7326f4b5a65475704b5cc77', publication_permitted=True), classifier_latency_ms=0.06359897088259459, gate_latency_ms=0.15837291721254587, total_latency_ms=0.27557392604649067, dual_sha3_512_seal='0557f5badd3f21cf65e301befb93b4bf808bfd2a94c6759cecc6e7f8e23ade26bc7ad3798fd0799da38b0dd6391a64a3459cb964f1a8194e87bff8c1b8f5a2a9', pqc_signature=None)"
+      },
+      "rank": 3
+    },
+    {
+      "id": "SOL-02",
+      "name": "Venus",
+      "class": "Terrestrial Planet",
+      "is_control": false,
+      "geometric_signature": "Nearly exact retrograde sphere (f ~ 0) shrouded in a high-albedo (0.77) super-rotating CO2/H2SO4 cloud shell; lacking an intrinsic dynamo, it presents a tight induced ionopause magnetic drape (1.2 R_V) and comet-like plasma wake along a 35.0 km/s 4D helical worldtube.",
+      "invariants": {
+        "geodesy": {
+          "equatorial_radius_km": 6051.8,
+          "polar_radius_km": 6051.8,
+          "equatorial_bulge_km": 0.0,
+          "flattening_f": 1e-05,
+          "obliquity_deg": 177.36,
+          "ring_extent_Rp": 0.0
+        },
+        "magnetosphere": {
+          "type": "No Intrinsic Dipole \u2014 Solar-Wind Induced Ionopause Drape & Draped Magnetotail",
+          "dayside_standoff_Rp": 1.2,
+          "tail_length_Rp": 150.0,
+          "dipole_tilt_deg": null,
+          "dipole_offset_Rp": null
+        },
+        "gravity_and_gr": {
+          "hill_sphere_mean_km": 1011156.3,
+          "hill_sphere_perihelion_km": 1004308.8,
+          "hill_sphere_mean_Rp": 167.08,
+          "schwarzschild_radius_mm": 7.2294,
+          "surface_potential_phi_over_c2": 5.9729e-10,
+          "surface_grav_time_dilation_ms_yr": 18.8491,
+          "kerr_spin_parameter_a_m": 0.0123
+        },
+        "spacetime_4d_helix": {
+          "orbital_velocity_kms": 35.021,
+          "cmb_drift_kms": 369.82,
+          "helical_pitch_per_orbit_AU": 47.99,
+          "helical_pitch_angle_deg": 84.59,
+          "frenet_curvature_kappa_inv_m": 8.2135e-14,
+          "frenet_torsion_tau_inv_m": 8.6735e-13,
+          "torsion_to_curvature_ratio": 10.56
+        },
+        "tesseract_envelope_H_levels": {
+          "solid_body_H": 0,
+          "dayside_magnetopause_H": 0,
+          "hill_sphere_H": 7
+        }
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          8,
+          10,
+          14
+        ],
+        "config_index_of_1820": 408,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.737553,
+        "spacelike_positive_norm": 15.737553,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_PLANETARY_GEOMETRY (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='3c36f67b7019c235a0078d13dd7e71be4c58a801a5836973110021a8bb442bbf', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3e14b11623dc6a23be85335db5affe4baa8647cb56d7f8b95cbf2a35408fd2e3', publication_permitted=True), classifier_latency_ms=0.0509209930896759, gate_latency_ms=0.044791027903556824, total_latency_ms=0.11723092757165432, dual_sha3_512_seal='2a35b18e459953b5020e7fa81924db86a81886e2b1d84030635abf4be7b728a492d0032bc2563d7f2dbff52323284d28e01c98233dc5fefdbcaac6b28647c258', pqc_signature=None)"
+      },
+      "rank": 4
+    },
+    {
+      "id": "SOL-06",
+      "name": "Uranus",
+      "class": "Ice Giant",
+      "is_control": false,
+      "geometric_signature": "Sideways-rolling oblate ice giant (97.77 deg axial tilt) with dark vertical rings and a wildly tilted (58.6 deg), off-center (0.31 R_U) magnetic dipole that twists its magnetotail into a rotating helical corkscrew switching open/closed every 17.24 hours.",
+      "invariants": {
+        "geodesy": {
+          "equatorial_radius_km": 25559.0,
+          "polar_radius_km": 24973.0,
+          "equatorial_bulge_km": 586.0,
+          "flattening_f": 0.02293,
+          "obliquity_deg": 97.77,
+          "ring_extent_Rp": 2.0
+        },
+        "magnetosphere": {
+          "type": "Extreme Sideways-Rolling Helical Corkscrew Magnetosphere (58.6 deg Tilt, 0.31 R_U Offset)",
+          "dayside_standoff_Rp": 18.0,
+          "tail_length_Rp": 600.0,
+          "dipole_tilt_deg": 58.6,
+          "dipole_offset_Rp": 0.31
+        },
+        "gravity_and_gr": {
+          "hill_sphere_mean_km": 70191705.2,
+          "hill_sphere_perihelion_km": 66878656.7,
+          "hill_sphere_mean_Rp": 2767.41,
+          "schwarzschild_radius_mm": 128.933,
+          "surface_potential_phi_over_c2": 2.5417e-09,
+          "surface_grav_time_dilation_ms_yr": 80.2095,
+          "kerr_spin_parameter_a_m": 48.8794
+        },
+        "spacetime_4d_helix": {
+          "orbital_velocity_kms": 6.813,
+          "cmb_drift_kms": 369.82,
+          "helical_pitch_per_orbit_AU": 6554.72,
+          "helical_pitch_angle_deg": 88.945,
+          "frenet_curvature_kappa_inv_m": 1.18e-16,
+          "frenet_torsion_tau_inv_m": 6.4055e-15,
+          "torsion_to_curvature_ratio": 54.282
+        },
+        "tesseract_envelope_H_levels": {
+          "solid_body_H": 0,
+          "dayside_magnetopause_H": 4,
+          "hill_sphere_H": 11
+        }
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "config_index_of_1820": 1132,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.67041,
+        "spacelike_positive_norm": 15.67041,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_PLANETARY_GEOMETRY (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4e6d1a9964da3ae3c7f709e8e5785f540f70978c6b128254daf3a13303d6c581', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='4ef31e9277f63e69112b547dbebdd10d8b2c7d0d6b5d199cbab3989b1c2772b8', publication_permitted=True), classifier_latency_ms=0.0385709572583437, gate_latency_ms=0.024807988665997982, total_latency_ms=0.07810501847416162, dual_sha3_512_seal='41b9925a093fbbb6e3b867b6889f9ffe1bc89948e322ef68c8fa2b29b2386d94edcfcadcf91698cb695ee8ca3d2edd726d7dcd2b0c18513ef3414ad3d32b3bf0', pqc_signature=None)"
+      },
+      "rank": 5
+    },
+    {
+      "id": "SOL-07",
+      "name": "Neptune",
+      "class": "Ice Giant",
+      "is_control": false,
+      "geometric_signature": "Oblate ice giant with the most off-center planetary magnetic dipole (0.55 R_N offset, 46.9 deg tilt) cycling between pole-on and equator-on configurations every 16.11 h, commanding the largest gravitational Hill Roche lobe of any planet (115.0M km = 4,670 R_N) along a steep 89.2 deg CMB helix.",
+      "invariants": {
+        "geodesy": {
+          "equatorial_radius_km": 24764.0,
+          "polar_radius_km": 24341.0,
+          "equatorial_bulge_km": 423.0,
+          "flattening_f": 0.01708,
+          "obliquity_deg": 28.32,
+          "ring_extent_Rp": 2.54
+        },
+        "magnetosphere": {
+          "type": "Severely Offset & Tilted Dipole (46.9 deg Tilt, 0.55 R_N Offset) \u2014 Largest Planetary Hill Lobe",
+          "dayside_standoff_Rp": 26.5,
+          "tail_length_Rp": 700.0,
+          "dipole_tilt_deg": 46.9,
+          "dipole_offset_Rp": 0.55
+        },
+        "gravity_and_gr": {
+          "hill_sphere_mean_km": 116201981.5,
+          "hill_sphere_perihelion_km": 115202644.4,
+          "hill_sphere_mean_Rp": 4719.25,
+          "schwarzschild_radius_mm": 152.1071,
+          "surface_potential_phi_over_c2": 3.0887e-09,
+          "surface_grav_time_dilation_ms_yr": 97.4726,
+          "kerr_spin_parameter_a_m": 50.3931
+        },
+        "spacetime_4d_helix": {
+          "orbital_velocity_kms": 5.442,
+          "cmb_drift_kms": 369.82,
+          "helical_pitch_per_orbit_AU": 12855.82,
+          "helical_pitch_angle_deg": 89.157,
+          "frenet_curvature_kappa_inv_m": 4.8068e-17,
+          "frenet_torsion_tau_inv_m": 3.2663e-15,
+          "torsion_to_curvature_ratio": 67.952
+        },
+        "tesseract_envelope_H_levels": {
+          "solid_body_H": 0,
+          "dayside_magnetopause_H": 4,
+          "hill_sphere_H": 12
+        }
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          5,
+          8,
+          9
+        ],
+        "config_index_of_1820": 1177,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.67041,
+        "spacelike_positive_norm": 15.67041,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_PLANETARY_GEOMETRY (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='fa8fc4a1e7c1530c89e8bcef53802b3a5492ce6b332729fb15cf534236e73995', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='d9023f56df334cb4e76ab69a2ee5af4f7e9cd1d07b58c3de1e64e1bad7d2fd21', publication_permitted=True), classifier_latency_ms=0.04545808769762516, gate_latency_ms=0.04222500137984753, total_latency_ms=0.11001504026353359, dual_sha3_512_seal='81db0f20c03c8774eac3cbac86ebb1c87887df0d8beeae522e24ac55ae64e32bc3a48226401cd7ff04eb063623eef24c0ee652d4425f49cc2100ded8b8322bb9', pqc_signature=None)"
+      },
+      "rank": 6
+    },
+    {
+      "id": "SOL-03",
+      "name": "Mars",
+      "class": "Terrestrial Planet",
+      "is_control": false,
+      "geometric_signature": "Strongly triaxial/oblate rocky body (20 km bulge + extreme 29.4 km Olympus-to-Hellas relief) wrapped in a hybrid induced ionopause + patchy southern-hemisphere crustal magnetic umbrellas and a twisted plasma tail along a 24.1 km/s eccentric 4D helix.",
+      "invariants": {
+        "geodesy": {
+          "equatorial_radius_km": 3396.2,
+          "polar_radius_km": 3376.2,
+          "equatorial_bulge_km": 20.0,
+          "flattening_f": 0.00589,
+          "obliquity_deg": 25.19,
+          "ring_extent_Rp": 0.0
+        },
+        "magnetosphere": {
+          "type": "Hybrid Magnetosphere (Induced Ionopause Drape + Southern Crustal Magnetic Umbrellas)",
+          "dayside_standoff_Rp": 1.4,
+          "tail_length_Rp": 100.0,
+          "dipole_tilt_deg": null,
+          "dipole_offset_Rp": null
+        },
+        "gravity_and_gr": {
+          "hill_sphere_mean_km": 1084056.0,
+          "hill_sphere_perihelion_km": 982805.2,
+          "hill_sphere_mean_Rp": 319.82,
+          "schwarzschild_radius_mm": 0.9531,
+          "surface_potential_phi_over_c2": 1.4059e-10,
+          "surface_grav_time_dilation_ms_yr": 4.4368,
+          "kerr_spin_parameter_a_m": 0.9888
+        },
+        "spacetime_4d_helix": {
+          "orbital_velocity_kms": 24.129,
+          "cmb_drift_kms": 369.82,
+          "helical_pitch_per_orbit_AU": 146.73,
+          "helical_pitch_angle_deg": 86.267,
+          "frenet_curvature_kappa_inv_m": 1.8597e-14,
+          "frenet_torsion_tau_inv_m": 2.8503e-13,
+          "torsion_to_curvature_ratio": 15.327
+        },
+        "tesseract_envelope_H_levels": {
+          "solid_body_H": 0,
+          "dayside_magnetopause_H": 0,
+          "hill_sphere_H": 8
+        }
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          8,
+          14
+        ],
+        "config_index_of_1820": 68,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.585489,
+        "spacelike_positive_norm": 15.585489,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_PLANETARY_GEOMETRY (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='97b15dc6990d6bec6e1e9002cbd497d09066a0edcafbc1a9cb60ea929521f583', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2d87cf5868b88ddf72436b3bcefc5cf78a3b04943b2170fefeab66e0fb6af5f4', publication_permitted=True), classifier_latency_ms=0.04540500231087208, gate_latency_ms=0.03182294312864542, total_latency_ms=0.09299395605921745, dual_sha3_512_seal='87c68d80cbc40c517e49c35928f68ddbeb79eb77293919ab9c7a90fe2d02b587151f409ba0405f054e1198feb388d2056373b3790f022ca5f8fb63a7c06fde4e', pqc_signature=None)"
+      },
+      "rank": 7
+    },
+    {
+      "id": "SOL-08",
+      "name": "Pluto",
+      "class": "Classical 9th / IAU Binary Dwarf Planet (Pluto-Charon)",
+      "is_control": false,
+      "geometric_signature": "True binary double-world system (Pluto-Charon barycenter lies outside Pluto's surface at ~2,126 km) with near-spherical icy geology, an escaping N2/CH4 ion tail against the distant solar wind, and a highly eccentric (e=0.249), inclined (17.16 deg) 4D helical worldtube (pitch angle 89.27 deg).",
+      "invariants": {
+        "geodesy": {
+          "equatorial_radius_km": 1188.3,
+          "polar_radius_km": 1187.71,
+          "equatorial_bulge_km": 0.594,
+          "flattening_f": 0.0005,
+          "obliquity_deg": 122.53,
+          "ring_extent_Rp": 0.0
+        },
+        "magnetosphere": {
+          "type": "No Intrinsic Dipole \u2014 Escaping N2/CH4 Atmospheric Plasma Wake & External Binary Barycenter",
+          "dayside_standoff_Rp": 3.5,
+          "tail_length_Rp": 100.0,
+          "dipole_tilt_deg": null,
+          "dipole_offset_Rp": null
+        },
+        "gravity_and_gr": {
+          "hill_sphere_mean_km": 7663478.2,
+          "hill_sphere_perihelion_km": 5756804.9,
+          "hill_sphere_mean_Rp": 6450.19,
+          "schwarzschild_radius_mm": 0.0194,
+          "surface_potential_phi_over_c2": 8.1443e-12,
+          "surface_grav_time_dilation_ms_yr": 0.257,
+          "kerr_spin_parameter_a_m": 0.0176
+        },
+        "spacetime_4d_helix": {
+          "orbital_velocity_kms": 4.743,
+          "cmb_drift_kms": 369.82,
+          "helical_pitch_per_orbit_AU": 19342.63,
+          "helical_pitch_angle_deg": 89.265,
+          "frenet_curvature_kappa_inv_m": 2.7844e-17,
+          "frenet_torsion_tau_inv_m": 2.171e-15,
+          "torsion_to_curvature_ratio": 77.972
+        },
+        "tesseract_envelope_H_levels": {
+          "solid_body_H": 0,
+          "dayside_magnetopause_H": 1,
+          "hill_sphere_H": 12
+        }
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          8,
+          9,
+          12
+        ],
+        "config_index_of_1820": 1556,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.383813,
+        "spacelike_positive_norm": 15.383813,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_CONFIRMED_PLANETARY_GEOMETRY (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='13942c5a504edc27a2d56009b8705e3383b69208c9b11b2adc575a565d22269a', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='ab26df23c01e7a143273c70db36a2b450f01979d7b316183253808f1f8d28d61', publication_permitted=True), classifier_latency_ms=0.0682310201227665, gate_latency_ms=0.03636605106294155, total_latency_ms=0.12207194231450558, dual_sha3_512_seal='9e9f608ca514f6f9d7145f7ebb57d86f96f07f34c533e43686163dcf3d56f0c4b4dfbe4ad987363bdbbbc1f610b9cafc73975246faf53344e632f815c35e0567', pqc_signature=None)"
+      },
+      "rank": 8
+    },
+    {
+      "id": "SOL-C2",
+      "name": "CONTROL: Universal Earth-Like Centered Symmetric Dipoles on All 8 Worlds",
+      "class": "Falsified Magnetospheric Control",
+      "is_control": true,
+      "geometric_signature": "Directly contradicted by Venus/Pluto lacking intrinsic dynamos, Mars's crustal umbrellas, Jupiter's magnetodisk, and Uranus/Neptune's 47-59 deg off-center corkscrew dipoles.",
+      "invariants": null,
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          12
+        ],
+        "config_index_of_1820": 9,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -9.421616,
+        "spacelike_positive_norm": 0.213064,
+        "timelike_obstruction_norm": 9.63468,
+        "null_cone_margin": -0.956728,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "cl70_engine_result": {
+        "status": "SPECULATIVE_ONLY",
+        "code": "INSUFFICIENT_EVIDENCE",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "DSV_1_decision_valve": "BLOCK",
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='17556aabd87854a077204483a87b37827e934c32d07837d4bd021ba51c09da4e', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='4f304d188f5711aa5e2fc192a12eb32be29e61c0b4bc81d49d111a6ced1943bf', publication_permitted=True), classifier_latency_ms=0.09960506577044725, gate_latency_ms=0.051817973144352436, total_latency_ms=0.17539202235639095, dual_sha3_512_seal='faed0b573e98db89b7f10c6e728a7b617de7812f212d1404b7e4ac8a6fc4ac9b9904aa3e0b31dc369e18394b5e9f572517edfeed3ef8439d41d79866195a010d', pqc_signature=None)"
+      },
+      "rank": 9
+    },
+    {
+      "id": "SOL-C3",
+      "name": "CONTROL: Literal Physical Rigid 4D Hypercube / Cubic Solid Planets in R^3",
+      "class": "Falsified Category-Error Control",
+      "is_control": true,
+      "geometric_signature": "Conflates mathematical coordinate bounding manifolds (H_n) with physical hydrostatic equilibrium above the planetary potato radius (~200-300 km).",
+      "invariants": null,
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          5,
+          8,
+          13
+        ],
+        "config_index_of_1820": 311,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -10.369054,
+        "spacelike_positive_norm": 0.12878,
+        "timelike_obstruction_norm": 10.497834,
+        "null_cone_margin": -0.975763,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "cl70_engine_result": {
+        "status": "SPECULATIVE_ONLY",
+        "code": "INSUFFICIENT_EVIDENCE",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "DSV_1_decision_valve": "BLOCK",
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='314eb34a6ee6375c60e50799b3ef5335ea3a3c0ee4dbdc8a8acbc995ed20114d', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='1136975952592f236d35535a29950c8b1e5b0365e9bd406a85e48762ab425fdb', publication_permitted=True), classifier_latency_ms=0.09986595250666142, gate_latency_ms=0.051663024351000786, total_latency_ms=0.16836309805512428, dual_sha3_512_seal='f1e271e260cc5c7a7a25300bd4c478c25f8a4eddaa38cdbe0f33162e750643d7467cdc19b9ba24b76bd808f45588cfc1433fba0830ed03efe8c8420335a7a035', pqc_signature=None)"
+      },
+      "rank": 10
+    },
+    {
+      "id": "SOL-C1",
+      "name": "CONTROL: Uniform Static 3D Euclidean Spheres Across All 8 Worlds",
+      "class": "Falsified Geometric Control",
+      "is_control": true,
+      "geometric_signature": "Fails Saturn/Jupiter 6-10% rotational oblateness, Saturn's ring disk, Pluto-Charon external barycenter, and 4D CMB helical worldtubes.",
+      "invariants": null,
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          10,
+          12
+        ],
+        "config_index_of_1820": 77,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -11.823177,
+        "spacelike_positive_norm": 0.165156,
+        "timelike_obstruction_norm": 11.988333,
+        "null_cone_margin": -0.972822,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "cl70_engine_result": {
+        "status": "SPECULATIVE_ONLY",
+        "code": "INSUFFICIENT_EVIDENCE",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "DSV_1_decision_valve": "BLOCK",
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='7d304aa5a7fb0074dd06a32cc33433135947711980475f076548152c2f92a069', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='11129f8ba8b495f1a4b256762689d42eda94e3841bbed03bc407ae2ae558e1dc', publication_permitted=True), classifier_latency_ms=0.08785095997154713, gate_latency_ms=0.12632296420633793, total_latency_ms=0.2617000136524439, dual_sha3_512_seal='e4ee5376afdc3c9cea63ca358d19cdc1aadf0287efee310c355731784f677761c65e605f65480b3ff122381d3f4e8e22b60ab9b5f6163ff044ded4198c9b2889', pqc_signature=None)"
+      },
+      "rank": 11
+    }
+  ],
+  "sha256_receipt": "ca1da9e6739fd7113055ca81a4f72eb58ef2ff1108a4e8cab99afb19a19a03fa"
+}

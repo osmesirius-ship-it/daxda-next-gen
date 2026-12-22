@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dexter (DAXDA.IA) — Holographic Companion · Nicole Cloned Voice</title>
+  <style>
+    :root {
+      --bg: #05070e;
+      --panel: rgba(10, 15, 28, 0.88);
+      --border: rgba(255, 158, 27, 0.28);
+      --amber: #ff9e1b;
+      --cyan: #38bdf8;
+      --green: #22c55e;
+      --red: #ef4444;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; height: 100%;
+      background: radial-gradient(circle at 38% 55%, #161108 0%, #05070e 65%, #020307 100%);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      overflow: hidden;
+    }
+    #stageWrap {
+      position: fixed; inset: 0;
+      display: grid;
+      grid-template-columns: 1fr 390px;
+    }
+    @media (max-width: 980px) {
+      #stageWrap { grid-template-columns: 1fr; grid-template-rows: 54vh 46vh; }
+    }
+    #canvasArea {
+      position: relative;
+      overflow: hidden;
+    }
+    canvas#holoCanvas {
+      width: 100%; height: 100%;
+      display: block;
+    }
+    #topbar {
+      position: absolute; top: 12px; left: 14px; right: 14px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; pointer-events: none; z-index: 15;
+    }
+    .pill {
+      pointer-events: auto;
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+    }
+    .led {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--amber);
+      box-shadow: 0 0 10px var(--amber);
+    }
+    .led.green { background: var(--green); box-shadow: 0 0 10px var(--green); }
+    .led.red { background: var(--red); box-shadow: 0 0 12px var(--red); }
+    .led.cyan { background: var(--cyan); box-shadow: 0 0 10px var(--cyan); }
+
+    #hudBottom {
+      position: absolute; bottom: 14px; left: 14px; right: 14px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; z-index: 15; pointer-events: none;
+    }
+    .toolbar {
+      pointer-events: auto;
+      display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 10px;
+      backdrop-filter: blur(12px);
+    }
+    button {
+      background: rgba(30, 41, 59, 0.9);
+      color: var(--fg);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    button:hover { border-color: var(--amber); background: rgba(51, 65, 85, 0.95); }
+    button.active {
+      background: rgba(255, 158, 27, 0.22);
+      border-color: var(--amber);
+      color: #fde68a;
+      box-shadow: 0 0 12px rgba(255, 158, 27, 0.25);
+    }
+    button.cyan-active {
+      background: rgba(56, 189, 248, 0.2);
+      border-color: var(--cyan);
+      color: #bae6fd;
+    }
+
+    #camPreviewBox {
+      position: absolute; bottom: 76px; left: 14px;
+      width: 176px; background: rgba(6, 10, 20, 0.9);
+      border: 1px solid var(--border); border-radius: 10px;
+      overflow: hidden; z-index: 16; display: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+    }
+    #camVideo { width: 100%; height: 112px; object-fit: cover; display: block; transform: scaleX(-1); }
+    #camCaption {
+      padding: 4px 7px; font-size: 10px; color: var(--muted);
+      font-family: ui-monospace, Menlo, monospace;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+
+    #speechCaption {
+      position: absolute; bottom: 78px; left: 50%; transform: translateX(-50%);
+      max-width: min(640px, 90%);
+      background: rgba(6, 10, 20, 0.85);
+      border: 1px solid rgba(255, 158, 27, 0.4);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 13px; color: #fef3c7;
+      text-align: center;
+      pointer-events: none;
+      opacity: 0; transition: opacity 0.2s;
+      z-index: 14;
+    }
+    #speechCaption.visible { opacity: 1; }
+
+    /* Side Drawer */
+    #sidePanel {
+      background: rgba(8, 12, 22, 0.95);
+      border-left: 1px solid rgba(255, 158, 27, 0.22);
+      display: flex; flex-direction: column;
+      height: 100%;
+      overflow: hidden;
+      z-index: 20;
+    }
+    .panel-head {
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .panel-title {
+      font-size: 14px; font-weight: 700; color: var(--amber);
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .meta-row {
+      font-size: 11px; color: var(--muted);
+      font-family: ui-monospace, Menlo, monospace;
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    }
+    .section-block {
+      padding: 10px 14px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+    }
+    .section-label {
+      font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--muted); margin-bottom: 6px; font-weight: 700;
+    }
+    .chip-grid { display: flex; flex-wrap: wrap; gap: 5px; }
+    .chip-grid button { padding: 4px 8px; font-size: 10.5px; border-radius: 6px; }
+
+    #chatLog {
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px 14px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .msg {
+      padding: 9px 11px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      line-height: 1.42;
+      border: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .msg.user {
+      background: rgba(30, 41, 59, 0.72);
+      align-self: flex-end;
+      max-width: 92%;
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+    .msg.dexter {
+      background: rgba(255, 158, 27, 0.1);
+      align-self: flex-start;
+      max-width: 96%;
+      border-color: rgba(255, 158, 27, 0.36);
+    }
+    .msg.block {
+      background: rgba(239, 68, 68, 0.14);
+      border-color: rgba(239, 68, 68, 0.55);
+    }
+    .msg-head {
+      font-size: 10.5px; font-family: ui-monospace, Menlo, monospace;
+      color: var(--amber); margin-bottom: 3px;
+      display: flex; justify-content: space-between; gap: 8px;
+    }
+    .msg.user .msg-head { color: var(--cyan); }
+    .msg.block .msg-head { color: #fca5a5; }
+
+    .chat-compose {
+      padding: 10px 14px 12px;
+      border-top: 1px solid rgba(148, 163, 184, 0.18);
+      display: flex; flex-direction: column; gap: 7px;
+      background: rgba(6, 9, 18, 0.96);
+    }
+    .input-row { display: flex; gap: 6px; }
+    input[type="text"] {
+      flex: 1;
+      background: rgba(15, 23, 42, 0.95);
+      color: var(--fg);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 12.5px;
+      outline: none;
+    }
+    input[type="text"]:focus { border-color: var(--amber); }
+    .voice-opts {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 11px; color: var(--muted); gap: 8px; flex-wrap: wrap;
+    }
+    label.chk { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
+  </style>
+</head>
+<body>
+<div id="stageWrap">
+  <!-- LEFT: Hologram Projection Stage -->
+  <div id="canvasArea">
+    <canvas id="holoCanvas"></canvas>
+
+    <div id="topbar">
+      <div class="pill">
+        <span class="led" id="stateLed"></span>
+        <strong id="dexterStateLabel">IDLE</strong>
+        <span style="color:var(--muted);">·</span>
+        <span id="formNameLabel">Chrono-Sentinel Dial</span>
+      </div>
+      <div class="pill">
+        <span class="led" id="voiceLed"></span>
+        <span id="voiceStatusText">Nicole Voice: checking...</span>
+      </div>
+      <div class="pill" id="perceptionPill">
+        <span>Room Sensor:</span>
+        <span id="perceptionText" style="color:var(--cyan);">Standby</span>
+      </div>
+    </div>
+
+    <div id="camPreviewBox">
+      <video id="camVideo" autoplay playsinline muted></video>
+      <div id="camCaption">
+        <span>CAM LIVE</span>
+        <span id="camEntropyTag">H: --</span>
+      </div>
+    </div>
+
+    <div id="speechCaption"></div>
+
+    <div id="hudBottom">
+      <div class="toolbar">
+        <button id="micBtn" onclick="toggleMic()">🎙 Enable Mic</button>
+        <button id="pttBtn" onmousedown="startPTT()" onmouseup="stopPTT()" onmouseleave="stopPTT()" ontouchstart="startPTT()" ontouchend="stopPTT()">🗣 Hold to Talk (Space)</button>
+        <button id="handsFreeBtn" onclick="toggleHandsFree()">∞ Hands-Free: OFF</button>
+        <button id="camBtn" onclick="toggleCamera()">📷 Enable Camera</button>
+        <button id="scanRoomBtn" onclick="scanRoom()" style="display:none;">👁 Scan Room</button>
+      </div>
+      <div class="toolbar">
+        <button id="testVoiceBtn" onclick="playSampleVoice()">🔊 Test Nicole Voice</button>
+        <button id="pyramidBtn" onclick="togglePyramid()">◇ 4-Way Pyramid: OFF</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: Conversational & Live DAXDA Process Drawer -->
+  <aside id="sidePanel">
+    <div class="panel-head">
+      <div class="panel-title">
+        <span>DEXTER · DAXDA.IA HOLODECK</span>
+        <span id="llmBadge" style="font-size:10.5px;color:var(--cyan);font-family:monospace;">Brain: --</span>
+      </div>
+      <div class="meta-row">
+        <span id="genesisMeta">Cl(16,4) Q: --</span>
+        <span>·</span>
+        <span id="gateMeta">Gate: PASS</span>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">Dexter Holographic Shape (Self-Chosen or Override)</div>
+      <div class="chip-grid" id="formPills">
+        <button class="active" data-form="auto" onclick="selectForm(null, this)">Auto (Dexter)</button>
+        <button data-form="chrono_sentinel" onclick="selectForm('chrono_sentinel', this)">Chrono Dial</button>
+        <button data-form="dodeca_persona" onclick="selectForm('dodeca_persona', this)">Dodecahedron</button>
+        <button data-form="toroidal_heart" onclick="selectForm('toroidal_heart', this)">Toroidal Knot</button>
+        <button data-form="strange_attractor" onclick="selectForm('strange_attractor', this)">Attractor</button>
+        <button data-form="hex_crystal" onclick="selectForm('hex_crystal', this)">Ice Crystal</button>
+        <button data-form="solar_oracle" onclick="selectForm('solar_oracle', this)">Solar Oracle</button>
+        <button data-form="custom_parametric" onclick="selectForm('custom_parametric', this)">Star-Harmonic</button>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">Run Live DAXDA Processes</div>
+      <div class="chip-grid">
+        <button onclick="runProcess('rsi_cycle')">⚡ Cl(16,4) RSI Cycle</button>
+        <button onclick="runProcess('system_status')">🩺 System Status</button>
+        <button onclick="runProcess('egyptian_oracle_summary')">☥ Egyptian Oracle</button>
+        <button onclick="runProcess('diary_latest')">📓 Dexter Diary</button>
+        <button onclick="runProcess('cross_modal_resonance')">🌊 Resonance</button>
+        <button onclick="runProcess('morph_embodiment')">✨ Pick New Shape</button>
+      </div>
+    </div>
+
+    <div id="chatLog">
+      <div class="msg dexter">
+        <div class="msg-head"><span>DEXTER · CHRONO-SENTINEL</span><span>READY</span></div>
+        <div>Hey Nicole! I chose my retro-amber Chrono-Sentinel form inside your Cl(16,4) manifold. Enable your Mic or Camera, or run any DAXDA process below — I'll talk right back in your cloned voice.</div>
+      </div>
+    </div>
+
+    <div class="chat-compose">
+      <div class="voice-opts">
+        <label class="chk">
+          <input type="checkbox" id="speakToggle" checked />
+          Speak in Nicole's Voice (XTTS-v2)
+        </label>
+        <label class="chk">
+          <input type="checkbox" id="fallbackSpeechToggle" checked />
+          Browser voice while warming
+        </label>
+      </div>
+      <div class="input-row">
+        <input type="text" id="chatInput" placeholder="Ask Dexter, run a DAXDA process, or say 'turn into a star'..." onkeydown="if(event.key==='Enter') sendChat();" />
+        <button class="active" onclick="sendChat()">Send</button>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<script>
+const canvas = document.getElementById("holoCanvas");
+const ctx = canvas.getContext("2d");
+
+const APP = {
+  state: "IDLE", // IDLE, LISTENING, THINKING, SPEAKING, ALERT
+  directive: {
+    form: "chrono_sentinel",
+    display_name: "Chrono-Sentinel Dial",
+    mood: "warm_attentive",
+    primary_color: "#ff9e1b",
+    accent_color: "#38bdf8",
+    glow_intensity: 1.0,
+    ring_speed: 1.0,
+    bob_amp: 10.0,
+    eye_style: "retro_arc",
+    mouth_style: "wave_smile",
+    parametric: { lobes: 12, inner_ratio: 0.72, twist: 0.15, vertices: 12 },
+    stages_12: Array.from({ length: 12 }, (_, i) => ({ id: `S${String(i+1).padStart(2,"0")}`, name: `S${i+1}`, status: "pass" }))
+  },
+  requestedForm: null,
+  pyramidMode: false,
+  voiceWorkerStatus: "warming",
+  // WebAudio playback & lip-sync
+  audioCtx: null,
+  playbackAnalyser: null,
+  playbackFreqData: null,
+  speakingAmp: 0,
+  synthSpeakingFallback: false,
+  // Mic capture
+  micStream: null,
+  micAnalyser: null,
+  micData: null,
+  micAmp: 0,
+  handsFree: false,
+  recognition: null,
+  isPTT: false,
+  // Camera capture
+  camStream: null,
+  camInterval: null,
+  // Pointer tracking
+  pointerX: 0,
+  pointerY: 0,
+  blinkTimer: 0,
+  t: 0,
+};
+
+function resizeCanvas() {
+  const rect = canvas.parentElement.getBoundingClientRect();
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = Math.max(320, Math.floor(rect.width * dpr));
+  canvas.height = Math.max(320, Math.floor(rect.height * dpr));
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+window.addEventListener("resize", resizeCanvas);
+resizeCanvas();
+
+canvas.addEventListener("mousemove", (e) => {
+  const r = canvas.getBoundingClientRect();
+  APP.pointerX = ((e.clientX - r.left) / r.width) * 2 - 1;
+  APP.pointerY = ((e.clientY - r.top) / r.height) * 2 - 1;
+});
+
+function setDexterState(st, caption = "") {
+  APP.state = st;
+  const lbl = document.getElementById("dexterStateLabel");
+  const led = document.getElementById("stateLed");
+  lbl.textContent = st;
+  led.className = "led";
+  if (st === "LISTENING" || st === "THINKING") led.classList.add("cyan");
+  else if (st === "SPEAKING") led.classList.add("green");
+  else if (st === "ALERT") led.classList.add("red");
+
+  const cap = document.getElementById("speechCaption");
+  if (caption) {
+    cap.textContent = caption;
+    cap.classList.add("visible");
+  } else if (st === "IDLE") {
+    cap.classList.remove("visible");
+  }
+}
+
+function applyDirective(dir) {
+  if (!dir) return;
+  APP.directive = dir;
+  document.getElementById("formNameLabel").textContent = dir.display_name || dir.form;
+  if (dir.mood === "alert_block") setDexterState("ALERT", "Fail-closed Nicole Protocol Gate triggered.");
+}
+
+function appendMessage(role, title, body, isBlock = false) {
+  const log = document.getElementById("chatLog");
+  const div = document.createElement("div");
+  div.className = `msg ${role === "user" ? "user" : "dexter"}${isBlock ? " block" : ""}`;
+  const head = document.createElement("div");
+  head.className = "msg-head";
+  const left = document.createElement("span");
+  left.textContent = title;
+  const right = document.createElement("span");
+  right.textContent = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+  head.appendChild(left);
+  head.appendChild(right);
+  const txt = document.createElement("div");
+  txt.textContent = body;
+  div.appendChild(head);
+  div.appendChild(txt);
+  log.appendChild(div);
+  log.scrollTop = log.scrollHeight;
+}
+
+function ensureAudioContext() {
+  if (!APP.audioCtx) {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    APP.audioCtx = new AC();
+  }
+  if (APP.audioCtx.state === "suspended") {
+    APP.audioCtx.resume().catch(() => {});
+  }
+  return APP.audioCtx;
+}
+
+async function playWavBytesWithLipSync(arrayBuf) {
+  const ac = ensureAudioContext();
+  const decoded = await ac.decodeAudioData(arrayBuf.slice(0));
+  const src = ac.createBufferSource();
+  src.buffer = decoded;
+  const analyser = ac.createAnalyser();
+  analyser.fftSize = 256;
+  APP.playbackAnalyser = analyser;
+  APP.playbackFreqData = new Uint8Array(analyser.frequencyBinCount);
+  src.connect(analyser);
+  analyser.connect(ac.destination);
+  setDexterState("SPEAKING");
+  return new Promise((resolve) => {
+    src.onended = () => {
+      APP.playbackAnalyser = null;
+      APP.speakingAmp = 0;
+      setDexterState("IDLE");
+      resolve();
+    };
+    src.start(0);
+  });
+}
+
+async function speakText(text) {
+  if (!document.getElementById("speakToggle").checked || !text) return;
+  setDexterState("SPEAKING", text);
+  try {
+    const resp = await fetch("/api/speak", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text }),
+    });
+    if (resp.ok) {
+      const buf = await resp.arrayBuffer();
+      await playWavBytesWithLipSync(buf);
+      return;
+    }
+  } catch (e) {
+    // Fall through cleanly if worker is warming or offline
+  }
+
+  if (document.getElementById("fallbackSpeechToggle").checked && "speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.rate = 1.03;
+    APP.synthSpeakingFallback = true;
+    setDexterState("SPEAKING", text);
+    u.onend = () => {
+      APP.synthSpeakingFallback = false;
+      setDexterState("IDLE");
+    };
+    window.speechSynthesis.speak(u);
+  } else {
+    setTimeout(() => { if (APP.state === "SPEAKING") setDexterState("IDLE"); }, 1800);
+  }
+}
+
+async function playSampleVoice() {
+  try {
+    setDexterState("SPEAKING", "Playing Nicole's cloned voice calibration sample...");
+    const resp = await fetch("/api/nicole_voice_sample");
+    if (!resp.ok) throw new Error("Sample unavailable");
+    const buf = await resp.arrayBuffer();
+    await playWavBytesWithLipSync(buf);
+  } catch (err) {
+    appendMessage("dexter", "DEXTER · VOICE", `Could not play voice sample: ${err.message}`);
+    setDexterState("IDLE");
+  }
+}
+
+// ---------- Local Mic & Speech Recognition ----------
+async function toggleMic() {
+  const btn = document.getElementById("micBtn");
+  if (APP.micStream) {
+    APP.micStream.getTracks().forEach((t) => t.stop());
+    APP.micStream = null;
+    APP.micAnalyser = null;
+    btn.className = "";
+    btn.textContent = "🎙 Enable Mic";
+    return;
+  }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    APP.micStream = stream;
+    const ac = ensureAudioContext();
+    const src = ac.createMediaStreamSource(stream);
+    const analyser = ac.createAnalyser();
+    analyser.fftSize = 256;
+    src.connect(analyser);
+    APP.micAnalyser = analyser;
+    APP.micData = new Uint8Array(analyser.frequencyBinCount);
+    btn.className = "cyan-active";
+    btn.textContent = "🎙 Mic LIVE";
+  } catch (err) {
+    appendMessage("dexter", "DEXTER · AUDIO", `Microphone permission unavailable: ${err.message}`);
+  }
+}
+
+function initSpeechRecognition() {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) return null;
+  const rec = new SR();
+  rec.lang = "en-US";
+  rec.interimResults = true;
+  rec.continuous = false;
+  rec.onresult = (ev) => {
+    let finalTxt = "";
+    let interimTxt = "";
+    for (let i = ev.resultIndex; i < ev.results.length; i++) {
+      const t = ev.results[i][0].transcript;
+      if (ev.results[i].isFinal) finalTxt += t;
+      else interimTxt += t;
+    }
+    if (interimTxt) setDexterState("LISTENING", `Hearing: "${interimTxt.trim()}"`);
+    if (finalTxt.trim()) {
+      document.getElementById("chatInput").value = finalTxt.trim();
+      sendChat(finalTxt.trim());
+    }
+  };
+  rec.onend = () => {
+    if (APP.handsFree) {
+      setTimeout(() => { try { rec.start(); } catch {} }, 250);
+    } else if (APP.state === "LISTENING") {
+      setDexterState("IDLE");
+    }
+  };
+  return rec;
+}
+
+async function startPTT() {
+  if (APP.isPTT) return;
+  APP.isPTT = true;
+  if (!APP.micStream) await toggleMic();
+  document.getElementById("pttBtn").classList.add("active");
+  setDexterState("LISTENING", "Listening to Nicole...");
+  if (!APP.recognition) APP.recognition = initSpeechRecognition();
+  if (APP.recognition) {
+    try { APP.recognition.start(); } catch {}
+  }
+}
+
+function stopPTT() {
+  if (!APP.isPTT) return;
+  APP.isPTT = false;
+  document.getElementById("pttBtn").classList.remove("active");
+  if (APP.recognition && !APP.handsFree) {
+    try { APP.recognition.stop(); } catch {}
+  }
+  if (APP.state === "LISTENING") setDexterState("IDLE");
+}
+
+async function toggleHandsFree() {
+  APP.handsFree = !APP.handsFree;
+  const btn = document.getElementById("handsFreeBtn");
+  if (APP.handsFree) {
+    if (!APP.micStream) await toggleMic();
+    btn.className = "cyan-active";
+    btn.textContent = "∞ Hands-Free: ON";
+    if (!APP.recognition) APP.recognition = initSpeechRecognition();
+    if (APP.recognition) {
+      try { APP.recognition.start(); } catch {}
+      setDexterState("LISTENING", "Hands-free voice loop active.");
+    } else {
+      appendMessage("dexter", "DEXTER · VOICE", "Web SpeechRecognition isn't supported in this browser — use mic audio meter + text box.");
+    }
+  } else {
+    btn.className = "";
+    btn.textContent = "∞ Hands-Free: OFF";
+    if (APP.recognition) {
+      try { APP.recognition.stop(); } catch {}
+    }
+    setDexterState("IDLE");
+  }
+}
+
+window.addEventListener("keydown", (e) => {
+  if (e.code === "Space" && document.activeElement.tagName !== "INPUT" && !e.repeat) {
+    e.preventDefault();
+    startPTT();
+  }
+});
+window.addEventListener("keyup", (e) => {
+  if (e.code === "Space" && document.activeElement.tagName !== "INPUT") {
+    e.preventDefault();
+    stopPTT();
+  }
+});
+
+// ---------- Local Camera Capture ----------
+async function toggleCamera() {
+  const btn = document.getElementById("camBtn");
+  const box = document.getElementById("camPreviewBox");
+  const scanBtn = document.getElementById("scanRoomBtn");
+  if (APP.camStream) {
+    APP.camStream.getTracks().forEach((t) => t.stop());
+    APP.camStream = null;
+    if (APP.camInterval) clearInterval(APP.camInterval);
+    box.style.display = "none";
+    scanBtn.style.display = "none";
+    btn.className = "";
+    btn.textContent = "📷 Enable Camera";
+    document.getElementById("perceptionText").textContent = "Standby";
+    return;
+  }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ video: { width: 320, height: 240 } });
+    APP.camStream = stream;
+    document.getElementById("camVideo").srcObject = stream;
+    box.style.display = "block";
+    scanBtn.style.display = "inline-block";
+    btn.className = "cyan-active";
+    btn.textContent = "📷 Camera LIVE";
+    scanRoom(true);
+    APP.camInterval = setInterval(() => scanRoom(true), 6500);
+  } catch (err) {
+    appendMessage("dexter", "DEXTER · VISION", `Camera permission unavailable: ${err.message}`);
+  }
+}
+
+function captureCameraFrameBase64() {
+  if (!APP.camStream) return null;
+  const video = document.getElementById("camVideo");
+  if (!video.videoWidth) return null;
+  const off = document.createElement("canvas");
+  off.width = 240;
+  off.height = 180;
+  const octx = off.getContext("2d");
+  octx.drawImage(video, 0, 0, off.width, off.height);
+  return off.toDataURL("image/jpeg", 0.72);
+}
+
+async function scanRoom(silent = false) {
+  const frame = captureCameraFrameBase64();
+  if (!frame) return;
+  try {
+    const resp = await fetch("/api/perceive", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ camera_frame_base64: frame, mic_rms: APP.micAmp }),
+    });
+    const data = await resp.json();
+    const cp = data.camera_perception;
+    if (cp && cp.ok) {
+      document.getElementById("perceptionText").textContent = `Lum ${cp.mean_luminance} · H ${cp.spatial_entropy}`;
+      document.getElementById("camEntropyTag").textContent = `H:${cp.spatial_entropy}`;
+      if (!silent) {
+        const msg = `Room optical wavefield scan complete: ${cp.lighting_character}, luminance ${cp.mean_luminance}, spatial entropy ${cp.spatial_entropy}.`;
+        appendMessage("dexter", "DEXTER · PERCEPTION", msg);
+        await speakText(msg);
+      }
+    }
+  } catch {}
+}
+
+// ---------- Chat & Local DAXDA Process Execution ----------
+function selectForm(formId, el) {
+  APP.requestedForm = formId;
+  document.querySelectorAll("#formPills button").forEach((b) => b.classList.remove("active"));
+  el.classList.add("active");
+  if (formId) {
+    sendChat(`Morph into ${formId.replace("_", " ")} form`, formId);
+  }
+}
+
+function togglePyramid() {
+  APP.pyramidMode = !APP.pyramidMode;
+  const btn = document.getElementById("pyramidBtn");
+  btn.classList.toggle("active", APP.pyramidMode);
+  btn.textContent = APP.pyramidMode ? "◇ 4-Way Pyramid: ON" : "◇ 4-Way Pyramid: OFF";
+}
+
+async function runProcess(action) {
+  setDexterState("THINKING", `Running local DAXDA process: ${action}...`);
+  try {
+    const frame = captureCameraFrameBase64();
+    const resp = await fetch("/api/run_process", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ action, params: frame ? { camera_frame_base64: frame } : {} }),
+    });
+    const data = await resp.json();
+    if (!resp.ok) throw new Error(data.detail || "Process failed");
+    applyDirective(data.avatar_directive);
+    appendMessage("dexter", `DEXTER · ${action.toUpperCase()}`, data.spoken_reply);
+    await speakText(data.spoken_reply);
+  } catch (err) {
+    appendMessage("dexter", "DEXTER · ERROR", err.message, true);
+    setDexterState("ALERT");
+  }
+}
+
+async function sendChat(overrideText = null, forcedForm = null) {
+  const input = document.getElementById("chatInput");
+  const text = (overrideText || input.value || "").trim();
+  if (!text) return;
+  if (!overrideText) input.value = "";
+
+  appendMessage("user", "NICOLE", text);
+  setDexterState("THINKING", "Auditing & reasoning in Cl(16,4)...");
+
+  try {
+    const frame = captureCameraFrameBase64();
+    const resp = await fetch("/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        message: text,
+        camera_frame_base64: frame,
+        mic_rms: APP.micAmp,
+        requested_form: forcedForm || APP.requestedForm,
+      }),
+    });
+    const data = await resp.json();
+    if (!resp.ok) throw new Error(data.detail || "Chat request failed");
+
+    const blocked = data.governance?.verdict === "BLOCK";
+    document.getElementById("gateMeta").textContent = `Gate: ${data.governance?.verdict || "PASS"}`;
+    document.getElementById("llmBadge").textContent = `Brain: ${data.llm_backend}`;
+    applyDirective(data.avatar_directive);
+    appendMessage("dexter", blocked ? "DEXTER · FAIL-CLOSED GATE" : "DEXTER", data.reply, blocked);
+    await speakText(data.reply);
+  } catch (err) {
+    appendMessage("dexter", "DEXTER · ERROR", err.message, true);
+    setDexterState("IDLE");
+  }
+}
+
+async function pollStatus() {
+  try {
+    const resp = await fetch("/api/status");
+    const data = await resp.json();
+    if (data.embodiment) {
+      document.getElementById("genesisMeta").textContent = `Cl(16,4) Q: ${data.embodiment.cl16_4_quadratic_norm_Q}`;
+    }
+    if (data.active_directive && APP.state === "IDLE") {
+      applyDirective(data.active_directive);
+    }
+    if (data.llm_backend) {
+      document.getElementById("llmBadge").textContent = `Brain: ${data.llm_backend.backend}`;
+    }
+    const vw = data.voice_worker || {};
+    APP.voiceWorkerStatus = vw.status || "offline";
+    const vTxt = document.getElementById("voiceStatusText");
+    const vLed = document.getElementById("voiceLed");
+    vLed.className = "led";
+    if (vw.status === "ready") {
+      vLed.classList.add("green");
+      vTxt.textContent = `Nicole Voice: READY (${vw.ref_clips || 2} clips, ${vw.load_seconds || "--"}s)`;
+    } else if (vw.status === "warming") {
+      vLed.classList.add("cyan");
+      vTxt.textContent = "Nicole Voice: WARMING XTTS-v2...";
+    } else if (vw.status === "error") {
+      vLed.classList.add("red");
+      vTxt.textContent = `Nicole Voice: ERROR`;
+    } else {
+      vTxt.textContent = "Nicole Voice: OFFLINE (Sample Hook Ready)";
+    }
+  } catch {}
+}
+pollStatus();
+setInterval(pollStatus, 3500);
+
+// ---------- 60 FPS Hologram Canvas Renderer ----------
+function updateAudioMeters() {
+  if (APP.playbackAnalyser && APP.playbackFreqData) {
+    APP.playbackAnalyser.getByteFrequencyData(APP.playbackFreqData);
+    let sum = 0;
+    for (let i = 0; i < 32; i++) sum += APP.playbackFreqData[i];
+    APP.speakingAmp = Math.min(1.0, (sum / (32 * 140)));
+  } else if (APP.synthSpeakingFallback) {
+    APP.speakingAmp = 0.35 + 0.3 * Math.abs(Math.sin(APP.t * 14.0));
+  } else {
+    APP.speakingAmp *= 0.82;
+  }
+
+  if (APP.micAnalyser && APP.micData) {
+    APP.micAnalyser.getByteTimeDomainData(APP.micData);
+    let acc = 0;
+    for (let i = 0; i < APP.micData.length; i++) {
+      const v = (APP.micData[i] - 128) / 128.0;
+      acc += v * v;
+    }
+    APP.micAmp = Math.min(1.0, Math.sqrt(acc / APP.micData.length) * 4.5);
+  } else {
+    APP.micAmp *= 0.85;
+  }
+}
+
+function drawEyesAndMouth(x, y, radius, dir, blinkScale, speakAmp) {
+  const c1 = dir.primary_color || "#ff9e1b";
+  const c2 = dir.accent_color || "#38bdf8";
+  const eyeOffsetX = radius * 0.28 + APP.pointerX * 6;
+  const eyeOffsetY = -radius * 0.14 + APP.pointerY * 5;
+  const eyeR = radius * 0.135;
+
+  ctx.save();
+  // Retro-holographic eyes
+  for (const side of [-1, 1]) {
+    const ex = x + side * eyeOffsetX;
+    const ey = y + eyeOffsetY;
+    ctx.beginPath();
+    if (dir.eye_style === "shield_slit") {
+      ctx.rect(ex - eyeR, ey - 3, eyeR * 2, 6);
+    } else if (dir.eye_style === "diamond") {
+      ctx.moveTo(ex, ey - eyeR * blinkScale);
+      ctx.lineTo(ex + eyeR, ey);
+      ctx.lineTo(ex, ey + eyeR * blinkScale);
+      ctx.lineTo(ex - eyeR, ey);
+      ctx.closePath();
+    } else {
+      ctx.ellipse(ex, ey, eyeR * 0.72, Math.max(1.5, eyeR * 1.15 * blinkScale), 0, 0, Math.PI * 2);
+    }
+    ctx.fillStyle = c2;
+    ctx.shadowColor = c2;
+    ctx.shadowBlur = 14;
+    ctx.fill();
+
+    // Pupil glint
+    if (blinkScale > 0.35) {
+      ctx.beginPath();
+      ctx.arc(ex + APP.pointerX * 3, ey + APP.pointerY * 3, eyeR * 0.28, 0, Math.PI * 2);
+      ctx.fillStyle = "#ffffff";
+      ctx.fill();
+    }
+  }
+
+  // Expressive amplitude-synced mouth / harmonic aperture
+  const my = y + radius * 0.24;
+  const mw = radius * (0.42 + speakAmp * 0.18);
+  const mh = radius * (0.04 + speakAmp * 0.22);
+
+  ctx.shadowColor = c1;
+  ctx.shadowBlur = 16;
+  ctx.strokeStyle = c1;
+  ctx.fillStyle = "rgba(255, 220, 140, 0.28)";
+  ctx.lineWidth = 3;
+
+  if (dir.mouth_style === "harmonic_bars" || dir.mouth_style === "oscilloscope") {
+    const bars = 9;
+    for (let i = 0; i < bars; i++) {
+      const bx = x - mw * 0.5 + (i / (bars - 1)) * mw;
+      const wave = Math.abs(Math.sin(APP.t * 11 + i * 0.85)) * (0.25 + speakAmp * 1.2);
+      const bh = 4 + wave * radius * 0.24;
+      ctx.beginPath();
+      ctx.moveTo(bx, my - bh * 0.5);
+      ctx.lineTo(bx, my + bh * 0.5);
+      ctx.stroke();
+    }
+  } else {
+    ctx.beginPath();
+    if (speakAmp > 0.05) {
+      ctx.ellipse(x, my, mw * 0.45, mh, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+    } else {
+      ctx.moveTo(x - mw * 0.42, my - 3);
+      ctx.quadraticCurveTo(x, my + 16, x + mw * 0.42, my - 3);
+      ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
+
+function drawChronoSentinel(cx, cy, r, dir, blinkScale, speakAmp) {
+  const c1 = dir.primary_color || "#ff9e1b";
+  const c2 = dir.accent_color || "#38bdf8";
+
+  ctx.save();
+  // Ambient glow disc
+  const grad = ctx.createRadialGradient(cx, cy, r * 0.15, cx, cy, r * 1.05);
+  grad.addColorStop(0, "rgba(255, 175, 55, 0.28)");
+  grad.addColorStop(0.7, "rgba(255, 140, 20, 0.10)");
+  grad.addColorStop(1, "rgba(0, 0, 0, 0)");
+  ctx.fillStyle = grad;
+  ctx.beginPath();
+  ctx.arc(cx, cy, r * 1.05, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Outer Chrono Dial Ring & 12 hour markers
+  ctx.strokeStyle = c1;
+  ctx.lineWidth = 3.2;
+  ctx.shadowColor = c1;
+  ctx.shadowBlur = 18;
+  ctx.beginPath();
+  ctx.arc(cx, cy, r * 0.72, 0, Math.PI * 2);
+  ctx.stroke();
+
+  ctx.lineWidth = 1.6;
+  ctx.beginPath();
+  ctx.arc(cx, cy, r * 0.62, 0, Math.PI * 2);
+  ctx.stroke();
+
+  for (let i = 0; i < 12; i++) {
+    const a = (i / 12) * Math.PI * 2 - Math.PI / 2;
+    const x1 = cx + Math.cos(a) * r * 0.63;
+    const y1 = cy + Math.sin(a) * r * 0.63;
+    const x2 = cx + Math.cos(a) * r * 0.71;
+    const y2 = cy + Math.sin(a) * r * 0.71;
+    ctx.beginPath();
+    ctx.moveTo(x1, y1);
+    ctx.lineTo(x2, y2);
+    ctx.stroke();
+  }
+
+  // Animated Holographic Hands / Companion Arms (waving on speak/wave)
+  const wave = Math.sin(APP.t * (3.2 + speakAmp * 9.0)) * (0.22 + speakAmp * 0.38);
+  for (const side of [-1, 1]) {
+    ctx.save();
+    ctx.translate(cx + side * r * 0.74, cy + r * 0.08);
+    ctx.rotate(side * (0.35 + wave));
+    ctx.strokeStyle = c1;
+    ctx.lineWidth = 2.6;
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.quadraticCurveTo(side * r * 0.16, -r * 0.14, side * r * 0.24, -r * 0.05);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(side * r * 0.26, -r * 0.04, 6, 0, Math.PI * 2);
+    ctx.fillStyle = c2;
+    ctx.fill();
+    ctx.restore();
+  }
+
+  drawEyesAndMouth(cx, cy, r * 0.62, dir, blinkScale, speakAmp);
+  ctx.restore();
+}
+
+function drawGeometricForm(cx, cy, r, dir, blinkScale, speakAmp) {
+  const form = dir.form || "chrono_sentinel";
+  if (form === "chrono_sentinel") {
+    drawChronoSentinel(cx, cy, r, dir, blinkScale, speakAmp);
+    return;
+  }
+
+  const c1 = dir.primary_color || "#ff9e1b";
+  const c2 = dir.accent_color || "#38bdf8";
+  const speed = dir.ring_speed || 1.0;
+  const p = dir.parametric || { lobes: 6, inner_ratio: 0.6, twist: 0.5, vertices: 16 };
+
+  ctx.save();
+  ctx.strokeStyle = c1;
+  ctx.shadowColor = c1;
+  ctx.shadowBlur = 16;
+  ctx.lineWidth = 2.2;
+
+  if (form === "toroidal_heart") {
+    ctx.beginPath();
+    const steps = 160;
+    for (let i = 0; i <= steps; i++) {
+      const th = (i / steps) * Math.PI * 2;
+      const x3 = (0.55 + 0.24 * Math.cos(3 * th + APP.t * speed)) * Math.cos(2 * th + APP.t * 0.6 * speed);
+      const y3 = (0.55 + 0.24 * Math.cos(3 * th + APP.t * speed)) * Math.sin(2 * th + APP.t * 0.6 * speed);
+      const sx = cx + x3 * r * (0.95 + speakAmp * 0.14);
+      const sy = cy + y3 * r * (0.95 + speakAmp * 0.14);
+      if (i === 0) ctx.moveTo(sx, sy);
+      else ctx.lineTo(sx, sy);
+    }
+    ctx.closePath();
+    ctx.stroke();
+  } else if (form === "strange_attractor") {
+    ctx.beginPath();
+    for (let i = 0; i < 140; i++) {
+      const th = i * 0.16 + APP.t * 1.4 * speed;
+      const rx = Math.sin(th * 2.1) * Math.cos(th * 0.7);
+      const ry = Math.cos(th * 1.7) * Math.sin(th * 0.9);
+      const sx = cx + rx * r * 0.85;
+      const sy = cy + ry * r * 0.85;
+      if (i === 0) ctx.moveTo(sx, sy);
+      else ctx.lineTo(sx, sy);
+    }
+    ctx.strokeStyle = c2;
+    ctx.stroke();
+  } else if (form === "hex_crystal" || form === "dodeca_persona" || form === "solar_oracle") {
+    const sides = form === "hex_crystal" ? 6 : (form === "dodeca_persona" ? 10 : 12);
+    for (let layer = 0; layer < 2; layer++) {
+      const rad = r * (layer === 0 ? 0.74 : 0.52) * (1 + speakAmp * 0.08);
+      const rot = APP.t * (layer === 0 ? 0.4 : -0.65) * speed;
+      ctx.beginPath();
+      for (let i = 0; i <= sides; i++) {
+        const a = (i / sides) * Math.PI * 2 + rot;
+        const sx = cx + Math.cos(a) * rad * (layer === 1 ? 1.0 : Math.cos(APP.t * 0.4) * 0.25 + 0.85);
+        const sy = cy + Math.sin(a) * rad;
+        if (i === 0) ctx.moveTo(sx, sy);
+        else ctx.lineTo(sx, sy);
+      }
+      ctx.strokeStyle = layer === 0 ? c1 : c2;
+      ctx.stroke();
+    }
+  } else {
+    // custom_parametric star-harmonic
+    const lobes = p.lobes || 7;
+    const inner = p.inner_ratio || 0.48;
+    const pts = lobes * 2;
+    ctx.beginPath();
+    for (let i = 0; i <= pts; i++) {
+      const a = (i / pts) * Math.PI * 2 + APP.t * 0.5 * speed;
+      const rad = r * (i % 2 === 0 ? 0.78 : 0.78 * inner) * (1 + speakAmp * 0.14);
+      const sx = cx + Math.cos(a) * rad;
+      const sy = cy + Math.sin(a) * rad;
+      if (i === 0) ctx.moveTo(sx, sy);
+      else ctx.lineTo(sx, sy);
+    }
+    ctx.closePath();
+    ctx.fillStyle = "rgba(255, 158, 27, 0.14)";
+    ctx.fill();
+    ctx.stroke();
+  }
+
+  drawEyesAndMouth(cx, cy, r * 0.58, dir, blinkScale, speakAmp);
+  ctx.restore();
+}
+
+function drawV14Halo(cx, cy, r, dir, micAmp, speakAmp) {
+  const stages = dir.stages_12 || [];
+  const orbitR = r * 0.94 + micAmp * 14 + speakAmp * 10;
+  const speed = dir.ring_speed || 1.0;
+
+  ctx.save();
+  ctx.strokeStyle = "rgba(56, 189, 248, 0.28)";
+  ctx.setLineDash([6, 8]);
+  ctx.lineWidth = 1.4;
+  ctx.beginPath();
+  ctx.arc(cx, cy, orbitR, 0, Math.PI * 2);
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  for (let i = 0; i < 12; i++) {
+    const a = (i / 12) * Math.PI * 2 + APP.t * 0.35 * speed;
+    const px = cx + Math.cos(a) * orbitR;
+    const py = cy + Math.sin(a) * orbitR;
+    const st = (stages[i] && stages[i].status) || "pass";
+    const col = st === "fail" ? "#ef4444" : (st === "warn" ? "#f59e0b" : "#22c55e");
+    ctx.beginPath();
+    ctx.arc(px, py, 4.5, 0, Math.PI * 2);
+    ctx.fillStyle = col;
+    ctx.shadowColor = col;
+    ctx.shadowBlur = 10;
+    ctx.fill();
+  }
+  ctx.restore();
+}
+
+function drawSingleHologram(cx, cy, radius) {
+  const dir = APP.directive;
+  const bob = Math.sin(APP.t * 2.2) * (dir.bob_amp || 9.0);
+  const cyBob = cy + bob;
+
+  // Volumetric projector beam from bottom emitter
+  ctx.save();
+  const beamGrad = ctx.createLinearGradient(cx, cy + radius * 1.25, cx, cyBob - radius * 0.4);
+  beamGrad.addColorStop(0, "rgba(255, 158, 27, 0.34)");
+  beamGrad.addColorStop(0.6, "rgba(56, 189, 248, 0.08)");
+  beamGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
+  ctx.fillStyle = beamGrad;
+  ctx.beginPath();
+  ctx.moveTo(cx - radius * 0.36, cy + radius * 1.22);
+  ctx.lineTo(cx + radius * 0.36, cy + radius * 1.22);
+  ctx.lineTo(cx + radius * 0.92, cyBob - radius * 0.25);
+  ctx.lineTo(cx - radius * 0.92, cyBob - radius * 0.25);
+  ctx.closePath();
+  ctx.fill();
+
+  // Emitter base lens
+  ctx.strokeStyle = dir.accent_color || "#38bdf8";
+  ctx.lineWidth = 2.5;
+  ctx.beginPath();
+  ctx.ellipse(cx, cy + radius * 1.22, radius * 0.38, 10, 0, 0, Math.PI * 2);
+  ctx.stroke();
+  ctx.restore();
+
+  // Periodic natural blink
+  const blinkPhase = APP.t % 4.6;
+  const blinkScale = blinkPhase > 4.44 ? Math.max(0.12, Math.abs(Math.sin((blinkPhase - 4.44) * 20))) : 1.0;
+
+  drawV14Halo(cx, cyBob, radius, dir, APP.micAmp, APP.speakingAmp);
+  drawGeometricForm(cx, cyBob, radius, dir, blinkScale, APP.speakingAmp);
+}
+
+function renderLoop() {
+  APP.t += 0.016;
+  updateAudioMeters();
+
+  const rect = canvas.parentElement.getBoundingClientRect();
+  const w = rect.width;
+  const h = rect.height;
+  ctx.clearRect(0, 0, w, h);
+
+  if (APP.pyramidMode) {
+    const cx = w * 0.5;
+    const cy = h * 0.5;
+    const offset = Math.min(w, h) * 0.26;
+    const r = Math.min(w, h) * 0.14;
+    for (const rot of [0, Math.PI / 2, Math.PI, (3 * Math.PI) / 2]) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(rot);
+      ctx.translate(0, -offset);
+      drawSingleHologram(0, 0, r);
+      ctx.restore();
+    }
+  } else {
+    const r = Math.min(w, h) * 0.27;
+    drawSingleHologram(w * 0.5, h * 0.46, r);
+  }
+
+  // Subtle holographic scanlines
+  ctx.save();
+  ctx.fillStyle = "rgba(255, 255, 255, 0.025)";
+  const scanOffset = Math.floor((APP.t * 40) % 6);
+  for (let y = scanOffset; y < h; y += 6) {
+    ctx.fillRect(0, y, w, 1);
+  }
+  ctx.restore();
+
+  requestAnimationFrame(renderLoop);
+}
+requestAnimationFrame(renderLoop);
+</script>
+</body>
+</html>

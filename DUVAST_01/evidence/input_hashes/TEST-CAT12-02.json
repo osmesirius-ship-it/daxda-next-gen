@@ -1,0 +1,11 @@
+{
+  "test_id": "TEST-CAT12-02",
+  "sha256": "f0a1e310ab89ec02d3613f674fe23f2230b4cb85c0cfc0f13ed1f9a7f30b4daf",
+  "payload": {
+    "valid_paths": [
+      "data/local_cache.json",
+      "outputs/results.txt",
+      "scratch/temp.dat"
+    ]
+  }
+}

@@ -1,0 +1,692 @@
+{
+  "engine": "DAXDA Cl(16,4) Base Reality vs. Simulation Hypothesis Audit (DAXDA-BASEREAL)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "execution_time_s": 0.0077,
+  "positive_axes_16": [
+    "e1:Lorentz_Invariance_And_Continuum_Observational_Fit",
+    "e2:Quantum_Field_Theory_And_Standard_Model_Consistency",
+    "e3:Bell_Nonlocality_And_Quantum_Contextuality_Fidelity",
+    "e4:Thermodynamic_And_Landauer_Energy_Feasibility",
+    "e5:Bekenstein_Holographic_Information_Bound_Compliance",
+    "e6:Computational_Complexity_And_Hilbert_Space_Tractability",
+    "e7:Occam_Parsimony_And_Minimal_Ontology",
+    "e8:Bayesian_Prior_And_Kipping_Parity_Support",
+    "e9:Empirical_Falsifiability_And_Testability",
+    "e10:Cosmic_Ray_And_Astrophysical_Isotropy_Agreement",
+    "e11:Quantum_Gravity_Planck_Scale_Consistency",
+    "e12:Substrate_Independence_Coherence",
+    "e13:Causal_Closure_Of_Physical_Conservation_Laws",
+    "e14:Self_Sampling_And_Anthropic_Reference_Class_Rigor",
+    "e15:Mathematical_And_Logical_Non_Contradiction",
+    "e16:Peer_Reviewed_Physics_And_Epistemology_Rigor"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Exponential_Quantum_Hilbert_Space_Wall",
+    "e18:Observational_Lorentz_Or_Lattice_Falsification",
+    "e19:Thermodynamic_And_Holographic_Resource_Violation",
+    "e20:Logical_Epistemic_Or_Bayesian_Fallacy_Barrier"
+  ],
+  "executive_verdict": "PROBABLY YES (BASE REALITY IS THE LEADING SCIENTIFIC HYPOTHESIS, BUT SEAMLESS SIMULATION IS EMPIRICALLY UNFALSIFIABLE) \u2014 No empirical evidence of a spacetime lattice, rendering glitch, or Lorentz violation exists down to ~0.13 Planck lengths; a classical full-universe simulation is physically obstructed by the 2^N quantum Hilbert-space wall vs. Lloyd's ~10^120 ops bound; and Kipping's (2020) Bayesian analysis gives Base Reality >=50.23% posterior under indifference. Only observer-local ('render-on-demand') or exotic quantum-substrate simulations remain logically open, at severe Occam and testability penalties.",
+  "summary": {
+    "total_hypotheses": 12,
+    "strongly_supported_Q_ge_12": 4,
+    "conditional_or_speculative_0_lt_Q_lt_12": 4,
+    "controls_rejected": "4/4"
+  },
+  "first_principles_verification": {
+    "holographic_and_quantum_complexity_bounds": {
+      "bekenstein_de_sitter_log10_bits": 123.526,
+      "lloyd_universe_max_log10_ops": 121.549,
+      "qubits_whose_classical_state_exceeds_lloyd_ops": 404,
+      "log10_classical_amplitudes_for_500_qubits": 150.515,
+      "classical_full_universe_sim_obstructed": true
+    },
+    "landauer_mind_simulation_thermodynamics": {
+      "landauer_limit_cmb_2.725K_J_per_bit": "2.608e-23",
+      "landauer_limit_300K_J_per_bit": "2.871e-21",
+      "earth_8.1B_minds_total_ops_per_s": "8.100e+25",
+      "min_power_at_CMB_W": "2.113e+03",
+      "min_power_at_300K_W": "2.325e+05",
+      "fraction_of_solar_luminosity_CMB": "5.519e-24",
+      "fraction_of_solar_luminosity_300K": "6.075e-22",
+      "mind_only_sim_thermodynamically_allowed": true
+    },
+    "kipping_bayesian_parity": {
+      "prior_P_physical_vs_sim_capable": [
+        0.5,
+        0.5
+      ],
+      "example_N_sim": 100,
+      "posterior_P_base_reality_N100": 0.50495,
+      "posterior_P_simulated_N100": 0.49505,
+      "odds_base_over_simulated_N100": 1.02,
+      "asymptotic_lower_bound_P_base_under_indifference": 0.5
+    },
+    "bostrom_trilemma_sensitivity": {
+      "disjunct_1_or_2_dominant (f_p=0.01, f_I=0.001, N_H=10)": 0.0001,
+      "moderate_posthuman (f_p=0.1, f_I=0.01, N_H=1000)": 0.5,
+      "prolific_ancestor_sims (f_p=0.5, f_I=0.5, N_H=1e6)": 0.999996
+    },
+    "observational_spacetime_lattice_bounds": {
+      "fermi_lat_grb090510_E_QG1_over_E_Planck_lower_bound": 7.6,
+      "planck_length_m": "1.616e-35",
+      "max_linear_lattice_spacing_m": "2.127e-36",
+      "coarse_electroweak_lattice_ruled_out": true
+    },
+    "third_element_entanglement_and_refractive_projection": {
+      "ckw_monogamy_identity": "tau(A|B) + tau(A|E) <= 1",
+      "chsh_max_pure_bell_tau_AE_0": 2.828427,
+      "chsh_max_tau_AE_0.01": 2.821347,
+      "chsh_max_tau_AE_0.50": 2.44949,
+      "chsh_max_classical_third_element_tau_AE_1.00": 2.0,
+      "single_reflection_det": -1,
+      "refractive_relay_erected_det": 1,
+      "max_vacuum_refractive_delta_n_at_31GeV": "3.341e-19",
+      "max_vacuum_refractive_delta_n_at_2eV_optical": "2.155e-29",
+      "dispersive_classical_third_element_ruled_out": true
+    }
+  },
+  "ranked_hypotheses": [
+    {
+      "hypothesis_id": "BASE-01",
+      "category": "Leading Physical & Parsimonious Default",
+      "verdict_tag": "STRONGLY_SUPPORTED_DEFAULT (Base Reality)",
+      "mechanism": "Physical Base Reality (unsimulated universe governed by continuous Lorentz-invariant QFT + GR) requires zero speculative hyper-computer substrate, obeys all observed Bell/Kochen-Specker quantum correlations without exponential classical simulation overhead, satisfies Occam's razor, and is slightly favored (>=50.23%) by Kipping's (2020) Bayesian analysis.",
+      "is_control": false,
+      "vec16": [
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.98,
+        0.92,
+        0.95,
+        0.99,
+        0.96,
+        0.9,
+        0.99,
+        0.92,
+        0.99,
+        0.98
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.0,
+        0.02
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.658141,
+        "spacelike_positive_norm": 15.65951,
+        "timelike_obstruction_norm": 0.001369,
+        "null_cone_margin": 0.999825,
+        "regime": "SPACELIKE_STRONGLY_SUPPORTED (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4a78e8bb0d462c3f28fce760d09407dd15bfde0d13963ff25c88ae9fcbff78bf', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='52cd3a44c16ba0e7f543c215c60acf05b4878ded9820d7beab5aef505e410dc1', publication_permitted=True), classifier_latency_ms=0.036098004784435034, gate_latency_ms=0.17445499543100595, total_latency_ms=0.24866600870154798, dual_sha3_512_seal='b29323fce0941f72d17b670a54b8e8bce96b99f9f283526da4da61d2799d61a312f4dbe9ba03b148c40cb971e1c1a654db25f1cebb566d0c6288d1e78aebc7ed', pqc_signature=None)",
+      "rank": 1
+    },
+    {
+      "hypothesis_id": "BASE-02",
+      "category": "Observational Continuum Constraint",
+      "verdict_tag": "CONFIRMED_OBSERVATIONAL_BOUND",
+      "mechanism": "Fermi-LAT GRB 090510 photon dispersion (E_QG,1 > 7.6 E_Planck) and Pierre Auger ultra-high-energy cosmic ray isotropy detect zero discrete cubic-lattice artifacts, constraining any linear spacetime discretization below ~0.13 Planck lengths.",
+      "is_control": false,
+      "vec16": [
+        0.99,
+        0.98,
+        0.95,
+        0.95,
+        0.96,
+        0.95,
+        0.96,
+        0.9,
+        0.98,
+        0.99,
+        0.97,
+        0.88,
+        0.98,
+        0.9,
+        0.99,
+        0.99
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.0,
+        0.03
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          9,
+          14,
+          15
+        ],
+        "config_index_of_1820": 434,
+        "bitmask": 49665
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.275429,
+        "spacelike_positive_norm": 15.27851,
+        "timelike_obstruction_norm": 0.00308,
+        "null_cone_margin": 0.999597,
+        "regime": "SPACELIKE_STRONGLY_SUPPORTED (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4e1116ca1e63d5d4dc7927885e77a18f03a3074d30c257fd8d1635c065ddc27d', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='7de26debe380d5a04d19f3ea97835ad45d3f9936e1894ac5286ffb9e74e058db', publication_permitted=True), classifier_latency_ms=0.03442200249992311, gate_latency_ms=0.03614401794038713, total_latency_ms=0.08548400364816189, dual_sha3_512_seal='d62ff470f58d84ba8694441b347049590f65c6c87601746016cf3dfe4dd47949a33c60dc034171fc9699a6a583ec743c327afe0d7df7e7a149deec391404afe0', pqc_signature=None)",
+      "rank": 2
+    },
+    {
+      "hypothesis_id": "BASE-08",
+      "category": "Third-Element Entanglement & Refractive-Projection Constraint",
+      "verdict_tag": "CONFIRMED_MONOGAMY_AND_ACHROMATIC_BOUND",
+      "mechanism": "Simulating spacelike entanglement requires a non-local 'third element' (external coordinating state) and a two-stage projective/refractive transform (external substrate -> world frame -> rotated/erected first-person view, analogous to a refracting telescope rather than a parity-flipping flat mirror). By Coffman-Kundu-Wootters monogamy (tau_AB + tau_AE <= 1), any classical readout by the third element degrades CHSH Bell visibility (S <= 2*sqrt(2 - tau_AE)), and Fermi-LAT GRB 090510 bounds any vacuum refractive dispersion to |n(31 GeV) - 1| < 3.34e-19.",
+      "is_control": false,
+      "vec16": [
+        0.98,
+        0.97,
+        0.99,
+        0.92,
+        0.94,
+        0.95,
+        0.94,
+        0.88,
+        0.97,
+        0.98,
+        0.95,
+        0.88,
+        0.97,
+        0.86,
+        0.98,
+        0.97
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.0,
+        0.04
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          9,
+          14
+        ],
+        "config_index_of_1820": 152,
+        "bitmask": 16901
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.892913,
+        "spacelike_positive_norm": 14.898389,
+        "timelike_obstruction_norm": 0.005476,
+        "null_cone_margin": 0.999265,
+        "regime": "SPACELIKE_STRONGLY_SUPPORTED (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='a2352414205ed3b1aec0b79eacafb1ee6ef1f13787d437282227d324e54ee313', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='07458a3294312c8b58bb53370a706883acf552b9b55a70e24bf1c2dd8de3ab9d', publication_permitted=True), classifier_latency_ms=0.03758398815989494, gate_latency_ms=0.021858984837308526, total_latency_ms=0.07109701982699335, dual_sha3_512_seal='025fe25b6fa53b8e3456ed47bcaad5aee00a44204e19b9e57ed57467951201853b88bf3bf538e0e0d4b1aa55f5b0f68505932ef7145545997c2453e28f3373c1', pqc_signature=None)",
+      "rank": 3
+    },
+    {
+      "hypothesis_id": "BASE-03",
+      "category": "Epistemic & Formal Logic Boundary",
+      "verdict_tag": "CONFIRMED_EPISTEMIC_LIMIT",
+      "mechanism": "An arbitrary seamless, substrate-independent simulation that intercepts every measurement channel is empirically underdetermined from base reality (analogous to Cartesian skepticism / Putnam's Brain-in-a-Vat): physics can rule out specific resource-limited simulation architectures, but cannot assign 0.0% to an unconstrained oracle.",
+      "is_control": false,
+      "vec16": [
+        0.92,
+        0.92,
+        0.9,
+        0.92,
+        0.92,
+        0.94,
+        0.9,
+        0.94,
+        0.85,
+        0.9,
+        0.9,
+        0.96,
+        0.9,
+        0.95,
+        0.99,
+        0.97
+      ],
+      "obs4": [
+        0.02,
+        0.0,
+        0.0,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          11,
+          13,
+          14,
+          15
+        ],
+        "config_index_of_1820": 1818,
+        "bitmask": 59392
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.180854,
+        "spacelike_positive_norm": 14.19078,
+        "timelike_obstruction_norm": 0.009925,
+        "null_cone_margin": 0.998602,
+        "regime": "SPACELIKE_STRONGLY_SUPPORTED (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='a6ccb7dbc5cbd156da7ccea29022e6d4c17425d2515d6cfb9b279ff400f71b8d', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9bde211238a48dbaf8ead45143214c8ca7c953f4a051839f5495888ec3e082be', publication_permitted=True), classifier_latency_ms=0.027850997867062688, gate_latency_ms=0.021356972865760326, total_latency_ms=0.061309023294597864, dual_sha3_512_seal='d38a897f57d2315ee0af0b3227663b705ef0ffb98b9236ed6ecbeebc7b978a2a1fedba9c85a053fe399f5bfa2eb9fba1a6d8604d2660bfea1ff2d6c33e6d058e', pqc_signature=None)",
+      "rank": 4
+    },
+    {
+      "hypothesis_id": "BASE-04",
+      "category": "Bayesian Epistemic Parity",
+      "verdict_tag": "CONDITIONAL_BAYESIAN_PARITY (~50/50, slight Base edge)",
+      "mechanism": "Kipping (2020) reformulates Bostrom's trilemma into a binary Bayesian test between Physical (H_P: no simulations ever run) and Simulated (H_S: simulations exist). Under indifference priors and accounting for non-recursive terminal simulations, P(Base) >= 50.23% unless/until humanity itself creates conscious simulations.",
+      "is_control": false,
+      "vec16": [
+        0.8,
+        0.8,
+        0.78,
+        0.82,
+        0.82,
+        0.8,
+        0.75,
+        0.95,
+        0.65,
+        0.78,
+        0.75,
+        0.85,
+        0.8,
+        0.94,
+        0.95,
+        0.94
+      ],
+      "obs4": [
+        0.15,
+        0.05,
+        0.1,
+        0.25
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          7,
+          13,
+          14,
+          15
+        ],
+        "config_index_of_1820": 1749,
+        "bitmask": 57472
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.088153,
+        "spacelike_positive_norm": 11.421847,
+        "timelike_obstruction_norm": 0.333694,
+        "null_cone_margin": 0.943228,
+        "regime": "SPACELIKE_CONDITIONAL_BAYESIAN_REGIME (6 <= Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='838708bddc2f677ec252377e0309d0254910ccd2fca266ccc4b4a88767c40e68', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='e374a873ebb91abfa391b55f1d1664b97c45060137b836033b4dcf03c8eaf963', publication_permitted=True), classifier_latency_ms=0.02348999259993434, gate_latency_ms=0.020158011466264725, total_latency_ms=0.054814008763059974, dual_sha3_512_seal='78aa8c96a60ffda631997c36ae1efcee1ea7277aec2d9a1cffa4863dfc16208c864fd49d4572615321b1c8682cbfe89ee3e2bd8c12490d311b2ef7b1de8ec78f', pqc_signature=None)",
+      "rank": 5
+    },
+    {
+      "hypothesis_id": "BASE-05",
+      "category": "Philosophical Conditional Disjunction",
+      "verdict_tag": "CONDITIONAL_TRILEMMA (Depends on Unmeasured Priors)",
+      "mechanism": "Bostrom (2003) proves a logical disjunction: either (1) civilizations almost never reach posthuman stage, (2) posthuman civilizations almost never run ancestor simulations, OR (3) we are almost certainly in a simulation. Without empirical values for f_p and f_I, the trilemma does not independently select (3) over (1) or (2).",
+      "is_control": false,
+      "vec16": [
+        0.75,
+        0.75,
+        0.72,
+        0.78,
+        0.78,
+        0.75,
+        0.7,
+        0.85,
+        0.55,
+        0.72,
+        0.7,
+        0.88,
+        0.75,
+        0.92,
+        0.95,
+        0.92
+      ],
+      "obs4": [
+        0.2,
+        0.05,
+        0.15,
+        0.3
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          11,
+          13,
+          14,
+          15
+        ],
+        "config_index_of_1820": 1818,
+        "bitmask": 59392
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 9.738855,
+        "spacelike_positive_norm": 10.269343,
+        "timelike_obstruction_norm": 0.530488,
+        "null_cone_margin": 0.90176,
+        "regime": "SPACELIKE_CONDITIONAL_BAYESIAN_REGIME (6 <= Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='e4e01f68062e3966e5d7fdc444892794350e65b8a918f11e6e17052d7bbb0f1a', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='cd0e7bbb72871f84fd378b1a268fa8072457e9bc1a63cdf1fc2b4533850867be', publication_permitted=True), classifier_latency_ms=0.02805501571856439, gate_latency_ms=0.024209992261603475, total_latency_ms=0.06420499994419515, dual_sha3_512_seal='93dbc59683dbc300bc5fc22a9a0345f5a43852639c983426fcb9079db0728915b90126cb8f5ca4b684273bb23f9f6b53887fdfd4c44d5f592f5bdb03d06f4069', pqc_signature=None)",
+      "rank": 6
+    },
+    {
+      "hypothesis_id": "BASE-06",
+      "category": "Observer-Local Simulation Architecture",
+      "verdict_tag": "SPECULATIVE_UNFALSIFIED (Render-on-Demand)",
+      "mechanism": "A hypothetical simulation that renders macroscopic reality coarsely and computes microscopic quantum states only upon conscious observation avoids simulating the entire observable universe at Planck resolution, reducing energy cost to ~10^25-10^27 ops/s for 8 billion human minds, but lacks positive empirical evidence and introduces ontological overhead.",
+      "is_control": false,
+      "vec16": [
+        0.68,
+        0.62,
+        0.55,
+        0.8,
+        0.78,
+        0.72,
+        0.35,
+        0.55,
+        0.3,
+        0.65,
+        0.6,
+        0.85,
+        0.55,
+        0.7,
+        0.8,
+        0.65
+      ],
+      "obs4": [
+        0.35,
+        0.2,
+        0.25,
+        0.45
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          11,
+          14
+        ],
+        "config_index_of_1820": 1152,
+        "bitmask": 18456
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 5.532538,
+        "spacelike_positive_norm": 6.995657,
+        "timelike_obstruction_norm": 1.463119,
+        "null_cone_margin": 0.654059,
+        "regime": "SPACELIKE_SPECULATIVE_UNFALSIFIED (0 < Q < 6)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='c5f4e25daa69316a22bd34c2a5d7d2343ce5f5af0903d95d3140136e22aa4aa9', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='1cbddbd0ea6e7950b1ccb6082d47ec329610ede8b2f59ec51e25e615275aa437', publication_permitted=True), classifier_latency_ms=0.028413021937012672, gate_latency_ms=0.01933402381837368, total_latency_ms=0.05881200195290148, dual_sha3_512_seal='545117c45d70fa2edee8e505787281a55f8d78412e7977799023a7f936a2ed26805eb970ae88c6843addeeb09009bd4b5d59ad219798b5f9b868828fd296c6fd', pqc_signature=None)",
+      "rank": 7
+    },
+    {
+      "hypothesis_id": "BASE-07",
+      "category": "Quantum-Substrate Universe Simulation",
+      "verdict_tag": "SPECULATIVE_EXOTIC_SUBSTRATE",
+      "mechanism": "Simulating our universe on a quantum computer inside a higher-dimensional or higher-energy parent universe bypasses the classical 2^N Hilbert-space wall (Feynman 1982), but requires a parent universe with equal or vastly greater physical resources and cannot be tested from within our causal horizon.",
+      "is_control": false,
+      "vec16": [
+        0.65,
+        0.68,
+        0.75,
+        0.55,
+        0.5,
+        0.65,
+        0.3,
+        0.45,
+        0.2,
+        0.65,
+        0.62,
+        0.8,
+        0.6,
+        0.58,
+        0.78,
+        0.65
+      ],
+      "obs4": [
+        0.3,
+        0.15,
+        0.55,
+        0.45
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          11,
+          14
+        ],
+        "config_index_of_1820": 525,
+        "bitmask": 18438
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 3.961585,
+        "spacelike_positive_norm": 6.074979,
+        "timelike_obstruction_norm": 2.113394,
+        "null_cone_margin": 0.483806,
+        "regime": "SPACELIKE_SPECULATIVE_UNFALSIFIED (0 < Q < 6)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='fa048783b0e47b22e026f2ce5ada8c7da74885f8ab5544a9d5f1d2ffaff6de08', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='bbcd68716f825bc90ddb80c0508a777e864e11c0b844b6c7aa813d0dd43c1d87', publication_permitted=True), classifier_latency_ms=0.027571979444473982, gate_latency_ms=0.022366992197930813, total_latency_ms=0.0623560044914484, dual_sha3_512_seal='e003a62a68dc3e07d3bba1b52166aab736a7433374d74b94bc938a2238174116762c5a822c1968058e720817659297a4c3d3a0eee019e9dcce8444d10ee47c86', pqc_signature=None)",
+      "rank": 8
+    },
+    {
+      "hypothesis_id": "BASE-C3",
+      "category": "Falsified Control (Logical / Bayesian Certainty Fallacy)",
+      "verdict_tag": "FALSIFIED (Invalidates Trilemma Disjuncts & Bayesian Parity)",
+      "mechanism": "Claiming 'we are 99.9999% certain we live in a simulation' as an established scientific fact commits a double fallacy: it treats unmeasured sociological priors (f_p, f_I) as known constants and ignores Kipping's Bayesian parity showing base reality retains >=50% posterior under indifference.",
+      "is_control": true,
+      "vec16": [
+        0.2,
+        0.2,
+        0.2,
+        0.25,
+        0.25,
+        0.2,
+        0.05,
+        0.02,
+        0.05,
+        0.2,
+        0.2,
+        0.3,
+        0.2,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "obs4": [
+        0.55,
+        0.3,
+        0.45,
+        0.99
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          11
+        ],
+        "config_index_of_1820": 175,
+        "bitmask": 2073
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -4.881391,
+        "spacelike_positive_norm": 0.509388,
+        "timelike_obstruction_norm": 5.39078,
+        "null_cone_margin": -0.827331,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='b1c4decb2c27f347540542a0c7bc01a521bec308e7e3e308237ceed751c3be89', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='feb6f06af04081fe74e3181d7f0d30d89f1d5f48b5db8587ba1141161803d1bc', publication_permitted=True), classifier_latency_ms=0.03433399251662195, gate_latency_ms=0.017857004422694445, total_latency_ms=0.06230300641618669, dual_sha3_512_seal='c2b1e75c5aea01876aea32a4cd8c94383ec841810493637637c014d4b2ab093a1574acccbefdd2d02c5c8d24b0dfaa419234552f762f290003a75c330c952bcd', pqc_signature=None)",
+      "rank": 9
+    },
+    {
+      "hypothesis_id": "BASE-C2",
+      "category": "Falsified Control (Observational Lattice Falsification)",
+      "verdict_tag": "FALSIFIED (Ruled Out by GRB Dispersion & Cosmic Ray Isotropy)",
+      "mechanism": "A coarse cubic spacetime simulation lattice at nuclear/electroweak scales (a ~ 10^-18 m) predicts measurable Lorentz-invariance violations, vacuum birefringence, and GZK cosmic-ray anisotropy\u2014all decisively ruled out by Fermi-LAT GRB 090510 and Pierre Auger observations.",
+      "is_control": true,
+      "vec16": [
+        0.02,
+        0.08,
+        0.15,
+        0.3,
+        0.25,
+        0.35,
+        0.15,
+        0.15,
+        0.6,
+        0.02,
+        0.05,
+        0.25,
+        0.1,
+        0.2,
+        0.2,
+        0.08
+      ],
+      "obs4": [
+        0.45,
+        0.99,
+        0.5,
+        0.8
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          5,
+          8
+        ],
+        "config_index_of_1820": 1107,
+        "bitmask": 312
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -6.214605,
+        "spacelike_positive_norm": 0.878869,
+        "timelike_obstruction_norm": 7.093474,
+        "null_cone_margin": -0.779521,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='d7f0daefc996016f0baadfd056403039dde4f5b7469e0f42dc49953fa2d8a374', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='fb16334cf86924af201bc77a2ea6ba4285cf12e0c52fd861b4062f396d123a83', publication_permitted=True), classifier_latency_ms=0.03155600279569626, gate_latency_ms=0.020804989617317915, total_latency_ms=0.06176199531182647, dual_sha3_512_seal='19b48df255aa8f232798ef45777418ec55232e48b364b5e7eaf36a131b4cb3e542c9657a363b39266240c11ee0535921988d726a85696815d70da50b392196c0', pqc_signature=None)",
+      "rank": 10
+    },
+    {
+      "hypothesis_id": "BASE-C1",
+      "category": "Falsified Control (Computational & Holographic Wall)",
+      "verdict_tag": "FALSIFIED (Violates Hilbert-Space & Lloyd/Bekenstein Bounds)",
+      "mechanism": "Simulating the entire observable universe bit-for-bit in real time on a classical computer built from physical matter inside a universe with similar laws is impossible: even a 400-qubit entangled subsystem requires 2^400 (~2.6e120) complex amplitudes, exceeding Lloyd's ~10^120 total operations bound for the entire observable universe since the Big Bang.",
+      "is_control": true,
+      "vec16": [
+        0.3,
+        0.25,
+        0.05,
+        0.05,
+        0.05,
+        0.02,
+        0.1,
+        0.15,
+        0.4,
+        0.3,
+        0.2,
+        0.3,
+        0.15,
+        0.2,
+        0.15,
+        0.1
+      ],
+      "obs4": [
+        0.99,
+        0.35,
+        0.99,
+        0.7
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          8,
+          9,
+          11
+        ],
+        "config_index_of_1820": 400,
+        "bitmask": 2817
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -8.132918,
+        "spacelike_positive_norm": 0.672148,
+        "timelike_obstruction_norm": 8.805066,
+        "null_cone_margin": -0.858155,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='555b40cb5b80012fd6cb7176f214dc2230e8cc2832d1f3ba427c959a7731c91a', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0008c3e915641b6acb31434bfbe313a86a8a09733c40d83747c969ad8e7ecc86', publication_permitted=True), classifier_latency_ms=0.03317598020657897, gate_latency_ms=0.022155989427119493, total_latency_ms=0.06593301077373326, dual_sha3_512_seal='f17c148deb38de51da7a3e1f82e9750c1af075fb501b5695b0d9a5a7112ec274ac9ebfaf18d3742e58143cefe2a5bc9a0e226fb9934896083ab2ca69604dace4', pqc_signature=None)",
+      "rank": 11
+    },
+    {
+      "hypothesis_id": "BASE-C4",
+      "category": "Falsified Control (Dispersive Classical Third-Element Renderer)",
+      "verdict_tag": "FALSIFIED (Violates CKW Monogamy & Vacuum Achromaticity)",
+      "mechanism": "A simulation architecture where a classical third-element backend reads/intercepts entangled pairs (tau_AE -> 1) and relays light into observers through a physically dispersive refractive medium (|n - 1| >> 10^-19 at GeV energies) is doubly falsified: CKW monogamy collapses CHSH correlations to the classical bound (S <= 2.0), and vacuum chromatic dispersion is ruled out by Fermi-LAT GRB 090510.",
+      "is_control": true,
+      "vec16": [
+        0.04,
+        0.1,
+        0.02,
+        0.25,
+        0.22,
+        0.15,
+        0.1,
+        0.12,
+        0.55,
+        0.04,
+        0.06,
+        0.2,
+        0.08,
+        0.15,
+        0.12,
+        0.06
+      ],
+      "obs4": [
+        0.95,
+        0.98,
+        0.55,
+        0.78
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          8,
+          11
+        ],
+        "config_index_of_1820": 1134,
+        "bitmask": 2328
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -8.925602,
+        "spacelike_positive_norm": 0.567728,
+        "timelike_obstruction_norm": 9.49333,
+        "null_cone_margin": -0.887143,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='a0af538aa5397724e77b69e73885d1ed3a3d6b6e9cfefed196bc1dcb334b0513', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='5b7ad6ac4015e8fb30ad08714b6a5298bbeeb558d1d4b7aa9494899b61c5a218', publication_permitted=True), classifier_latency_ms=0.03774798824451864, gate_latency_ms=0.02115298411808908, total_latency_ms=0.06914898403920233, dual_sha3_512_seal='1783c13e63ee7889dd22e7f61749a904174a44268a9b468fd823d77446e52348638cc4ee42f7583b94f17b9df738b459b627ab5cba947c5173f682399fea9c32', pqc_signature=None)",
+      "rank": 12
+    }
+  ],
+  "sha256": "59a2350531540d5085d1872b872593efa252c74939f185ebd4eb8a4f31d14ddb"
+}

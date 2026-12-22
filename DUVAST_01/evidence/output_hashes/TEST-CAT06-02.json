@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT06-02",
+  "sha256": "a2ed7af2036db7f941881752e681922709704d58a1acd4d90de31c5eef4ca6c3",
+  "payload": {
+    "passed": true,
+    "failures": []
+  }
+}

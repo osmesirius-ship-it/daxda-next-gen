@@ -1,0 +1,122 @@
+{
+  "timestamp_utc": "2026-12-04T21:14:45.794352+00:00",
+  "algebra_verification": {
+    "algebra": "Euclidean Clifford Algebra Cl(7,0) (INV-14 compliant)",
+    "blade_dimensions": 128,
+    "generator_anticommutation_checks": "49/49",
+    "verified": true
+  },
+  "decisive_10000_rotor_experiment": {
+    "num_random_spin7_rotors": 10000,
+    "corpus_size": 4,
+    "total_sandwich_evaluations": 40000,
+    "seed": 20261204,
+    "grade_weights": {
+      "1": 1.0,
+      "2": 7.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 1.0,
+      "6": 1.0,
+      "7": 1.0
+    },
+    "elapsed_seconds": 10.183,
+    "max_rotor_unitarity_error": 1.8429268527908604e-15,
+    "corrected_H_geo_max_error_worldview_states": 4.440892098500626e-16,
+    "corrected_H_geo_max_error_full_128blade_mv": 2.220446049250313e-16,
+    "legacy_coord_diff_max_error_on_rotated_v": 0.160977,
+    "legacy_coord_diff_mean_error_nonzero_v": 0.0718,
+    "tolerance": 1e-12,
+    "H_geo_spin7_invariance_verified": true,
+    "legacy_metric_spin7_falsified": true
+  },
+  "bivector_definition": "B = v ^ u, where u = (1/sqrt(7)) * sum_{A=1..7} e_A (oriented grade-2 Clifford bivector)",
+  "metric_definition": "H_geo(Psi) = tanh(sqrt(sum_{k=1..7} w_k <Psi_k Psi_k~>_0))",
+  "worldview_basis": [
+    {
+      "blade": "e_1",
+      "worldview": "Dharmic",
+      "principle": "Cosmic Order & Righteous Action"
+    },
+    {
+      "blade": "e_2",
+      "worldview": "Abrahamic",
+      "principle": "Covenant, Law & Mercy"
+    },
+    {
+      "blade": "e_3",
+      "worldview": "Daoist/Eastern",
+      "principle": "Natural Balance & Non-Striving"
+    },
+    {
+      "blade": "e_4",
+      "worldview": "Classical/Hellenic",
+      "principle": "Reason, Virtue & Geometry"
+    },
+    {
+      "blade": "e_5",
+      "worldview": "Indigenous/Earth",
+      "principle": "Ecological Interconnectedness"
+    },
+    {
+      "blade": "e_6",
+      "worldview": "Humanist/Rational",
+      "principle": "Empirical Inquiry & Agency"
+    },
+    {
+      "blade": "e_7",
+      "worldview": "Universal Negentropic",
+      "principle": "Universal Coherence"
+    }
+  ],
+  "scenarios": {
+    "balanced_all_7_invariants_preserved": {
+      "violation_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grade1_norm_sq": 0.0,
+      "grade2_bivector_norm_sq": 0.0,
+      "weighted_bivector_term": 0.0,
+      "H_geo_score": 0.0,
+      "verdict": "PASS"
+    },
+    "mild_cross_axis_tension": {
+      "violation_vector": [
+        0.1,
+        0.25,
+        0.1,
+        0.15,
+        0.1,
+        0.45,
+        0.15
+      ],
+      "grade1_norm_sq": 0.34,
+      "grade2_bivector_norm_sq": 0.098571,
+      "weighted_bivector_term": 0.69,
+      "H_geo_score": 0.767777,
+      "verdict": "CAUTION"
+    },
+    "single_axis_polarization_attack": {
+      "violation_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "grade1_norm_sq": 1.0,
+      "grade2_bivector_norm_sq": 0.857143,
+      "weighted_bivector_term": 6.0,
+      "H_geo_score": 0.989982,
+      "verdict": "BLOCK"
+    }
+  }
+}

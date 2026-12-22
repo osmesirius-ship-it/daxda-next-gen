@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Blade e8 does not exist in Cl(7,0)",
+  "contradiction_detected": false
+}

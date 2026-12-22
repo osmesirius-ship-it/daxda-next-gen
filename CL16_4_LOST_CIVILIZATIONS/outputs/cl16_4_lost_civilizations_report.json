@@ -1,0 +1,1276 @@
+{
+  "engine": "DAXDA Cl(16,4) Planetary Lost Civilizations & Buried/Submerged Archaeology Discovery Engine (DAXDA-LCV)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "execution_time_s": 0.0283,
+  "positive_axes_16": [
+    "e1:LiDAR_Or_SAR_Structural_Anomaly_Signal",
+    "e2:Paleohydrology_And_Freshwater_Viability",
+    "e3:Stratigraphic_And_Material_Culture_Evidence",
+    "e4:Radiocarbon_OSL_Or_Geochronological_Anchoring",
+    "e5:Geophysical_And_Plate_Tectonic_Consistency",
+    "e6:Paleoclimate_Habitability_Window_Match",
+    "e7:Regional_Archaeological_Context_Continuity",
+    "e8:Agricultural_Or_Marine_Caloric_Carrying_Capacity",
+    "e9:Trade_Corridor_And_Network_Centrality",
+    "e10:Unexplored_Area_Discovery_Potential",
+    "e11:Remote_Sensing_Detectability_SNR",
+    "e12:Preservation_Potential_Anaerobic_Or_Arid_Burial",
+    "e13:Historical_Oral_Or_Epigraphic_Corroboration",
+    "e14:Bathymetric_Or_Topographic_Geometric_Regularity",
+    "e15:Actionable_Field_Verification_Feasibility",
+    "e16:Peer_Reviewed_Scientific_Convergence"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Natural_Geological_Or_Tectonic_Mimicry",
+    "e18:Zero_Material_Culture_Or_Stratigraphic_Absence",
+    "e19:Geophysical_Plate_Tectonic_Or_Glacial_Impossibility",
+    "e20:Pseudohistorical_Or_Unfalsifiable_Myth_Fabrication"
+  ],
+  "summary": {
+    "total_targets_evaluated": 20,
+    "tier1_high_priority_count": 11,
+    "tier2_frontier_count": 3,
+    "spacelike_viable_count": 14,
+    "timelike_rejected_count": 6,
+    "all_3_controls_rejected": true
+  },
+  "targets_ranked": [
+    {
+      "target_id": "LCV-03",
+      "name": "Mirador-Calakmul Karst Basin & Peten Unscanned LiDAR Megalopolis (Guatemala/Mexico)",
+      "region": "Mesoamerica \u2014 Northern Peten & Southern Campeche",
+      "domain": "Canopy-Concealed Tropical Urbanism",
+      "lat": 17.755,
+      "lon": -89.92,
+      "bbox": [
+        -90.55,
+        17.2,
+        -89.1,
+        18.45
+      ],
+      "era_bp": "3,000\u20131,100 BP (1000 BCE \u2013 900 CE)",
+      "best_sensor": "Airborne LiDAR + Hyperspectral Vegetation Stress Mapping",
+      "key_evidence": "Hansen et al. (Ancient Mesoamerica 2022) & PACUNAM LiDAR mapped >960 Preclassic settlements linked by 177 km of elevated sacbe causeways, reservoirs, and pyramids (El Mirador, Valeriana). Dense canopy in eastern Campeche & southern Quintana Roo still hides hundreds of unrecorded urban nodes.",
+      "is_control": false,
+      "vec16": [
+        0.99,
+        0.9,
+        0.99,
+        0.98,
+        0.99,
+        0.95,
+        0.99,
+        0.92,
+        0.96,
+        0.88,
+        0.97,
+        0.88,
+        0.92,
+        0.98,
+        0.9,
+        0.99
+      ],
+      "obs4": [
+        0.01,
+        0.01,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "config_index_of_1820": 104,
+        "bitmask": 85
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.038125,
+        "spacelike_positive_norm": 15.03881,
+        "timelike_obstruction_norm": 0.000685,
+        "null_cone_margin": 0.999909,
+        "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='07155c16fa1f8bb59e7eb5273e021c2496a00b1b87d08686a91d73c294ab7e1c', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='a23d77718f6c2805af92423fa323553166b0d0fffb25e1a7b4d966a652c17d2c', publication_permitted=True), classifier_latency_ms=0.043006002670153975, gate_latency_ms=0.012636999599635601, total_latency_ms=0.06608599505852908, dual_sha3_512_seal='9cdce960f78c7403b643ce5efee28dcdc1f2416bc1ff6da2e64dc38efb8fae9749269966140d76fe6450dde8335dabb49e7e076ec61002cd8ace9a7030e5ef99', pqc_signature=None)",
+      "rank": 1
+    },
+    {
+      "target_id": "LCV-04",
+      "name": "Greater Angkor / Mahendraparvata & Preah Khan Jungle Hydraulic Grid (Cambodia)",
+      "region": "Southeast Asia \u2014 Phnom Kulen & Northern Cambodian Plains",
+      "domain": "Canopy-Concealed Tropical Urbanism",
+      "lat": 13.567,
+      "lon": 104.112,
+      "bbox": [
+        103.5,
+        13.1,
+        105.1,
+        14.35
+      ],
+      "era_bp": "1,250\u2013600 BP (750 \u2013 1400 CE)",
+      "best_sensor": "Airborne LiDAR + C/L-band SAR",
+      "key_evidence": "Evans et al. (PNAS 2013 / J. Arch. Sci. 2016) exposed vast geometric urban grids, baray reservoirs, and spiral earthen gardens beneath forest cover around Angkor and Mahendraparvata; peripheral Khmer highway nodes toward Koh Ker and Preah Vihear remain unmapped.",
+      "is_control": false,
+      "vec16": [
+        0.98,
+        0.96,
+        0.98,
+        0.96,
+        0.99,
+        0.95,
+        0.98,
+        0.96,
+        0.95,
+        0.82,
+        0.96,
+        0.86,
+        0.96,
+        0.98,
+        0.91,
+        0.99
+      ],
+      "obs4": [
+        0.01,
+        0.01,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          4,
+          15
+        ],
+        "config_index_of_1820": 113,
+        "bitmask": 32789
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.028729,
+        "spacelike_positive_norm": 15.029413,
+        "timelike_obstruction_norm": 0.000685,
+        "null_cone_margin": 0.999909,
+        "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2d91d22ce66f5ea0c2a3187ad33549144d6fc296f28ecf6cde712565ffa268e1', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='20216aa0ad7034e7a7baeaf1783c5775086105b77259dbe79ba032dc257894e2', publication_permitted=True), classifier_latency_ms=0.05510899791261181, gate_latency_ms=0.012620002962648869, total_latency_ms=0.07816800643922761, dual_sha3_512_seal='6c14864d954a2f32b5e170d1a2932505bc66e42c9a7e86e3da98628ef11adf7f75a842fe7484c5f78d07501bb5f8c94381ff0f0eaeb25e50b29069da40049c50', pqc_signature=None)",
+      "rank": 2
+    },
+    {
+      "target_id": "LCV-12",
+      "name": "Ghaggar-Hakra (Sarasvati) Paleochannel Buried Harappan Urban Belt (India/Pakistan)",
+      "region": "South Asia \u2014 Thar Desert & Cholistan",
+      "domain": "Hyper-Arid Sand-Buried Paleoriver Network",
+      "lat": 28.85,
+      "lon": 72.45,
+      "bbox": [
+        70.2,
+        27.2,
+        75.5,
+        30.2
+      ],
+      "era_bp": "5,500\u20133,300 BP (3500 \u2013 1300 BCE)",
+      "best_sensor": "L-Band SAR (NISAR / ALOS-2) + Multispectral Thermal IR + Magnetometry",
+      "key_evidence": "Satellite paleochannel mapping (Clift et al. PNAS 2012; Orengo et al. PNAS 2020) located >1,000 Harappan mounds (Rakhigarhi, Ganweriwala, Kalibangan) aligned along the extinct Ghaggar-Hakra river; hundreds of smaller buried urban tells under Cholistan dunes remain unexcavated.",
+      "is_control": false,
+      "vec16": [
+        0.96,
+        0.94,
+        0.98,
+        0.96,
+        0.99,
+        0.95,
+        0.98,
+        0.94,
+        0.96,
+        0.9,
+        0.95,
+        0.94,
+        0.92,
+        0.95,
+        0.88,
+        0.98
+      ],
+      "obs4": [
+        0.02,
+        0.01,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          2,
+          4,
+          6,
+          15
+        ],
+        "config_index_of_1820": 903,
+        "bitmask": 32852
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.979978,
+        "spacelike_positive_norm": 14.981689,
+        "timelike_obstruction_norm": 0.001711,
+        "null_cone_margin": 0.999772,
+        "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='734d190bcc03cddc9d190d29d31f845a3ea78f231eba4f8627b9a957ec64809b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='23d070ef4ff6a820fde3ea6b369f518ae45b2716b5e5ff09c1f76c3c6c905e76', publication_permitted=True), classifier_latency_ms=0.0417990013374947, gate_latency_ms=0.011023003025911748, total_latency_ms=0.062090999563224614, dual_sha3_512_seal='dbddcfb1ee0d3641bc24e642dba1dbeaa834eb557b3835cc72f8a089a59c446d0ddea68c4406c1513851c746d9407c9da65022a6bde6927dd91379192c504edd', pqc_signature=None)",
+      "rank": 3
+    },
+    {
+      "target_id": "LCV-01",
+      "name": "Upano Valley & Eastern Andean Piedmont Garden-City Corridor (Ecuador/Peru)",
+      "region": "Amazon Basin \u2014 Ecuadorian & Peruvian Oriente",
+      "domain": "Canopy-Concealed Tropical Urbanism",
+      "lat": -2.285,
+      "lon": -78.105,
+      "bbox": [
+        -78.55,
+        -3.4,
+        -77.45,
+        -1.65
+      ],
+      "era_bp": "2,500\u20131,400 BP (500 BCE \u2013 600 CE)",
+      "best_sensor": "Airborne Full-Waveform LiDAR (15+ pts/m^2) + L-band SAR (NISAR)",
+      "key_evidence": "Rostain et al. (Science 2024) mapped >6,000 earthen platforms, straight 10\u201320 km inter-city roads, and terraced drainage across 300 km^2; <15% of the adjacent Pastaza-Morona piedmont corridor has been LiDAR-scanned, predicting dozens of unmapped sister urban centers under dense montane rainforest.",
+      "is_control": false,
+      "vec16": [
+        0.99,
+        0.98,
+        0.96,
+        0.95,
+        0.99,
+        0.96,
+        0.95,
+        0.95,
+        0.9,
+        0.96,
+        0.95,
+        0.85,
+        0.72,
+        0.96,
+        0.92,
+        0.98
+      ],
+      "obs4": [
+        0.02,
+        0.02,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          4,
+          15
+        ],
+        "config_index_of_1820": 35,
+        "bitmask": 32787
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.646475,
+        "spacelike_positive_norm": 14.649213,
+        "timelike_obstruction_norm": 0.002738,
+        "null_cone_margin": 0.999626,
+        "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='b44716b11e6da58e9be209ca0ebd476f79b6ed8a82d91a1e3e18e44cbe4527d9', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='7452561d62333b6e6e47408add319eaca6a3f68b89d9b2182099973a6a0cbf8d', publication_permitted=True), classifier_latency_ms=0.051417999202385545, gate_latency_ms=0.040134997107088566, total_latency_ms=0.12112999684177339, dual_sha3_512_seal='6604b6743af8fef4716b3a7639e0d2d98791773dc32cc12aef2cec809819beb5b9db99068206a2f0e8b7d502c95faa5d9800006a6f9e411981ee23ca0e7bfb69', pqc_signature=None)",
+      "rank": 4
+    },
+    {
+      "target_id": "LCV-02",
+      "name": "Casarabe & Llanos de Moxos Hydraulic Monumental Network (Bolivia)",
+      "region": "Southwestern Amazonia \u2014 Beni Department, Bolivia",
+      "domain": "Canopy-Concealed Tropical Urbanism",
+      "lat": -14.835,
+      "lon": -64.455,
+      "bbox": [
+        -66.2,
+        -16.1,
+        -63.1,
+        -13.2
+      ],
+      "era_bp": "1,500\u2013600 BP (500 \u2013 1400 CE)",
+      "best_sensor": "Airborne LiDAR + Sentinel-1/NISAR Seasonal Flood InSAR",
+      "key_evidence": "Prumers et al. (Nature 2022) revealed 22 m stepped earthen pyramids, concentric polygonal ramparts, and causeway-canal networks (Cotoca, Landivar) across 4,500 km^2. Over 80% of the surrounding Beni savanna-forest ecotone remains unscanned at high LiDAR density.",
+      "is_control": false,
+      "vec16": [
+        0.98,
+        0.97,
+        0.95,
+        0.94,
+        0.99,
+        0.95,
+        0.94,
+        0.94,
+        0.88,
+        0.95,
+        0.96,
+        0.84,
+        0.68,
+        0.97,
+        0.9,
+        0.98
+      ],
+      "obs4": [
+        0.02,
+        0.02,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          4,
+          15
+        ],
+        "config_index_of_1820": 35,
+        "bitmask": 32787
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.370809,
+        "spacelike_positive_norm": 14.373547,
+        "timelike_obstruction_norm": 0.002738,
+        "null_cone_margin": 0.999619,
+        "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f3611318821158f1e9b5f79fb84ddb77f8810272241507de7b5037a3aff5c87b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='321d33b8cf3f0b231befbc35d962db9430dbbfcb547ffe487d614e81644ec396', publication_permitted=True), classifier_latency_ms=0.037726000300608575, gate_latency_ms=0.013791999663226306, total_latency_ms=0.062498002080246806, dual_sha3_512_seal='948bae69edf269e037c7daf6670f1caadeb622d3d7e3c41cf52b5c9732aadad19856cfec45969f1e27d55d53a11190895e348c810517811d897acadba7e9c231', pqc_signature=None)",
+      "rank": 5
+    },
+    {
+      "target_id": "LCV-13",
+      "name": "Green Sahara Mega-Lake Chad, Tamanrasset Paleoriver & Garamantian Oasis Network",
+      "region": "North Africa \u2014 Fezzan (Libya), Mauritania & Chad Basin",
+      "domain": "Hyper-Arid Sand-Buried Paleoriver Network",
+      "lat": 25.95,
+      "lon": 12.85,
+      "bbox": [
+        -12.0,
+        14.5,
+        21.0,
+        27.5
+      ],
+      "era_bp": "11,000\u20131,500 BP (African Humid Period -> Garamantian Kingdom)",
+      "best_sensor": "L-Band SAR Sand-Penetration (NISAR) + High-Res Optical + Ground-Penetrating Radar",
+      "key_evidence": "PALSAR radar revealed the 500 km Tamanrasset paleoriver and Mega-Lake Chad shorelines (340,000 km^2) active during the Holocene Humid Period, plus >100 buried Garamantian foggara-irrigated fortress towns in southern Libya mapped by satellite but largely unexcavated.",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.95,
+        0.92,
+        0.92,
+        0.99,
+        0.98,
+        0.92,
+        0.88,
+        0.92,
+        0.97,
+        0.96,
+        0.96,
+        0.84,
+        0.92,
+        0.72,
+        0.96
+      ],
+      "obs4": [
+        0.04,
+        0.04,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          5,
+          9,
+          10
+        ],
+        "config_index_of_1820": 1349,
+        "bitmask": 1584
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.213616,
+        "spacelike_positive_norm": 14.224568,
+        "timelike_obstruction_norm": 0.010952,
+        "null_cone_margin": 0.998461,
+        "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='154cfc09e94fe9e65e2ee6f255350e1c6185c3183c58d74964957169a663e4bf', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='d3199be5c87ab7ed7b9f62002a662e53cd2d95a401241de803653739836f145e', publication_permitted=True), classifier_latency_ms=0.04133400216232985, gate_latency_ms=0.011229996744077653, total_latency_ms=0.06161599594634026, dual_sha3_512_seal='afe090f7e6e3ce86ab8da9218df0cb7ac2a4276051bec11ad95ad452bf8d96928a7e774fa30f0c3011c368343bdaafc4f915824b24f9fd0525f6d377cb108f69', pqc_signature=None)",
+      "rank": 6
+    },
+    {
+      "target_id": "LCV-07",
+      "name": "Doggerland Submerged Mesolithic Paleolandscape (North Sea Shelf)",
+      "region": "Northern Europe \u2014 Southern North Sea (UK / Netherlands / Denmark)",
+      "domain": "Submerged Post-LGM Paleocoastal Shelf",
+      "lat": 54.42,
+      "lon": 2.35,
+      "bbox": [
+        0.2,
+        52.2,
+        6.5,
+        56.2
+      ],
+      "era_bp": "12,000\u20138,150 BP (Inundated by Storegga Tsunami & Sea-Level Rise)",
+      "best_sensor": "3D Seismic Reflection + Sub-Bottom Profiler + AUV Multibeam + eDNA Cores",
+      "key_evidence": "Gaffney et al. (Europe's Lost Frontiers) mapped >45,000 km^2 of submerged river valleys (Shotton River), peat basins, and coastal estuaries at 15\u201350 m depth; thousands of dredged flint tools, barbed bone points, and hominin remains confirm dense Mesolithic occupation.",
+      "is_control": false,
+      "vec16": [
+        0.92,
+        0.96,
+        0.94,
+        0.95,
+        0.99,
+        0.96,
+        0.96,
+        0.94,
+        0.86,
+        0.95,
+        0.88,
+        0.94,
+        0.65,
+        0.84,
+        0.88,
+        0.98
+      ],
+      "obs4": [
+        0.05,
+        0.04,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          4,
+          5,
+          15
+        ],
+        "config_index_of_1820": 608,
+        "bitmask": 32818
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.945298,
+        "spacelike_positive_norm": 13.95933,
+        "timelike_obstruction_norm": 0.014032,
+        "null_cone_margin": 0.997992,
+        "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='babad77957e0de3bbd79195baf818be9d5c29e7692b6ebcae1ac0103bd479199', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='042644c462e2a7ad80c243458baf78bc268808dd363f18d38a77fc08b57239ae', publication_permitted=True), classifier_latency_ms=0.03561099583748728, gate_latency_ms=0.011989999620709568, total_latency_ms=0.05754000449087471, dual_sha3_512_seal='5e46766b124d2f95d7bdf037b997bbb58cf3e2477cb1b040ccd2168653c587eda216907e53a9cd664b68ec3bd936c623508ca172698ce0cff3c458194181e886', pqc_signature=None)",
+      "rank": 7
+    },
+    {
+      "target_id": "LCV-05",
+      "name": "Southern Amazonian Geoglyph & Kuikuro Earthwork Belt (Acre / Upper Xingu, Brazil)",
+      "region": "South America \u2014 Acre, Rondonia & Mato Grosso, Brazil",
+      "domain": "Canopy-Concealed Tropical Urbanism",
+      "lat": -10.12,
+      "lon": -67.35,
+      "bbox": [
+        -69.5,
+        -13.0,
+        -53.0,
+        -8.5
+      ],
+      "era_bp": "2,200\u2013550 BP (200 BCE \u2013 1450 CE)",
+      "best_sensor": "Airborne LiDAR + Terra Preta Soil Spectroscopy + AI Satellite Detection",
+      "key_evidence": "Peripato et al. (Science 2023) used LiDAR + ecological modeling across 5,315 km^2 to predict between 10,272 and 23,648 undiscovered pre-Columbian earthworks across the Amazon basin, concentrated along southern Amazonian paleochannels and terra preta soils.",
+      "is_control": false,
+      "vec16": [
+        0.96,
+        0.96,
+        0.92,
+        0.9,
+        0.99,
+        0.94,
+        0.93,
+        0.91,
+        0.85,
+        0.99,
+        0.92,
+        0.82,
+        0.65,
+        0.95,
+        0.86,
+        0.97
+      ],
+      "obs4": [
+        0.03,
+        0.03,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          4,
+          9,
+          15
+        ],
+        "config_index_of_1820": 274,
+        "bitmask": 33297
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.827693,
+        "spacelike_positive_norm": 13.833854,
+        "timelike_obstruction_norm": 0.006161,
+        "null_cone_margin": 0.99911,
+        "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='10e12fa3ec13657fe768a9ef1c091f870d0c5d9acd01113a3c689b9bd96b46ca', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='868acbd166e2ef637763ddefe6cfdea9c9b93b75027be1a713309e0a764008aa', publication_permitted=True), classifier_latency_ms=0.041344996134284884, gate_latency_ms=0.012321004760451615, total_latency_ms=0.06385899905581027, dual_sha3_512_seal='6b09d45dce694cc0e65a3496b29139edf8c2ea0d233b6f5bf9de791429fdc63bdf0cfc88dcad1053bc6cd5feca26d69abf513436f0e64929b9b01ef3c12eb20c', pqc_signature=None)",
+      "rank": 8
+    },
+    {
+      "target_id": "LCV-14",
+      "name": "Rub' al Khali (Empty Quarter) Paleolake & Frankincense Caravan Cities (Oman/Saudi Arabia)",
+      "region": "Arabian Peninsula \u2014 Empty Quarter & Dhofar Margins",
+      "domain": "Hyper-Arid Sand-Buried Paleoriver Network",
+      "lat": 18.255,
+      "lon": 53.648,
+      "bbox": [
+        49.0,
+        16.8,
+        55.8,
+        22.0
+      ],
+      "era_bp": "10,000\u20131,700 BP (Neolithic Paleolakes -> Shisr/Ubar Trade Era)",
+      "best_sensor": "SIR-C / NISAR L-Band SAR + Thermal IR + Subsurface GPR",
+      "key_evidence": "Spaceborne radar (NASA SIR-C/X-SAR) traced buried caravan tracks converging on the collapsed limestone sinkhole fortress at Shisr (linked to Ubar) and mapped hundreds of Holocene paleolakes (e.g., Mundafan) bordered by buried Neolithic and Bronze Age settlements.",
+      "is_control": false,
+      "vec16": [
+        0.92,
+        0.88,
+        0.88,
+        0.88,
+        0.99,
+        0.94,
+        0.88,
+        0.82,
+        0.94,
+        0.96,
+        0.94,
+        0.95,
+        0.86,
+        0.88,
+        0.78,
+        0.93
+      ],
+      "obs4": [
+        0.05,
+        0.06,
+        0.0,
+        0.02
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          5,
+          9,
+          11
+        ],
+        "config_index_of_1820": 1350,
+        "bitmask": 2608
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.535113,
+        "spacelike_positive_norm": 13.557359,
+        "timelike_obstruction_norm": 0.022246,
+        "null_cone_margin": 0.996724,
+        "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4bc804988a1bdba67dbf56f3aceffc045a8b0a7444866a9b7694fb8af59e7926', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9e5fce44a8fa2011e6b9d0db303976e7202212605c78977fda9ce3b76da4425b', publication_permitted=True), classifier_latency_ms=0.04439499753061682, gate_latency_ms=0.011723997886292636, total_latency_ms=0.06572600250365213, dual_sha3_512_seal='ff7aaa00c27cb0c56d644d308696a309be57d035e259e6d4b5d6df1159434feb7cac9bf0dee084d2328e217fa3019bb7f7975cc8dea55dd94035724d385dfda9', pqc_signature=None)",
+      "rank": 9
+    },
+    {
+      "target_id": "LCV-11",
+      "name": "Submerged Black Sea Paleoshoreline & Anoxic Shipwreck/Settlement Shelf (Bulgaria/Turkey)",
+      "region": "Eurasia \u2014 Western & Southern Black Sea Shelf",
+      "domain": "Submerged Post-LGM Paleocoastal Shelf",
+      "lat": 42.15,
+      "lon": 28.65,
+      "bbox": [
+        27.6,
+        41.2,
+        35.8,
+        43.8
+      ],
+      "era_bp": "9,500\u20136,800 BP (Early Holocene Marine Incursion)",
+      "best_sensor": "Deep-Tow Side-Scan Sonar + AUV Photogrammetry + Anoxic Core Sampling",
+      "key_evidence": "Black Sea MAP & Ballard expeditions confirmed submerged paleoshorelines at 90\u2013155 m depth and extraordinary anaerobic preservation of timber/organic structures below the chemocline (~150 m), alongside Early Bronze Age submerged settlements (Urdoviza, Sozopol).",
+      "is_control": false,
+      "vec16": [
+        0.88,
+        0.94,
+        0.86,
+        0.9,
+        0.99,
+        0.92,
+        0.92,
+        0.9,
+        0.92,
+        0.92,
+        0.86,
+        0.98,
+        0.78,
+        0.84,
+        0.82,
+        0.94
+      ],
+      "obs4": [
+        0.08,
+        0.1,
+        0.0,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          4,
+          11,
+          15
+        ],
+        "config_index_of_1820": 647,
+        "bitmask": 34834
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.394298,
+        "spacelike_positive_norm": 13.458983,
+        "timelike_obstruction_norm": 0.064685,
+        "null_cone_margin": 0.990434,
+        "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='8c179ab224d0f97aa07f3bbf2f676ccdffc2cccf80a90a54e5abbb96c1d43602', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0cb2e687c26342d3d80a2a8b287e851209086c25974f2a187185887c5c1c4285', publication_permitted=True), classifier_latency_ms=0.04459299816517159, gate_latency_ms=0.011937001545447856, total_latency_ms=0.0660860023344867, dual_sha3_512_seal='19ddab352897489862e46071c597221eedde37f2f1afc10d9bfb3c9b5aea0ec707659e2200518c8bd963c2ec3c8b3f00be8f49862ab17770e7637f17c9b0bac2', pqc_signature=None)",
+      "rank": 10
+    },
+    {
+      "target_id": "LCV-09",
+      "name": "Persian Gulf / Arabo-Persian Oasis Paleobasin (Ur-Shatt Submerged Corridor)",
+      "region": "Middle East \u2014 Submerged Persian Gulf Floor",
+      "domain": "Submerged Post-LGM Paleocoastal Shelf",
+      "lat": 27.15,
+      "lon": 51.45,
+      "bbox": [
+        48.2,
+        24.5,
+        56.2,
+        30.1
+      ],
+      "era_bp": "18,000\u20137,500 BP (Flooded Rapidly 10,000\u20137,500 BP)",
+      "best_sensor": "3D Marine Seismic + Sub-Bottom Profiler + ROV Sediment Coring",
+      "key_evidence": "Jeffrey Rose (Current Anthropology 2010) & marine bathymetry demonstrate the entire Persian Gulf was a dry, spring-fed fertile basin fed by the Tigris-Euphrates-Karun paleoriver until ~8,000 BP\u2014immediately preceding the sudden appearance of Ubaid coastal settlements (~7,500 BP) along the new shoreline.",
+      "is_control": false,
+      "vec16": [
+        0.78,
+        0.97,
+        0.8,
+        0.86,
+        0.99,
+        0.96,
+        0.92,
+        0.94,
+        0.95,
+        0.97,
+        0.82,
+        0.88,
+        0.86,
+        0.8,
+        0.76,
+        0.92
+      ],
+      "obs4": [
+        0.08,
+        0.16,
+        0.0,
+        0.03
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          4,
+          5,
+          9
+        ],
+        "config_index_of_1820": 602,
+        "bitmask": 562
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.07716,
+        "spacelike_positive_norm": 13.189761,
+        "timelike_obstruction_norm": 0.1126,
+        "null_cone_margin": 0.983071,
+        "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='8477322866bf803e12cbbee5b47d0c5fc4dc4b3d358b1b559e2901b0e0c9668a', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3561991bfe3b6c1b08b3464f99938591121f5cd29b0cb17c23dcc445593a129e', publication_permitted=True), classifier_latency_ms=0.036559998989105225, gate_latency_ms=0.010566000128164887, total_latency_ms=0.05584699829341844, dual_sha3_512_seal='6ff8f489f764fd069d680e4175d73f4172313e0ce573d44defb5d5c450cfca8f6d56696fc9f947a303ff9beee3a77769189b37d7c70a7499990ec8d7d9d5051d', pqc_signature=None)",
+      "rank": 11
+    },
+    {
+      "target_id": "LCV-08",
+      "name": "Sundaland Submerged Paleoriver Shelf (Java Sea / South China Sea / Malacca)",
+      "region": "Maritime Southeast Asia \u2014 Sunda Continental Shelf",
+      "domain": "Submerged Post-LGM Paleocoastal Shelf",
+      "lat": 1.65,
+      "lon": 106.85,
+      "bbox": [
+        101.0,
+        -6.0,
+        114.0,
+        7.5
+      ],
+      "era_bp": "50,000\u20139,000 BP (Submerged by ~125 m Post-LGM Sea-Level Rise)",
+      "best_sensor": "Sub-Bottom Acoustic Profiling + Bathymetric Paleochannel Mapping + Marine Cores",
+      "key_evidence": "Over 1.8 million km^2 of fertile lowland savanna-forest drained by the massive Molengraaff (North Sunda) and Siam paleoriver systems was exposed until 14,500\u20138,000 BP. Genetic bottlenecks and Austronesian/early maritime dispersal point to unmapped coastal settlements along drowned river deltas at 30\u201380 m depth.",
+      "is_control": false,
+      "vec16": [
+        0.74,
+        0.98,
+        0.72,
+        0.82,
+        0.99,
+        0.96,
+        0.84,
+        0.95,
+        0.9,
+        0.99,
+        0.78,
+        0.85,
+        0.62,
+        0.76,
+        0.72,
+        0.9
+      ],
+      "obs4": [
+        0.1,
+        0.22,
+        0.0,
+        0.04
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          4,
+          5,
+          9
+        ],
+        "config_index_of_1820": 602,
+        "bitmask": 562
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.973132,
+        "spacelike_positive_norm": 12.178482,
+        "timelike_obstruction_norm": 0.20535,
+        "null_cone_margin": 0.966836,
+        "regime": "SPACELIKE_TIER2_FRONTIER_SUBMERGED_OR_CANOPY (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f2ffdc36e2fd427aaa430ee8d238b139ca137f14127d8649905e190d0ae402cc', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='e3a4aab6439a2f9f54a05a836cb659ff24833b6767e061fea0c8452af6d88fb8', publication_permitted=True), classifier_latency_ms=0.039679995097685605, gate_latency_ms=0.016419005987700075, total_latency_ms=0.06735100032528862, dual_sha3_512_seal='eca180d1e4e422b00091c484a5e608d211203fee3040445022dbc217061a7bd8d1f8914b1170cce11cf63d46cfad71efbadd62391f6a2dad0f256f5317e2034c', pqc_signature=None)",
+      "rank": 12
+    },
+    {
+      "target_id": "LCV-10",
+      "name": "Gulf of Khambhat & Submerged Dwarka-Saurashtra Shelf (Northwest India)",
+      "region": "South Asia \u2014 Gujarat Continental Shelf, Arabian Sea",
+      "domain": "Submerged Post-LGM Paleocoastal Shelf",
+      "lat": 21.65,
+      "lon": 72.35,
+      "bbox": [
+        68.8,
+        20.6,
+        72.9,
+        22.8
+      ],
+      "era_bp": "9,500\u20133,500 BP (Pre-Harappan to Late Harappan Maritime Horizon)",
+      "best_sensor": "Side-Scan Sonar + Sub-Bottom Profiler + Controlled Stratigraphic Coring",
+      "key_evidence": "NIOT side-scan sonar (2001) imaged ~9 km of linear/rectangular bathymetric features along submerged Narmada/Tapti paleochannels at 20\u201340 m depth, alongside verified submerged stone harbor structures off Bet Dwarka & Lothal. High tidal sedimentation requires strict stratigraphic coring to separate Harappan architecture from natural beachrock.",
+      "is_control": false,
+      "vec16": [
+        0.8,
+        0.92,
+        0.78,
+        0.74,
+        0.96,
+        0.92,
+        0.9,
+        0.92,
+        0.94,
+        0.92,
+        0.76,
+        0.78,
+        0.84,
+        0.82,
+        0.78,
+        0.8
+      ],
+      "obs4": [
+        0.24,
+        0.16,
+        0.02,
+        0.1
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          4,
+          5,
+          8
+        ],
+        "config_index_of_1820": 601,
+        "bitmask": 306
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.721358,
+        "spacelike_positive_norm": 12.041704,
+        "timelike_obstruction_norm": 0.320346,
+        "null_cone_margin": 0.948173,
+        "regime": "SPACELIKE_TIER2_FRONTIER_SUBMERGED_OR_CANOPY (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='0643100bc3223a9bdab59fa1f196a4e6cb10109f9d6136fd82e18adbc1cfa0e9', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='42cc65a0482b76ba7d3229b2d0876427873167f54b9df7fe38f14e2f29a01d93', publication_permitted=True), classifier_latency_ms=0.03485900379018858, gate_latency_ms=0.010453004506416619, total_latency_ms=0.05389999569160864, dual_sha3_512_seal='7c749f15dc16adb0e169dc870fa11010dae151094dba1eff3b16a6e25b15b202bbf11bd4410eea446fd477a3b24660f35e232c9faebe48fe697fc8ed110582f6', pqc_signature=None)",
+      "rank": 13
+    },
+    {
+      "target_id": "LCV-06",
+      "name": "Congo Basin Inner-Riverine Pre-Bantu & Early Iron-Age Canopy Corridor (DRC/Gabon)",
+      "region": "Central Africa \u2014 Cuvette Centrale, Congo Basin",
+      "domain": "Frontier Predictive Discovery Corridor",
+      "lat": -0.45,
+      "lon": 19.65,
+      "bbox": [
+        16.5,
+        -3.5,
+        23.5,
+        2.5
+      ],
+      "era_bp": "3,000\u2013500 BP (1000 BCE \u2013 1500 CE)",
+      "best_sensor": "Airborne LiDAR + P-band BIOMASS SAR + River-Terrace GPR",
+      "key_evidence": "Earth's largest archaeologically undersampled rainforest (~1.5M km^2). Known iron-smelting and ceramic horizons along the Sangha, Ubangi, and Congo tributaries suggest extensive unmapped ring-ditch and riverine mound settlements obscured by peat swamp and triple-canopy forest.",
+      "is_control": false,
+      "vec16": [
+        0.62,
+        0.96,
+        0.72,
+        0.68,
+        0.98,
+        0.9,
+        0.75,
+        0.86,
+        0.74,
+        0.99,
+        0.78,
+        0.74,
+        0.58,
+        0.65,
+        0.6,
+        0.78
+      ],
+      "obs4": [
+        0.1,
+        0.18,
+        0.0,
+        0.02
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          4,
+          5,
+          9
+        ],
+        "config_index_of_1820": 602,
+        "bitmask": 562
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 10.114981,
+        "spacelike_positive_norm": 10.261464,
+        "timelike_obstruction_norm": 0.146483,
+        "null_cone_margin": 0.971852,
+        "regime": "SPACELIKE_TIER2_FRONTIER_SUBMERGED_OR_CANOPY (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2ff618e8c61867edff615850f702aac289dfc8f5938a07bbfc6c5e7087cb26e0', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='21a600ff4dddceba31f17bfd00897aa5ecc73142789425d2cf2978aa83482994', publication_permitted=True), classifier_latency_ms=0.042150000808760524, gate_latency_ms=0.012358003004919738, total_latency_ms=0.06471300002885982, dual_sha3_512_seal='6458e7b76284142a546a9a2db9e9ec7013a3626299d845934f2687c1c70fd778c9310532377ea79f35f064bc0ec15b1f73cc0b52352971d3e6a8fb9a0c079ffc', pqc_signature=None)",
+      "rank": 14
+    },
+    {
+      "target_id": "LCV-15",
+      "name": "Yonaguni Submarine Monument (Ryukyu Arc, Japan) \u2014 Disputed Tectonic vs. Quarried",
+      "region": "East Asia \u2014 Yonaguni Island, Okinawa, Japan",
+      "domain": "Disputed / Geologically Ambiguous Formation",
+      "lat": 24.434,
+      "lon": 123.012,
+      "bbox": [
+        122.95,
+        24.38,
+        123.08,
+        24.49
+      ],
+      "era_bp": "Disputed (>10,000 BP claim vs. natural Miocene sandstone jointing)",
+      "best_sensor": "High-Res Photogrammetry + Petrographic Fracture-Plane Stress Analysis",
+      "key_evidence": "Submerged stepped sandstone terraces at 5\u201325 m depth show striking orthogonal planes, but marine geologists (Schoch, Kimura debate) note identical natural bedding/jointing planes on Yonaguni's subaerial cliffs, with zero stratified tools, pottery, or mortar.",
+      "is_control": false,
+      "vec16": [
+        0.52,
+        0.65,
+        0.12,
+        0.15,
+        0.55,
+        0.7,
+        0.25,
+        0.6,
+        0.4,
+        0.35,
+        0.85,
+        0.45,
+        0.15,
+        0.68,
+        0.9,
+        0.22
+      ],
+      "obs4": [
+        0.92,
+        0.88,
+        0.15,
+        0.45
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          10,
+          13,
+          14
+        ],
+        "config_index_of_1820": 1597,
+        "bitmask": 25632
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -1.646541,
+        "spacelike_positive_norm": 4.670709,
+        "timelike_obstruction_norm": 6.317251,
+        "null_cone_margin": -0.14985,
+        "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='7ae6d6b58fcb96cfb38ed7cf44ec171c46a296504511edd80e646246c74a1d8c', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='95a34a431fb88c33e324b7f7ce26648de7c96a3e591906fbb89080c4aa3cfabb', publication_permitted=True), classifier_latency_ms=0.04275100218364969, gate_latency_ms=0.01122899993788451, total_latency_ms=0.06309000309556723, dual_sha3_512_seal='697f3c94e754eb6a11c9a3b72fd2a499ef415801f0171b21a20d5371d117d166c9a68b108e4562778035ca03c86fb5029b1241454c2bb3ddfb7ec90e3ef72bfb', pqc_signature=None)",
+      "rank": 15
+    },
+    {
+      "target_id": "LCV-16",
+      "name": "Bimini Road Submerged Beachrock Formation (North Bimini, Bahamas)",
+      "region": "Caribbean \u2014 Great Bahama Bank",
+      "domain": "Disputed / Geologically Ambiguous Formation",
+      "lat": 25.764,
+      "lon": -79.281,
+      "bbox": [
+        -79.35,
+        25.7,
+        -79.22,
+        25.82
+      ],
+      "era_bp": "Radiocarbon-dated natural beachrock: ~2,000\u20134,000 BP (Shinn 1978, 2009)",
+      "best_sensor": "Core Petrography & Oolitic Cementation Stratigraphy (Already Audited)",
+      "key_evidence": "0.8 km linear alignment of sub-rectangular limestone blocks at 5.5 m depth. Core petrography proves continuous un-moved dip of natural oolitic beachrock fractured in situ by wave/karst jointing, with no tool marks or cultural stratigraphy.",
+      "is_control": false,
+      "vec16": [
+        0.45,
+        0.5,
+        0.08,
+        0.2,
+        0.4,
+        0.65,
+        0.15,
+        0.55,
+        0.35,
+        0.2,
+        0.88,
+        0.35,
+        0.1,
+        0.55,
+        0.92,
+        0.14
+      ],
+      "obs4": [
+        0.96,
+        0.92,
+        0.2,
+        0.62
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          7,
+          10,
+          14
+        ],
+        "config_index_of_1820": 1542,
+        "bitmask": 17568
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -3.71585,
+        "spacelike_positive_norm": 3.787639,
+        "timelike_obstruction_norm": 7.503489,
+        "null_cone_margin": -0.329095,
+        "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='6ddb74082b9d8450f165e2e03cd9826eeffd3c47b9ca339cd8eb71f012fb7924', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='e170877519ceb6a31b59ba798402968e9eebd776d27340a03218d082bf7da60d', publication_permitted=True), classifier_latency_ms=0.0334310025209561, gate_latency_ms=0.010085997928399593, total_latency_ms=0.05188100476516411, dual_sha3_512_seal='c812b1352af86c39ddd5b1d17ba1e3d6f0db8912d01484028139a7450e2aac3a949f59af9569f3d0259fc34898bf64047f6aebaef061e2c28c34dbb6673dc922', pqc_signature=None)",
+      "rank": 16
+    },
+    {
+      "target_id": "LCV-17",
+      "name": "Richat Structure / Eye of the Sahara (Mauritania) \u2014 Geological Dome vs. Atlantis Claim",
+      "region": "West Africa \u2014 Adrar Plateau, Mauritania",
+      "domain": "Disputed / Geologically Ambiguous Formation",
+      "lat": 21.124,
+      "lon": -11.402,
+      "bbox": [
+        -11.65,
+        20.88,
+        -11.15,
+        21.36
+      ],
+      "era_bp": "Cretaceous igneous dome (~100 Myr); surface Acheulean/Neolithic lithics only",
+      "best_sensor": "Geological Mapping + Surface Lithic Survey (Already Audited)",
+      "key_evidence": "40 km concentric eroded alkaline igneous dome at ~400 m elevation above sea level. Contains genuine surface Acheulean handaxes & Neolithic camps (hunter-gatherers), but zero urban architecture, zero canals, and zero Bronze Age maritime stratigraphy.",
+      "is_control": false,
+      "vec16": [
+        0.4,
+        0.55,
+        0.22,
+        0.35,
+        0.3,
+        0.68,
+        0.3,
+        0.45,
+        0.35,
+        0.4,
+        0.95,
+        0.5,
+        0.12,
+        0.72,
+        0.85,
+        0.18
+      ],
+      "obs4": [
+        0.98,
+        0.86,
+        0.35,
+        0.78
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          10,
+          13,
+          14
+        ],
+        "config_index_of_1820": 1597,
+        "bitmask": 25632
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -3.924332,
+        "spacelike_positive_norm": 4.395424,
+        "timelike_obstruction_norm": 8.319755,
+        "null_cone_margin": -0.308634,
+        "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='fd8b5035bd393ec297cb83198c24a5809bbbd7542e951cd8c8e1756f1e3df6d0', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='e0dc2d4d9f31a11fd0cedad1a90913ad4ce18c8f04b341dac0ca374a15949ac6', publication_permitted=True), classifier_latency_ms=0.04174299829173833, gate_latency_ms=0.010495001333765686, total_latency_ms=0.06073900294722989, dual_sha3_512_seal='52a26bf206c7be7296cde30f639a3cdf68ff87b33e9731f34ac209a533b35dcbdf8f6777f8df9a83ef9037605f937a0ee0e02b7b2ef6620ddef1cc4da6ec6896', pqc_signature=None)",
+      "rank": 17
+    },
+    {
+      "target_id": "LCV-C3",
+      "name": "[CONTROL] Sunken Pacific Continent of Lemuria / Mu (Central Pacific Abyssal Plain)",
+      "region": "Central Pacific Ocean \u2014 Abyssal Oceanic Plate",
+      "domain": "Pseudohistorical / Geologically Impossible Control",
+      "lat": -12.0,
+      "lon": -155.0,
+      "bbox": [
+        -165.0,
+        -18.0,
+        -145.0,
+        -6.0
+      ],
+      "era_bp": "19th-Century Pre-Plate-Tectonic Hypothesis \u2014 Completely Falsified",
+      "best_sensor": "N/A (Falsified by Plate Tectonics & Pacific Crustal Bathymetry)",
+      "key_evidence": "Originally proposed before continental drift to explain lemur biogeography; the Central Pacific plate is 4\u20135 km deep oceanic basalt with zero submerged continental crustal block (distinct from submerged Zealandia, which has been underwater for >23 Myr).",
+      "is_control": true,
+      "vec16": [
+        0.01,
+        0.02,
+        0.01,
+        0.01,
+        0.01,
+        0.02,
+        0.01,
+        0.02,
+        0.02,
+        0.02,
+        0.05,
+        0.02,
+        0.05,
+        0.01,
+        0.02,
+        0.01
+      ],
+      "obs4": [
+        0.9,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          5,
+          10,
+          12
+        ],
+        "config_index_of_1820": 685,
+        "bitmask": 5154
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.031224,
+        "spacelike_positive_norm": 0.008501,
+        "timelike_obstruction_norm": 13.039725,
+        "null_cone_margin": -0.998697,
+        "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='fc4687a79ae1d744d0710c72569f0f5620142e51fc333911ea34cb56660384b9', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='da84caeca3f6e9e4d499a7852be3b896683560caf9a015c13136a6cc3516300d', publication_permitted=True), classifier_latency_ms=0.04180499672656879, gate_latency_ms=0.011042997357435524, total_latency_ms=0.06179200136102736, dual_sha3_512_seal='2df55ba05b73075b1cba7f5fd6eefda6de284b70fa848e2bc5730741947235b6647c959901e5541735caacacccdc9c199df060db036233edb58b6f14a9359cf8', pqc_signature=None)",
+      "rank": 18
+    },
+    {
+      "target_id": "LCV-C1",
+      "name": "[CONTROL] Sunken Mid-Atlantic Continent of Atlantis (Mid-Atlantic Ridge)",
+      "region": "North Atlantic Ocean \u2014 Azores / Mid-Atlantic Ridge",
+      "domain": "Pseudohistorical / Geologically Impossible Control",
+      "lat": 37.8,
+      "lon": -31.5,
+      "bbox": [
+        -36.0,
+        34.0,
+        -26.0,
+        41.0
+      ],
+      "era_bp": "Alleged 11,600 BP \u2014 Falsified by Plate Tectonics & Seafloor Basalt Age",
+      "best_sensor": "N/A (Falsified by Global Multibeam Bathymetry & IODP Core Drilling)",
+      "key_evidence": "Global multibeam bathymetry, magnetic striping, and IODP ocean drilling prove the Mid-Atlantic seafloor is dense young oceanic basalt (~1\u201320 Myr), never buoyant granitic continental crust; a continent cannot sink 3 km in a day under isostasy.",
+      "is_control": true,
+      "vec16": [
+        0.02,
+        0.05,
+        0.01,
+        0.01,
+        0.01,
+        0.05,
+        0.02,
+        0.05,
+        0.05,
+        0.05,
+        0.1,
+        0.02,
+        0.2,
+        0.02,
+        0.05,
+        0.01
+      ],
+      "obs4": [
+        0.95,
+        1.0,
+        1.0,
+        0.98
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          5,
+          10,
+          12
+        ],
+        "config_index_of_1820": 685,
+        "bitmask": 5154
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.153734,
+        "spacelike_positive_norm": 0.067041,
+        "timelike_obstruction_norm": 13.220775,
+        "null_cone_margin": -0.989909,
+        "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='0ab39d5045d4311044cc75603ee8b73259063a788c4f0069abe85bcb1996fa20', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='1aa40b31e5f00d465d209e4b490090f450236fb8a4c1bb6798d9b0a3857812f5', publication_permitted=True), classifier_latency_ms=0.03516099968692288, gate_latency_ms=0.01022200012812391, total_latency_ms=0.05375599721446633, dual_sha3_512_seal='630a0d92fe92118d14cdeaf3621d03fb539ce8c181d0a05c965a8be87c5f2bbb4310626d8186c26e1c76b3ebcb1b45df9d958cb4b457e9a8123f081a3278252b', pqc_signature=None)",
+      "rank": 19
+    },
+    {
+      "target_id": "LCV-C2",
+      "name": "[CONTROL] Pre-Pleistocene Ice-Free Antarctic High-Tech Megacity (Subglacial East Antarctica)",
+      "region": "Antarctica \u2014 Subglacial Queen Maud / Wilkes Land",
+      "domain": "Pseudohistorical / Geologically Impossible Control",
+      "lat": -75.2,
+      "lon": 123.35,
+      "bbox": [
+        110.0,
+        -79.0,
+        135.0,
+        -71.0
+      ],
+      "era_bp": "Falsified: Continuous Antarctic Ice Sheet for >14 Million Years (EPICA / ANDRILL)",
+      "best_sensor": "N/A (Falsified by BedMachine Ice-Penetrating Radar & Ice Cores)",
+      "key_evidence": "East Antarctica has been continuously buried under 2\u20134 km of glacial ice for ~14 Myr (34 Myr onset) \u2014 >13.7 Myr before Homo sapiens evolved. BedMachine radar shows only subglacial mountains, lakes, and tectonic troughs.",
+      "is_control": true,
+      "vec16": [
+        0.01,
+        0.02,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.05,
+        0.05,
+        0.05,
+        0.02,
+        0.02,
+        0.02,
+        0.01
+      ],
+      "obs4": [
+        0.92,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          9,
+          10,
+          11
+        ],
+        "config_index_of_1820": 784,
+        "bitmask": 3586
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.154303,
+        "spacelike_positive_norm": 0.010001,
+        "timelike_obstruction_norm": 13.164304,
+        "null_cone_margin": -0.998482,
+        "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='bfbcddb1502b5346c9fade213a59556708e687e4e37a040aee45fc4127fa841d', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='b96df51e13823cbcfa1e35aec744810799f8a669e429c81d65e65a3b2cd8c5fb', publication_permitted=True), classifier_latency_ms=0.04259099659975618, gate_latency_ms=0.01091299782274291, total_latency_ms=0.06222400406841189, dual_sha3_512_seal='2e74e7f480619a0dec2eb48d6315b916fb1e8412add6c98341cba567b948fc8901027796927886103663ad80e5b983eb90d5f2b6a163b23175c35ef04c73bad1', pqc_signature=None)",
+      "rank": 20
+    }
+  ],
+  "planetary_paleogeographic_bounds": {
+    "lgm_eustatic_sea_level_rise_m": 125.0,
+    "submerged_post_lgm_continental_shelf_km2": 21400000.0,
+    "submerged_shelf_percent_of_modern_land": 14.37,
+    "earth_total_surface_km2": 510072000.0,
+    "nisar_lband_wavelength_m": 0.2385,
+    "nisar_dry_sand_penetration_depth_m": 7.65,
+    "rainforest_lidar_ground_transmittance_pct": 4.98,
+    "lidar_bare_earth_pts_per_m2_at_20ppm": 1.0,
+    "unscanned_tropical_canopy_km2": 7800000.0,
+    "three_planetary_blind_spots": [
+      "1. Submerged Post-LGM Continental Shelves (~21.4M km^2, equivalent to 14.4% of modern land): Doggerland, Sundaland, Persian Gulf basin, Khambhat, and Black Sea shelves drowned under ~125 m of sea-level rise.",
+      "2. Unscanned Tropical Rainforest Canopies (~7.8M km^2): Amazonia (Upano, Casarabe, Acre/Xingu), Peten-Campeche Maya karst, Greater Angkor, and Congo Basin require 15\u201325 pts/m^2 full-waveform LiDAR (5.0% ground transmittance).",
+      "3. Hyper-Arid Sand-Buried Paleorivers (Sahara, Rub' al Khali, Thar/Cholistan): Dry quartz sand is nearly transparent to L-band SAR (NISAR lambda=24 cm penetrates ~7.7 m), exposing extinct river cities and foggara irrigation grids."
+    ]
+  },
+  "master_sha256": "5abf35c0898515f871d6e98f8cd134d8c488f29ff55ec5327bf10a5e032a5211"
+}

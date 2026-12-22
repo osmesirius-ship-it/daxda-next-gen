@@ -1,0 +1,577 @@
+{
+  "engine": "DAXDA Cl(16,4) Spacetime Portal & Traversable Wormhole Physics Audit (DAXDA-PTL)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "execution_time_s": 0.0261,
+  "positive_axes_16": [
+    "e1:GR_Einstein_Field_Equation_Validity",
+    "e2:Local_Energy_Momentum_Conservation",
+    "e3:Relativistic_Causality_Compliance",
+    "e4:Quantum_Field_Theory_Compatibility",
+    "e5:Null_Energy_Condition_Compliance",
+    "e6:Ford_Roman_Quantum_Inequality_Compliance",
+    "e7:Dynamic_Throat_Or_State_Stability",
+    "e8:Tidal_Force_Survivability",
+    "e9:Horizon_Absence_And_Two_Way_Access",
+    "e10:Laboratory_Experimental_Verification",
+    "e11:Energy_Budget_Feasibility",
+    "e12:Material_And_Field_Realizability",
+    "e13:Chronology_Protection_Compliance",
+    "e14:Information_Theoretic_Consistency",
+    "e15:Reproducible_Mathematical_Derivation",
+    "e16:Engineering_TRL_Readiness"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Exotic_Negative_Energy_ANEC_Wall",
+    "e18:Causality_Or_Chronology_Violation",
+    "e19:Horizon_PinchOff_And_Quantum_Instability",
+    "e20:Astronomical_Energy_And_Zero_TRL_Barrier"
+  ],
+  "summary": {
+    "total_concepts_evaluated": 10,
+    "spacelike_viable_count": 5,
+    "timelike_rejected_count": 5,
+    "macroscopic_matter_portals_viable": 0,
+    "all_3_controls_rejected": true
+  },
+  "concepts_ranked": [
+    {
+      "concept_id": "PTL-01",
+      "name": "Quantum State Teleportation (Entangled Bell Pair + Classical <= c Channel)",
+      "category": "Verified Laboratory Physics (Information Only)",
+      "transfers_matter": false,
+      "mechanism": "Transfers an unknown quantum state (qubit) across distance using pre-shared entanglement and a classical light-speed communication channel. Never transports physical matter, mass, or FTL signals.",
+      "is_control": false,
+      "trl": "TRL 8-9 (Demonstrated over >1,200 km via Micius satellite & fiber networks)",
+      "vec16": [
+        0.95,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.94,
+        0.99,
+        0.95,
+        0.99,
+        0.98,
+        0.98,
+        0.99,
+        0.99,
+        0.99,
+        0.92
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.04,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "config_index_of_1820": 455,
+        "bitmask": 30
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.833677,
+        "spacelike_positive_norm": 15.84771,
+        "timelike_obstruction_norm": 0.014032,
+        "null_cone_margin": 0.998231,
+        "regime": "SPACELIKE_VERIFIED_LAB_PHYSICS (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2e4282b01c1f6c5d6920b8b4153b2c2372eb8fe38d2ad5ce64b6556aea625baf', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2c58c2a61025140dfbd21ca1f4cfeba1f8939706d0eab87a51539e434fae4d92', publication_permitted=True), classifier_latency_ms=0.051151029765605927, gate_latency_ms=0.05932105705142021, total_latency_ms=0.12248801067471504)",
+      "rank": 1
+    },
+    {
+      "concept_id": "PTL-03",
+      "name": "Analog-Gravity Curved-Metric Simulators (BEC / Optical Metamaterial Horizons)",
+      "category": "Verified Laboratory Physics (Metric Analog)",
+      "transfers_matter": false,
+      "mechanism": "Uses Bose-Einstein condensates or gradient-index metamaterials to mimic curved-spacetime wave equations (e.g. Hawking radiation analogs) without altering actual gravitational geometry.",
+      "is_control": false,
+      "trl": "TRL 7-8 (Lab-verified acoustic Hawking radiation & optical wormhole analogs)",
+      "vec16": [
+        0.85,
+        0.99,
+        0.99,
+        0.98,
+        0.99,
+        0.99,
+        0.92,
+        0.99,
+        0.92,
+        0.96,
+        0.95,
+        0.95,
+        0.99,
+        0.96,
+        0.98,
+        0.84
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.1,
+        0.15
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "config_index_of_1820": 467,
+        "bitmask": 54
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.050178,
+        "spacelike_positive_norm": 15.16141,
+        "timelike_obstruction_norm": 0.111231,
+        "null_cone_margin": 0.985434,
+        "regime": "SPACELIKE_VERIFIED_LAB_PHYSICS (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='e33681e5b6d82279f33fb99188a6ca56b7ea934930c22c00d5ea92c9db065ead', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='b8f1ac19a51dc3b1dd187bc8a3f00daf2bbb6a82211619cf746d14ce110143f7', publication_permitted=True), classifier_latency_ms=0.06137997843325138, gate_latency_ms=0.03096694126725197, total_latency_ms=0.10025198571383953)",
+      "rank": 2
+    },
+    {
+      "concept_id": "PTL-02",
+      "name": "Casimir Cavity Vacuum Energy Modulation (Microscopic Negative Energy Density)",
+      "category": "Verified Laboratory Physics (QFT Vacuum Effect)",
+      "transfers_matter": false,
+      "mechanism": "Conducting plates separated by nanometers restrict vacuum EM modes, producing a real, measurable negative energy density (rho ~ -pi^2 hbar c / (720 a^4)), ~10^38x too weak to curve macroscopic spacetime.",
+      "is_control": false,
+      "trl": "TRL 9 for Casimir force measurement; TRL 0 for spacetime engineering",
+      "vec16": [
+        0.92,
+        0.99,
+        0.99,
+        0.99,
+        0.45,
+        0.99,
+        0.95,
+        0.99,
+        0.9,
+        0.99,
+        0.92,
+        0.96,
+        0.99,
+        0.98,
+        0.99,
+        0.85
+      ],
+      "obs4": [
+        0.2,
+        0.0,
+        0.08,
+        0.25
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "config_index_of_1820": 456,
+        "bitmask": 46
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.271299,
+        "spacelike_positive_norm": 14.64401,
+        "timelike_obstruction_norm": 0.37271,
+        "null_cone_margin": 0.950361,
+        "regime": "SPACELIKE_VERIFIED_LAB_PHYSICS (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='bde2965fae67207496ac1002826a02265bfe63eacc26a2c925ce76e27371e1a3', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2d9e7f2efbe108f32eeada11cc23cfabb634962d249a09a0c2365f7bfbbe360f', publication_permitted=True), classifier_latency_ms=0.07055106107145548, gate_latency_ms=0.043942942284047604, total_latency_ms=0.12615090236067772)",
+      "rank": 3
+    },
+    {
+      "concept_id": "PTL-04",
+      "name": "Non-Traversable Einstein-Rosen Bridge (Maximally Extended Schwarzschild Metric)",
+      "category": "Exact Theoretical GR Solution (Non-Traversable)",
+      "transfers_matter": false,
+      "mechanism": "Exact vacuum solution of Einstein's equations connecting two asymptotic regions, but the throat pinches off to a singularity faster than light can cross\u2014strictly non-traversable.",
+      "is_control": false,
+      "trl": "TRL 0 (Mathematical GR solution; collapses before any signal traverses)",
+      "vec16": [
+        0.99,
+        0.99,
+        0.99,
+        0.85,
+        0.99,
+        0.95,
+        0.05,
+        0.02,
+        0.01,
+        0.1,
+        0.1,
+        0.05,
+        0.99,
+        0.92,
+        0.99,
+        0.01
+      ],
+      "obs4": [
+        0.05,
+        0.0,
+        0.95,
+        0.92
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "config_index_of_1820": 1,
+        "bitmask": 23
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 2.974343,
+        "spacelike_positive_norm": 8.96851,
+        "timelike_obstruction_norm": 5.994167,
+        "null_cone_margin": 0.198784,
+        "regime": "SPACELIKE_THEORETICAL_ONLY_NON_TRAVERSABLE (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f28e93e7682f4e93ecebc5a0916c2d29a7a2137eb3a43ba4983a228a0d7a6217', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='74b5c16507a60a868b923b5bd9842f78888a5df9c5e6ce507878a5bdd1c7bf4e', publication_permitted=True), classifier_latency_ms=0.0596529571339488, gate_latency_ms=0.027648056857287884, total_latency_ms=0.09598699398338795)",
+      "rank": 4
+    },
+    {
+      "concept_id": "PTL-05",
+      "name": "Sub-Causal Quantum Traversable Wormhole (Gao-Jafferis-Wall / Maldacena-Milekhin-Popov)",
+      "category": "Theoretical Semi-Classical GR+QFT (No Shortcut)",
+      "transfers_matter": false,
+      "mechanism": "Double-trace boundary coupling between entangled black holes generates a tiny negative-energy pulse allowing a quantum signal to cross, but transit is strictly slower than ambient light-speed (no FTL shortcut).",
+      "is_control": false,
+      "trl": "TRL 0 (Peer-reviewed QFT/GR theory; requires engineered entangled black holes)",
+      "vec16": [
+        0.94,
+        0.96,
+        0.98,
+        0.92,
+        0.3,
+        0.85,
+        0.25,
+        0.08,
+        0.35,
+        0.05,
+        0.02,
+        0.02,
+        0.96,
+        0.95,
+        0.96,
+        0.01
+      ],
+      "obs4": [
+        0.65,
+        0.05,
+        0.72,
+        0.96
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          12,
+          14
+        ],
+        "config_index_of_1820": 528,
+        "bitmask": 20486
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 1.495187,
+        "spacelike_positive_norm": 7.87815,
+        "timelike_obstruction_norm": 6.382963,
+        "null_cone_margin": 0.104844,
+        "regime": "SPACELIKE_THEORETICAL_ONLY_NON_TRAVERSABLE (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='3cfb16c280c2617d457eaf51d5be8d2ee14723db1ac34a7a3fadd9188bf29da0', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='f141f74ff4ea6b5f7019c8dd1297fca7c54748cce2fce97ed2ef437a17d41783', publication_permitted=True), classifier_latency_ms=0.06520003080368042, gate_latency_ms=0.02619996666908264, total_latency_ms=0.09867106564342976)",
+      "rank": 5
+    },
+    {
+      "concept_id": "PTL-06",
+      "name": "Macroscopic Morris-Thorne Traversable Wormhole (1-Meter Human-Scale Throat)",
+      "category": "Theoretical GR Metric (Requires Exotic Negative Matter)",
+      "transfers_matter": true,
+      "mechanism": "Static spherically symmetric metric engineered for low tidal forces; Einstein's equations strictly require violating the Null Energy Condition (NEC) with ~ -0.71 Jupiter masses of negative energy at the throat.",
+      "is_control": false,
+      "trl": "TRL 0 (Unbuildable: requires macroscopic exotic matter & violates quantum inequalities)",
+      "vec16": [
+        0.9,
+        0.85,
+        0.45,
+        0.2,
+        0.02,
+        0.02,
+        0.1,
+        0.7,
+        0.8,
+        0.01,
+        0.01,
+        0.01,
+        0.25,
+        0.55,
+        0.92,
+        0.01
+      ],
+      "obs4": [
+        1.0,
+        0.55,
+        0.88,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          8,
+          14
+        ],
+        "config_index_of_1820": 68,
+        "bitmask": 16643
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -6.111035,
+        "spacelike_positive_norm": 4.419655,
+        "timelike_obstruction_norm": 10.53069,
+        "null_cone_margin": -0.408755,
+        "regime": "TIMELIKE_REJECTED_UNBUILDABLE_OR_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='0ed717086cb45641ea1747761da96abd3d84bc1da043891e83f68dca12e8a560', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0a70a053cb72d6b75d12417459d777120a00aa45267e1613cbcef0d7bc824a83', publication_permitted=True), classifier_latency_ms=0.06419408600777388, gate_latency_ms=0.04406995140016079, total_latency_ms=0.11675804853439331)",
+      "rank": 6
+    },
+    {
+      "concept_id": "PTL-07",
+      "name": "Alcubierre / Natario Metric Warp Bubble",
+      "category": "Theoretical GR Metric (Exotic Matter + Horizon Wall)",
+      "transfers_matter": true,
+      "mechanism": "Contracts spacetime ahead and expands it behind a local flat bubble; requires massive negative energy density, suffers catastrophic Hawking-like horizon radiation, and cannot be steered from inside.",
+      "is_control": false,
+      "trl": "TRL 0 (Unbuildable: NEC violation + superluminal horizon causality barrier)",
+      "vec16": [
+        0.88,
+        0.82,
+        0.3,
+        0.15,
+        0.02,
+        0.02,
+        0.08,
+        0.6,
+        0.3,
+        0.01,
+        0.01,
+        0.01,
+        0.2,
+        0.45,
+        0.9,
+        0.01
+      ],
+      "obs4": [
+        1.0,
+        0.75,
+        0.92,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          7,
+          14
+        ],
+        "config_index_of_1820": 61,
+        "bitmask": 16515
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -8.403034,
+        "spacelike_positive_norm": 3.263926,
+        "timelike_obstruction_norm": 11.66696,
+        "null_cone_margin": -0.562795,
+        "regime": "TIMELIKE_REJECTED_UNBUILDABLE_OR_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='b10d77a28421ac19cd20e7ebf30d2dd9af2e926f91bf5f6b724b1c31c0d4c204', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='273b73d4301abc6d4e737d1e8a1e401da02be246b38d1f8cccd8cf961e8c493f', publication_permitted=True), classifier_latency_ms=0.06291898898780346, gate_latency_ms=0.029795104637742043, total_latency_ms=0.0990330008789897)",
+      "rank": 7
+    },
+    {
+      "concept_id": "PTL-C1",
+      "name": "[CONTROL] Tabletop Electromagnetic / Resonance Portal (Zero Exotic Matter)",
+      "category": "Unphysical Control",
+      "transfers_matter": true,
+      "mechanism": "Claims ordinary lab EM coils, lasers, or RF oscillators can tear a macroscopic spacetime wormhole without ~10^44 J of negative-energy curvature. Contradicts Einstein's field equations by >35 orders of magnitude.",
+      "is_control": true,
+      "trl": "IMPOSSIBLE (Violates GR Coupling G/c^4 and Energy-Momentum Scaling)",
+      "vec16": [
+        0.02,
+        0.05,
+        0.1,
+        0.02,
+        0.05,
+        0.05,
+        0.02,
+        0.05,
+        0.05,
+        0.01,
+        0.01,
+        0.02,
+        0.05,
+        0.05,
+        0.01,
+        0.01
+      ],
+      "obs4": [
+        1.0,
+        0.8,
+        0.95,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "config_index_of_1820": 467,
+        "bitmask": 54
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -12.0947,
+        "spacelike_positive_norm": 0.029506,
+        "timelike_obstruction_norm": 12.124206,
+        "null_cone_margin": -0.995145,
+        "regime": "TIMELIKE_REJECTED_UNBUILDABLE_OR_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='71e7c6d640c504fad874127adb4bfef4452e1640087bfd2dc8e10b3288048ab7', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='749ad48bdea3b0727d6be0d221235989a7d29bbdd88558d7478244f2c479b610', publication_permitted=True), classifier_latency_ms=0.05441310349851847, gate_latency_ms=0.029303948394954205, total_latency_ms=0.08956796955317259)",
+      "rank": 8
+    },
+    {
+      "concept_id": "PTL-C2",
+      "name": "[CONTROL] Closed Timelike Curve (CTC) Time-Machine Wormhole",
+      "category": "Unphysical Control",
+      "transfers_matter": true,
+      "mechanism": "Attempts to time-shift one wormhole mouth to enable backward-in-time travel; Hawking's Chronology Protection shows vacuum fluctuations diverge (<T_mu_nu> -> infinity) at the Cauchy horizon, destroying the bridge.",
+      "is_control": true,
+      "trl": "IMPOSSIBLE (Violates Causality & Chronology Protection Conjecture)",
+      "vec16": [
+        0.35,
+        0.1,
+        0.01,
+        0.05,
+        0.01,
+        0.01,
+        0.01,
+        0.05,
+        0.05,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.02,
+        0.1,
+        0.01
+      ],
+      "obs4": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          3,
+          14
+        ],
+        "config_index_of_1820": 23,
+        "bitmask": 16395
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.538518,
+        "spacelike_positive_norm": 0.151482,
+        "timelike_obstruction_norm": 13.69,
+        "null_cone_margin": -0.978112,
+        "regime": "TIMELIKE_REJECTED_UNBUILDABLE_OR_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='16d4661297bedd487d9119d5b789593d2e3e0d01ce786c947c15eaa70372e0d4', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='083596e4d43b1fdb56e99766ad31308937345d18af97d29044d001fbc1fba356', publication_permitted=True), classifier_latency_ms=0.08300493936985731, gate_latency_ms=0.0463239848613739, total_latency_ms=0.13997498899698257)",
+      "rank": 9
+    },
+    {
+      "concept_id": "PTL-C3",
+      "name": "[CONTROL] Non-Causal Instantaneous Matter-Phasing Portal (nabla_mu T^{mu nu} != 0)",
+      "category": "Unphysical Control",
+      "transfers_matter": true,
+      "mechanism": "Assumes macroscopic matter vanishes and reappears elsewhere with zero spacetime metric curvature, zero stress-energy conservation, and zero causal link.",
+      "is_control": true,
+      "trl": "IMPOSSIBLE (Violates Conservation of Energy-Momentum & Relativity)",
+      "vec16": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "obs4": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.6884,
+        "spacelike_positive_norm": 0.0016,
+        "timelike_obstruction_norm": 13.69,
+        "null_cone_margin": -0.999766,
+        "regime": "TIMELIKE_REJECTED_UNBUILDABLE_OR_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='767035ff3d2a7a6672e0d228dd2baab4da0042c5e075684b59e9db3f1d360a3d', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='15801d43bec9f719e21a32222d430e71aaf02537549ce0804778f39803181c7e', publication_permitted=True), classifier_latency_ms=0.052089919336140156, gate_latency_ms=0.01940992660820484, total_latency_ms=0.0777950044721365)",
+      "rank": 10
+    }
+  ],
+  "necessary_gr_qft_conditions_1m_throat": {
+    "throat_radius_m": 1.0,
+    "required_exotic_negative_mass_kg": -1.3466e+27,
+    "required_exotic_mass_in_jupiter_masses": -0.709,
+    "required_exotic_mass_in_solar_masses": -0.0006772,
+    "required_exotic_energy_magnitude_J": 1.2103e+44,
+    "required_throat_negative_tension_Pa": 4.8155e+42,
+    "casimir_energy_density_at_10nm_J_m3": -43338.0,
+    "energy_density_gap_orders_of_magnitude": 38.0,
+    "years_of_global_human_energy_equivalent": 2.0171e+23,
+    "necessary_theoretical_pillars": [
+      "1. Macroscopic Violation of the Averaged Null Energy Condition (ANEC): sustained negative energy density (~ -4.8e42 J/m^3 for a 1 m throat), ~38 orders of magnitude stronger than a 10 nm Casimir cavity.",
+      "2. Bypassing Ford-Roman Quantum Inequalities: QFT restricts negative energy pulses to microscopic durations/volumes unless new beyond-Standard-Model physics exists.",
+      "3. Dynamic Throat Stabilization Against Pinch-Off: without active feedback opposing gravitational collapse, the throat collapses to a black hole singularity faster than light can traverse.",
+      "4. Topology-Change Mechanism in Quantum Gravity: classical General Relativity forbids smooth topology change (Geroch's theorem) without closed timelike curves or singularities; requires a working theory of Quantum Gravity.",
+      "5. Chronology Protection / Causality Enforcement: relative motion or gravitational redshift between mouths cannot be allowed to form a closed timelike curve without triggering divergent vacuum stress-energy."
+    ]
+  },
+  "master_sha256": "b7497aa724657ed6a164a24eaf3c2d4e41639e28b52ded5ed454e37a80a7a432"
+}

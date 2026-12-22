@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT02-03",
+  "ref_sha256": "98a30a218a76f62ea9360c4374e9cd9ddb76772427754c49026187764510a050",
+  "reference": {
+    "expected_norm": 11.832159566199232,
+    "tolerance": 1e-12
+  }
+}

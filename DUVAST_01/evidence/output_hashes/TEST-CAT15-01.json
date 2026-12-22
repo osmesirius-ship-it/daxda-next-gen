@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT15-01",
+  "sha256": "9b82ec4ee13895912ac28e0e90c35833e153e4c353b6dc733066878759c0e8ed",
+  "payload": {
+    "main_hash": "09367f7335979fb322abd36001edc809f574d5958a1cb15ae798a38b75bde716",
+    "proc_hash": "09367f7335979fb322abd36001edc809f574d5958a1cb15ae798a38b75bde716"
+  }
+}

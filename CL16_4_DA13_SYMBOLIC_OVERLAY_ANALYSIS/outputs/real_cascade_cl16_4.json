@@ -1,0 +1,29 @@
+{
+ "axes": {
+  "e1:Cascade_Reproducibility_13of13": 1.0,
+  "e2:Identity_String_Documented_EnDash": 0.0,
+  "e3:Overlay_Rule_Determinism": 1.0,
+  "e4:Tarot_Rule_Reproduced": 1.0,
+  "e5:Element_Rule_Reproduced": 1.0,
+  "e6:Gematria_Rule_Recovered_b1+b2_mod26": 1.0,
+  "e7:First6_Reproduced": 1.0,
+  "e8:Parity_G_Reproduced": 0.0,
+  "e9:Numerology_Reproduced": 0.0,
+  "e10:Entropy_Reproduced": 0.0,
+  "e11:ByteProduct_Reproduced": 0.077,
+  "e12:Last6_Field_Integrity": 0.077,
+  "e13:Aether_Math_Dimensional_Closure": 1.0,
+  "e14:Disclosure_NotCrypto_NotMagic": 1.0,
+  "e15:Hall_Code_Derivation_Found": 0.0,
+  "e16:Legacy_Pair_Provenance_Found": 0.0,
+  "e17:Table_vs_Digest_Mismatch": 0.556,
+  "e18:Corpus_Index_Rule_Mismatch": 1.0,
+  "e19:Post_Hoc_Pattern_Selection": 0.261,
+  "e20:Real_vs_Complex_Type_Defect": 0.7
+ },
+ "Q": 6.1451,
+ "pos": 8.0118,
+ "neg": 1.8668,
+ "null_cone_margin": 0.6221,
+ "regime": "SPACELIKE"
+}

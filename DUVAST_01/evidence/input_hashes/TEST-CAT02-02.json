@@ -1,0 +1,16 @@
+{
+  "test_id": "TEST-CAT02-02",
+  "sha256": "c9c334795df099cc80c6bf34525e6ca377bceb3e571640e743f33a84ce5402f4",
+  "payload": {
+    "vector": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "plane": "e34"
+  }
+}

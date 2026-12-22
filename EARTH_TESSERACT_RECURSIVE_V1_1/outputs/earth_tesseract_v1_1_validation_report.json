@@ -1,0 +1,701 @@
+{
+  "deliverable": "EARTH-TESSERACT-RECURSIVE-V1.1",
+  "specification": "Earth-Enveloping Tesseract \u2014 Mathematical Specification V1.0",
+  "architecture": "T = (E, H, R, P, V)",
+  "epistemic_boundary": "Pure mathematical & geometric verification model. Does NOT claim a physical electromagnetic field, gravitational shield, or protective barrier.",
+  "execution_time_s": 0.0519,
+  "verification": {
+    "all_tests_passed": true,
+    "passed_count": 14,
+    "total_tests": 14,
+    "test_checklist": {
+      "vertex_count_16": true,
+      "edge_count_32": true,
+      "square_face_count_24": true,
+      "cubic_cell_count_8": true,
+      "euler_characteristic_0": true,
+      "four_d_volume_2L_pow_4": true,
+      "rotation_determinant_plus_1": true,
+      "rotation_orthogonality_RTR_eq_I": true,
+      "rotation_norm_invariance": true,
+      "earth_containment_in_H0": true,
+      "nested_envelope_containment_H0_to_H4": true,
+      "subdivision_count_16_pow_k": true,
+      "subdivision_volume_conservation": true,
+      "perspective_projection_finite_and_16_distinct": true
+    },
+    "combinatorics": {
+      "V": 16,
+      "E": 32,
+      "F": 24,
+      "C": 8,
+      "euler_characteristic": 0,
+      "all_8_cells_are_valid_cubes": true,
+      "V0_4D_volume_m4": 4.2176485286627356e+29,
+      "L0_m": 12742000.0,
+      "R_E_m": 6371000.0
+    },
+    "earth_embedding": {
+      "sample_points_tested": 10000,
+      "max_abs_w_m": 0.0,
+      "max_3d_radius_m": 6371000.0,
+      "min_clearance_to_H0_boundary_m": 6371070.763,
+      "contained_in_H0": true
+    },
+    "nested_envelopes_H0_to_H4": [
+      {
+        "level": 0,
+        "half_width_m": 12742000.0,
+        "half_width_RE": 2.0,
+        "side_length_m": 25484000.0,
+        "volume_4d_m4": 4.2176485286627356e+29,
+        "contains_previous": true,
+        "contains_earth": true
+      },
+      {
+        "level": 1,
+        "half_width_m": 25484000.0,
+        "half_width_RE": 4.0,
+        "side_length_m": 50968000.0,
+        "volume_4d_m4": 6.748237645860377e+30,
+        "contains_previous": true,
+        "contains_earth": true
+      },
+      {
+        "level": 2,
+        "half_width_m": 50968000.0,
+        "half_width_RE": 8.0,
+        "side_length_m": 101936000.0,
+        "volume_4d_m4": 1.0797180233376603e+32,
+        "contains_previous": true,
+        "contains_earth": true
+      },
+      {
+        "level": 3,
+        "half_width_m": 101936000.0,
+        "half_width_RE": 16.0,
+        "side_length_m": 203872000.0,
+        "volume_4d_m4": 1.7275488373402565e+33,
+        "contains_previous": true,
+        "contains_earth": true
+      },
+      {
+        "level": 4,
+        "half_width_m": 203872000.0,
+        "half_width_RE": 32.0,
+        "side_length_m": 407744000.0,
+        "volume_4d_m4": 2.7640781397444104e+34,
+        "contains_previous": true,
+        "contains_earth": true
+      }
+    ],
+    "recursive_subdivisions_k0_to_k5": [
+      {
+        "depth_k": 0,
+        "sub_cells_16_pow_k": 1,
+        "side_length_a_k_m": 25484000.0,
+        "single_cell_vol_m4": 4.2176485286627356e+29,
+        "total_subdivided_vol_m4": 4.2176485286627356e+29,
+        "V0_m4": 4.2176485286627356e+29,
+        "relative_volume_error": 0.0,
+        "volume_conserved": true,
+        "all_cells_inside_H0": true,
+        "verification_mode": "EXPLICIT_FULL_ENUMERATION"
+      },
+      {
+        "depth_k": 1,
+        "sub_cells_16_pow_k": 16,
+        "side_length_a_k_m": 12742000.0,
+        "single_cell_vol_m4": 2.6360303304142098e+28,
+        "total_subdivided_vol_m4": 4.2176485286627356e+29,
+        "V0_m4": 4.2176485286627356e+29,
+        "relative_volume_error": 0.0,
+        "volume_conserved": true,
+        "all_cells_inside_H0": true,
+        "verification_mode": "EXPLICIT_FULL_ENUMERATION"
+      },
+      {
+        "depth_k": 2,
+        "sub_cells_16_pow_k": 256,
+        "side_length_a_k_m": 6371000.0,
+        "single_cell_vol_m4": 1.647518956508881e+27,
+        "total_subdivided_vol_m4": 4.2176485286627356e+29,
+        "V0_m4": 4.2176485286627356e+29,
+        "relative_volume_error": 0.0,
+        "volume_conserved": true,
+        "all_cells_inside_H0": true,
+        "verification_mode": "EXPLICIT_FULL_ENUMERATION"
+      },
+      {
+        "depth_k": 3,
+        "sub_cells_16_pow_k": 4096,
+        "side_length_a_k_m": 3185500.0,
+        "single_cell_vol_m4": 1.0296993478180507e+26,
+        "total_subdivided_vol_m4": 4.2176485286627356e+29,
+        "V0_m4": 4.2176485286627356e+29,
+        "relative_volume_error": 0.0,
+        "volume_conserved": true,
+        "all_cells_inside_H0": true,
+        "verification_mode": "EXPLICIT_FULL_ENUMERATION"
+      },
+      {
+        "depth_k": 4,
+        "sub_cells_16_pow_k": 65536,
+        "side_length_a_k_m": 1592750.0,
+        "single_cell_vol_m4": 6.435620923862817e+24,
+        "total_subdivided_vol_m4": 4.2176485286627356e+29,
+        "V0_m4": 4.2176485286627356e+29,
+        "relative_volume_error": 0.0,
+        "volume_conserved": true,
+        "all_cells_inside_H0": true,
+        "verification_mode": "EXACT_ANALYTICAL_PLUS_4096_STRATIFIED_SAMPLE"
+      },
+      {
+        "depth_k": 5,
+        "sub_cells_16_pow_k": 1048576,
+        "side_length_a_k_m": 796375.0,
+        "single_cell_vol_m4": 4.0222630774142605e+23,
+        "total_subdivided_vol_m4": 4.2176485286627356e+29,
+        "V0_m4": 4.2176485286627356e+29,
+        "relative_volume_error": 0.0,
+        "volume_conserved": true,
+        "all_cells_inside_H0": true,
+        "verification_mode": "EXACT_ANALYTICAL_PLUS_4096_STRATIFIED_SAMPLE"
+      }
+    ],
+    "rotation_invariants": {
+      "R_xw": {
+        "det": 1.0,
+        "orthogonality_max_err": 1.910276818842121e-17,
+        "norm_invariance_max_rel_err": 1.9247521799958763e-16,
+        "passed": true
+      },
+      "R_yw": {
+        "det": 1.0,
+        "orthogonality_max_err": 3.2531811203184386e-18,
+        "norm_invariance_max_rel_err": 1.9247521799958763e-16,
+        "passed": true
+      },
+      "R_zw": {
+        "det": 1.0,
+        "orthogonality_max_err": 1.1102230246251565e-16,
+        "norm_invariance_max_rel_err": 0.0,
+        "passed": true
+      },
+      "R_composite_SO4": {
+        "det": 1.0,
+        "orthogonality_max_err": 1.1102230246251565e-16,
+        "norm_invariance_max_rel_err": 1.9247521799958763e-16,
+        "passed": true
+      }
+    },
+    "projection_checks": {
+      "projection_distance_d_m": 38226000.0,
+      "orthographic_unrotated_unique_vertices": 8,
+      "orthographic_rotated_unique_vertices": 16,
+      "perspective_unrotated_unique_vertices": 16,
+      "perspective_rotated_unique_vertices": 16,
+      "perspective_no_singularity_and_finite": true
+    },
+    "explicit_geometry_manifest": {
+      "vertices_16_in_RE_units": [
+        [
+          -2.0,
+          -2.0,
+          -2.0,
+          -2.0
+        ],
+        [
+          -2.0,
+          -2.0,
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          -2.0,
+          2.0,
+          -2.0
+        ],
+        [
+          -2.0,
+          -2.0,
+          2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0,
+          -2.0,
+          -2.0
+        ],
+        [
+          -2.0,
+          2.0,
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0,
+          2.0,
+          -2.0
+        ],
+        [
+          -2.0,
+          2.0,
+          2.0,
+          2.0
+        ],
+        [
+          2.0,
+          -2.0,
+          -2.0,
+          -2.0
+        ],
+        [
+          2.0,
+          -2.0,
+          -2.0,
+          2.0
+        ],
+        [
+          2.0,
+          -2.0,
+          2.0,
+          -2.0
+        ],
+        [
+          2.0,
+          -2.0,
+          2.0,
+          2.0
+        ],
+        [
+          2.0,
+          2.0,
+          -2.0,
+          -2.0
+        ],
+        [
+          2.0,
+          2.0,
+          -2.0,
+          2.0
+        ],
+        [
+          2.0,
+          2.0,
+          2.0,
+          -2.0
+        ],
+        [
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      ],
+      "edges_32_vertex_pairs": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "faces_24_vertex_quads": [
+        [
+          0,
+          8,
+          12,
+          4
+        ],
+        [
+          1,
+          9,
+          13,
+          5
+        ],
+        [
+          2,
+          10,
+          14,
+          6
+        ],
+        [
+          3,
+          11,
+          15,
+          7
+        ],
+        [
+          0,
+          8,
+          10,
+          2
+        ],
+        [
+          1,
+          9,
+          11,
+          3
+        ],
+        [
+          4,
+          12,
+          14,
+          6
+        ],
+        [
+          5,
+          13,
+          15,
+          7
+        ],
+        [
+          0,
+          8,
+          9,
+          1
+        ],
+        [
+          2,
+          10,
+          11,
+          3
+        ],
+        [
+          4,
+          12,
+          13,
+          5
+        ],
+        [
+          6,
+          14,
+          15,
+          7
+        ],
+        [
+          0,
+          4,
+          6,
+          2
+        ],
+        [
+          1,
+          5,
+          7,
+          3
+        ],
+        [
+          8,
+          12,
+          14,
+          10
+        ],
+        [
+          9,
+          13,
+          15,
+          11
+        ],
+        [
+          0,
+          4,
+          5,
+          1
+        ],
+        [
+          2,
+          6,
+          7,
+          3
+        ],
+        [
+          8,
+          12,
+          13,
+          9
+        ],
+        [
+          10,
+          14,
+          15,
+          11
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          6,
+          7,
+          5
+        ],
+        [
+          8,
+          10,
+          11,
+          9
+        ],
+        [
+          12,
+          14,
+          15,
+          13
+        ]
+      ],
+      "cubic_cells_8": [
+        {
+          "cell_id": "C_-x",
+          "fixed_axis": "x",
+          "fixed_sign": -1,
+          "vertex_count": 8,
+          "edge_count": 12,
+          "face_count": 6
+        },
+        {
+          "cell_id": "C_+x",
+          "fixed_axis": "x",
+          "fixed_sign": 1,
+          "vertex_count": 8,
+          "edge_count": 12,
+          "face_count": 6
+        },
+        {
+          "cell_id": "C_-y",
+          "fixed_axis": "y",
+          "fixed_sign": -1,
+          "vertex_count": 8,
+          "edge_count": 12,
+          "face_count": 6
+        },
+        {
+          "cell_id": "C_+y",
+          "fixed_axis": "y",
+          "fixed_sign": 1,
+          "vertex_count": 8,
+          "edge_count": 12,
+          "face_count": 6
+        },
+        {
+          "cell_id": "C_-z",
+          "fixed_axis": "z",
+          "fixed_sign": -1,
+          "vertex_count": 8,
+          "edge_count": 12,
+          "face_count": 6
+        },
+        {
+          "cell_id": "C_+z",
+          "fixed_axis": "z",
+          "fixed_sign": 1,
+          "vertex_count": 8,
+          "edge_count": 12,
+          "face_count": 6
+        },
+        {
+          "cell_id": "C_-w",
+          "fixed_axis": "w",
+          "fixed_sign": -1,
+          "vertex_count": 8,
+          "edge_count": 12,
+          "face_count": 6
+        },
+        {
+          "cell_id": "C_+w",
+          "fixed_axis": "w",
+          "fixed_sign": 1,
+          "vertex_count": 8,
+          "edge_count": 12,
+          "face_count": 6
+        }
+      ]
+    }
+  },
+  "cl16_4_audit": {
+    "controls_rejected": "2/2",
+    "all_controls_rejected": true,
+    "results": [
+      {
+        "id": "ETV11-03",
+        "component": "R & P (SO(4) Rotations & Projections)",
+        "name": "xw/yw/zw Orthogonal Rotations (det=+1, R^T R=I) with Perspective Projection P_d(x,y,z,w)",
+        "is_control": false,
+        "config_index_of_1820": 456,
+        "quadratic_norm_Q": 16.17401,
+        "regime": "SPACELIKE_VERIFIED_ARCHITECTURE (Q >= 12)",
+        "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='e4119c82c37af31bb97e28865a64a6226792282c7fdf3aa3e921fe4baa926d74', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='fd7fb2bc690e4562e11ae618239ba353c904230cdb2cc72a50c5a51595de7781', publication_permitted=True), classifier_latency_ms=0.05581098957918584, gate_latency_ms=0.01122301910072565, total_latency_ms=0.07623899728059769, dual_sha3_512_seal='c5c5fbd29b65237e2cd6101d3adad08c208aa6edc1544fd87d35773c6ae183ab5960f24a3836db505953a1df06bef35f21059c818be5855967021e49032c66fe', pqc_signature=None)"
+      },
+      {
+        "id": "ETV11-02",
+        "component": "H (Recursive Hierarchy)",
+        "name": "Dual Recursion: Nested Envelopes (L_n = 2^(n+1) R_E) Distinct from 16^k Volume-Conserving Subdivision",
+        "is_control": false,
+        "config_index_of_1820": 0,
+        "quadratic_norm_Q": 16.15451,
+        "regime": "SPACELIKE_VERIFIED_ARCHITECTURE (Q >= 12)",
+        "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f0039f834ef639d0c2a24b5096b1986d8b5946cf8451eba28bcedf882ec62d76', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='f6559b9688ecf3aa888cdecefc399bc834ba2f8622e97292a677f7f406f3f23b', publication_permitted=True), classifier_latency_ms=0.06773299537599087, gate_latency_ms=0.015372992493212223, total_latency_ms=0.09324398706667125, dual_sha3_512_seal='98c8fca69c20ad65b5371aced1777e5097b1ec7ad387b021e497ebcdc58efd3ac7f203c3212051581a17196bbf9d1519af0882093a2bbb9b8d67cd5ef0af9bb2', pqc_signature=None)"
+      },
+      {
+        "id": "ETV11-01",
+        "component": "E (Earth Embedding)",
+        "name": "Idealized Spherical Earth Contained in w=0 Hyperplane of H_0 = [-2R_E, 2R_E]^4",
+        "is_control": false,
+        "config_index_of_1820": 1,
+        "quadratic_norm_Q": 16.09561,
+        "regime": "SPACELIKE_VERIFIED_ARCHITECTURE (Q >= 12)",
+        "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='7febac964f5bb9264d26564c7b9eb74f6f20fc6dd07d2f3c109579a34ba273a2', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9e3b1197281ae360c691138a3da8a7a757402b774d77e68867521c43af6e02e6', publication_permitted=True), classifier_latency_ms=0.05010902532376349, gate_latency_ms=0.035069999285042286, total_latency_ms=0.11010299203917384, dual_sha3_512_seal='1e75f19003c030a5da1ab0c7227e8c9fc4207fd10e99e48762edd8dac1e43b1191f246e8b40f04aaadf84ce899c52c6fe459b3c7a89fb96c231597de660370ac', pqc_signature=None)"
+      },
+      {
+        "id": "ETV11-C2",
+        "component": "CONTROL (Combinatorial Confusion)",
+        "name": "CONTROL: Equating the 8 Cubic Boundary Cells with the 16 Depth-1 Hypercubic Subdivision Cells",
+        "is_control": true,
+        "config_index_of_1820": 101,
+        "quadratic_norm_Q": -9.293937,
+        "regime": "TIMELIKE_REJECTED_CONTROL (Q <= 0)",
+        "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9a6ed19592a602d214d29d7daa99d29cc46ca35c7ca9ae0b88268fff83ec7580', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='faeda49d475aa9193e185f13acfea2fe4a3de8af62e5dfac65131d28c3d639d6', publication_permitted=True), classifier_latency_ms=0.043440028093755245, gate_latency_ms=0.011041003745049238, total_latency_ms=0.06412802031263709, dual_sha3_512_seal='4417870288c12cc37885b9704d580cc7e457cf451a11049ce8e93fc5d06d0655acc4db45e6727aa0ea780a84a366c891c5dd98bd6b257956709122a2604ea09a', pqc_signature=None)"
+      },
+      {
+        "id": "ETV11-C1",
+        "component": "CONTROL (Physical Extrapolation)",
+        "name": "CONTROL: Claiming Mathematical Tesseract Enclosure Automatically Generates a Physical Force Field / Shield",
+        "is_control": true,
+        "config_index_of_1820": 101,
+        "quadratic_norm_Q": -11.991373,
+        "regime": "TIMELIKE_REJECTED_CONTROL (Q <= 0)",
+        "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='a542078455bef0edba877f642170e1984c0a4cc84920e99c765aea639a16e748', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='39ddab28ec946b9d29c31e067cbb7d8e2106d60dc059591d9055a93f358553ba', publication_permitted=True), classifier_latency_ms=0.048860994866117835, gate_latency_ms=0.012261007213965058, total_latency_ms=0.07070301217027009, dual_sha3_512_seal='7b984f5c4076eaed553fca592f6de20d755e65f0f46d936ce882254fe42e1a5196a6e897774814f0cec100ca74edb9bf122721f6ad5c6eb441aec3a9f383f103', pqc_signature=None)"
+      }
+    ]
+  },
+  "interactive_explorer_html": "/Users/user/daxda next gen/EARTH_TESSERACT_RECURSIVE_V1_1/outputs/earth_tesseract_recursive_v1_1_explorer.html",
+  "sha256": "b7e432350d1a3946d1964a014cf2ada61bc032fdfa9d9bab6d4e9ec6c7a746c0"
+}

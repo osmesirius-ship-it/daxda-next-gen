@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT15-01",
+  "sha256": "c79f102e7347d173f71853e92b6745cfb5b401c6c3836998a201e9e6041bffd6",
+  "payload": {
+    "seed": 99999,
+    "env": "multiprocessing"
+  }
+}

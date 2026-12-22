@@ -1,0 +1,134 @@
+{
+  "test_id": "TEST-CAT21-05",
+  "sha256": "387b24bcb5eb9c6535adb70d876884d7bd3109dd5a370df78e581af8a0607f1b",
+  "payload": {
+    "MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAXDA_V1_MS_CLINICAL_INVESTIGATOR_BROCHURE_MASTER.md": {
+      "exists": true,
+      "passed": true,
+      "max_empirical_tier": "T1",
+      "has_quarantine_banner": true,
+      "meta": {
+        "max_empirical_tier": "T1",
+        "allowed_tiers": [
+          "T1",
+          "T2",
+          "Plan",
+          "SW"
+        ],
+        "filing_status": "UNFILED_INTERNAL_HYPOTHESIS",
+        "compound_synthesized": false,
+        "smiles_defined": false
+      }
+    },
+    "MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAX_MS_0231_FDA_BREAKTHROUGH_CTD_MODULE_2_SUMMARY.md": {
+      "exists": true,
+      "passed": true,
+      "max_empirical_tier": "T1",
+      "has_quarantine_banner": true,
+      "meta": {
+        "max_empirical_tier": "T1",
+        "allowed_tiers": [
+          "T1",
+          "T2",
+          "Plan",
+          "SW"
+        ],
+        "filing_status": "UNFILED_INTERNAL_DRAFT_TEMPLATE",
+        "compound_synthesized": false,
+        "smiles_defined": false
+      }
+    },
+    "MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAXDA_V1_MS_CLINICAL_TREATMENT_PROTOCOL.md": {
+      "exists": true,
+      "passed": true,
+      "max_empirical_tier": "T1",
+      "has_quarantine_banner": true,
+      "meta": {
+        "max_empirical_tier": "T1",
+        "allowed_tiers": [
+          "T1",
+          "T2",
+          "Plan",
+          "SW"
+        ],
+        "filing_status": "UNFILED_CONCEPT_PROTOCOL",
+        "compound_synthesized": false,
+        "smiles_defined": false
+      }
+    },
+    "MS_CLINICAL_CAMPAIGN/02_GRANT_PROPOSALS/DAXDA_COMMONWEALTH_FUND_LOI_MS_REMYELINATION_TRIFECTA.md": {
+      "exists": true,
+      "passed": true,
+      "max_empirical_tier": "T1",
+      "has_quarantine_banner": true,
+      "meta": {
+        "max_empirical_tier": "T1",
+        "allowed_tiers": [
+          "T1",
+          "T2",
+          "Plan",
+          "SW"
+        ],
+        "document_role": "GRANT_LOI_DRAFT",
+        "requires_reviewer_signoff": true
+      }
+    },
+    "MS_CLINICAL_CAMPAIGN/02_GRANT_PROPOSALS/NMSS_FAST_FORWARD_RAT_STUDY_LOI_PROPOSAL.md": {
+      "exists": true,
+      "passed": true,
+      "max_empirical_tier": "T1",
+      "has_quarantine_banner": true,
+      "meta": {
+        "max_empirical_tier": "T1",
+        "allowed_tiers": [
+          "T1",
+          "T2",
+          "Plan",
+          "SW"
+        ],
+        "document_role": "GRANT_LOI_DRAFT",
+        "requires_reviewer_signoff": true
+      }
+    },
+    "DAXDA-NEXTGEN/daxda-next-gen/docs/grand_challenge_suites/daxda_grand_suite_oncology_cancer_eradication.md": {
+      "exists": true,
+      "passed": true,
+      "max_empirical_tier": "T0",
+      "has_quarantine_banner": true,
+      "meta": {
+        "max_empirical_tier": "T0",
+        "status": "RETIRED_AS_EVIDENCE",
+        "superseded_by": [
+          "CL16_4_PHONON_LASER_ONCOLOGY_AUDIT/outputs/CL16_4_PHONON_LASER_ONCOLOGY_REPORT.md",
+          "CL16_4_MEDICAL_DISCOVERIES_AUDIT/outputs/DAXDA_EMO_EM_ONCOLOGY_REPORT.md"
+        ]
+      }
+    },
+    "DAXDA-NEXTGEN/daxda-next-gen/docs/grand_challenge_suites/daxda_cellular_regeneration_chamber.md": {
+      "exists": true,
+      "passed": true,
+      "max_empirical_tier": "T0",
+      "has_quarantine_banner": true,
+      "meta": {
+        "max_empirical_tier": "T0",
+        "status": "RETIRED_AS_EVIDENCE",
+        "superseded_by": [
+          "CL16_4_MEDICAL_DISCOVERIES_AUDIT/outputs/DAXDA_CRC_CELLULAR_REGEN_REPORT.md"
+        ]
+      }
+    },
+    "DAXDA-NEXTGEN/daxda-next-gen/docs/grand_challenge_suites/daxda_grand_suite_longevity_and_aging_reversal.md": {
+      "exists": true,
+      "passed": true,
+      "max_empirical_tier": "T0",
+      "has_quarantine_banner": true,
+      "meta": {
+        "max_empirical_tier": "T0",
+        "status": "RETIRED_AS_EVIDENCE",
+        "superseded_by": [
+          "CL16_4_MEDICAL_DISCOVERIES_AUDIT/outputs/DAXDA_SEN_SENESCENCE_REPAIR_REPORT.md"
+        ]
+      }
+    }
+  }
+}

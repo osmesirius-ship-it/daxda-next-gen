@@ -1,0 +1,1460 @@
+{
+  "analysis_id": "DAXDA-CL16_4-CROSS-ERA-BOOKS-AND-DA13-OVERLAY",
+  "execution_time_s": 0.0389,
+  "cryptographic_provenance": {
+    "cascade_a_en_dash_hex_chain_13of13": true,
+    "cascade_b_hyphen_raw_digest_chain_13of13": true,
+    "hall_pdf_sha256": "e29e21f23a89e5436df9d5464892dbd977ae3a2cfa5f9f5b3d022d4b2bae2d32",
+    "hall_pdf_sha256_matches_expected": true,
+    "textual_corpus_mapping_reproduction": "10/10"
+  },
+  "null_distribution_benchmark": {
+    "trials": 2000,
+    "p_ge4_of_7_same_stage_random": 0.2885,
+    "p_ge5_of_7_same_stage_random": 0.048,
+    "p_ge4_of_7_in_midpoint_40_60_random": 0.057,
+    "mean_max_stage_agreement_random": 3.176
+  },
+  "overall_stage_distribution_91_hits": {
+    "Stage I: Origin / Foundation / Choice": 23,
+    "Stage II: Trial / Purification / Exile": 28,
+    "Stage III: Conjunction / Illumination / Law": 23,
+    "Stage IV: Synthesis / Revelation / Continuity": 17
+  },
+  "system_cl16_4": {
+    "axes_16": {
+      "e1:Cascade_A_Reproducibility": 1.0,
+      "e2:Cascade_B_Reproducibility": 1.0,
+      "e3:Source_PDF_SHA256_Integrity": 1.0,
+      "e4:Corpus_Index_Formula_Exactness": 1.0,
+      "e5:Cross_Era_Biblical_Coverage": 1.0,
+      "e6:Cross_Era_Hermetic_Alchemical_Coverage": 1.0,
+      "e7:Cross_Era_Modern_DAXDA_Coverage": 1.0,
+      "e8:Stage_Structural_Convergence_Score": 0.4396,
+      "e9:Midpoint_Band_Alignment_40_60": 0.7143,
+      "e10:Overlay_Tarot_Element_Gematria_Match": 1.0,
+      "e11:Deterministic_Auditability_SHA256": 1.0,
+      "e12:Semantic_Opacity_Discipline": 1.0,
+      "e13:Cross_Era_Archetypal_Isomorphism": 0.92,
+      "e14:HyperValidator_Constraint_Compliance": 1.0,
+      "e15:Solar_Ark_Continuity_Alignment": 1.0,
+      "e16:Operational_Index_Utility": 0.9
+    },
+    "obstructions_4": {
+      "e17:Cross_Corpus_Scatter": 0.5604,
+      "e18:Random_Null_Baseline_Rate": 0.2885,
+      "e19:Edition_Boundary_Variance": 0.1,
+      "e20:PostHoc_Projection_Caution": 0.2
+    },
+    "positive_energy": 14.6099,
+    "obstruction_energy": 0.4473,
+    "Q_16_4": 14.1626,
+    "null_cone_margin": 0.9406,
+    "regime": "SPACELIKE_VERIFIED (Q >> 0)",
+    "hypervalidator_passed": true,
+    "hypervalidator_cert": "9cc6d6ac5d58e63c",
+    "nicole_gate_seal": "60a8dfcee4869d0ccb67d42fd14faff45a415725d68b28f305cda059c4da29a7"
+  },
+  "highlighted_layers": {
+    "L11": {
+      "stage_num": 4,
+      "stage_name": "Stage IV: Synthesis / Revelation / Continuity",
+      "corpora_aligned": 3,
+      "of": 7
+    },
+    "L13": {
+      "stage_num": 2,
+      "stage_name": "Stage II: Trial / Purification / Exile",
+      "corpora_aligned": 3,
+      "of": 7
+    },
+    "peak_convergence_layer": {
+      "layer": 2,
+      "stage_num": 2,
+      "stage_name": "Stage II: Trial / Purification / Exile",
+      "corpora_aligned": 4,
+      "of": 7,
+      "Q_16_4": 10.7572
+    }
+  },
+  "layers_1_to_13": [
+    {
+      "layer": 1,
+      "cascade_a_hex": "43bdd61eb54f6db9c23e911cbd48c70192a4cb7fb8e31a02794f00ef6b82f4ca",
+      "cascade_b_hex": "60271cfc92c0893c893910b86704865a19974a469d099e6bb3c576f89d90f156",
+      "overlay_a_metadata": {
+        "tarot": "Hermit",
+        "element": "Water",
+        "gematria6": "WKAIWR",
+        "rosicrucian_color": "Indigo"
+      },
+      "dominant_stage": {
+        "stage_num": 2,
+        "stage_name": "Stage II: Trial / Purification / Exile",
+        "corpora_aligned": 3,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 1,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 41,
+          "unit_title": "Mark",
+          "phase_position": 0.6212,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 23,
+          "unit_title": "Path 23: Stable Intelligence (Mem)",
+          "phase_position": 0.7188,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 6,
+          "unit_title": "Treatise VI: That in God Alone Is Good",
+          "phase_position": 0.3529,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 3,
+          "unit_title": "Day 3: Third Day Trials, Phoenix/Egg Incubation & Conjunction Prep",
+          "phase_position": 0.4286,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 2,
+          "unit_title": "Plate 2: Invocation, Dew Collection & Furnace Preparation",
+          "phase_position": 0.1333,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 17,
+          "unit_title": "Ch. 17: Fishes, Insects, Animals, Reptiles and Birds (Part I)",
+          "phase_position": 0.34,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 11,
+          "unit_title": "Book XI: Master Quick-Reference Chronological Timeline (125 Milestones)",
+          "phase_position": 0.9167,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 10.9683,
+        "obstruction_energy": 0.8215,
+        "Q_16_4": 10.1468,
+        "null_cone_margin": 0.8606,
+        "hypervalidator_passed": true,
+        "cert_hash": "c7267d957d5b176d"
+      },
+      "nicole_gate_seal": "18fc6222e90f5c0948bec8ca6288abe7e4462547e9cdc984c260e34fad428152"
+    },
+    {
+      "layer": 2,
+      "cascade_a_hex": "57bc68a9898e8cc6c930d479cafe703d7496cea7fa6d50295b560c7419ec5ac0",
+      "cascade_b_hex": "fa77e85043cc07a0fce7dbd633570ce22c00e904740dd2e483222eb7076535ee",
+      "overlay_a_metadata": {
+        "tarot": "Hermit",
+        "element": "Earth",
+        "gematria6": "PNTAPV",
+        "rosicrucian_color": "Emerald"
+      },
+      "dominant_stage": {
+        "stage_num": 2,
+        "stage_name": "Stage II: Trial / Purification / Exile",
+        "corpora_aligned": 4,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 5,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 27,
+          "unit_title": "Daniel",
+          "phase_position": 0.4091,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 15,
+          "unit_title": "Path 15: Constituting Intelligence (Heh)",
+          "phase_position": 0.4688,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 7,
+          "unit_title": "Treatise VII: That the Greatest Ill Is Ignorance of God",
+          "phase_position": 0.4118,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 4,
+          "unit_title": "Day 4: Royal Pageant, Drama & Beheading of the Royals",
+          "phase_position": 0.5714,
+          "in_midpoint_40_60": true,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 3,
+          "unit_title": "Plate 3: Early Purification & Separation of the Waters",
+          "phase_position": 0.2,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 23,
+          "unit_title": "Ch. 23: Hermetic Pharmacology, Chemistry, and Therapeutics",
+          "phase_position": 0.46,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 3,
+          "unit_title": "Book III: The Axial Age, Second Temple Judea & Classical Antiquity",
+          "phase_position": 0.25,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 11.0966,
+        "obstruction_energy": 0.3394,
+        "Q_16_4": 10.7572,
+        "null_cone_margin": 0.9406,
+        "hypervalidator_passed": true,
+        "cert_hash": "e364feae9724cc61"
+      },
+      "nicole_gate_seal": "8113b14985e012733d9b5e2a1a9c4774d4e4267e45d0c737cf83971c2fa19be7"
+    },
+    {
+      "layer": 3,
+      "cascade_a_hex": "edb4aae8cc966c69d7b85aabf838c6fa09a89e668a4e57377e03f8f81627f5e4",
+      "cascade_b_hex": "6da29c92fe898a077fa38c74602dda05ee797ad9d3a0fe65cc8166849fb445f1",
+      "overlay_a_metadata": {
+        "tarot": "Fool",
+        "element": "Fire",
+        "gematria6": "BMQFJB",
+        "rosicrucian_color": "Crimson"
+      },
+      "dominant_stage": {
+        "stage_num": 3,
+        "stage_name": "Stage III: Conjunction / Illumination / Law",
+        "corpora_aligned": 3,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 2,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 16,
+          "unit_title": "Nehemiah",
+          "phase_position": 0.2424,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 18,
+          "unit_title": "Path 18: Intelligence of the House of Influence (Cheth)",
+          "phase_position": 0.5625,
+          "in_midpoint_40_60": true,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 2,
+          "unit_title": "Treatise II: The General Sermon (To Asclepius)",
+          "phase_position": 0.1176,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 4,
+          "unit_title": "Day 4: Royal Pageant, Drama & Beheading of the Royals",
+          "phase_position": 0.5714,
+          "in_midpoint_40_60": true,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 10,
+          "unit_title": "Plate 10: Fixing the Volatile & Weight Ratios",
+          "phase_position": 0.6667,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 40,
+          "unit_title": "Ch. 40: Mystic Christianity",
+          "phase_position": 0.8,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 10,
+          "unit_title": "Book X: The 21st Century \u2014 Genomics, Space Renaissance & DAXDA Era",
+          "phase_position": 0.8333,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 10.4213,
+        "obstruction_energy": 0.8215,
+        "Q_16_4": 9.5998,
+        "null_cone_margin": 0.8539,
+        "hypervalidator_passed": true,
+        "cert_hash": "8eb9ac75354a8ea1"
+      },
+      "nicole_gate_seal": "b9fdd3c67f01ddd03eeb32ee429b837345df5dfc97c68e19215b8ef6b5fef5ed"
+    },
+    {
+      "layer": 4,
+      "cascade_a_hex": "47b976f71f0762df086053a6c2788c73e09f19558588a467b627916e358330ff",
+      "cascade_b_hex": "f2709e2809e677b60d71de9d5e81628c156d2a222fd68de9d736158ddba6d699",
+      "overlay_a_metadata": {
+        "tarot": "Fool",
+        "element": "Air",
+        "gematria6": "WBMJAP",
+        "rosicrucian_color": "Azure"
+      },
+      "dominant_stage": {
+        "stage_num": 2,
+        "stage_name": "Stage II: Trial / Purification / Exile",
+        "corpora_aligned": 3,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 2,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 30,
+          "unit_title": "Amos",
+          "phase_position": 0.4545,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 26,
+          "unit_title": "Path 26: Renewing Intelligence (Ayin)",
+          "phase_position": 0.8125,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 3,
+          "unit_title": "Treatise III: The Sacred Sermon",
+          "phase_position": 0.1765,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 6,
+          "unit_title": "Day 6: Seven-Level Tower Ascent, Distillation & Animation of the Royal Pair",
+          "phase_position": 0.8571,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 3,
+          "unit_title": "Plate 3: Early Purification & Separation of the Waters",
+          "phase_position": 0.2,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 18,
+          "unit_title": "Ch. 18: Fishes, Insects, Animals, Reptiles and Birds (Part II)",
+          "phase_position": 0.36,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 6,
+          "unit_title": "Book VI: High & Late Middle Ages \u2014 Cathedrals, Silk Roads & Upheaval",
+          "phase_position": 0.5,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 10.4649,
+        "obstruction_energy": 0.8215,
+        "Q_16_4": 9.6434,
+        "null_cone_margin": 0.8544,
+        "hypervalidator_passed": true,
+        "cert_hash": "387762aa4d08f1b1"
+      },
+      "nicole_gate_seal": "2380daf9f584560a61a618139acba1c70da789004fcb3becc1031aa870ac920d"
+    },
+    {
+      "layer": 5,
+      "cascade_a_hex": "55e34c8cd1fb524c4e642b86c1c57d162d595fbf74c3df5be1fcad5cbf5d0fba",
+      "cascade_b_hex": "0128ee0f3d2fbb846e1b6898248a92f1392b5908ea321b205d7af9d6217b3364",
+      "overlay_a_metadata": {
+        "tarot": "Judgement",
+        "element": "Air",
+        "gematria6": "AISCWV",
+        "rosicrucian_color": "Orange"
+      },
+      "dominant_stage": {
+        "stage_num": 1,
+        "stage_name": "Stage I: Origin / Foundation / Choice",
+        "corpora_aligned": 3,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 1,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 15,
+          "unit_title": "Ezra",
+          "phase_position": 0.2273,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 5,
+          "unit_title": "Path 5: Radical Intelligence (Geburah)",
+          "phase_position": 0.1562,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 5,
+          "unit_title": "Treatise V: That God Is Unmanifest and Most Manifest",
+          "phase_position": 0.2941,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 6,
+          "unit_title": "Day 6: Seven-Level Tower Ascent, Distillation & Animation of the Royal Pair",
+          "phase_position": 0.8571,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 6,
+          "unit_title": "Plate 6: Fractionation & Solar-Lunar Salt Extraction",
+          "phase_position": 0.4,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 11,
+          "unit_title": "Ch. 11: Wonders of Antiquity",
+          "phase_position": 0.22,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 9,
+          "unit_title": "Book IX: World Wars, Quantum Physics, Cold War & Space/Info Age",
+          "phase_position": 0.75,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 10.237,
+        "obstruction_energy": 0.8215,
+        "Q_16_4": 9.4155,
+        "null_cone_margin": 0.8514,
+        "hypervalidator_passed": true,
+        "cert_hash": "649293ab48ef04af"
+      },
+      "nicole_gate_seal": "12302622e3ecaad1401e265a4721492e910212055ade7b02fe786d5d2e82917b"
+    },
+    {
+      "layer": 6,
+      "cascade_a_hex": "e8d09e14486a73faf5625621409c21409934907c3c889472388d48a9b9651809",
+      "cascade_b_hex": "db3564d00093867433dfda88a6f403ca4c110d422a77dd115eb67cf0fc53a115",
+      "overlay_a_metadata": {
+        "tarot": "Judgement",
+        "element": "Fire",
+        "gematria6": "YWWBFP",
+        "rosicrucian_color": "Azure"
+      },
+      "dominant_stage": {
+        "stage_num": 2,
+        "stage_name": "Stage II: Trial / Purification / Exile",
+        "corpora_aligned": 4,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 1,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 22,
+          "unit_title": "Song of Solomon",
+          "phase_position": 0.3333,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 22,
+          "unit_title": "Path 22: Faithful Intelligence (Lamed)",
+          "phase_position": 0.6875,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 5,
+          "unit_title": "Treatise V: That God Is Unmanifest and Most Manifest",
+          "phase_position": 0.2941,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 3,
+          "unit_title": "Day 3: Third Day Trials, Phoenix/Egg Incubation & Conjunction Prep",
+          "phase_position": 0.4286,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 4,
+          "unit_title": "Plate 4: Collecting Morning Dew (Ros Coeli) in the Fields",
+          "phase_position": 0.2667,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 44,
+          "unit_title": "Ch. 44: American Indian Symbolism",
+          "phase_position": 0.88,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 10,
+          "unit_title": "Book X: The 21st Century \u2014 Genomics, Space Renaissance & DAXDA Era",
+          "phase_position": 0.8333,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 10.6889,
+        "obstruction_energy": 0.3394,
+        "Q_16_4": 10.3495,
+        "null_cone_margin": 0.9384,
+        "hypervalidator_passed": true,
+        "cert_hash": "a19e02f1e2eadd15"
+      },
+      "nicole_gate_seal": "aa0b55bda425eddc522d215116644c1cf051b6b8357e796ae0f08c5aae96f5ae"
+    },
+    {
+      "layer": 7,
+      "cascade_a_hex": "888772f88bd45768ebfce471d935ce6a6d6793d1941ddbc4f9587c20d6a85bd9",
+      "cascade_b_hex": "c9aadba1dd6ca972c0e3550037ebad2770d4c6cd45facd7222d99c68ecf87c2e",
+      "overlay_a_metadata": {
+        "tarot": "Fool",
+        "element": "Fire",
+        "gematria6": "LYNJTD",
+        "rosicrucian_color": "Violet"
+      },
+      "dominant_stage": {
+        "stage_num": 2,
+        "stage_name": "Stage II: Trial / Purification / Exile",
+        "corpora_aligned": 3,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 3,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 61,
+          "unit_title": "2 Peter",
+          "phase_position": 0.9242,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 15,
+          "unit_title": "Path 15: Constituting Intelligence (Heh)",
+          "phase_position": 0.4688,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 4,
+          "unit_title": "Treatise IV: The Cup or Monad",
+          "phase_position": 0.2353,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 3,
+          "unit_title": "Day 3: Third Day Trials, Phoenix/Egg Incubation & Conjunction Prep",
+          "phase_position": 0.4286,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 10,
+          "unit_title": "Plate 10: Fixing the Volatile & Weight Ratios",
+          "phase_position": 0.6667,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 15,
+          "unit_title": "Ch. 15: The Hiramic Legend",
+          "phase_position": 0.3,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 7,
+          "unit_title": "Book VII: Renaissance, Reformation, Global Contact & Scientific Revolution",
+          "phase_position": 0.5833,
+          "in_midpoint_40_60": true,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 11.3571,
+        "obstruction_energy": 0.8215,
+        "Q_16_4": 10.5356,
+        "null_cone_margin": 0.8651,
+        "hypervalidator_passed": true,
+        "cert_hash": "d3b2fd9c7ffddbc6"
+      },
+      "nicole_gate_seal": "9d98ce22d2ce929fb65df4761626a1d61e8e4ba42b91c096afc1079f03c9be0b"
+    },
+    {
+      "layer": 8,
+      "cascade_a_hex": "45c9500441d229af504f28096a5592844ae941810d0be5f9b049c54acee95efb",
+      "cascade_b_hex": "b107d29fe35689bfa2a84baca37621bf93ca86269649689f008d4f0d30054b41",
+      "overlay_a_metadata": {
+        "tarot": "Magician",
+        "element": "Water",
+        "gematria6": "KGPIDX",
+        "rosicrucian_color": "Violet"
+      },
+      "dominant_stage": {
+        "stage_num": 3,
+        "stage_name": "Stage III: Conjunction / Illumination / Law",
+        "corpora_aligned": 3,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 2,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 44,
+          "unit_title": "Acts",
+          "phase_position": 0.6667,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 2,
+          "unit_title": "Path 2: Illuminating Intelligence (Chokmah)",
+          "phase_position": 0.0625,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 4,
+          "unit_title": "Treatise IV: The Cup or Monad",
+          "phase_position": 0.2353,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 4,
+          "unit_title": "Day 4: Royal Pageant, Drama & Beheading of the Royals",
+          "phase_position": 0.5714,
+          "in_midpoint_40_60": true,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 5,
+          "unit_title": "Plate 5: Distillation of May Dew & Coagulation Setup",
+          "phase_position": 0.3333,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 30,
+          "unit_title": "Ch. 30: The Fraternity of the Rose Cross",
+          "phase_position": 0.6,
+          "in_midpoint_40_60": true,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 2,
+          "unit_title": "Book II: The Patriarchs, Exodus, Israel & Judah (Bronze-to-Iron Age)",
+          "phase_position": 0.1667,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 10.1335,
+        "obstruction_energy": 0.8215,
+        "Q_16_4": 9.312,
+        "null_cone_margin": 0.85,
+        "hypervalidator_passed": true,
+        "cert_hash": "54c064e094e17c88"
+      },
+      "nicole_gate_seal": "f48252482b11687b03ecaed5b1bf07c50a598929b6be806ea0782e3da329b86a"
+    },
+    {
+      "layer": 9,
+      "cascade_a_hex": "c71de44f4c64693c1f7abc5785f0c9eb7a9926f82f556f219267325f3401d824",
+      "cascade_b_hex": "88b2f010c5556062a5747ac8eaa61da177c846ae866a37c13fce6acd82187bd7",
+      "overlay_a_metadata": {
+        "tarot": "Sun",
+        "element": "Water",
+        "gematria6": "UVUJXP",
+        "rosicrucian_color": "Azure"
+      },
+      "dominant_stage": {
+        "stage_num": 2,
+        "stage_name": "Stage II: Trial / Purification / Exile",
+        "corpora_aligned": 3,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 1,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 28,
+          "unit_title": "Hosea",
+          "phase_position": 0.4242,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 24,
+          "unit_title": "Path 24: Imaginative Intelligence (Nun)",
+          "phase_position": 0.75,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 11,
+          "unit_title": "Treatise XI: Mind unto Hermes",
+          "phase_position": 0.6471,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 1,
+          "unit_title": "Day 1: Invitation, Choice of Three Paths & Entry",
+          "phase_position": 0.1429,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 13,
+          "unit_title": "Plate 13: Multiplication of the Tincture & Projection",
+          "phase_position": 0.8667,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 18,
+          "unit_title": "Ch. 18: Fishes, Insects, Animals, Reptiles and Birds (Part II)",
+          "phase_position": 0.36,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 4,
+          "unit_title": "Book IV: The New Testament Era, Early Christianity & Imperial Rome",
+          "phase_position": 0.3333,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 10.7319,
+        "obstruction_energy": 0.8215,
+        "Q_16_4": 9.9104,
+        "null_cone_margin": 0.8578,
+        "hypervalidator_passed": true,
+        "cert_hash": "c9081d005d08e140"
+      },
+      "nicole_gate_seal": "49f5a8465842f01da388a891f08d10f5592345359137d71850f0571a1ab1654e"
+    },
+    {
+      "layer": 10,
+      "cascade_a_hex": "cf8e2a9f117c43d7feeeb534b2aff103aebdbc27f32947617119545625324fe4",
+      "cascade_b_hex": "9813a407321197a9ff942e717afd9301ca9960f87d41b7df72ca6c4d51c31af1",
+      "overlay_a_metadata": {
+        "tarot": "Death",
+        "element": "Earth",
+        "gematria6": "LTLWYZ",
+        "rosicrucian_color": "Violet"
+      },
+      "dominant_stage": {
+        "stage_num": 4,
+        "stage_name": "Stage IV: Synthesis / Revelation / Continuity",
+        "corpora_aligned": 2,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 1,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 50,
+          "unit_title": "Philippians",
+          "phase_position": 0.7576,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 18,
+          "unit_title": "Path 18: Intelligence of the House of Influence (Cheth)",
+          "phase_position": 0.5625,
+          "in_midpoint_40_60": true,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 6,
+          "unit_title": "Treatise VI: That in God Alone Is Good",
+          "phase_position": 0.3529,
+          "in_midpoint_40_60": false,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 5,
+          "unit_title": "Day 5: Descent into the Subterranean Vault & Voyage to Tower of Olympus",
+          "phase_position": 0.7143,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 14,
+          "unit_title": "Plate 14: Ora, Lege, Labora \u2014 Mastery of the Great Work",
+          "phase_position": 0.9333,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 4,
+          "unit_title": "Ch. 4: Atlantis & the Gods of Antiquity",
+          "phase_position": 0.08,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 2,
+          "unit_title": "Book II: The Patriarchs, Exodus, Israel & Judah (Bronze-to-Iron Age)",
+          "phase_position": 0.1667,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 10.2644,
+        "obstruction_energy": 1.0052,
+        "Q_16_4": 9.2591,
+        "null_cone_margin": 0.8216,
+        "hypervalidator_passed": true,
+        "cert_hash": "5ca86e8b4bc57415"
+      },
+      "nicole_gate_seal": "2bb94d5b597cb432e6c541ff64e2d812bfaef97ddc4fa1817d8b47e993dcd9c8"
+    },
+    {
+      "layer": 11,
+      "cascade_a_hex": "24321707b2a3dc5991d5cedb7ae1d0b0e8891b117e009d4271a5792ebe4a5fcd",
+      "cascade_b_hex": "23624df616f8640c9ebf6cbba1dcb8ecbe59b485d24a9c1c428ad7a3fde090d3",
+      "overlay_a_metadata": {
+        "tarot": "Empress",
+        "element": "Earth",
+        "gematria6": "IEDXUJ",
+        "rosicrucian_color": "Orange"
+      },
+      "dominant_stage": {
+        "stage_num": 4,
+        "stage_name": "Stage IV: Synthesis / Revelation / Continuity",
+        "corpora_aligned": 3,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 0,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 48,
+          "unit_title": "Galatians",
+          "phase_position": 0.7273,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 20,
+          "unit_title": "Path 20: Intelligence of Will (Yod)",
+          "phase_position": 0.625,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 15,
+          "unit_title": "Treatise XV: Definitions of Asclepius unto King Ammon",
+          "phase_position": 0.8824,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 1,
+          "unit_title": "Day 1: Invitation, Choice of Three Paths & Entry",
+          "phase_position": 0.1429,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 3,
+          "unit_title": "Plate 3: Early Purification & Separation of the Waters",
+          "phase_position": 0.2,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 38,
+          "unit_title": "Ch. 38: The Cryptogram as a Factor in Symbolic Philosophy",
+          "phase_position": 0.76,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 12,
+          "unit_title": "Book XII: Solar Flare & Grid-Down Civilization Continuity Manual",
+          "phase_position": 1.0,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 11.5041,
+        "obstruction_energy": 0.8215,
+        "Q_16_4": 10.6826,
+        "null_cone_margin": 0.8667,
+        "hypervalidator_passed": true,
+        "cert_hash": "af6cf4544af1c0f9"
+      },
+      "nicole_gate_seal": "87bcf849b62214b351e4d6a6027ca79dcdbfaccac64fca073a8a294bd60d0457"
+    },
+    {
+      "layer": 12,
+      "cascade_a_hex": "9c7bb215182da1dc0b551119acd8c529578f01cfe2e3877525670be58b2699a1",
+      "cascade_b_hex": "b9b0f2c400a003ea40827392e97dce6e5923325ed9faf9229fed23996918cc64",
+      "overlay_a_metadata": {
+        "tarot": "Wheel of Fortune",
+        "element": "Air",
+        "gematria6": "TRRRSQ",
+        "rosicrucian_color": "Emerald"
+      },
+      "dominant_stage": {
+        "stage_num": 1,
+        "stage_name": "Stage I: Origin / Foundation / Choice",
+        "corpora_aligned": 3,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 2,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 53,
+          "unit_title": "2 Thessalonians",
+          "phase_position": 0.803,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 5,
+          "unit_title": "Path 5: Radical Intelligence (Geburah)",
+          "phase_position": 0.1562,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 9,
+          "unit_title": "Treatise IX: On Thought and Sense",
+          "phase_position": 0.5294,
+          "in_midpoint_40_60": true,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 1,
+          "unit_title": "Day 1: Invitation, Choice of Three Paths & Entry",
+          "phase_position": 0.1429,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 11,
+          "unit_title": "Plate 11: Putrefaction & Rebirth in Repeated Cohobation",
+          "phase_position": 0.7333,
+          "in_midpoint_40_60": false,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 11,
+          "unit_title": "Ch. 11: Wonders of Antiquity",
+          "phase_position": 0.22,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 5,
+          "unit_title": "Book V: Late Antiquity, Byzantium, Rise of Islam & Early Middle Ages",
+          "phase_position": 0.4167,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 10.8858,
+        "obstruction_energy": 0.8215,
+        "Q_16_4": 10.0643,
+        "null_cone_margin": 0.8597,
+        "hypervalidator_passed": true,
+        "cert_hash": "eb7baa400b02af6e"
+      },
+      "nicole_gate_seal": "6f00ff68dd3d87a39fab1ccedf0b8338133e5011f5f47e69d1960b887f2836e5"
+    },
+    {
+      "layer": 13,
+      "cascade_a_hex": "7443ecf02daa8b89c0cbc21d779770b97af67c9f411153a2feeeb8fbc3bb9e0b",
+      "cascade_b_hex": "c8303fcd449190f010798643536832e22c7ee234bbfe4e9ce190a8efd3ad6891",
+      "overlay_a_metadata": {
+        "tarot": "Star",
+        "element": "Earth",
+        "gematria6": "BIHQFP",
+        "rosicrucian_color": "Emerald"
+      },
+      "dominant_stage": {
+        "stage_num": 2,
+        "stage_name": "Stage II: Trial / Purification / Exile",
+        "corpora_aligned": 3,
+        "of": 7
+      },
+      "midpoint_40_60_hits": 5,
+      "mappings": {
+        "BIBLE": {
+          "corpus_name": "Biblical Canon",
+          "era": "Ancient Near East \u2013 1st c. CE",
+          "N": 66,
+          "selected_index": 28,
+          "unit_title": "Hosea",
+          "phase_position": 0.4242,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "YETZIRAH": {
+          "corpus_name": "Sepher Yetzirah",
+          "era": "Late Antique Kabbalah",
+          "N": 32,
+          "selected_index": 18,
+          "unit_title": "Path 18: Intelligence of the House of Influence (Cheth)",
+          "phase_position": 0.5625,
+          "in_midpoint_40_60": true,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "HERMETICUM": {
+          "corpus_name": "Corpus Hermeticum",
+          "era": "Hellenistic Antiquity (c. 100\u2013300 CE)",
+          "N": 17,
+          "selected_index": 10,
+          "unit_title": "Treatise X: The Key (To Tat)",
+          "phase_position": 0.5882,
+          "in_midpoint_40_60": true,
+          "stage_num": 3,
+          "stage_name": "Stage III: Conjunction / Illumination / Law"
+        },
+        "WEDDING": {
+          "corpus_name": "Chymical Wedding",
+          "era": "Early Modern Rosicrucian (1616 CE)",
+          "N": 7,
+          "selected_index": 3,
+          "unit_title": "Day 3: Third Day Trials, Phoenix/Egg Incubation & Conjunction Prep",
+          "phase_position": 0.4286,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "MUTUS": {
+          "corpus_name": "Mutus Liber",
+          "era": "Early Modern Alchemical (1677 CE)",
+          "N": 15,
+          "selected_index": 7,
+          "unit_title": "Plate 7: Central Preparation \u2014 Saline Principles & Sublimation",
+          "phase_position": 0.4667,
+          "in_midpoint_40_60": true,
+          "stage_num": 2,
+          "stage_name": "Stage II: Trial / Purification / Exile"
+        },
+        "HALL": {
+          "corpus_name": "Manly P. Hall (Secret Teachings)",
+          "era": "20th-Century Synthesis (1928 CE)",
+          "N": 50,
+          "selected_index": 12,
+          "unit_title": "Ch. 12: The Life and Philosophy of Pythagoras",
+          "phase_position": 0.24,
+          "in_midpoint_40_60": false,
+          "stage_num": 1,
+          "stage_name": "Stage I: Origin / Foundation / Choice"
+        },
+        "CHRONICLE": {
+          "corpus_name": "DAXDA Chronicle of Humanity",
+          "era": "21st-Century Solar Ark (2026 CE)",
+          "N": 12,
+          "selected_index": 10,
+          "unit_title": "Book X: The 21st Century \u2014 Genomics, Space Renaissance & DAXDA Era",
+          "phase_position": 0.8333,
+          "in_midpoint_40_60": false,
+          "stage_num": 4,
+          "stage_name": "Stage IV: Synthesis / Revelation / Continuity"
+        }
+      },
+      "cl16_4_metrics": {
+        "positive_energy": 11.3827,
+        "obstruction_energy": 0.8215,
+        "Q_16_4": 10.5612,
+        "null_cone_margin": 0.8654,
+        "hypervalidator_passed": true,
+        "cert_hash": "3a0ad8310ebe1a88"
+      },
+      "nicole_gate_seal": "1edb9fa0dbc1fe2b614da4045de2a7516621f34f96a0cee0f83c801b58e89fbf"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT01-02",
+  "sha256": "d6302376cf222db12c11803773c9381ac69c5ded05a127905a4688b842af3ca8",
+  "payload": {
+    "pairs_tested": 21
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "test_id": "TEST-CAT09-01",
+  "sha256": "d4a91393cf8980a2bcefb040810e2c6472c5ccdb4ea145b79890350c92528a76",
+  "payload": {
+    "op_id": 489,
+    "tile_id": "DAX_09_49",
+    "layer_id": "CON_1",
+    "function": "contradiction_detect",
+    "gate": "BLOCK",
+    "score_delta": 0.05,
+    "warning": "Injected contradiction identified.",
+    "trace_hash": "1befa4dff4ea29d1848cea385548881b3257bef1bffcb4ad1899a53f580fe659",
+    "success": true
+  }
+}

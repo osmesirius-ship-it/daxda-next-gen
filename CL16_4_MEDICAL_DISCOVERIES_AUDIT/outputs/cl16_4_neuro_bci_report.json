@@ -1,0 +1,357 @@
+{
+  "code": "DAXDA-BCI",
+  "title": "Cognitive Neuroscience, Neuro-fMRI Decoding & Clinical Support Audit",
+  "engine": "DAXDA Cl(16,4) Cognitive Neuroscience, Neuro-fMRI Decoding & Clinical Support Audit (DAXDA-BCI)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "source_workspace_file": "outputs/daxda_mental_health_diagnostic_support_report.json",
+  "nicole_gate": "ACTIVE",
+  "epistemic_status": "COMPUTATIONAL LITERATURE AUDIT. Evidence scores are human-assigned; Q ranks them. Confirmed vs hypothesis status comes from the documented evidence level, not from Q. No new experimental evidence is produced. Not medical advice; not a treatment protocol.",
+  "verdict": "Clinician-in-the-loop psychometric screening (PHQ-9, GAD-7, PCL-5) and surgical motor/speech BCIs (Utah array, ECoG) are well-grounded. DAXDA's mental-health decision-support prototype rightly enforces clinician-in-the-loop governance, and the neuro_fmri_benchmark measures software throughput (134 ms), not clinical accuracy. Non-invasive single-neuron read/write through the skull and autonomous AI psychiatric diagnosis are rejected.",
+  "summary": {
+    "total_evaluated": 6,
+    "strong_band_count": 2,
+    "developing_band_count": 2,
+    "obstructed_count": 2,
+    "all_controls_rejected": true,
+    "confirmed_by_documented_evidence": [
+      "BCI-01",
+      "BCI-02"
+    ]
+  },
+  "hypotheses_ranked": [
+    {
+      "hypothesis_id": "BCI-01",
+      "name": "Clinician-assisted validated screening (PHQ-9 / GAD-7 / PCL-5 + validity gates)",
+      "evidence_level": "CONFIRMED - validated clinical screening instruments (clinician-in-the-loop required)",
+      "rationale": "Extensively validated psychometric instruments; DAXDA's prototype aligns with governance when strictly limited to clinician decision support.",
+      "is_control": false,
+      "vec16": [
+        0.92,
+        0.96,
+        0.92,
+        0.85,
+        0.82,
+        0.85,
+        0.8,
+        0.96,
+        0.88,
+        0.96,
+        0.92,
+        0.92,
+        0.95,
+        0.98,
+        0.95,
+        0.98
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          7,
+          13,
+          15
+        ],
+        "config_index_of_1820": 761,
+        "bitmask": 41090
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.935861,
+        "evidence_norm": 13.935861,
+        "obstruction_norm": 0.0,
+        "regime": "STRONG EVIDENCE BAND (Q >= 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 1
+    },
+    {
+      "hypothesis_id": "BCI-02",
+      "name": "Invasive speech / motor BCI (intracortical arrays & ECoG) for severe paralysis",
+      "evidence_level": "CONFIRMED (human IDE clinical trials) - >60 WPM speech decoding demonstrated",
+      "rationale": "Peer-reviewed human trial demonstrations (Nature 2023); requires neurosurgery and long-term biocompatibility management.",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.9,
+        0.9,
+        0.94,
+        0.85,
+        0.9,
+        0.94,
+        0.88,
+        0.65,
+        0.88,
+        0.92,
+        0.78,
+        0.85,
+        0.99,
+        0.55,
+        0.96
+      ],
+      "obs4": [
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          13,
+          15
+        ],
+        "config_index_of_1820": 233,
+        "bitmask": 40969
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.647991,
+        "evidence_norm": 12.673659,
+        "obstruction_norm": 0.025669,
+        "regime": "STRONG EVIDENCE BAND (Q >= 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 2
+    },
+    {
+      "hypothesis_id": "BCI-04",
+      "name": "Closed-loop adaptive DBS / non-invasive TMS guided by real-time EEG biomarkers",
+      "evidence_level": "HYPOTHESIS (active clinical trials; open-loop DBS/TMS FDA-cleared)",
+      "rationale": "Closed-loop sensing improves battery life and side-effect profiles in Parkinson's trials; psychiatric closed-loop indications remain investigational.",
+      "is_control": false,
+      "vec16": [
+        0.85,
+        0.85,
+        0.85,
+        0.8,
+        0.75,
+        0.8,
+        0.88,
+        0.75,
+        0.55,
+        0.75,
+        0.82,
+        0.8,
+        0.82,
+        0.96,
+        0.6,
+        0.88
+      ],
+      "obs4": [
+        0.1,
+        0.1,
+        0.15,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          6,
+          13,
+          15
+        ],
+        "config_index_of_1820": 369,
+        "bitmask": 41025
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 10.445317,
+        "evidence_norm": 10.590774,
+        "obstruction_norm": 0.145456,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 3
+    },
+    {
+      "hypothesis_id": "BCI-03",
+      "name": "Non-invasive fMRI semantic decoding via latent-space alignment (CKA / Procrustes)",
+      "evidence_level": "HYPOTHESIS (research-stage) - subject-specific, requires cooperative participant in MRI",
+      "rationale": "Demonstrated in lab settings (Nature Neurosci. 2023) with hours of per-subject training; ~4-6 s BOLD lag precludes real-time motor control.",
+      "is_control": false,
+      "vec16": [
+        0.8,
+        0.75,
+        0.75,
+        0.6,
+        0.7,
+        0.7,
+        0.65,
+        0.72,
+        0.1,
+        0.65,
+        0.8,
+        0.95,
+        0.7,
+        0.95,
+        0.25,
+        0.88
+      ],
+      "obs4": [
+        0.3,
+        0.2,
+        0.2,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          11,
+          13,
+          15
+        ],
+        "config_index_of_1820": 449,
+        "bitmask": 43009
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 8.01084,
+        "evidence_norm": 8.592665,
+        "obstruction_norm": 0.581825,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 4
+    },
+    {
+      "hypothesis_id": "BCI-C2",
+      "name": "Autonomous AI psychiatric diagnosis without licensed clinician review",
+      "evidence_level": "REJECTED - safety, regulatory, and governance violation",
+      "rationale": "Violates FDA CDS criteria and DAXDA's own mental-health governance disclaimer ('clinician_in_the_loop_required: true').",
+      "is_control": true,
+      "vec16": [
+        0.1,
+        0.1,
+        0.1,
+        0.05,
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.05,
+        0.1,
+        0.2,
+        0.0,
+        0.0
+      ],
+      "obs4": [
+        0.9,
+        0.9,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          13
+        ],
+        "config_index_of_1820": 10,
+        "bitmask": 8199
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -12.291856,
+        "evidence_norm": 0.097594,
+        "obstruction_norm": 12.38945,
+        "regime": "OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 5
+    },
+    {
+      "hypothesis_id": "BCI-C1",
+      "name": "Non-invasive single-neuron read/write through intact human skull via scalp sensors",
+      "evidence_level": "REJECTED - skull conductivity/volume conduction smears scalp EEG to ~2-4 cm",
+      "rationale": "Maxwell's equations and skull resistivity prevent resolving individual cortical neurons non-invasively from the scalp.",
+      "is_control": true,
+      "vec16": [
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.05,
+        0.1,
+        0.05,
+        0.05,
+        0.0,
+        0.0
+      ],
+      "obs4": [
+        1.0,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          11
+        ],
+        "config_index_of_1820": 8,
+        "bitmask": 2055
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.3288,
+        "evidence_norm": 0.027506,
+        "obstruction_norm": 13.356306,
+        "regime": "OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 6
+    }
+  ],
+  "first_principles_physics": {
+    "modality_bounds": [
+      {
+        "modality": "Intracortical microelectrode (Utah array)",
+        "spatial_res_mm": 0.1,
+        "temporal_res_ms": 1.0,
+        "invasiveness": "High (craniotomy)",
+        "human_status": "Clinical trials"
+      },
+      {
+        "modality": "ECoG (subdural/epidural grid)",
+        "spatial_res_mm": 2.0,
+        "temporal_res_ms": 5.0,
+        "invasiveness": "Moderate (surgical)",
+        "human_status": "Clinical / trials"
+      },
+      {
+        "modality": "Scalp EEG",
+        "spatial_res_mm": 30.0,
+        "temporal_res_ms": 5.0,
+        "invasiveness": "Non-invasive",
+        "human_status": "Clinical standard (diagnostics)"
+      },
+      {
+        "modality": "Task/semantic fMRI (BOLD)",
+        "spatial_res_mm": 2.0,
+        "temporal_res_ms": 4000.0,
+        "invasiveness": "Non-invasive (scanner)",
+        "human_status": "Research / clinical mapping"
+      }
+    ],
+    "key_finding": "fMRI BOLD latency (~4-6 s) is ~4,000x slower than neural spikes (~1 ms), and skull attenuation smears scalp EEG to ~2-4 cm. Software benchmarks (e.g. neuro_fmri_benchmark running CKA/Procrustes in 134 ms on 500 synthetic stimuli) measure compute speed, not clinical decoding accuracy. Mental health screening tools must remain clinician-in-the-loop."
+  },
+  "literature_to_verify": [
+    "Willett et al., 'A high-performance speech neuroprosthesis', Nature 620, 1031-1036 (2023).",
+    "Tang et al., 'Semantic reconstruction of continuous language from non-invasive brain recordings', Nature Neuroscience 26, 858-866 (2023).",
+    "Kroenke, Spitzer & Williams, 'The PHQ-9: validity of a brief depression severity measure', J. Gen. Intern. Med. 16(9), 606-613 (2001).",
+    "FDA guidance on Clinical Decision Support (CDS) Software (2022)."
+  ],
+  "master_sha256": "101da5c8faa31d3e46b04f1c22d78cab4ab60970f3e08114ff27623b68b36577"
+}

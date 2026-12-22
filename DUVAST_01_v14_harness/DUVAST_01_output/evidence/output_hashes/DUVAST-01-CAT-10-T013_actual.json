@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Circular dependency in fact graph: A <-> B",
+  "contradiction_detected": true
+}

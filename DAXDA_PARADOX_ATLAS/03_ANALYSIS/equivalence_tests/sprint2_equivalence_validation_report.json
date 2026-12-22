@@ -1,0 +1,1268 @@
+{
+  "project_id": "DPA-001",
+  "sprint": "Sprint 2 — Workstream C Equivalence Validation",
+  "research_owner": "Nicole Bess",
+  "corpus_size": 65,
+  "total_pairwise_comparisons": 2080,
+  "audit_of_initial_595_pairs": {
+    "total_pairs_in_35_corpus": 595,
+    "v01_exact_hash_predicted_equivalents": 0,
+    "coarse_archetype_predicted_equivalents": 30,
+    "v02_structural_predicted_equivalents": 4,
+    "critical_audit_finding": "Under Sprint 1 v0.1 exact-hash comparison, 0 of 595 pairs were classified as equivalent because fingerprint_hash hashed record-specific assumption/rule counts. Consequently, v0.1 achieved 0 false positives solely by declaring every pair non-equivalent (0.00% recall on the 5 ground-truth equivalent pairs already present in the 35-record subset).",
+    "v01_metrics_on_595_labeled_subset": {
+      "precision": 0.0,
+      "precision_pct": "0.00% (0 predicted positives)",
+      "recall": 0.0,
+      "recall_pct": "0.00%",
+      "f1_score": 0.0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_pct": "0.00%",
+      "accuracy": 0.8611
+    },
+    "v01_confusion_matrix_on_595_subset": {
+      "true_positives": 0,
+      "false_positives": 0,
+      "true_negatives": 31,
+      "false_negatives": 5
+    },
+    "v02_metrics_on_595_labeled_subset": {
+      "precision": 0.75,
+      "precision_pct": "75.00%",
+      "recall": 0.6,
+      "recall_pct": "60.00%",
+      "f1_score": 0.6667,
+      "false_positive_rate": 0.0323,
+      "false_positive_rate_pct": "3.23%",
+      "accuracy": 0.9167
+    },
+    "v02_confusion_matrix_on_595_subset": {
+      "true_positives": 3,
+      "false_positives": 1,
+      "true_negatives": 30,
+      "false_negatives": 2
+    }
+  },
+  "full_2080_pair_corpus_summary": {
+    "total_pairs_in_65_corpus": 2080,
+    "v01_exact_hash_predicted_equivalents": 0,
+    "coarse_archetype_predicted_equivalents": 100,
+    "v02_structural_predicted_equivalents": 17,
+    "v02_predicted_equivalent_pairs": [
+      {
+        "pair": "DPA-LOG-000001 <-> DPA-LOG-000014",
+        "names": "The Liar Paradox <-> Grelling–Nelson Paradox",
+        "primary_archetype": "ARCH-01",
+        "consistency_regime": "ANTINOMY_INCONSISTENT",
+        "topology_mode": "MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+        "similarity_score": 1.0,
+        "in_initial_595": true
+      },
+      {
+        "pair": "DPA-LOG-000001 <-> DPA-LOG-000018",
+        "names": "The Liar Paradox <-> Quine's Paradox",
+        "primary_archetype": "ARCH-01",
+        "consistency_regime": "ANTINOMY_INCONSISTENT",
+        "topology_mode": "MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+        "similarity_score": 1.0,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-MAT-000002 <-> DPA-MAT-000028",
+        "names": "Russell's Paradox <-> Cantor's Paradox",
+        "primary_archetype": "ARCH-02",
+        "consistency_regime": "ANTINOMY_INCONSISTENT",
+        "topology_mode": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION",
+        "similarity_score": 0.9889,
+        "in_initial_595": true
+      },
+      {
+        "pair": "DPA-PHY-000003 <-> DPA-MAT-000043",
+        "names": "Zeno's Paradox of Achilles and the Tortoise <-> Zeno's Dichotomy Paradox",
+        "primary_archetype": "ARCH-03",
+        "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+        "topology_mode": "CONVERGENT_GEOMETRIC_SUPERTASK",
+        "similarity_score": 1.0,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-PHI-000005 <-> DPA-PHI-000067",
+        "names": "The Ship of Theseus <-> Teletransportation Paradox",
+        "primary_archetype": "ARCH-05",
+        "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+        "topology_mode": "DIACHRONIC_CONTINUITY_FISSION",
+        "similarity_score": 0.9889,
+        "in_initial_595": true
+      },
+      {
+        "pair": "DPA-PRB-000008 <-> DPA-PRB-000077",
+        "names": "The Monty Hall Problem <-> Bertrand's Box Paradox",
+        "primary_archetype": "ARCH-08",
+        "consistency_regime": "PROBABILISTIC_CONDITIONING",
+        "topology_mode": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+        "similarity_score": 1.0,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-PRB-000008 <-> DPA-PRB-000079",
+        "names": "The Monty Hall Problem <-> The Three Prisoners Problem",
+        "primary_archetype": "ARCH-08",
+        "consistency_regime": "PROBABILISTIC_CONDITIONING",
+        "topology_mode": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+        "similarity_score": 1.0,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-DEC-000009 <-> DPA-DEC-000096",
+        "names": "The Prisoner's Dilemma <-> The Tragedy of the Commons",
+        "primary_archetype": "ARCH-09",
+        "consistency_regime": "STRATEGIC_EQUILIBRIUM_TENSION",
+        "topology_mode": "SYMMETRIC_DOMINANT_DEFECTION_GAME",
+        "similarity_score": 1.0,
+        "in_initial_595": true
+      },
+      {
+        "pair": "DPA-MAT-000010 <-> DPA-MAT-000031",
+        "names": "The Banach–Tarski Paradox <-> Hausdorff Paradox",
+        "primary_archetype": "ARCH-10",
+        "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+        "topology_mode": "NON_AMENABLE_FREE_GROUP_ISOMETRY",
+        "similarity_score": 1.0,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-LOG-000013 <-> DPA-MAT-000102",
+        "names": "Berry's Paradox <-> König's Paradox",
+        "primary_archetype": "ARCH-01",
+        "consistency_regime": "ANTINOMY_INCONSISTENT",
+        "topology_mode": "FINITE_DEFINABILITY_DIAGONALIZATION",
+        "similarity_score": 0.9889,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-LOG-000013 <-> DPA-LOG-000015",
+        "names": "Berry's Paradox <-> Richard's Paradox",
+        "primary_archetype": "ARCH-01",
+        "consistency_regime": "ANTINOMY_INCONSISTENT",
+        "topology_mode": "FINITE_DEFINABILITY_DIAGONALIZATION",
+        "similarity_score": 0.9889,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-LOG-000014 <-> DPA-LOG-000018",
+        "names": "Grelling–Nelson Paradox <-> Quine's Paradox",
+        "primary_archetype": "ARCH-01",
+        "consistency_regime": "ANTINOMY_INCONSISTENT",
+        "topology_mode": "MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+        "similarity_score": 1.0,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-MAT-000029 <-> DPA-MAT-000101",
+        "names": "Burali-Forti Paradox <-> Mirimanoff's Paradox",
+        "primary_archetype": "ARCH-02",
+        "consistency_regime": "ANTINOMY_INCONSISTENT",
+        "topology_mode": "WELL_FOUNDED_ORDINAL_RANK_TOTALITY",
+        "similarity_score": 1.0,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-MAT-000102 <-> DPA-LOG-000015",
+        "names": "König's Paradox <-> Richard's Paradox",
+        "primary_archetype": "ARCH-01",
+        "consistency_regime": "ANTINOMY_INCONSISTENT",
+        "topology_mode": "FINITE_DEFINABILITY_DIAGONALIZATION",
+        "similarity_score": 1.0,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-PRB-000077 <-> DPA-PRB-000079",
+        "names": "Bertrand's Box Paradox <-> The Three Prisoners Problem",
+        "primary_archetype": "ARCH-08",
+        "consistency_regime": "PROBABILISTIC_CONDITIONING",
+        "topology_mode": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+        "similarity_score": 1.0,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-PHI-000072 <-> DPA-PHI-000073",
+        "names": "The Lottery Paradox <-> The Preface Paradox",
+        "primary_archetype": "ARCH-18",
+        "consistency_regime": "ANTINOMY_INCONSISTENT",
+        "topology_mode": "LOCKEAN_CONJUNCTIVE_CLOSURE_FAILURE",
+        "similarity_score": 0.9889,
+        "in_initial_595": false
+      },
+      {
+        "pair": "DPA-CMP-000103 <-> DPA-CMP-000104",
+        "names": "Turing's Halting Problem <-> Gödel's First Incompleteness Theorem",
+        "primary_archetype": "ARCH-17",
+        "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+        "topology_mode": "DIAGONAL_UNDECIDABILITY_REDUCTIO",
+        "similarity_score": 1.0,
+        "in_initial_595": false
+      }
+    ]
+  },
+  "ground_truth_benchmark_100_evaluation": {
+    "total_benchmark_pairs": 100,
+    "ground_truth_positives": 18,
+    "ground_truth_hard_negatives": 82,
+    "model_1_v01_exact_hash": {
+      "model_name": "Model 1: v0.1 Exact Fingerprint Hash",
+      "evaluated_benchmark_pairs": 100,
+      "confusion_matrix": {
+        "true_positives": 0,
+        "false_positives": 0,
+        "true_negatives": 82,
+        "false_negatives": 18
+      },
+      "metrics": {
+        "precision": 0.0,
+        "precision_pct": "0.00% (0 predicted positives)",
+        "recall": 0.0,
+        "recall_pct": "0.00%",
+        "f1_score": 0.0,
+        "false_positive_rate": 0.0,
+        "false_positive_rate_pct": "0.00%",
+        "accuracy": 0.82
+      },
+      "true_positive_pairs": [],
+      "false_positive_pairs": [],
+      "false_negative_pairs": [
+        {
+          "pair": "DPA-LOG-000001 <-> DPA-LOG-000018",
+          "names": "The Liar Paradox <-> Quine's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 1.0,
+          "literature_basis": "Quine (1962); Tarski (1935)",
+          "ground_truth_rationale": "Quine's quotation-normed sentence is a syntactic construction of the exact monadic bivalent Liar fixed point phi <-> ~T(code(phi))."
+        },
+        {
+          "pair": "DPA-LOG-000001 <-> DPA-LOG-000014",
+          "names": "The Liar Paradox <-> Grelling–Nelson Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 1.0,
+          "literature_basis": "Ramsey (1926); Priest (1994)",
+          "ground_truth_rationale": "Liar truth-predicate diagonalization and Grelling–Nelson heterological satisfaction instantiate the identical semantic diagonal negation schema."
+        },
+        {
+          "pair": "DPA-LOG-000014 <-> DPA-LOG-000018",
+          "names": "Grelling–Nelson Paradox <-> Quine's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 1.0,
+          "literature_basis": "Quine (1962); Tarski (1935)",
+          "ground_truth_rationale": "Both instantiate bivalent semantic satisfaction diagonalization over quoted/named linguistic expressions."
+        },
+        {
+          "pair": "DPA-MAT-000002 <-> DPA-LOG-000014",
+          "names": "Russell's Paradox <-> Grelling–Nelson Paradox",
+          "archetypes": "ARCH-02 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 0.5189,
+          "literature_basis": "Grelling & Nelson (1908); Lawvere (1969)",
+          "ground_truth_rationale": "Grelling & Nelson explicitly formulated Het(w) <-> ~w(w) as the predicate-satisfaction isomorphism of Russell's x in R <-> x notin x."
+        },
+        {
+          "pair": "DPA-LOG-000013 <-> DPA-LOG-000015",
+          "names": "Berry's Paradox <-> Richard's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "FINITE_DEFINABILITY_DIAGONALIZATION vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 0.9889,
+          "literature_basis": "Poincaré (1906); Ramsey (1926)",
+          "ground_truth_rationale": "Berry's least unnamable integer and Richard's diagonal definable real share finite-expression definability diagonalization."
+        },
+        {
+          "pair": "DPA-LOG-000013 <-> DPA-MAT-000102",
+          "names": "Berry's Paradox <-> König's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "FINITE_DEFINABILITY_DIAGONALIZATION vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 0.9889,
+          "literature_basis": "Russell (1906); van Heijenoort (1967)",
+          "ground_truth_rationale": "Berry's least integer not namable in <19 syllables is the finite-arithmetic specialization of König's least non-finitely-definable well-ordered element."
+        },
+        {
+          "pair": "DPA-LOG-000015 <-> DPA-MAT-000102",
+          "names": "Richard's Paradox <-> König's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "FINITE_DEFINABILITY_DIAGONALIZATION vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 1.0,
+          "literature_basis": "Poincaré (1906); König (1905)",
+          "ground_truth_rationale": "Both diagonalize over the countability of finite linguistic definitions against an uncountable/well-ordered domain."
+        },
+        {
+          "pair": "DPA-MAT-000002 <-> DPA-MAT-000028",
+          "names": "Russell's Paradox <-> Cantor's Paradox",
+          "archetypes": "ARCH-02 vs ARCH-02",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION vs UNRESTRICTED_MEMBERSHIP_COMPREHENSION",
+          "similarity_score": 0.9889,
+          "literature_basis": "Russell (1903); Lawvere (1969)",
+          "ground_truth_rationale": "Russell derived his antinomy directly by applying Cantor's power-set diagonal functional to the universal set identity map."
+        },
+        {
+          "pair": "DPA-MAT-000029 <-> DPA-MAT-000101",
+          "names": "Burali-Forti Paradox <-> Mirimanoff's Paradox",
+          "archetypes": "ARCH-02 vs ARCH-02",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "WELL_FOUNDED_ORDINAL_RANK_TOTALITY vs WELL_FOUNDED_ORDINAL_RANK_TOTALITY",
+          "similarity_score": 1.0,
+          "literature_basis": "Mirimanoff (1917)",
+          "ground_truth_rationale": "Mirimanoff proved the antinomy of all well-founded sets W is rank-isomorphic to Burali-Forti's antinomy of all ordinals On."
+        },
+        {
+          "pair": "DPA-MAT-000028 <-> DPA-MAT-000029",
+          "names": "Cantor's Paradox <-> Burali-Forti Paradox",
+          "archetypes": "ARCH-02 vs ARCH-02",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION vs WELL_FOUNDED_ORDINAL_RANK_TOTALITY",
+          "similarity_score": 0.6889,
+          "literature_basis": "von Neumann (1925) Limitation of Size",
+          "ground_truth_rationale": "Under von Neumann's Axiom of Limitation of Size, Cantor's universal-cardinal and Burali-Forti's universal-ordinal antinomies both reduce to proper-class bijection with V."
+        },
+        {
+          "pair": "DPA-CMP-000103 <-> DPA-CMP-000104",
+          "names": "Turing's Halting Problem <-> Gödel's First Incompleteness Theorem",
+          "archetypes": "ARCH-17 vs ARCH-17",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "DIAGONAL_UNDECIDABILITY_REDUCTIO vs DIAGONAL_UNDECIDABILITY_REDUCTIO",
+          "similarity_score": 1.0,
+          "literature_basis": "Turing (1936); Kleene (1952); Yanofsky (2003)",
+          "ground_truth_rationale": "Turing's undecidability of halting and Gödel's first incompleteness are mutually reducible diagonal Sigma^0_1 unsolvability theorems in consistent formal systems."
+        },
+        {
+          "pair": "DPA-PHY-000003 <-> DPA-MAT-000043",
+          "names": "Zeno's Paradox of Achilles and the Tortoise <-> Zeno's Dichotomy Paradox",
+          "archetypes": "ARCH-03 vs ARCH-03",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "CONVERGENT_GEOMETRIC_SUPERTASK vs CONVERGENT_GEOMETRIC_SUPERTASK",
+          "similarity_score": 1.0,
+          "literature_basis": "Aristotle, Physics VI.9 (239b18)",
+          "ground_truth_rationale": "Aristotle explicitly notes Achilles is the exact same convergent geometric-division argument as the Dichotomy, generalized from ratio 1/2 to v_T/v_A."
+        },
+        {
+          "pair": "DPA-MAT-000010 <-> DPA-MAT-000031",
+          "names": "The Banach–Tarski Paradox <-> Hausdorff Paradox",
+          "archetypes": "ARCH-10 vs ARCH-10",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "NON_AMENABLE_FREE_GROUP_ISOMETRY vs NON_AMENABLE_FREE_GROUP_ISOMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Banach & Tarski (1924); Wagon (1985)",
+          "ground_truth_rationale": "Banach–Tarski ball duplication lifts Hausdorff's paradoxical SO(3) free-group decomposition of S^2 \\ D radially to the solid ball."
+        },
+        {
+          "pair": "DPA-PRB-000008 <-> DPA-PRB-000079",
+          "names": "The Monty Hall Problem <-> The Three Prisoners Problem",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Gardner (1959); Selvin (1975); Mosteller (1965)",
+          "ground_truth_rationale": "Exact mathematical bijection between Monty Hall's three doors/host protocol and Gardner's three prisoners/warden protocol."
+        },
+        {
+          "pair": "DPA-PRB-000008 <-> DPA-PRB-000077",
+          "names": "The Monty Hall Problem <-> Bertrand's Box Paradox",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Falk (1992); Nickerson (2004)",
+          "ground_truth_rationale": "Isomorphic 3-branch uniform prior where observation eliminates one branch and induces a 2:1 conditional likelihood ratio between survivors."
+        },
+        {
+          "pair": "DPA-PRB-000077 <-> DPA-PRB-000079",
+          "names": "Bertrand's Box Paradox <-> The Three Prisoners Problem",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Gardner (1959); Falk (1992)",
+          "ground_truth_rationale": "Isomorphic Bayesian sample-space conditioning shifting posterior from naive 1/2 to 2/3."
+        },
+        {
+          "pair": "DPA-DEC-000009 <-> DPA-DEC-000096",
+          "names": "The Prisoner's Dilemma <-> The Tragedy of the Commons",
+          "archetypes": "ARCH-09 vs ARCH-09",
+          "regimes": "STRATEGIC_EQUILIBRIUM_TENSION vs STRATEGIC_EQUILIBRIUM_TENSION",
+          "topologies": "SYMMETRIC_DOMINANT_DEFECTION_GAME vs SYMMETRIC_DOMINANT_DEFECTION_GAME",
+          "similarity_score": 1.0,
+          "literature_basis": "Dawes (1973); Hardin (1968); Ostrom (1990)",
+          "ground_truth_rationale": "The Tragedy of the Commons is formally the N-player symmetric normal-form Prisoner's Dilemma with strictly dominant individual defection."
+        },
+        {
+          "pair": "DPA-PHI-000072 <-> DPA-PHI-000073",
+          "names": "The Lottery Paradox <-> The Preface Paradox",
+          "archetypes": "ARCH-18 vs ARCH-18",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "LOCKEAN_CONJUNCTIVE_CLOSURE_FAILURE vs LOCKEAN_CONJUNCTIVE_CLOSURE_FAILURE",
+          "similarity_score": 0.9889,
+          "literature_basis": "Makinson (1965); Foley (1992)",
+          "ground_truth_rationale": "Both derive an inconsistent rational belief set {B(p_1),...,B(p_n), B(~&p_i)} from qualitative threshold acceptance colliding with multi-premise conjunctive closure."
+        }
+      ]
+    },
+    "model_2_coarse_archetype": {
+      "model_name": "Model 2: Coarse Primary-Archetype Grouping",
+      "evaluated_benchmark_pairs": 100,
+      "confusion_matrix": {
+        "true_positives": 17,
+        "false_positives": 43,
+        "true_negatives": 39,
+        "false_negatives": 1
+      },
+      "metrics": {
+        "precision": 0.2833,
+        "precision_pct": "28.33%",
+        "recall": 0.9444,
+        "recall_pct": "94.44%",
+        "f1_score": 0.4359,
+        "false_positive_rate": 0.5244,
+        "false_positive_rate_pct": "52.44%",
+        "accuracy": 0.56
+      },
+      "true_positive_pairs": [
+        {
+          "pair": "DPA-LOG-000001 <-> DPA-LOG-000018",
+          "names": "The Liar Paradox <-> Quine's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 1.0,
+          "literature_basis": "Quine (1962); Tarski (1935)",
+          "ground_truth_rationale": "Quine's quotation-normed sentence is a syntactic construction of the exact monadic bivalent Liar fixed point phi <-> ~T(code(phi))."
+        },
+        {
+          "pair": "DPA-LOG-000001 <-> DPA-LOG-000014",
+          "names": "The Liar Paradox <-> Grelling–Nelson Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 1.0,
+          "literature_basis": "Ramsey (1926); Priest (1994)",
+          "ground_truth_rationale": "Liar truth-predicate diagonalization and Grelling–Nelson heterological satisfaction instantiate the identical semantic diagonal negation schema."
+        },
+        {
+          "pair": "DPA-LOG-000014 <-> DPA-LOG-000018",
+          "names": "Grelling–Nelson Paradox <-> Quine's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 1.0,
+          "literature_basis": "Quine (1962); Tarski (1935)",
+          "ground_truth_rationale": "Both instantiate bivalent semantic satisfaction diagonalization over quoted/named linguistic expressions."
+        },
+        {
+          "pair": "DPA-LOG-000013 <-> DPA-LOG-000015",
+          "names": "Berry's Paradox <-> Richard's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "FINITE_DEFINABILITY_DIAGONALIZATION vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 0.9889,
+          "literature_basis": "Poincaré (1906); Ramsey (1926)",
+          "ground_truth_rationale": "Berry's least unnamable integer and Richard's diagonal definable real share finite-expression definability diagonalization."
+        },
+        {
+          "pair": "DPA-LOG-000013 <-> DPA-MAT-000102",
+          "names": "Berry's Paradox <-> König's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "FINITE_DEFINABILITY_DIAGONALIZATION vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 0.9889,
+          "literature_basis": "Russell (1906); van Heijenoort (1967)",
+          "ground_truth_rationale": "Berry's least integer not namable in <19 syllables is the finite-arithmetic specialization of König's least non-finitely-definable well-ordered element."
+        },
+        {
+          "pair": "DPA-LOG-000015 <-> DPA-MAT-000102",
+          "names": "Richard's Paradox <-> König's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "FINITE_DEFINABILITY_DIAGONALIZATION vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 1.0,
+          "literature_basis": "Poincaré (1906); König (1905)",
+          "ground_truth_rationale": "Both diagonalize over the countability of finite linguistic definitions against an uncountable/well-ordered domain."
+        },
+        {
+          "pair": "DPA-MAT-000002 <-> DPA-MAT-000028",
+          "names": "Russell's Paradox <-> Cantor's Paradox",
+          "archetypes": "ARCH-02 vs ARCH-02",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION vs UNRESTRICTED_MEMBERSHIP_COMPREHENSION",
+          "similarity_score": 0.9889,
+          "literature_basis": "Russell (1903); Lawvere (1969)",
+          "ground_truth_rationale": "Russell derived his antinomy directly by applying Cantor's power-set diagonal functional to the universal set identity map."
+        },
+        {
+          "pair": "DPA-MAT-000029 <-> DPA-MAT-000101",
+          "names": "Burali-Forti Paradox <-> Mirimanoff's Paradox",
+          "archetypes": "ARCH-02 vs ARCH-02",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "WELL_FOUNDED_ORDINAL_RANK_TOTALITY vs WELL_FOUNDED_ORDINAL_RANK_TOTALITY",
+          "similarity_score": 1.0,
+          "literature_basis": "Mirimanoff (1917)",
+          "ground_truth_rationale": "Mirimanoff proved the antinomy of all well-founded sets W is rank-isomorphic to Burali-Forti's antinomy of all ordinals On."
+        },
+        {
+          "pair": "DPA-MAT-000028 <-> DPA-MAT-000029",
+          "names": "Cantor's Paradox <-> Burali-Forti Paradox",
+          "archetypes": "ARCH-02 vs ARCH-02",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION vs WELL_FOUNDED_ORDINAL_RANK_TOTALITY",
+          "similarity_score": 0.6889,
+          "literature_basis": "von Neumann (1925) Limitation of Size",
+          "ground_truth_rationale": "Under von Neumann's Axiom of Limitation of Size, Cantor's universal-cardinal and Burali-Forti's universal-ordinal antinomies both reduce to proper-class bijection with V."
+        },
+        {
+          "pair": "DPA-CMP-000103 <-> DPA-CMP-000104",
+          "names": "Turing's Halting Problem <-> Gödel's First Incompleteness Theorem",
+          "archetypes": "ARCH-17 vs ARCH-17",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "DIAGONAL_UNDECIDABILITY_REDUCTIO vs DIAGONAL_UNDECIDABILITY_REDUCTIO",
+          "similarity_score": 1.0,
+          "literature_basis": "Turing (1936); Kleene (1952); Yanofsky (2003)",
+          "ground_truth_rationale": "Turing's undecidability of halting and Gödel's first incompleteness are mutually reducible diagonal Sigma^0_1 unsolvability theorems in consistent formal systems."
+        },
+        {
+          "pair": "DPA-PHY-000003 <-> DPA-MAT-000043",
+          "names": "Zeno's Paradox of Achilles and the Tortoise <-> Zeno's Dichotomy Paradox",
+          "archetypes": "ARCH-03 vs ARCH-03",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "CONVERGENT_GEOMETRIC_SUPERTASK vs CONVERGENT_GEOMETRIC_SUPERTASK",
+          "similarity_score": 1.0,
+          "literature_basis": "Aristotle, Physics VI.9 (239b18)",
+          "ground_truth_rationale": "Aristotle explicitly notes Achilles is the exact same convergent geometric-division argument as the Dichotomy, generalized from ratio 1/2 to v_T/v_A."
+        },
+        {
+          "pair": "DPA-MAT-000010 <-> DPA-MAT-000031",
+          "names": "The Banach–Tarski Paradox <-> Hausdorff Paradox",
+          "archetypes": "ARCH-10 vs ARCH-10",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "NON_AMENABLE_FREE_GROUP_ISOMETRY vs NON_AMENABLE_FREE_GROUP_ISOMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Banach & Tarski (1924); Wagon (1985)",
+          "ground_truth_rationale": "Banach–Tarski ball duplication lifts Hausdorff's paradoxical SO(3) free-group decomposition of S^2 \\ D radially to the solid ball."
+        },
+        {
+          "pair": "DPA-PRB-000008 <-> DPA-PRB-000079",
+          "names": "The Monty Hall Problem <-> The Three Prisoners Problem",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Gardner (1959); Selvin (1975); Mosteller (1965)",
+          "ground_truth_rationale": "Exact mathematical bijection between Monty Hall's three doors/host protocol and Gardner's three prisoners/warden protocol."
+        },
+        {
+          "pair": "DPA-PRB-000008 <-> DPA-PRB-000077",
+          "names": "The Monty Hall Problem <-> Bertrand's Box Paradox",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Falk (1992); Nickerson (2004)",
+          "ground_truth_rationale": "Isomorphic 3-branch uniform prior where observation eliminates one branch and induces a 2:1 conditional likelihood ratio between survivors."
+        },
+        {
+          "pair": "DPA-PRB-000077 <-> DPA-PRB-000079",
+          "names": "Bertrand's Box Paradox <-> The Three Prisoners Problem",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Gardner (1959); Falk (1992)",
+          "ground_truth_rationale": "Isomorphic Bayesian sample-space conditioning shifting posterior from naive 1/2 to 2/3."
+        },
+        {
+          "pair": "DPA-DEC-000009 <-> DPA-DEC-000096",
+          "names": "The Prisoner's Dilemma <-> The Tragedy of the Commons",
+          "archetypes": "ARCH-09 vs ARCH-09",
+          "regimes": "STRATEGIC_EQUILIBRIUM_TENSION vs STRATEGIC_EQUILIBRIUM_TENSION",
+          "topologies": "SYMMETRIC_DOMINANT_DEFECTION_GAME vs SYMMETRIC_DOMINANT_DEFECTION_GAME",
+          "similarity_score": 1.0,
+          "literature_basis": "Dawes (1973); Hardin (1968); Ostrom (1990)",
+          "ground_truth_rationale": "The Tragedy of the Commons is formally the N-player symmetric normal-form Prisoner's Dilemma with strictly dominant individual defection."
+        },
+        {
+          "pair": "DPA-PHI-000072 <-> DPA-PHI-000073",
+          "names": "The Lottery Paradox <-> The Preface Paradox",
+          "archetypes": "ARCH-18 vs ARCH-18",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "LOCKEAN_CONJUNCTIVE_CLOSURE_FAILURE vs LOCKEAN_CONJUNCTIVE_CLOSURE_FAILURE",
+          "similarity_score": 0.9889,
+          "literature_basis": "Makinson (1965); Foley (1992)",
+          "ground_truth_rationale": "Both derive an inconsistent rational belief set {B(p_1),...,B(p_n), B(~&p_i)} from qualitative threshold acceptance colliding with multi-premise conjunctive closure."
+        }
+      ],
+      "false_positive_pairs": [
+        {
+          "pair": "DPA-CMP-000103 <-> DPA-CMP-000105",
+          "names": "Turing's Halting Problem <-> Löb's Theorem",
+          "archetypes": "ARCH-17 vs ARCH-17",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "DIAGONAL_UNDECIDABILITY_REDUCTIO vs MODAL_PROVABILITY_REFLECTION",
+          "similarity_score": 0.7,
+          "literature_basis": "Boolos (1993)",
+          "ground_truth_rationale": "Halting undecidability is a negative diagonal reductio; Löb's Theorem is a positive provability reflection implication."
+        },
+        {
+          "pair": "DPA-CMP-000104 <-> DPA-CMP-000105",
+          "names": "Gödel's First Incompleteness Theorem <-> Löb's Theorem",
+          "archetypes": "ARCH-17 vs ARCH-17",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "DIAGONAL_UNDECIDABILITY_REDUCTIO vs MODAL_PROVABILITY_REFLECTION",
+          "similarity_score": 0.7,
+          "literature_basis": "Smorynski (1977)",
+          "ground_truth_rationale": "Gödel I constructs an unprovable sentence ~Prov(G); Löb's Theorem proves Henkin's self-provable sentence and restricts reflection."
+        },
+        {
+          "pair": "DPA-LOG-000001 <-> DPA-LOG-000011",
+          "names": "The Liar Paradox <-> Curry's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs NEGATION_FREE_CONDITIONAL_CONTRACTION",
+          "similarity_score": 0.7,
+          "literature_basis": "Curry (1942); Meyer, Routley & Dunn (1979)",
+          "ground_truth_rationale": "Liar relies on negation laws (LEM/explosion), whereas Curry's Paradox is negation-free and relies on conditional contraction, breaking paraconsistent solutions that solve the Liar."
+        },
+        {
+          "pair": "DPA-LOG-000001 <-> DPA-LOG-000012",
+          "names": "The Liar Paradox <-> Yablo's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs ACYCLIC_INFINITE_DAG_CHAIN",
+          "similarity_score": 0.6889,
+          "literature_basis": "Yablo (1993); Sorensen (1998)",
+          "ground_truth_rationale": "Liar uses a finite directed cycle of length 1; Yablo uses an infinite acyclic DAG ordered by (N, <) requiring omega-quantification."
+        },
+        {
+          "pair": "DPA-LOG-000011 <-> DPA-LOG-000012",
+          "names": "Curry's Paradox <-> Yablo's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "NEGATION_FREE_CONDITIONAL_CONTRACTION vs ACYCLIC_INFINITE_DAG_CHAIN",
+          "similarity_score": 0.6889,
+          "literature_basis": "Yablo (1993); Beall (2001)",
+          "ground_truth_rationale": "Finite conditional contraction self-reference vs infinite negation-based omega-chain."
+        },
+        {
+          "pair": "DPA-LOG-000001 <-> DPA-LOG-000013",
+          "names": "The Liar Paradox <-> Berry's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 0.6889,
+          "literature_basis": "Ramsey (1926); Priest (1994)",
+          "ground_truth_rationale": "Monadic truth-value oscillation vs finite-syllable minimum-integer denotation."
+        },
+        {
+          "pair": "DPA-LOG-000001 <-> DPA-LOG-000015",
+          "names": "The Liar Paradox <-> Richard's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 0.7,
+          "literature_basis": "Poincaré (1906)",
+          "ground_truth_rationale": "Propositional truth self-negation vs Cantorian real-digit enumeration definability."
+        },
+        {
+          "pair": "DPA-LOG-000011 <-> DPA-LOG-000013",
+          "names": "Curry's Paradox <-> Berry's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "NEGATION_FREE_CONDITIONAL_CONTRACTION vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 0.6889,
+          "literature_basis": "Curry (1942)",
+          "ground_truth_rationale": "Conditional contraction triviality vs bounded-length integer definability."
+        },
+        {
+          "pair": "DPA-LOG-000012 <-> DPA-LOG-000018",
+          "names": "Yablo's Paradox <-> Quine's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "ACYCLIC_INFINITE_DAG_CHAIN vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 0.6889,
+          "literature_basis": "Quine (1962); Yablo (1993)",
+          "ground_truth_rationale": "Infinite acyclic omega-sequence vs single-sentence syntactic self-quotation."
+        },
+        {
+          "pair": "DPA-MAT-000010 <-> DPA-MAT-000032",
+          "names": "The Banach–Tarski Paradox <-> Vitali's Non-Measurable Set Paradox",
+          "archetypes": "ARCH-10 vs ARCH-10",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "NON_AMENABLE_FREE_GROUP_ISOMETRY vs AMENABLE_QUOTIENT_SIGMA_OBSTRUCTION",
+          "similarity_score": 0.6889,
+          "literature_basis": "Banach (1923); Von Neumann (1929)",
+          "ground_truth_rationale": "Banach–Tarski finitely duplicates volume via non-amenable free group F_2 < SO(3); Vitali uses countable translates in amenable abelian (R,+), where finite paradoxical duplication is impossible!"
+        },
+        {
+          "pair": "DPA-MAT-000031 <-> DPA-MAT-000032",
+          "names": "Hausdorff Paradox <-> Vitali's Non-Measurable Set Paradox",
+          "archetypes": "ARCH-10 vs ARCH-10",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "NON_AMENABLE_FREE_GROUP_ISOMETRY vs AMENABLE_QUOTIENT_SIGMA_OBSTRUCTION",
+          "similarity_score": 0.6889,
+          "literature_basis": "Wagon (1985)",
+          "ground_truth_rationale": "Hausdorff uses finite non-amenable SO(3) action; Vitali requires countably infinite Q-coset additivity."
+        },
+        {
+          "pair": "DPA-MAT-000010 <-> DPA-PRB-000078",
+          "names": "The Banach–Tarski Paradox <-> Bertrand's Paradox (Probability)",
+          "archetypes": "ARCH-10 vs ARCH-10",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs PROBABILISTIC_CONDITIONING",
+          "topologies": "NON_AMENABLE_FREE_GROUP_ISOMETRY vs GEOMETRIC_INDIFFERENCE_PRIOR_AMBIGUITY",
+          "similarity_score": 0.4278,
+          "literature_basis": "Jaynes (1973); Wagon (1985)",
+          "ground_truth_rationale": "Banach–Tarski constructs non-Lebesgue-measurable sets via AC; Bertrand's Chord compares smooth Lebesgue-measurable densities under different parameterizations."
+        },
+        {
+          "pair": "DPA-MAT-000032 <-> DPA-PRB-000078",
+          "names": "Vitali's Non-Measurable Set Paradox <-> Bertrand's Paradox (Probability)",
+          "archetypes": "ARCH-10 vs ARCH-10",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs PROBABILISTIC_CONDITIONING",
+          "topologies": "AMENABLE_QUOTIENT_SIGMA_OBSTRUCTION vs GEOMETRIC_INDIFFERENCE_PRIOR_AMBIGUITY",
+          "similarity_score": 0.4389,
+          "literature_basis": "Billingsley (1995)",
+          "ground_truth_rationale": "Non-measurable AC transversal vs non-unique smooth Jacobian prior under Principle of Indifference."
+        },
+        {
+          "pair": "DPA-PHY-000003 <-> DPA-MAT-000044",
+          "names": "Zeno's Paradox of Achilles and the Tortoise <-> Zeno's Arrow Paradox",
+          "archetypes": "ARCH-03 vs ARCH-03",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "CONVERGENT_GEOMETRIC_SUPERTASK vs DURATIONLESS_INSTANT_LOCUS",
+          "similarity_score": 0.7,
+          "literature_basis": "Aristotle, Physics VI.9; Russell (1903)",
+          "ground_truth_rationale": "Achilles divides finite distance into a convergent infinite geometric series; the Arrow challenges instantaneous velocity on durationless point-instants without series summation."
+        },
+        {
+          "pair": "DPA-MAT-000043 <-> DPA-MAT-000044",
+          "names": "Zeno's Dichotomy Paradox <-> Zeno's Arrow Paradox",
+          "archetypes": "ARCH-03 vs ARCH-03",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "CONVERGENT_GEOMETRIC_SUPERTASK vs DURATIONLESS_INSTANT_LOCUS",
+          "similarity_score": 0.7,
+          "literature_basis": "Lear (1981); Salmon (1970)",
+          "ground_truth_rationale": "Recursive spatial bisection supertask vs durationless instant rest composition."
+        },
+        {
+          "pair": "DPA-PHY-000003 <-> DPA-MAT-000040",
+          "names": "Zeno's Paradox of Achilles and the Tortoise <-> Thomson's Lamp Supertask",
+          "archetypes": "ARCH-03 vs ARCH-03",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "CONVERGENT_GEOMETRIC_SUPERTASK vs OSCILLATORY_DIVERGENT_SUPERTASK",
+          "similarity_score": 0.7,
+          "literature_basis": "Benacerraf (1962)",
+          "ground_truth_rationale": "Achilles has a continuous position function with well-defined limit at t_catch; Thomson's Lamp toggles 0/1 discontinuously with no limit as t -> 1^-."
+        },
+        {
+          "pair": "DPA-MAT-000043 <-> DPA-MAT-000040",
+          "names": "Zeno's Dichotomy Paradox <-> Thomson's Lamp Supertask",
+          "archetypes": "ARCH-03 vs ARCH-03",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "CONVERGENT_GEOMETRIC_SUPERTASK vs OSCILLATORY_DIVERGENT_SUPERTASK",
+          "similarity_score": 0.7,
+          "literature_basis": "Thomson (1954); Benacerraf (1962)",
+          "ground_truth_rationale": "Convergent spatial limit vs oscillatory divergent state sequence."
+        },
+        {
+          "pair": "DPA-PHY-000003 <-> DPA-MAT-000033",
+          "names": "Zeno's Paradox of Achilles and the Tortoise <-> Gabriel's Horn",
+          "archetypes": "ARCH-03 vs ARCH-03",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "CONVERGENT_GEOMETRIC_SUPERTASK vs ASYMPTOTIC_IMPROPER_INTEGRAL",
+          "similarity_score": 0.45,
+          "literature_basis": "Torricelli (1644)",
+          "ground_truth_rationale": "Discrete kinematic supertask traversal vs static 3D volume/2D surface improper integral divergence."
+        },
+        {
+          "pair": "DPA-PHY-000003 <-> DPA-MAT-000035",
+          "names": "Zeno's Paradox of Achilles and the Tortoise <-> Hilbert's Grand Hotel",
+          "archetypes": "ARCH-03 vs ARCH-03",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "CONVERGENT_GEOMETRIC_SUPERTASK vs DEDEKIND_TRANSFINITE_BIJECTION",
+          "similarity_score": 0.4389,
+          "literature_basis": "Hilbert (1924)",
+          "ground_truth_rationale": "Convergent geometric series in finite interval vs transfinite cardinal bijection aleph_0 + 1 = aleph_0."
+        },
+        {
+          "pair": "DPA-MAT-000033 <-> DPA-MAT-000035",
+          "names": "Gabriel's Horn <-> Hilbert's Grand Hotel",
+          "archetypes": "ARCH-03 vs ARCH-03",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "ASYMPTOTIC_IMPROPER_INTEGRAL vs DEDEKIND_TRANSFINITE_BIJECTION",
+          "similarity_score": 0.6889,
+          "literature_basis": "Courant (1937)",
+          "ground_truth_rationale": "Differential geometric improper integrals vs discrete countably infinite set bijections."
+        },
+        {
+          "pair": "DPA-PHI-000005 <-> DPA-PHI-000067",
+          "names": "The Ship of Theseus <-> Teletransportation Paradox",
+          "archetypes": "ARCH-05 vs ARCH-05",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "DIACHRONIC_CONTINUITY_FISSION vs DIACHRONIC_CONTINUITY_FISSION",
+          "similarity_score": 0.9889,
+          "literature_basis": "Wiggins (2001); Parfit (1984)",
+          "ground_truth_rationale": "Ship of Theseus turns on gradual part replacement vs reassembly of original matter; Teletransportation destroys all original matter and tests psychological Relation R across non-material informational replication."
+        },
+        {
+          "pair": "DPA-PHI-000005 <-> DPA-PHI-000063",
+          "names": "The Ship of Theseus <-> The Statue and the Clay",
+          "archetypes": "ARCH-05 vs ARCH-05",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "DIACHRONIC_CONTINUITY_FISSION vs SYNCHRONIC_MODAL_COINCIDENCE",
+          "similarity_score": 0.6889,
+          "literature_basis": "Gibbard (1975); Fine (2003)",
+          "ground_truth_rationale": "Ship of Theseus is diachronic part divergence across time; Lumpl & Goliath share exact parts at every instant of their existence and diverge only modally."
+        },
+        {
+          "pair": "DPA-PHI-000005 <-> DPA-PHI-000064",
+          "names": "The Ship of Theseus <-> The Paradox of the 1,001 Cats",
+          "archetypes": "ARCH-05 vs ARCH-05",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "DIACHRONIC_CONTINUITY_FISSION vs EXTENSIONAL_BOUNDARY_MULTIPLICITY",
+          "similarity_score": 0.7,
+          "literature_basis": "Geach (1980); Lewis (1993)",
+          "ground_truth_rationale": "Diachronic plank replacement vs synchronic boundary vagueness generating 1,001 overlapping cat-candidates."
+        },
+        {
+          "pair": "DPA-PHI-000063 <-> DPA-PHI-000064",
+          "names": "The Statue and the Clay <-> The Paradox of the 1,001 Cats",
+          "archetypes": "ARCH-05 vs ARCH-05",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "SYNCHRONIC_MODAL_COINCIDENCE vs EXTENSIONAL_BOUNDARY_MULTIPLICITY",
+          "similarity_score": 0.6889,
+          "literature_basis": "Unger (1980); Fine (2003)",
+          "ground_truth_rationale": "Exact atomic coincidence with distinct modal persistence vs distinct slightly non-overlapping atomic fusions of the same sortal."
+        },
+        {
+          "pair": "DPA-PRB-000008 <-> DPA-PRB-000080",
+          "names": "The Monty Hall Problem <-> The Two Envelopes Problem",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs IMPROPER_UNIFORM_PRIOR_EXCHANGE",
+          "similarity_score": 0.7,
+          "literature_basis": "Falk (1992); Chalmers (1994)",
+          "ground_truth_rationale": "Monty Hall uses a proper finite distribution on {1,2,3} with asymmetric host filtering; Two Envelopes relies on an impossible uniform prior over (0, infinity) / equivocating conditional expectation."
+        },
+        {
+          "pair": "DPA-PRB-000008 <-> DPA-PRB-000083",
+          "names": "The Monty Hall Problem <-> Berkson's Paradox",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs CAUSAL_COLLIDER_SELECTION_BIAS",
+          "similarity_score": 0.7,
+          "literature_basis": "Pearl (2000)",
+          "ground_truth_rationale": "Host-filtered single-variable conditioning vs causal collider conditioning X -> Z <- Y inducing negative correlation between independent causes."
+        },
+        {
+          "pair": "DPA-PRB-000008 <-> DPA-PRB-000085",
+          "names": "The Monty Hall Problem <-> The Sleeping Beauty Problem",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs CENTERED_INDEXICAL_CREDENCE_SPLIT",
+          "similarity_score": 0.7,
+          "literature_basis": "Elga (2000); Lewis (2001)",
+          "ground_truth_rationale": "Standard uncentered Bayesian update on observed host action vs de se indexical self-locating credence across memory-erased awakenings."
+        },
+        {
+          "pair": "DPA-PRB-000008 <-> DPA-PHI-000071",
+          "names": "The Monty Hall Problem <-> The Gettier Problem",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs ACCIDENTAL_JUSTIFICATION_LUCK",
+          "similarity_score": 0.45,
+          "literature_basis": "Gettier (1963)",
+          "ground_truth_rationale": "Exact Bayesian conditional probability puzzle vs conceptual refutation of Justified True Belief sufficiency via epistemic luck."
+        },
+        {
+          "pair": "DPA-PRB-000083 <-> DPA-PRB-000085",
+          "names": "Berkson's Paradox <-> The Sleeping Beauty Problem",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "CAUSAL_COLLIDER_SELECTION_BIAS vs CENTERED_INDEXICAL_CREDENCE_SPLIT",
+          "similarity_score": 0.7,
+          "literature_basis": "Pearl (2000); Elga (2000)",
+          "ground_truth_rationale": "Population collider selection bias vs centered temporal indexicality under amnesia."
+        },
+        {
+          "pair": "DPA-DEC-000009 <-> DPA-DEC-000090",
+          "names": "The Prisoner's Dilemma <-> Braess's Paradox",
+          "archetypes": "ARCH-09 vs ARCH-09",
+          "regimes": "STRATEGIC_EQUILIBRIUM_TENSION vs STRATEGIC_EQUILIBRIUM_TENSION",
+          "topologies": "SYMMETRIC_DOMINANT_DEFECTION_GAME vs DIRECTED_NETWORK_CONGESTION_FLOW",
+          "similarity_score": 0.7,
+          "literature_basis": "Braess (1968); Roughgarden (2005)",
+          "ground_truth_rationale": "Prisoner's Dilemma is a static 2x2 normal-form game; Braess's Paradox is a network topology phenomenon where adding graph capacity degrades Wardrop equilibrium."
+        },
+        {
+          "pair": "DPA-DEC-000096 <-> DPA-DEC-000090",
+          "names": "The Tragedy of the Commons <-> Braess's Paradox",
+          "archetypes": "ARCH-09 vs ARCH-09",
+          "regimes": "STRATEGIC_EQUILIBRIUM_TENSION vs STRATEGIC_EQUILIBRIUM_TENSION",
+          "topologies": "SYMMETRIC_DOMINANT_DEFECTION_GAME vs DIRECTED_NETWORK_CONGESTION_FLOW",
+          "similarity_score": 0.7,
+          "literature_basis": "Hardin (1968); Braess (1968)",
+          "ground_truth_rationale": "Open-access rival resource depletion vs directed network edge-addition congestion routing paradox (Sprint 1/Phase 1.1 near-collision benchmark!)."
+        },
+        {
+          "pair": "DPA-DEC-000092 <-> DPA-DEC-000093",
+          "names": "Allais Paradox <-> Ellsberg Paradox",
+          "archetypes": "ARCH-19 vs ARCH-19",
+          "regimes": "AXIOMATIC_DECISION_VIOLATION vs AXIOMATIC_DECISION_VIOLATION",
+          "topologies": "OBJECTIVE_RISK_INDEPENDENCE_VIOLATION vs KNIGHTIAN_AMBIGUITY_NON_ADDITIVE_PRIOR",
+          "similarity_score": 0.7,
+          "literature_basis": "Machina (1982); Gilboa & Schmeidler (1989)",
+          "ground_truth_rationale": "Allais violates vNM Independence under known objective probabilities (risk); Ellsberg violates Savage's Sure-Thing Principle under unknown probabilities (Knightian ambiguity)."
+        },
+        {
+          "pair": "DPA-DEC-000092 <-> DPA-PRB-000084",
+          "names": "Allais Paradox <-> St. Petersburg Paradox",
+          "archetypes": "ARCH-19 vs ARCH-19",
+          "regimes": "AXIOMATIC_DECISION_VIOLATION vs AXIOMATIC_DECISION_VIOLATION",
+          "topologies": "OBJECTIVE_RISK_INDEPENDENCE_VIOLATION vs UNBOUNDED_MONETARY_EXPECTATION_SERIES",
+          "similarity_score": 0.6889,
+          "literature_basis": "Allais (1953); Bernoulli (1738)",
+          "ground_truth_rationale": "Allais refutes expectation linearity even with bounded prizes and concave utility; St. Petersburg refutes unbounded linear monetary valuation."
+        },
+        {
+          "pair": "DPA-LOG-000022 <-> DPA-DEC-000100",
+          "names": "The Unexpected Hanging Paradox <-> The Centipede Game",
+          "archetypes": "ARCH-14 vs ARCH-14",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs STRATEGIC_EQUILIBRIUM_TENSION",
+          "topologies": "FINITE_HORIZON_BACKWARD_INDUCTION vs FINITE_HORIZON_BACKWARD_INDUCTION",
+          "similarity_score": 0.7389,
+          "literature_basis": "Sorensen (1988); Aumann (1995)",
+          "ground_truth_rationale": "Unexpected Hanging is a single-agent self-referential announcement blindspot where surprise succeeds; Centipede is a consistent 2-player subgame-perfect Nash equilibrium."
+        },
+        {
+          "pair": "DPA-DEC-000095 <-> DPA-PRB-000082",
+          "names": "Arrow's Impossibility Theorem <-> Simpson's Paradox",
+          "archetypes": "ARCH-16 vs ARCH-16",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "ORDINAL_WELFARE_AXIOM_IMPOSSIBILITY vs WEIGHTED_CONTINGENCY_MARGINAL_REVERSAL",
+          "similarity_score": 0.6889,
+          "literature_basis": "Arrow (1951); Saari (2001)",
+          "ground_truth_rationale": "Arrow proves impossibility of non-dictatorial ordinal preference aggregation under IIA; Simpson demonstrates cardinal weighted-average reversal in contingency tables."
+        },
+        {
+          "pair": "DPA-PHI-000074 <-> DPA-PHI-000075",
+          "names": "The Raven Paradox <-> Goodman's New Riddle of Induction",
+          "archetypes": "ARCH-20 vs ARCH-20",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "CONTRAPOSITIVE_EQUIVALENCE_CONFIRMATION vs TIME_INDEXED_NON_PROJECTIBLE_PREDICATE",
+          "similarity_score": 0.7,
+          "literature_basis": "Goodman (1955); Scheffler & Goodman (1972)",
+          "ground_truth_rationale": "Raven Paradox exploits classical contrapositive equivalence on natural predicates; Grue exploits time-indexed non-projectible predicates predicting incompatible futures."
+        },
+        {
+          "pair": "DPA-LOG-000019 <-> DPA-LOG-000020",
+          "names": "Fitch's Paradox of Knowability <-> Moore's Paradox",
+          "archetypes": "ARCH-15 vs ARCH-15",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "MODAL_EPISTEMIC_OMNISCIENCE_COLLAPSE vs MODAL_EPISTEMIC_OMNISCIENCE_COLLAPSE",
+          "similarity_score": 0.7389,
+          "literature_basis": "Fitch (1963); Williamson (2000)",
+          "ground_truth_rationale": "Fitch uses modalized Moorean conjunction Diamond K(p & ~Kp) to prove verificationism collapses into omniscience; Moore examines first-person assertability of p & ~Bp without modal verificationism."
+        },
+        {
+          "pair": "DPA-PHY-000006 <-> DPA-PHY-000048",
+          "names": "The Grandfather Paradox <-> The Twin Paradox",
+          "archetypes": "ARCH-06 vs ARCH-06",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "CLOSED_TIMELIKE_RETROCAUSAL_LOOP vs MINKOWSKI_PROPER_TIME_ASYMMETRY",
+          "similarity_score": 0.6778,
+          "literature_basis": "Gödel (1949); Langevin (1911)",
+          "ground_truth_rationale": "Grandfather Paradox requires closed timelike curves and threatens causal consistency; Twin Paradox occurs in flat Minkowski spacetime with strictly causal worldlines and zero inconsistency."
+        },
+        {
+          "pair": "DPA-PHY-000007 <-> DPA-PHY-000056",
+          "names": "Maxwell's Demon <-> Black Hole Information Paradox",
+          "archetypes": "ARCH-07 vs ARCH-07",
+          "regimes": "PHYSICAL_OR_HORIZON_TENSION vs PHYSICAL_OR_HORIZON_TENSION",
+          "topologies": "MAXWELLIAN_MEASUREMENT_ERASURE vs HORIZON_UNITARITY_ENTANGLEMENT",
+          "similarity_score": 0.6889,
+          "literature_basis": "Landauer (1961); Hawking (1976)",
+          "ground_truth_rationale": "Classical molecular velocity sorting resolved by Landauer memory-erasure heat vs semiclassical event-horizon evaporation threatening quantum S-matrix unitarity."
+        },
+        {
+          "pair": "DPA-PHY-000052 <-> DPA-PHY-000053",
+          "names": "Schrödinger's Cat <-> The EPR Paradox",
+          "archetypes": "ARCH-13 vs ARCH-13",
+          "regimes": "PHYSICAL_OR_HORIZON_TENSION vs PHYSICAL_OR_HORIZON_TENSION",
+          "topologies": "MACROSCOPIC_UNITARY_SUPERPOSITION vs NONLOCAL_BELL_ENTANGLEMENT_CORRELATION",
+          "similarity_score": 0.7,
+          "literature_basis": "Schrödinger (1935); Bell (1964)",
+          "ground_truth_rationale": "Macroscopic single-system superposition / measurement problem vs bipartite spacelike entanglement refuting local hidden-variable realism."
+        },
+        {
+          "pair": "DPA-PHY-000046 <-> DPA-PHY-000047",
+          "names": "Olbers' Paradox <-> The Fermi Paradox",
+          "archetypes": "ARCH-12 vs ARCH-12",
+          "regimes": "PHYSICAL_OR_HORIZON_TENSION vs PHYSICAL_OR_HORIZON_TENSION",
+          "topologies": "PHOTOMETRIC_SHELL_INTEGRATION_HORIZON vs ASTROBIOLOGICAL_COLONIZATION_HORIZON",
+          "similarity_score": 0.6889,
+          "literature_basis": "Harrison (1987); Hart (1975)",
+          "ground_truth_rationale": "Radiative shell-integral divergence resolved by finite cosmic age/expansion vs astrobiological colonization absence resolved by evolutionary/sociological filters."
+        },
+        {
+          "pair": "DPA-MAT-000002 <-> DPA-MAT-000029",
+          "names": "Russell's Paradox <-> Burali-Forti Paradox",
+          "archetypes": "ARCH-02 vs ARCH-02",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION vs WELL_FOUNDED_ORDINAL_RANK_TOTALITY",
+          "similarity_score": 0.7,
+          "literature_basis": "Russell (1903); Priest (1994)",
+          "ground_truth_rationale": "Unrestricted membership predicate {x | x notin x} without order structure vs transfinite well-ordering ordinal totality On."
+        },
+        {
+          "pair": "DPA-MAT-000002 <-> DPA-MAT-000101",
+          "names": "Russell's Paradox <-> Mirimanoff's Paradox",
+          "archetypes": "ARCH-02 vs ARCH-02",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION vs WELL_FOUNDED_ORDINAL_RANK_TOTALITY",
+          "similarity_score": 0.7,
+          "literature_basis": "Mirimanoff (1917)",
+          "ground_truth_rationale": "Direct self-non-membership vs cumulative well-foundedness rank induction."
+        }
+      ],
+      "false_negative_pairs": [
+        {
+          "pair": "DPA-MAT-000002 <-> DPA-LOG-000014",
+          "names": "Russell's Paradox <-> Grelling–Nelson Paradox",
+          "archetypes": "ARCH-02 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 0.5189,
+          "literature_basis": "Grelling & Nelson (1908); Lawvere (1969)",
+          "ground_truth_rationale": "Grelling & Nelson explicitly formulated Het(w) <-> ~w(w) as the predicate-satisfaction isomorphism of Russell's x in R <-> x notin x."
+        }
+      ]
+    },
+    "model_3_v02_structural_mechanism": {
+      "model_name": "Model 3: v0.2 Structural Mechanism & Topology Classifier",
+      "evaluated_benchmark_pairs": 100,
+      "confusion_matrix": {
+        "true_positives": 16,
+        "false_positives": 1,
+        "true_negatives": 81,
+        "false_negatives": 2
+      },
+      "metrics": {
+        "precision": 0.9412,
+        "precision_pct": "94.12%",
+        "recall": 0.8889,
+        "recall_pct": "88.89%",
+        "f1_score": 0.9143,
+        "false_positive_rate": 0.0122,
+        "false_positive_rate_pct": "1.22%",
+        "accuracy": 0.97
+      },
+      "true_positive_pairs": [
+        {
+          "pair": "DPA-LOG-000001 <-> DPA-LOG-000018",
+          "names": "The Liar Paradox <-> Quine's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 1.0,
+          "literature_basis": "Quine (1962); Tarski (1935)",
+          "ground_truth_rationale": "Quine's quotation-normed sentence is a syntactic construction of the exact monadic bivalent Liar fixed point phi <-> ~T(code(phi))."
+        },
+        {
+          "pair": "DPA-LOG-000001 <-> DPA-LOG-000014",
+          "names": "The Liar Paradox <-> Grelling–Nelson Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 1.0,
+          "literature_basis": "Ramsey (1926); Priest (1994)",
+          "ground_truth_rationale": "Liar truth-predicate diagonalization and Grelling–Nelson heterological satisfaction instantiate the identical semantic diagonal negation schema."
+        },
+        {
+          "pair": "DPA-LOG-000014 <-> DPA-LOG-000018",
+          "names": "Grelling–Nelson Paradox <-> Quine's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "MONADIC_TRUTH_SATISFACTION_DIAGONAL vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 1.0,
+          "literature_basis": "Quine (1962); Tarski (1935)",
+          "ground_truth_rationale": "Both instantiate bivalent semantic satisfaction diagonalization over quoted/named linguistic expressions."
+        },
+        {
+          "pair": "DPA-LOG-000013 <-> DPA-LOG-000015",
+          "names": "Berry's Paradox <-> Richard's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "FINITE_DEFINABILITY_DIAGONALIZATION vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 0.9889,
+          "literature_basis": "Poincaré (1906); Ramsey (1926)",
+          "ground_truth_rationale": "Berry's least unnamable integer and Richard's diagonal definable real share finite-expression definability diagonalization."
+        },
+        {
+          "pair": "DPA-LOG-000013 <-> DPA-MAT-000102",
+          "names": "Berry's Paradox <-> König's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "FINITE_DEFINABILITY_DIAGONALIZATION vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 0.9889,
+          "literature_basis": "Russell (1906); van Heijenoort (1967)",
+          "ground_truth_rationale": "Berry's least integer not namable in <19 syllables is the finite-arithmetic specialization of König's least non-finitely-definable well-ordered element."
+        },
+        {
+          "pair": "DPA-LOG-000015 <-> DPA-MAT-000102",
+          "names": "Richard's Paradox <-> König's Paradox",
+          "archetypes": "ARCH-01 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "FINITE_DEFINABILITY_DIAGONALIZATION vs FINITE_DEFINABILITY_DIAGONALIZATION",
+          "similarity_score": 1.0,
+          "literature_basis": "Poincaré (1906); König (1905)",
+          "ground_truth_rationale": "Both diagonalize over the countability of finite linguistic definitions against an uncountable/well-ordered domain."
+        },
+        {
+          "pair": "DPA-MAT-000002 <-> DPA-MAT-000028",
+          "names": "Russell's Paradox <-> Cantor's Paradox",
+          "archetypes": "ARCH-02 vs ARCH-02",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION vs UNRESTRICTED_MEMBERSHIP_COMPREHENSION",
+          "similarity_score": 0.9889,
+          "literature_basis": "Russell (1903); Lawvere (1969)",
+          "ground_truth_rationale": "Russell derived his antinomy directly by applying Cantor's power-set diagonal functional to the universal set identity map."
+        },
+        {
+          "pair": "DPA-MAT-000029 <-> DPA-MAT-000101",
+          "names": "Burali-Forti Paradox <-> Mirimanoff's Paradox",
+          "archetypes": "ARCH-02 vs ARCH-02",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "WELL_FOUNDED_ORDINAL_RANK_TOTALITY vs WELL_FOUNDED_ORDINAL_RANK_TOTALITY",
+          "similarity_score": 1.0,
+          "literature_basis": "Mirimanoff (1917)",
+          "ground_truth_rationale": "Mirimanoff proved the antinomy of all well-founded sets W is rank-isomorphic to Burali-Forti's antinomy of all ordinals On."
+        },
+        {
+          "pair": "DPA-CMP-000103 <-> DPA-CMP-000104",
+          "names": "Turing's Halting Problem <-> Gödel's First Incompleteness Theorem",
+          "archetypes": "ARCH-17 vs ARCH-17",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "DIAGONAL_UNDECIDABILITY_REDUCTIO vs DIAGONAL_UNDECIDABILITY_REDUCTIO",
+          "similarity_score": 1.0,
+          "literature_basis": "Turing (1936); Kleene (1952); Yanofsky (2003)",
+          "ground_truth_rationale": "Turing's undecidability of halting and Gödel's first incompleteness are mutually reducible diagonal Sigma^0_1 unsolvability theorems in consistent formal systems."
+        },
+        {
+          "pair": "DPA-PHY-000003 <-> DPA-MAT-000043",
+          "names": "Zeno's Paradox of Achilles and the Tortoise <-> Zeno's Dichotomy Paradox",
+          "archetypes": "ARCH-03 vs ARCH-03",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "CONVERGENT_GEOMETRIC_SUPERTASK vs CONVERGENT_GEOMETRIC_SUPERTASK",
+          "similarity_score": 1.0,
+          "literature_basis": "Aristotle, Physics VI.9 (239b18)",
+          "ground_truth_rationale": "Aristotle explicitly notes Achilles is the exact same convergent geometric-division argument as the Dichotomy, generalized from ratio 1/2 to v_T/v_A."
+        },
+        {
+          "pair": "DPA-MAT-000010 <-> DPA-MAT-000031",
+          "names": "The Banach–Tarski Paradox <-> Hausdorff Paradox",
+          "archetypes": "ARCH-10 vs ARCH-10",
+          "regimes": "LIMITATIVE_THEOREM_CONSISTENT vs LIMITATIVE_THEOREM_CONSISTENT",
+          "topologies": "NON_AMENABLE_FREE_GROUP_ISOMETRY vs NON_AMENABLE_FREE_GROUP_ISOMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Banach & Tarski (1924); Wagon (1985)",
+          "ground_truth_rationale": "Banach–Tarski ball duplication lifts Hausdorff's paradoxical SO(3) free-group decomposition of S^2 \\ D radially to the solid ball."
+        },
+        {
+          "pair": "DPA-PRB-000008 <-> DPA-PRB-000079",
+          "names": "The Monty Hall Problem <-> The Three Prisoners Problem",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Gardner (1959); Selvin (1975); Mosteller (1965)",
+          "ground_truth_rationale": "Exact mathematical bijection between Monty Hall's three doors/host protocol and Gardner's three prisoners/warden protocol."
+        },
+        {
+          "pair": "DPA-PRB-000008 <-> DPA-PRB-000077",
+          "names": "The Monty Hall Problem <-> Bertrand's Box Paradox",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Falk (1992); Nickerson (2004)",
+          "ground_truth_rationale": "Isomorphic 3-branch uniform prior where observation eliminates one branch and induces a 2:1 conditional likelihood ratio between survivors."
+        },
+        {
+          "pair": "DPA-PRB-000077 <-> DPA-PRB-000079",
+          "names": "Bertrand's Box Paradox <-> The Three Prisoners Problem",
+          "archetypes": "ARCH-08 vs ARCH-08",
+          "regimes": "PROBABILISTIC_CONDITIONING vs PROBABILISTIC_CONDITIONING",
+          "topologies": "DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY vs DISCRETE_PROTOCOL_POSTERIOR_ASYMMETRY",
+          "similarity_score": 1.0,
+          "literature_basis": "Gardner (1959); Falk (1992)",
+          "ground_truth_rationale": "Isomorphic Bayesian sample-space conditioning shifting posterior from naive 1/2 to 2/3."
+        },
+        {
+          "pair": "DPA-DEC-000009 <-> DPA-DEC-000096",
+          "names": "The Prisoner's Dilemma <-> The Tragedy of the Commons",
+          "archetypes": "ARCH-09 vs ARCH-09",
+          "regimes": "STRATEGIC_EQUILIBRIUM_TENSION vs STRATEGIC_EQUILIBRIUM_TENSION",
+          "topologies": "SYMMETRIC_DOMINANT_DEFECTION_GAME vs SYMMETRIC_DOMINANT_DEFECTION_GAME",
+          "similarity_score": 1.0,
+          "literature_basis": "Dawes (1973); Hardin (1968); Ostrom (1990)",
+          "ground_truth_rationale": "The Tragedy of the Commons is formally the N-player symmetric normal-form Prisoner's Dilemma with strictly dominant individual defection."
+        },
+        {
+          "pair": "DPA-PHI-000072 <-> DPA-PHI-000073",
+          "names": "The Lottery Paradox <-> The Preface Paradox",
+          "archetypes": "ARCH-18 vs ARCH-18",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "LOCKEAN_CONJUNCTIVE_CLOSURE_FAILURE vs LOCKEAN_CONJUNCTIVE_CLOSURE_FAILURE",
+          "similarity_score": 0.9889,
+          "literature_basis": "Makinson (1965); Foley (1992)",
+          "ground_truth_rationale": "Both derive an inconsistent rational belief set {B(p_1),...,B(p_n), B(~&p_i)} from qualitative threshold acceptance colliding with multi-premise conjunctive closure."
+        }
+      ],
+      "false_positive_pairs": [
+        {
+          "pair": "DPA-PHI-000005 <-> DPA-PHI-000067",
+          "names": "The Ship of Theseus <-> Teletransportation Paradox",
+          "archetypes": "ARCH-05 vs ARCH-05",
+          "regimes": "METAPHYSICAL_OR_EPISTEMIC_TENSION vs METAPHYSICAL_OR_EPISTEMIC_TENSION",
+          "topologies": "DIACHRONIC_CONTINUITY_FISSION vs DIACHRONIC_CONTINUITY_FISSION",
+          "similarity_score": 0.9889,
+          "literature_basis": "Wiggins (2001); Parfit (1984)",
+          "ground_truth_rationale": "Ship of Theseus turns on gradual part replacement vs reassembly of original matter; Teletransportation destroys all original matter and tests psychological Relation R across non-material informational replication."
+        }
+      ],
+      "false_negative_pairs": [
+        {
+          "pair": "DPA-MAT-000002 <-> DPA-LOG-000014",
+          "names": "Russell's Paradox <-> Grelling–Nelson Paradox",
+          "archetypes": "ARCH-02 vs ARCH-01",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION vs MONADIC_TRUTH_SATISFACTION_DIAGONAL",
+          "similarity_score": 0.5189,
+          "literature_basis": "Grelling & Nelson (1908); Lawvere (1969)",
+          "ground_truth_rationale": "Grelling & Nelson explicitly formulated Het(w) <-> ~w(w) as the predicate-satisfaction isomorphism of Russell's x in R <-> x notin x."
+        },
+        {
+          "pair": "DPA-MAT-000028 <-> DPA-MAT-000029",
+          "names": "Cantor's Paradox <-> Burali-Forti Paradox",
+          "archetypes": "ARCH-02 vs ARCH-02",
+          "regimes": "ANTINOMY_INCONSISTENT vs ANTINOMY_INCONSISTENT",
+          "topologies": "UNRESTRICTED_MEMBERSHIP_COMPREHENSION vs WELL_FOUNDED_ORDINAL_RANK_TOTALITY",
+          "similarity_score": 0.6889,
+          "literature_basis": "von Neumann (1925) Limitation of Size",
+          "ground_truth_rationale": "Under von Neumann's Axiom of Limitation of Size, Cantor's universal-cardinal and Burali-Forti's universal-ordinal antinomies both reduce to proper-class bijection with V."
+        }
+      ]
+    }
+  }
+}

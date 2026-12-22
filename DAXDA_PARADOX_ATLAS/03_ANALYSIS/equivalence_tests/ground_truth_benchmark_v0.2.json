@@ -1,0 +1,913 @@
+{
+  "benchmark_version": "0.2.0",
+  "project_id": "DPA-001",
+  "research_owner": "Nicole Bess",
+  "description": "Independently literature-grounded structural equivalence benchmark (18 positive structural isomorphisms + 82 hard intra-domain/intra-archetype/theorem-vs-antinomy negatives).",
+  "total_labeled_pairs": 100,
+  "positive_equivalent_pairs": 18,
+  "negative_non_equivalent_pairs": 82,
+  "pairs_in_initial_595_subset": 36,
+  "positives_in_initial_595_subset": 5,
+  "pairs": [
+    {
+      "benchmark_id": "GT-POS-001",
+      "paradox_id_1": "DPA-LOG-000001",
+      "paradox_id_2": "DPA-LOG-000018",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Quine (1962); Tarski (1935)",
+      "rationale": "Quine's quotation-normed sentence is a syntactic construction of the exact monadic bivalent Liar fixed point phi <-> ~T(code(phi))."
+    },
+    {
+      "benchmark_id": "GT-POS-002",
+      "paradox_id_1": "DPA-LOG-000001",
+      "paradox_id_2": "DPA-LOG-000014",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": true,
+      "literature_basis": "Ramsey (1926); Priest (1994)",
+      "rationale": "Liar truth-predicate diagonalization and Grelling–Nelson heterological satisfaction instantiate the identical semantic diagonal negation schema."
+    },
+    {
+      "benchmark_id": "GT-POS-003",
+      "paradox_id_1": "DPA-LOG-000014",
+      "paradox_id_2": "DPA-LOG-000018",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Quine (1962); Tarski (1935)",
+      "rationale": "Both instantiate bivalent semantic satisfaction diagonalization over quoted/named linguistic expressions."
+    },
+    {
+      "benchmark_id": "GT-POS-004",
+      "paradox_id_1": "DPA-MAT-000002",
+      "paradox_id_2": "DPA-LOG-000014",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": true,
+      "literature_basis": "Grelling & Nelson (1908); Lawvere (1969)",
+      "rationale": "Grelling & Nelson explicitly formulated Het(w) <-> ~w(w) as the predicate-satisfaction isomorphism of Russell's x in R <-> x notin x."
+    },
+    {
+      "benchmark_id": "GT-POS-005",
+      "paradox_id_1": "DPA-LOG-000013",
+      "paradox_id_2": "DPA-LOG-000015",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Poincaré (1906); Ramsey (1926)",
+      "rationale": "Berry's least unnamable integer and Richard's diagonal definable real share finite-expression definability diagonalization."
+    },
+    {
+      "benchmark_id": "GT-POS-006",
+      "paradox_id_1": "DPA-LOG-000013",
+      "paradox_id_2": "DPA-MAT-000102",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Russell (1906); van Heijenoort (1967)",
+      "rationale": "Berry's least integer not namable in <19 syllables is the finite-arithmetic specialization of König's least non-finitely-definable well-ordered element."
+    },
+    {
+      "benchmark_id": "GT-POS-007",
+      "paradox_id_1": "DPA-LOG-000015",
+      "paradox_id_2": "DPA-MAT-000102",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Poincaré (1906); König (1905)",
+      "rationale": "Both diagonalize over the countability of finite linguistic definitions against an uncountable/well-ordered domain."
+    },
+    {
+      "benchmark_id": "GT-POS-008",
+      "paradox_id_1": "DPA-MAT-000002",
+      "paradox_id_2": "DPA-MAT-000028",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": true,
+      "literature_basis": "Russell (1903); Lawvere (1969)",
+      "rationale": "Russell derived his antinomy directly by applying Cantor's power-set diagonal functional to the universal set identity map."
+    },
+    {
+      "benchmark_id": "GT-POS-009",
+      "paradox_id_1": "DPA-MAT-000029",
+      "paradox_id_2": "DPA-MAT-000101",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Mirimanoff (1917)",
+      "rationale": "Mirimanoff proved the antinomy of all well-founded sets W is rank-isomorphic to Burali-Forti's antinomy of all ordinals On."
+    },
+    {
+      "benchmark_id": "GT-POS-010",
+      "paradox_id_1": "DPA-MAT-000028",
+      "paradox_id_2": "DPA-MAT-000029",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": true,
+      "literature_basis": "von Neumann (1925) Limitation of Size",
+      "rationale": "Under von Neumann's Axiom of Limitation of Size, Cantor's universal-cardinal and Burali-Forti's universal-ordinal antinomies both reduce to proper-class bijection with V."
+    },
+    {
+      "benchmark_id": "GT-POS-011",
+      "paradox_id_1": "DPA-CMP-000103",
+      "paradox_id_2": "DPA-CMP-000104",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Turing (1936); Kleene (1952); Yanofsky (2003)",
+      "rationale": "Turing's undecidability of halting and Gödel's first incompleteness are mutually reducible diagonal Sigma^0_1 unsolvability theorems in consistent formal systems."
+    },
+    {
+      "benchmark_id": "GT-POS-012",
+      "paradox_id_1": "DPA-PHY-000003",
+      "paradox_id_2": "DPA-MAT-000043",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Aristotle, Physics VI.9 (239b18)",
+      "rationale": "Aristotle explicitly notes Achilles is the exact same convergent geometric-division argument as the Dichotomy, generalized from ratio 1/2 to v_T/v_A."
+    },
+    {
+      "benchmark_id": "GT-POS-013",
+      "paradox_id_1": "DPA-MAT-000010",
+      "paradox_id_2": "DPA-MAT-000031",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Banach & Tarski (1924); Wagon (1985)",
+      "rationale": "Banach–Tarski ball duplication lifts Hausdorff's paradoxical SO(3) free-group decomposition of S^2 \\ D radially to the solid ball."
+    },
+    {
+      "benchmark_id": "GT-POS-014",
+      "paradox_id_1": "DPA-PRB-000008",
+      "paradox_id_2": "DPA-PRB-000079",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Gardner (1959); Selvin (1975); Mosteller (1965)",
+      "rationale": "Exact mathematical bijection between Monty Hall's three doors/host protocol and Gardner's three prisoners/warden protocol."
+    },
+    {
+      "benchmark_id": "GT-POS-015",
+      "paradox_id_1": "DPA-PRB-000008",
+      "paradox_id_2": "DPA-PRB-000077",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Falk (1992); Nickerson (2004)",
+      "rationale": "Isomorphic 3-branch uniform prior where observation eliminates one branch and induces a 2:1 conditional likelihood ratio between survivors."
+    },
+    {
+      "benchmark_id": "GT-POS-016",
+      "paradox_id_1": "DPA-PRB-000077",
+      "paradox_id_2": "DPA-PRB-000079",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Gardner (1959); Falk (1992)",
+      "rationale": "Isomorphic Bayesian sample-space conditioning shifting posterior from naive 1/2 to 2/3."
+    },
+    {
+      "benchmark_id": "GT-POS-017",
+      "paradox_id_1": "DPA-DEC-000009",
+      "paradox_id_2": "DPA-DEC-000096",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": true,
+      "literature_basis": "Dawes (1973); Hardin (1968); Ostrom (1990)",
+      "rationale": "The Tragedy of the Commons is formally the N-player symmetric normal-form Prisoner's Dilemma with strictly dominant individual defection."
+    },
+    {
+      "benchmark_id": "GT-POS-018",
+      "paradox_id_1": "DPA-PHI-000072",
+      "paradox_id_2": "DPA-PHI-000073",
+      "ground_truth_equivalent": true,
+      "in_initial_595_subset": false,
+      "literature_basis": "Makinson (1965); Foley (1992)",
+      "rationale": "Both derive an inconsistent rational belief set {B(p_1),...,B(p_n), B(~&p_i)} from qualitative threshold acceptance colliding with multi-premise conjunctive closure."
+    },
+    {
+      "benchmark_id": "GT-NEG-001",
+      "paradox_id_1": "DPA-LOG-000001",
+      "paradox_id_2": "DPA-CMP-000104",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Gödel (1931); Tarski (1935)",
+      "rationale": "Liar is an inconsistent semantic antinomy; Gödel replaces undefinable Truth with definable Provability to prove consistent syntactic incompleteness."
+    },
+    {
+      "benchmark_id": "GT-NEG-002",
+      "paradox_id_1": "DPA-LOG-000011",
+      "paradox_id_2": "DPA-CMP-000105",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Löb (1955); Boolos (1993)",
+      "rationale": "Curry's Paradox trivializes naive logic via T(code(C)) <-> C; Löb's Theorem is a consistent theorem of Peano Arithmetic because Prov_T(code(L)) <- L fails."
+    },
+    {
+      "benchmark_id": "GT-NEG-003",
+      "paradox_id_1": "DPA-LOG-000015",
+      "paradox_id_2": "DPA-CMP-000103",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Turing (1936)",
+      "rationale": "Richard's Paradox is an inconsistent natural-language semantic antinomy; Turing harnesses diagonalization by reductio to prove no total computable decider H exists."
+    },
+    {
+      "benchmark_id": "GT-NEG-004",
+      "paradox_id_1": "DPA-LOG-000013",
+      "paradox_id_2": "DPA-CMP-000104",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Chaitin (1974); Boolos (1989)",
+      "rationale": "Berry's Paradox is a semantic definability contradiction; Gödel I is a consistent syntactic theorem."
+    },
+    {
+      "benchmark_id": "GT-NEG-005",
+      "paradox_id_1": "DPA-MAT-000002",
+      "paradox_id_2": "DPA-MAT-000030",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Skolem (1922)",
+      "rationale": "Russell's Paradox is an inconsistency in naive comprehension; Skolem's Paradox is a consistent property of countable first-order ZFC models."
+    },
+    {
+      "benchmark_id": "GT-NEG-006",
+      "paradox_id_1": "DPA-MAT-000028",
+      "paradox_id_2": "DPA-MAT-000030",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Skolem (1922); Kunen (1980)",
+      "rationale": "Cantor's Paradox is an inconsistent universal-set antinomy; Skolem's Paradox is consistent first-order model-theoretic relativity."
+    },
+    {
+      "benchmark_id": "GT-NEG-007",
+      "paradox_id_1": "DPA-CMP-000103",
+      "paradox_id_2": "DPA-CMP-000105",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Boolos (1993)",
+      "rationale": "Halting undecidability is a negative diagonal reductio; Löb's Theorem is a positive provability reflection implication."
+    },
+    {
+      "benchmark_id": "GT-NEG-008",
+      "paradox_id_1": "DPA-CMP-000104",
+      "paradox_id_2": "DPA-CMP-000105",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Smorynski (1977)",
+      "rationale": "Gödel I constructs an unprovable sentence ~Prov(G); Löb's Theorem proves Henkin's self-provable sentence and restricts reflection."
+    },
+    {
+      "benchmark_id": "GT-NEG-009",
+      "paradox_id_1": "DPA-LOG-000001",
+      "paradox_id_2": "DPA-LOG-000011",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Curry (1942); Meyer, Routley & Dunn (1979)",
+      "rationale": "Liar relies on negation laws (LEM/explosion), whereas Curry's Paradox is negation-free and relies on conditional contraction, breaking paraconsistent solutions that solve the Liar."
+    },
+    {
+      "benchmark_id": "GT-NEG-010",
+      "paradox_id_1": "DPA-LOG-000001",
+      "paradox_id_2": "DPA-LOG-000012",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Yablo (1993); Sorensen (1998)",
+      "rationale": "Liar uses a finite directed cycle of length 1; Yablo uses an infinite acyclic DAG ordered by (N, <) requiring omega-quantification."
+    },
+    {
+      "benchmark_id": "GT-NEG-011",
+      "paradox_id_1": "DPA-LOG-000011",
+      "paradox_id_2": "DPA-LOG-000012",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Yablo (1993); Beall (2001)",
+      "rationale": "Finite conditional contraction self-reference vs infinite negation-based omega-chain."
+    },
+    {
+      "benchmark_id": "GT-NEG-012",
+      "paradox_id_1": "DPA-LOG-000001",
+      "paradox_id_2": "DPA-LOG-000013",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Ramsey (1926); Priest (1994)",
+      "rationale": "Monadic truth-value oscillation vs finite-syllable minimum-integer denotation."
+    },
+    {
+      "benchmark_id": "GT-NEG-013",
+      "paradox_id_1": "DPA-LOG-000001",
+      "paradox_id_2": "DPA-LOG-000015",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Poincaré (1906)",
+      "rationale": "Propositional truth self-negation vs Cantorian real-digit enumeration definability."
+    },
+    {
+      "benchmark_id": "GT-NEG-014",
+      "paradox_id_1": "DPA-LOG-000011",
+      "paradox_id_2": "DPA-LOG-000013",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Curry (1942)",
+      "rationale": "Conditional contraction triviality vs bounded-length integer definability."
+    },
+    {
+      "benchmark_id": "GT-NEG-015",
+      "paradox_id_1": "DPA-LOG-000012",
+      "paradox_id_2": "DPA-LOG-000018",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Quine (1962); Yablo (1993)",
+      "rationale": "Infinite acyclic omega-sequence vs single-sentence syntactic self-quotation."
+    },
+    {
+      "benchmark_id": "GT-NEG-016",
+      "paradox_id_1": "DPA-MAT-000010",
+      "paradox_id_2": "DPA-MAT-000032",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Banach (1923); Von Neumann (1929)",
+      "rationale": "Banach–Tarski finitely duplicates volume via non-amenable free group F_2 < SO(3); Vitali uses countable translates in amenable abelian (R,+), where finite paradoxical duplication is impossible!"
+    },
+    {
+      "benchmark_id": "GT-NEG-017",
+      "paradox_id_1": "DPA-MAT-000031",
+      "paradox_id_2": "DPA-MAT-000032",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Wagon (1985)",
+      "rationale": "Hausdorff uses finite non-amenable SO(3) action; Vitali requires countably infinite Q-coset additivity."
+    },
+    {
+      "benchmark_id": "GT-NEG-018",
+      "paradox_id_1": "DPA-MAT-000010",
+      "paradox_id_2": "DPA-PRB-000078",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Jaynes (1973); Wagon (1985)",
+      "rationale": "Banach–Tarski constructs non-Lebesgue-measurable sets via AC; Bertrand's Chord compares smooth Lebesgue-measurable densities under different parameterizations."
+    },
+    {
+      "benchmark_id": "GT-NEG-019",
+      "paradox_id_1": "DPA-MAT-000032",
+      "paradox_id_2": "DPA-PRB-000078",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Billingsley (1995)",
+      "rationale": "Non-measurable AC transversal vs non-unique smooth Jacobian prior under Principle of Indifference."
+    },
+    {
+      "benchmark_id": "GT-NEG-020",
+      "paradox_id_1": "DPA-MAT-000002",
+      "paradox_id_2": "DPA-MAT-000010",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Zermelo (1908)",
+      "rationale": "Russell refutes naive comprehension; Banach–Tarski is a theorem of consistent ZFC."
+    },
+    {
+      "benchmark_id": "GT-NEG-021",
+      "paradox_id_1": "DPA-MAT-000030",
+      "paradox_id_2": "DPA-MAT-000035",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Skolem (1922); Hilbert (1924)",
+      "rationale": "First-order model non-categoricity of uncountable sets vs elementary Dedekind bijection on aleph_0."
+    },
+    {
+      "benchmark_id": "GT-NEG-022",
+      "paradox_id_1": "DPA-PHY-000003",
+      "paradox_id_2": "DPA-MAT-000044",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Aristotle, Physics VI.9; Russell (1903)",
+      "rationale": "Achilles divides finite distance into a convergent infinite geometric series; the Arrow challenges instantaneous velocity on durationless point-instants without series summation."
+    },
+    {
+      "benchmark_id": "GT-NEG-023",
+      "paradox_id_1": "DPA-MAT-000043",
+      "paradox_id_2": "DPA-MAT-000044",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Lear (1981); Salmon (1970)",
+      "rationale": "Recursive spatial bisection supertask vs durationless instant rest composition."
+    },
+    {
+      "benchmark_id": "GT-NEG-024",
+      "paradox_id_1": "DPA-PHY-000003",
+      "paradox_id_2": "DPA-MAT-000040",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Benacerraf (1962)",
+      "rationale": "Achilles has a continuous position function with well-defined limit at t_catch; Thomson's Lamp toggles 0/1 discontinuously with no limit as t -> 1^-."
+    },
+    {
+      "benchmark_id": "GT-NEG-025",
+      "paradox_id_1": "DPA-MAT-000043",
+      "paradox_id_2": "DPA-MAT-000040",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Thomson (1954); Benacerraf (1962)",
+      "rationale": "Convergent spatial limit vs oscillatory divergent state sequence."
+    },
+    {
+      "benchmark_id": "GT-NEG-026",
+      "paradox_id_1": "DPA-PHY-000003",
+      "paradox_id_2": "DPA-MAT-000033",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Torricelli (1644)",
+      "rationale": "Discrete kinematic supertask traversal vs static 3D volume/2D surface improper integral divergence."
+    },
+    {
+      "benchmark_id": "GT-NEG-027",
+      "paradox_id_1": "DPA-PHY-000003",
+      "paradox_id_2": "DPA-MAT-000035",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Hilbert (1924)",
+      "rationale": "Convergent geometric series in finite interval vs transfinite cardinal bijection aleph_0 + 1 = aleph_0."
+    },
+    {
+      "benchmark_id": "GT-NEG-028",
+      "paradox_id_1": "DPA-MAT-000033",
+      "paradox_id_2": "DPA-MAT-000035",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Courant (1937)",
+      "rationale": "Differential geometric improper integrals vs discrete countably infinite set bijections."
+    },
+    {
+      "benchmark_id": "GT-NEG-029",
+      "paradox_id_1": "DPA-PHY-000003",
+      "paradox_id_2": "DPA-LOG-000021",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Carroll (1895); Ryle (1949)",
+      "rationale": "Despite sharing literary characters Achilles and the Tortoise, Zeno's paradox is kinematic division whereas Carroll's is metalogical Modus Ponens detachment regress!"
+    },
+    {
+      "benchmark_id": "GT-NEG-030",
+      "paradox_id_1": "DPA-PHI-000005",
+      "paradox_id_2": "DPA-PHI-000067",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Wiggins (2001); Parfit (1984)",
+      "rationale": "Ship of Theseus turns on gradual part replacement vs reassembly of original matter; Teletransportation destroys all original matter and tests psychological Relation R across non-material informational replication."
+    },
+    {
+      "benchmark_id": "GT-NEG-031",
+      "paradox_id_1": "DPA-PHI-000005",
+      "paradox_id_2": "DPA-PHI-000063",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Gibbard (1975); Fine (2003)",
+      "rationale": "Ship of Theseus is diachronic part divergence across time; Lumpl & Goliath share exact parts at every instant of their existence and diverge only modally."
+    },
+    {
+      "benchmark_id": "GT-NEG-032",
+      "paradox_id_1": "DPA-PHI-000005",
+      "paradox_id_2": "DPA-PHI-000064",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Geach (1980); Lewis (1993)",
+      "rationale": "Diachronic plank replacement vs synchronic boundary vagueness generating 1,001 overlapping cat-candidates."
+    },
+    {
+      "benchmark_id": "GT-NEG-033",
+      "paradox_id_1": "DPA-PHI-000063",
+      "paradox_id_2": "DPA-PHI-000064",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Unger (1980); Fine (2003)",
+      "rationale": "Exact atomic coincidence with distinct modal persistence vs distinct slightly non-overlapping atomic fusions of the same sortal."
+    },
+    {
+      "benchmark_id": "GT-NEG-034",
+      "paradox_id_1": "DPA-PHI-000005",
+      "paradox_id_2": "DPA-PHI-000066",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Davidson (1987)",
+      "rationale": "Artifact mereological persistence vs causal-historical externalism of mental content in an accidental quantum swamp duplicate."
+    },
+    {
+      "benchmark_id": "GT-NEG-035",
+      "paradox_id_1": "DPA-PHI-000067",
+      "paradox_id_2": "DPA-PHI-000066",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Davidson (1987); Parfit (1984)",
+      "rationale": "Intentional causal scanning/transmission preserving causal links vs causally unanchored random lightning molecule formation."
+    },
+    {
+      "benchmark_id": "GT-NEG-036",
+      "paradox_id_1": "DPA-PHI-000004",
+      "paradox_id_2": "DPA-PHI-000005",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Williamson (1994)",
+      "rationale": "Sorites erodes a vague predicate via tolerance without branching; Hobbes's Ship of Theseus creates two competing claimant objects violating identity transitivity."
+    },
+    {
+      "benchmark_id": "GT-NEG-037",
+      "paradox_id_1": "DPA-PHI-000004",
+      "paradox_id_2": "DPA-PHI-000064",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Lewis (1993)",
+      "rationale": "Sequential inductive predicate collapse vs simultaneous extensional counting of overlapping wholes."
+    },
+    {
+      "benchmark_id": "GT-NEG-038",
+      "paradox_id_1": "DPA-PRB-000008",
+      "paradox_id_2": "DPA-PRB-000080",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Falk (1992); Chalmers (1994)",
+      "rationale": "Monty Hall uses a proper finite distribution on {1,2,3} with asymmetric host filtering; Two Envelopes relies on an impossible uniform prior over (0, infinity) / equivocating conditional expectation."
+    },
+    {
+      "benchmark_id": "GT-NEG-039",
+      "paradox_id_1": "DPA-PRB-000008",
+      "paradox_id_2": "DPA-PRB-000083",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Pearl (2000)",
+      "rationale": "Host-filtered single-variable conditioning vs causal collider conditioning X -> Z <- Y inducing negative correlation between independent causes."
+    },
+    {
+      "benchmark_id": "GT-NEG-040",
+      "paradox_id_1": "DPA-PRB-000008",
+      "paradox_id_2": "DPA-PRB-000085",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Elga (2000); Lewis (2001)",
+      "rationale": "Standard uncentered Bayesian update on observed host action vs de se indexical self-locating credence across memory-erased awakenings."
+    },
+    {
+      "benchmark_id": "GT-NEG-041",
+      "paradox_id_1": "DPA-PRB-000008",
+      "paradox_id_2": "DPA-PHI-000071",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Gettier (1963)",
+      "rationale": "Exact Bayesian conditional probability puzzle vs conceptual refutation of Justified True Belief sufficiency via epistemic luck."
+    },
+    {
+      "benchmark_id": "GT-NEG-042",
+      "paradox_id_1": "DPA-PRB-000080",
+      "paradox_id_2": "DPA-PRB-000084",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Chalmers (1994); Samuelson (1977)",
+      "rationale": "Two Envelopes illicitly treats observed X as invariant across 2X and X/2 branches; St. Petersburg uses a valid proper distribution (2^{-k}) whose monetary expectation genuinely diverges."
+    },
+    {
+      "benchmark_id": "GT-NEG-043",
+      "paradox_id_1": "DPA-PRB-000082",
+      "paradox_id_2": "DPA-PRB-000083",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Pearl (2000) Causality",
+      "rationale": "Simpson's Paradox arises from marginalizing over a confounding fork (B <- C -> A); Berkson's Paradox arises from conditioning on a causal collider (X -> Z <- Y)."
+    },
+    {
+      "benchmark_id": "GT-NEG-044",
+      "paradox_id_1": "DPA-PRB-000083",
+      "paradox_id_2": "DPA-PRB-000085",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Pearl (2000); Elga (2000)",
+      "rationale": "Population collider selection bias vs centered temporal indexicality under amnesia."
+    },
+    {
+      "benchmark_id": "GT-NEG-045",
+      "paradox_id_1": "DPA-PRB-000077",
+      "paradox_id_2": "DPA-PRB-000078",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Bertrand (1889) Ch. 1",
+      "rationale": "Although both appear in Chapter 1 of Bertrand (1889), the Box problem is discrete well-posed Bayes conditioning (2/3), whereas the Chord problem is continuous geometric measure non-uniqueness!"
+    },
+    {
+      "benchmark_id": "GT-NEG-046",
+      "paradox_id_1": "DPA-DEC-000009",
+      "paradox_id_2": "DPA-DEC-000090",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Braess (1968); Roughgarden (2005)",
+      "rationale": "Prisoner's Dilemma is a static 2x2 normal-form game; Braess's Paradox is a network topology phenomenon where adding graph capacity degrades Wardrop equilibrium."
+    },
+    {
+      "benchmark_id": "GT-NEG-047",
+      "paradox_id_1": "DPA-DEC-000096",
+      "paradox_id_2": "DPA-DEC-000090",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Hardin (1968); Braess (1968)",
+      "rationale": "Open-access rival resource depletion vs directed network edge-addition congestion routing paradox (Sprint 1/Phase 1.1 near-collision benchmark!)."
+    },
+    {
+      "benchmark_id": "GT-NEG-048",
+      "paradox_id_1": "DPA-DEC-000092",
+      "paradox_id_2": "DPA-DEC-000093",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Machina (1982); Gilboa & Schmeidler (1989)",
+      "rationale": "Allais violates vNM Independence under known objective probabilities (risk); Ellsberg violates Savage's Sure-Thing Principle under unknown probabilities (Knightian ambiguity)."
+    },
+    {
+      "benchmark_id": "GT-NEG-049",
+      "paradox_id_1": "DPA-DEC-000092",
+      "paradox_id_2": "DPA-DEC-000088",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Nozick (1969); Allais (1953)",
+      "rationale": "Allais tests non-linear probability weighting under objective lotteries; Newcomb pits Causal Dominance against Evidential Utility under a predictor."
+    },
+    {
+      "benchmark_id": "GT-NEG-050",
+      "paradox_id_1": "DPA-DEC-000093",
+      "paradox_id_2": "DPA-DEC-000088",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Ellsberg (1961); Gibbard & Harper (1978)",
+      "rationale": "Non-additive ambiguity aversion vs causal-evidential predictor correlation."
+    },
+    {
+      "benchmark_id": "GT-NEG-051",
+      "paradox_id_1": "DPA-DEC-000092",
+      "paradox_id_2": "DPA-PRB-000084",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Allais (1953); Bernoulli (1738)",
+      "rationale": "Allais refutes expectation linearity even with bounded prizes and concave utility; St. Petersburg refutes unbounded linear monetary valuation."
+    },
+    {
+      "benchmark_id": "GT-NEG-052",
+      "paradox_id_1": "DPA-DEC-000009",
+      "paradox_id_2": "DPA-DEC-000088",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Lewis (1979) 'Prisoners' Dilemma is a Newcomb Problem'",
+      "rationale": "Despite Lewis's epistemic analogy when facing a behavioral twin, standard Prisoner's Dilemma is a 2-agent symmetric strategic game whereas Newcomb is a 1-agent decision problem against a past prediction."
+    },
+    {
+      "benchmark_id": "GT-NEG-053",
+      "paradox_id_1": "DPA-DEC-000009",
+      "paradox_id_2": "DPA-DEC-000100",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Rosenthal (1981); Aumann (1995)",
+      "rationale": "One-shot simultaneous strict dominance vs multi-stage extensive-form backward induction where early defection relies on fragile common knowledge of rationality."
+    },
+    {
+      "benchmark_id": "GT-NEG-054",
+      "paradox_id_1": "DPA-LOG-000022",
+      "paradox_id_2": "DPA-DEC-000100",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Sorensen (1988); Aumann (1995)",
+      "rationale": "Unexpected Hanging is a single-agent self-referential announcement blindspot where surprise succeeds; Centipede is a consistent 2-player subgame-perfect Nash equilibrium."
+    },
+    {
+      "benchmark_id": "GT-NEG-055",
+      "paradox_id_1": "DPA-DEC-000095",
+      "paradox_id_2": "DPA-PRB-000082",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Arrow (1951); Saari (2001)",
+      "rationale": "Arrow proves impossibility of non-dictatorial ordinal preference aggregation under IIA; Simpson demonstrates cardinal weighted-average reversal in contingency tables."
+    },
+    {
+      "benchmark_id": "GT-NEG-056",
+      "paradox_id_1": "DPA-DEC-000009",
+      "paradox_id_2": "DPA-DEC-000095",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Sen (1970)",
+      "rationale": "Strategic non-cooperative payoff incentives vs axiomatic ordinal preference aggregation without strategic play."
+    },
+    {
+      "benchmark_id": "GT-NEG-057",
+      "paradox_id_1": "DPA-PHI-000074",
+      "paradox_id_2": "DPA-PHI-000075",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Goodman (1955); Scheffler & Goodman (1972)",
+      "rationale": "Raven Paradox exploits classical contrapositive equivalence on natural predicates; Grue exploits time-indexed non-projectible predicates predicting incompatible futures."
+    },
+    {
+      "benchmark_id": "GT-NEG-058",
+      "paradox_id_1": "DPA-PHI-000072",
+      "paradox_id_2": "DPA-PHI-000071",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Kyburg (1961); Gettier (1963)",
+      "rationale": "Lottery challenges multi-premise conjunctive closure of high-probability belief; Gettier challenges sufficiency of single-proposition justified true belief."
+    },
+    {
+      "benchmark_id": "GT-NEG-059",
+      "paradox_id_1": "DPA-PHI-000072",
+      "paradox_id_2": "DPA-PHI-000074",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Kyburg (1961); Hempel (1945)",
+      "rationale": "Deductive closure over finite probability partition vs qualitative confirmation under contraposition."
+    },
+    {
+      "benchmark_id": "GT-NEG-060",
+      "paradox_id_1": "DPA-PHI-000073",
+      "paradox_id_2": "DPA-LOG-000020",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Makinson (1965); Moore (1942)",
+      "rationale": "Preface set {B(s_1)...B(s_n), B(~&s_i)} is collectively rational across large n; Moore's single conjunction B(p & ~Bp) is immediately self-defeating."
+    },
+    {
+      "benchmark_id": "GT-NEG-061",
+      "paradox_id_1": "DPA-LOG-000019",
+      "paradox_id_2": "DPA-LOG-000020",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Fitch (1963); Williamson (2000)",
+      "rationale": "Fitch uses modalized Moorean conjunction Diamond K(p & ~Kp) to prove verificationism collapses into omniscience; Moore examines first-person assertability of p & ~Bp without modal verificationism."
+    },
+    {
+      "benchmark_id": "GT-NEG-062",
+      "paradox_id_1": "DPA-LOG-000019",
+      "paradox_id_2": "DPA-PHI-000071",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Williamson (2000)",
+      "rationale": "Deductive modal collapse of universal knowability vs accidental truth of justified belief."
+    },
+    {
+      "benchmark_id": "GT-NEG-063",
+      "paradox_id_1": "DPA-LOG-000022",
+      "paradox_id_2": "DPA-LOG-000020",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "O'Connor (1948); Sorensen (1988)",
+      "rationale": "Multi-day temporal backward induction vs timeless first-person doxastic omission."
+    },
+    {
+      "benchmark_id": "GT-NEG-064",
+      "paradox_id_1": "DPA-PHY-000006",
+      "paradox_id_2": "DPA-PHY-000048",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Gödel (1949); Langevin (1911)",
+      "rationale": "Grandfather Paradox requires closed timelike curves and threatens causal consistency; Twin Paradox occurs in flat Minkowski spacetime with strictly causal worldlines and zero inconsistency."
+    },
+    {
+      "benchmark_id": "GT-NEG-065",
+      "paradox_id_1": "DPA-PHY-000007",
+      "paradox_id_2": "DPA-PHY-000056",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Landauer (1961); Hawking (1976)",
+      "rationale": "Classical molecular velocity sorting resolved by Landauer memory-erasure heat vs semiclassical event-horizon evaporation threatening quantum S-matrix unitarity."
+    },
+    {
+      "benchmark_id": "GT-NEG-066",
+      "paradox_id_1": "DPA-PHY-000052",
+      "paradox_id_2": "DPA-PHY-000053",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Schrödinger (1935); Bell (1964)",
+      "rationale": "Macroscopic single-system superposition / measurement problem vs bipartite spacelike entanglement refuting local hidden-variable realism."
+    },
+    {
+      "benchmark_id": "GT-NEG-067",
+      "paradox_id_1": "DPA-PHY-000046",
+      "paradox_id_2": "DPA-PHY-000047",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Harrison (1987); Hart (1975)",
+      "rationale": "Radiative shell-integral divergence resolved by finite cosmic age/expansion vs astrobiological colonization absence resolved by evolutionary/sociological filters."
+    },
+    {
+      "benchmark_id": "GT-NEG-068",
+      "paradox_id_1": "DPA-PHY-000052",
+      "paradox_id_2": "DPA-PHY-000056",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Zurek (2003); Page (1993)",
+      "rationale": "Environmental decoherence of macroscopic superpositions in lab quantum mechanics vs gravitational horizon purity loss."
+    },
+    {
+      "benchmark_id": "GT-NEG-069",
+      "paradox_id_1": "DPA-PHY-000006",
+      "paradox_id_2": "DPA-LOG-000001",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Lewis (1976)",
+      "rationale": "Physical retrocausal worldline dynamics under Novikov self-consistency vs syntactic bivalent truth-predicate negation."
+    },
+    {
+      "benchmark_id": "GT-NEG-070",
+      "paradox_id_1": "DPA-MAT-000002",
+      "paradox_id_2": "DPA-MAT-000029",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Russell (1903); Priest (1994)",
+      "rationale": "Unrestricted membership predicate {x | x notin x} without order structure vs transfinite well-ordering ordinal totality On."
+    },
+    {
+      "benchmark_id": "GT-NEG-071",
+      "paradox_id_1": "DPA-MAT-000002",
+      "paradox_id_2": "DPA-MAT-000101",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Mirimanoff (1917)",
+      "rationale": "Direct self-non-membership vs cumulative well-foundedness rank induction."
+    },
+    {
+      "benchmark_id": "GT-NEG-072",
+      "paradox_id_1": "DPA-LOG-000021",
+      "paradox_id_2": "DPA-LOG-000001",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Carroll (1895)",
+      "rationale": "Metalogical inference-rule detachment regress vs semantic self-falsification."
+    },
+    {
+      "benchmark_id": "GT-NEG-073",
+      "paradox_id_1": "DPA-LOG-000021",
+      "paradox_id_2": "DPA-CMP-000104",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Carroll (1895); Gödel (1931)",
+      "rationale": "Refusal to apply Modus Ponens vs syntactic unprovability inside a sound deductive calculus."
+    },
+    {
+      "benchmark_id": "GT-NEG-074",
+      "paradox_id_1": "DPA-PHI-000066",
+      "paradox_id_2": "DPA-LOG-000020",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Davidson (1987); Moore (1942)",
+      "rationale": "Causal-historical externalism of content vs pragmatic/doxastic self-defeat."
+    },
+    {
+      "benchmark_id": "GT-NEG-075",
+      "paradox_id_1": "DPA-PHI-000004",
+      "paradox_id_2": "DPA-PHI-000072",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Keefe (2000); Kyburg (1961)",
+      "rationale": "Sorites relies on sequential vagueness tolerance conditionals; Lottery relies on simultaneous symmetric probability threshold acceptance."
+    },
+    {
+      "benchmark_id": "GT-NEG-076",
+      "paradox_id_1": "DPA-PRB-000085",
+      "paradox_id_2": "DPA-DEC-000088",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Elga (2000); Briggs (2010)",
+      "rationale": "Indexical credence updating under memory erasure vs causal/evidential choice against an external predictor."
+    },
+    {
+      "benchmark_id": "GT-NEG-077",
+      "paradox_id_1": "DPA-PRB-000078",
+      "paradox_id_2": "DPA-PRB-000080",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Jaynes (1973); Falk (1992)",
+      "rationale": "Transformation-group non-uniqueness on bounded circle chords vs improper prior / conditioning equivocation on unbounded envelopes."
+    },
+    {
+      "benchmark_id": "GT-NEG-078",
+      "paradox_id_1": "DPA-PHY-000007",
+      "paradox_id_2": "DPA-PRB-000008",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Bennett (1982)",
+      "rationale": "Physical Landauer entropy cost of bit erasure vs discrete game-show Bayesian posterior calculation."
+    },
+    {
+      "benchmark_id": "GT-NEG-079",
+      "paradox_id_1": "DPA-MAT-000040",
+      "paradox_id_2": "DPA-PHY-000052",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Thomson (1954); Schrödinger (1935)",
+      "rationale": "Classical supertask limit undefinedness at t=1 vs coherent quantum Hilbert-space superposition."
+    },
+    {
+      "benchmark_id": "GT-NEG-080",
+      "paradox_id_1": "DPA-MAT-000028",
+      "paradox_id_2": "DPA-MAT-000035",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": true,
+      "literature_basis": "Cantor (1899); Hilbert (1924)",
+      "rationale": "Inconsistent universal-set cardinal inequality vs consistent countable bijection on aleph_0."
+    },
+    {
+      "benchmark_id": "GT-NEG-081",
+      "paradox_id_1": "DPA-PHI-000075",
+      "paradox_id_2": "DPA-PRB-000082",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Goodman (1955); Pearl (2000)",
+      "rationale": "Non-projectible predicate induction vs confounded statistical subgroup aggregation."
+    },
+    {
+      "benchmark_id": "GT-NEG-082",
+      "paradox_id_1": "DPA-LOG-000022",
+      "paradox_id_2": "DPA-PHI-000073",
+      "ground_truth_equivalent": false,
+      "in_initial_595_subset": false,
+      "literature_basis": "Sorensen (1988); Makinson (1965)",
+      "rationale": "Dynamic temporal announcement backward induction vs static fallibilist conjunction over monograph claims."
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "engine": "DAXDA Cl(16,4) Farmington\u2013Bloomfield NM Gold & Iron Bare-Earth LiDAR Scanner",
+  "elapsed_s": 36.92,
+  "total_targets": 6,
+  "total_pinpoints": 36,
+  "targets": [
+    {
+      "id": "FBNM-01_macro_corridor",
+      "cl_id": "FBNM-01",
+      "title": "Farmington\u2013Bloomfield Macro Hills & San Juan/Animas Basin",
+      "subtitle": "Regional Bare-Earth LiDAR: Glade Run, Bloomfield Mesas, Kutz Canyon & River Terraces",
+      "target_metals": "Fe (Hematite/Magnetite Ironstone) + Fine Placer Au (San Juan/Animas Terraces)",
+      "geology": "Ojo Alamo / Nacimiento / Kirtland ironstone benches + Pleistocene San Juan & Animas river gravel terraces",
+      "land_status": "Mixed BLM public land, municipal, private, and Navajo Nation to W/SW (verify BLM parcel map)",
+      "center": [
+        36.715,
+        -108.1
+      ],
+      "bbox": [
+        -108.34,
+        36.58,
+        -107.88,
+        36.84
+      ],
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.4658,
+        "null_cone_margin": 0.9974,
+        "config_index_of_1820": 174,
+        "nicole_gate": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='91f0bfe50fe89e3c7f52a4597a8638c6552721e1cdd42846d4c4b7d0d6d60d5b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='82a7d60a2a609a641f8c7a6764c7fc03aa8cb43c7461847bdf2ca3b3f91e8a12', publication_permitted=True), classifier_latency_ms=0.047156005166471004, gate_latency_ms=0.038779995520599186, total_latency_ms=0.11291498958598822, dual_sha3_512_seal='27c0e594c3defaba29cddecd4688494035f862864b09166591b22179d9b0a77f0249d51c0909822b846cf6b4c594903b3e6d521df8e5756700a169282d16cf94', pqc_signature=None)"
+      },
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 1570.37,
+        "max_elev_m": 2068.35,
+        "relief_m": 497.98
+      },
+      "anomalies": [
+        {
+          "label": "Fe1",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.7904,
+          "lon": -108.30257,
+          "row": 99,
+          "col": 52,
+          "elev_ft": 6137.7,
+          "lrm_m": 102.2
+        },
+        {
+          "label": "Fe2",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.7373,
+          "lon": -108.31192,
+          "row": 205,
+          "col": 39,
+          "elev_ft": 5703.8,
+          "lrm_m": 95.56
+        },
+        {
+          "label": "Fe3",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.75734,
+          "lon": -108.18811,
+          "row": 165,
+          "col": 211,
+          "elev_ft": 5934.5,
+          "lrm_m": 79.11
+        },
+        {
+          "label": "Au1",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.6857,
+          "lon": -108.20682,
+          "row": 308,
+          "col": 185,
+          "elev_ft": 5546.7,
+          "lrm_m": -82.71
+        },
+        {
+          "label": "Au2",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.64312,
+          "lon": -108.0067,
+          "row": 393,
+          "col": 463,
+          "elev_ft": 5810.7,
+          "lrm_m": -51.04
+        },
+        {
+          "label": "Au3",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.76836,
+          "lon": -108.2097,
+          "row": 143,
+          "col": 181,
+          "elev_ft": 5366.6,
+          "lrm_m": -48.18
+        }
+      ],
+      "snapshot_file": "FBNM-01_macro_corridor_4panel.png"
+    },
+    {
+      "id": "FBNM-02_glade_run_north_hills",
+      "cl_id": "FBNM-02",
+      "title": "Farmington North Hills & Glade Run Ironstone Badlands",
+      "subtitle": "BLM Sandstone Hills North of Farmington \u2014 Hematite Concretion Ledges & Arroyo Traps",
+      "target_metals": "Fe (Hematite/Magnetite Concretions & Heavy-Mineral Sandstone) + Wash-Out Black Sand",
+      "geology": "Nacimiento & Ojo Alamo Sandstone iron-oxide cemented caprock benches & incised arroyo gravel lags",
+      "land_status": "Primarily BLM Public Land (Glade Run Recreation Area \u2014 check active claims via BLM MLRS)",
+      "center": [
+        36.792,
+        -108.165
+      ],
+      "bbox": [
+        -108.205,
+        36.762,
+        -108.125,
+        36.822
+      ],
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.1908,
+        "null_cone_margin": 0.9917,
+        "config_index_of_1820": 277,
+        "nicole_gate": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='04e2db4068aae7689824e4e12b3295370bbb78bcb78e6eabd96dd6f6f797a563', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='92dc1cef181f25dd30b3c54e104326a32800ffcca6b2941c6bb4c31051cc9f51', publication_permitted=True), classifier_latency_ms=0.043729000026360154, gate_latency_ms=0.02709600084926933, total_latency_ms=0.08829600119497627, dual_sha3_512_seal='58102ea1a9d64d0302392b017695a6fd3a8d8b55842eb866a4d3a696a6db345c850a50c2a49f16ed8bffa6bcf59385c7a69a1cdbee6479ecd20d036b91a8ff6d', pqc_signature=None)"
+      },
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 1641.99,
+        "max_elev_m": 1842.09,
+        "relief_m": 200.09
+      },
+      "anomalies": [
+        {
+          "label": "Fe1",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.78119,
+          "lon": -108.17771,
+          "row": 353,
+          "col": 218,
+          "elev_ft": 5961.8,
+          "lrm_m": 44.98
+        },
+        {
+          "label": "Fe2",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.77899,
+          "lon": -108.18835,
+          "row": 372,
+          "col": 133,
+          "elev_ft": 5934.2,
+          "lrm_m": 41.89
+        },
+        {
+          "label": "Fe3",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.81067,
+          "lon": -108.13101,
+          "row": 98,
+          "col": 591,
+          "elev_ft": 6042.8,
+          "lrm_m": 30.41
+        },
+        {
+          "label": "Au1",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.79379,
+          "lon": -108.20012,
+          "row": 244,
+          "col": 39,
+          "elev_ft": 5598.5,
+          "lrm_m": -23.43
+        },
+        {
+          "label": "Au2",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.76697,
+          "lon": -108.18334,
+          "row": 476,
+          "col": 173,
+          "elev_ft": 5584.9,
+          "lrm_m": -19.14
+        },
+        {
+          "label": "Au3",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.80327,
+          "lon": -108.19849,
+          "row": 162,
+          "col": 52,
+          "elev_ft": 5547.9,
+          "lrm_m": -17.92
+        }
+      ],
+      "snapshot_file": "FBNM-02_glade_run_north_hills_4panel.png"
+    },
+    {
+      "id": "FBNM-03_bloomfield_kutz_hills",
+      "cl_id": "FBNM-03",
+      "title": "Bloomfield Hills, Salmon Bench & Upper Kutz Canyon",
+      "subtitle": "Perched Pleistocene River Gravel Terraces (Au/Black Sand) + Kutz Ironstone Badlands (Fe)",
+      "target_metals": "Fine Placer Au + Magnetite Black Sand (Terrace Gravels) & Fe Concretions (Kutz Hills)",
+      "geology": "Perched Quaternary San Juan River gravel terraces overlying Nacimiento/Ojo Alamo ironstone badlands",
+      "land_status": "Mixed BLM Public Land (Kutz Canyon) & private river bottomland (stay on verified BLM tracts)",
+      "center": [
+        36.682,
+        -107.982
+      ],
+      "bbox": [
+        -108.028,
+        36.648,
+        -107.936,
+        36.716
+      ],
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.6755,
+        "null_cone_margin": 0.9961,
+        "config_index_of_1820": 30,
+        "nicole_gate": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='157e7c42ee6e918df001634f5ce2e60fed3759ee816d7a957f1dabdfcbede751', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='29c3705f2f4eb38eb4ffcde4a06ff5201eebdf0588867f9f39b02aeadfaa1374', publication_permitted=True), classifier_latency_ms=0.04419799370225519, gate_latency_ms=0.026255002012476325, total_latency_ms=0.08960999548435211, dual_sha3_512_seal='ea74e92385fd1d114abb0d81b3c9839f8b8ddc5581c93f2664e286549928eed0e23ff4ffec68822b1245c26893e7b2495a9bbf036ebca024bdd8b54e083582d8', pqc_signature=None)"
+      },
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 1639.57,
+        "max_elev_m": 1827.02,
+        "relief_m": 187.45
+      },
+      "anomalies": [
+        {
+          "label": "Fe1",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.70801,
+          "lon": -108.01317,
+          "row": 61,
+          "col": 103,
+          "elev_ft": 5639.8,
+          "lrm_m": 36.91
+        },
+        {
+          "label": "Fe2",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.70748,
+          "lon": -108.02339,
+          "row": 65,
+          "col": 32,
+          "elev_ft": 5646.7,
+          "lrm_m": 33.34
+        },
+        {
+          "label": "Fe3",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.6822,
+          "lon": -108.00914,
+          "row": 258,
+          "col": 131,
+          "elev_ft": 5603.5,
+          "lrm_m": 30.42
+        },
+        {
+          "label": "Au1",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.65259,
+          "lon": -107.96249,
+          "row": 484,
+          "col": 455,
+          "elev_ft": 5665.8,
+          "lrm_m": -26.16
+        },
+        {
+          "label": "Au2",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.65573,
+          "lon": -107.97559,
+          "row": 460,
+          "col": 364,
+          "elev_ft": 5593.7,
+          "lrm_m": -21.66
+        },
+        {
+          "label": "Au3",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.66438,
+          "lon": -107.97113,
+          "row": 394,
+          "col": 395,
+          "elev_ft": 5598.8,
+          "lrm_m": -17.16
+        }
+      ],
+      "snapshot_file": "FBNM-03_bloomfield_kutz_hills_4panel.png"
+    },
+    {
+      "id": "FBNM-04_angel_peak_ironstone",
+      "cl_id": "FBNM-04",
+      "title": "Angel Peak Badlands & Nacimiento Iron-Oxide Escarpment",
+      "subtitle": "South of Bloomfield, NM \u2014 Exposed Iron-Cemented Caprock Mesas & Steep Alluvial Fans",
+      "target_metals": "Fe (Hematite/Limonite/Magnetite Ironstone Benches & Ferruginous Sandstone)",
+      "geology": "High-relief Paleocene Nacimiento & Ojo Alamo badlands with prominent dark iron-oxide caprock horizons",
+      "land_status": "BLM Angel Peak Scenic Area (non-motorized/visual rockhounding rules apply; no mechanized digging)",
+      "center": [
+        36.565,
+        -107.885
+      ],
+      "bbox": [
+        -107.93,
+        36.535,
+        -107.84,
+        36.595
+      ],
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.9701,
+        "null_cone_margin": 0.9861,
+        "config_index_of_1820": 277,
+        "nicole_gate": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='5e9aeff00c6c37923ecfdf7cf2411325d0419a2386afede784d9d0d950fb56fc', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='76cff1460ca55a2c8629194445b4af4ff7327be3e0b1bfc048406e936c6d3777', publication_permitted=True), classifier_latency_ms=0.043262989493086934, gate_latency_ms=0.032494994229637086, total_latency_ms=0.09473200771026313, dual_sha3_512_seal='d62d43f5fdb246635671753fc35d82327314bd8096ee32e3b7af824decade5a026693905835a777333cf8e322793647eaa9e9a5464f38ca41644364f5dc27f53', pqc_signature=None)"
+      },
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 1786.56,
+        "max_elev_m": 2107.45,
+        "relief_m": 320.89
+      },
+      "anomalies": [
+        {
+          "label": "Fe1",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.56263,
+          "lon": -107.86704,
+          "row": 280,
+          "col": 447,
+          "elev_ft": 6914.2,
+          "lrm_m": 112.04
+        },
+        {
+          "label": "Fe2",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.56101,
+          "lon": -107.85648,
+          "row": 294,
+          "col": 522,
+          "elev_ft": 6508.0,
+          "lrm_m": 70.14
+        },
+        {
+          "label": "Fe3",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.53893,
+          "lon": -107.90549,
+          "row": 485,
+          "col": 174,
+          "elev_ft": 6445.1,
+          "lrm_m": 68.18
+        },
+        {
+          "label": "Au1",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.54205,
+          "lon": -107.88577,
+          "row": 458,
+          "col": 314,
+          "elev_ft": 6265.0,
+          "lrm_m": -55.81
+        },
+        {
+          "label": "Au2",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.56101,
+          "lon": -107.8669,
+          "row": 294,
+          "col": 448,
+          "elev_ft": 6309.8,
+          "lrm_m": -54.55
+        },
+        {
+          "label": "Au3",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.54829,
+          "lon": -107.8662,
+          "row": 404,
+          "col": 453,
+          "elev_ft": 6328.3,
+          "lrm_m": -52.41
+        }
+      ],
+      "snapshot_file": "FBNM-04_angel_peak_ironstone_4panel.png"
+    },
+    {
+      "id": "FBNM-05_animas_sanjuan_confluence",
+      "cl_id": "FBNM-05",
+      "title": "Animas\u2013San Juan\u2013La Plata Confluence & Perched Gravel Bluffs",
+      "subtitle": "Farmington, NM \u2014 Primary San Juan Mtns Placer Gold & Magnetite Black-Sand Drop Zone",
+      "target_metals": "Fine Placer Au (from Silverton/La Plata Mtns, CO) + Heavy Magnetite Black Sand (Fe)",
+      "geology": "Triple-river fluvial convergence depositing San Juan Mountain igneous cobbles, magnetite & trace flour gold",
+      "land_status": "Municipal river parks & private parcels (panning/prospecting only where legally permitted)",
+      "center": [
+        36.718,
+        -108.228
+      ],
+      "bbox": [
+        -108.268,
+        36.692,
+        -108.188,
+        36.744
+      ],
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.6946,
+        "null_cone_margin": 0.997,
+        "config_index_of_1820": 533,
+        "nicole_gate": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='5fd16e3ce6d7ccaae7fba5041e35f5f18b4f4e425b588743e19a00ede2da26e9', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='993d8e487829e27e62ac538d5aa78a35c18f53628c5632c4b6126d2d24bd70d5', publication_permitted=True), classifier_latency_ms=0.044706990593113005, gate_latency_ms=0.024939989089034498, total_latency_ms=0.08653700933791697, dual_sha3_512_seal='2b8173ca4cb7c570f9ddb766e0c05a8d228ed24d0e3fddc690b9429d9862e296e921f4c5aa3b5789d2a02464e6f78e8139fbadc67602469aa24edb5f5bc5bb84', pqc_signature=None)"
+      },
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 1583.61,
+        "max_elev_m": 1802.52,
+        "relief_m": 218.91
+      },
+      "anomalies": [
+        {
+          "label": "Fe1",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.70533,
+          "lon": -108.20352,
+          "row": 386,
+          "col": 515,
+          "elev_ft": 5699.3,
+          "lrm_m": 77.35
+        },
+        {
+          "label": "Fe2",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.70022,
+          "lon": -108.19263,
+          "row": 437,
+          "col": 602,
+          "elev_ft": 5657.8,
+          "lrm_m": 60.94
+        },
+        {
+          "label": "Fe3",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.70913,
+          "lon": -108.21404,
+          "row": 348,
+          "col": 431,
+          "elev_ft": 5661.0,
+          "lrm_m": 60.25
+        },
+        {
+          "label": "Au1",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.69941,
+          "lon": -108.20903,
+          "row": 445,
+          "col": 471,
+          "elev_ft": 5408.8,
+          "lrm_m": -61.89
+        },
+        {
+          "label": "Au2",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.70713,
+          "lon": -108.21917,
+          "row": 368,
+          "col": 390,
+          "elev_ft": 5353.8,
+          "lrm_m": -54.84
+        },
+        {
+          "label": "Au3",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.69521,
+          "lon": -108.24221,
+          "row": 487,
+          "col": 206,
+          "elev_ft": 5605.8,
+          "lrm_m": -48.04
+        }
+      ],
+      "snapshot_file": "FBNM-05_animas_sanjuan_confluence_4panel.png"
+    },
+    {
+      "id": "FBNM-06_hogback_heavy_mineral_ridge",
+      "cl_id": "FBNM-06",
+      "title": "The Hogback Monocline \u2014 Cretaceous Iron-Titanium Beach-Placer Ridge",
+      "subtitle": "West of Farmington, NM \u2014 Gallup / Point Lookout / Pictured Cliffs Heavy-Mineral Sandstone",
+      "target_metals": "Fe\u2013Ti\u2013Zr\u2013REE (Magnetite, Hematite, Ilmenite, Rutile, Zircon) + Trace Au",
+      "geology": "Steeply dipping Late Cretaceous marine beach-placer sandstones (NMBGMR/USGS documented Fe-Ti-REE black sands)",
+      "land_status": "CRITICAL: Overlaps Navajo Nation Tribal Lands \u2014 NO prospecting without tribal permit (remote-sensing study only)",
+      "center": [
+        36.755,
+        -108.475
+      ],
+      "bbox": [
+        -108.525,
+        36.72,
+        -108.425,
+        36.79
+      ],
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.9211,
+        "null_cone_margin": 0.9845,
+        "config_index_of_1820": 277,
+        "nicole_gate": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f17d86eaae05c904edb48aecd8de43d0287840b427f7a300468218a84a977fee', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0300ea95e0fcd9dd3657c40cdcce2b15ada1c39f7cdba2af491f6c044bf9ef9d', publication_permitted=True), classifier_latency_ms=0.04684799932874739, gate_latency_ms=0.027161004254594445, total_latency_ms=0.08955001248978078, dual_sha3_512_seal='63d89608afc06f5db2c9becee23a9ff0fa49cf290d67097a004b14ea78d592e67cf372782429fb4ea3aecf498a3b92778c58b273eb4f158abdfdefc69250dc69', pqc_signature=None)"
+      },
+      "dem_source": "USGS 3DEP Bare-Earth LiDAR",
+      "stats": {
+        "min_elev_m": 1525.24,
+        "max_elev_m": 1715.96,
+        "relief_m": 190.72
+      },
+      "anomalies": [
+        {
+          "label": "Fe1",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.73834,
+          "lon": -108.45098,
+          "row": 383,
+          "col": 473,
+          "elev_ft": 5428.1,
+          "lrm_m": 49.19
+        },
+        {
+          "label": "Fe2",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.78541,
+          "lon": -108.51999,
+          "row": 34,
+          "col": 32,
+          "elev_ft": 5602.0,
+          "lrm_m": 41.92
+        },
+        {
+          "label": "Fe3",
+          "polarity": "HIGH",
+          "kind": "Fe CAPROCK/BENCH",
+          "lat": 36.76046,
+          "lon": -108.44722,
+          "row": 219,
+          "col": 497,
+          "elev_ft": 5314.0,
+          "lrm_m": 35.27
+        },
+        {
+          "label": "Au1",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.73511,
+          "lon": -108.43736,
+          "row": 407,
+          "col": 560,
+          "elev_ft": 5146.6,
+          "lrm_m": -37.81
+        },
+        {
+          "label": "Au2",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.74037,
+          "lon": -108.45411,
+          "row": 368,
+          "col": 453,
+          "elev_ft": 5099.1,
+          "lrm_m": -28.6
+        },
+        {
+          "label": "Au3",
+          "polarity": "LOW",
+          "kind": "Au/Fe WASH TRAP",
+          "lat": 36.74536,
+          "lon": -108.46459,
+          "row": 331,
+          "col": 386,
+          "elev_ft": 5051.6,
+          "lrm_m": -23.12
+        }
+      ],
+      "snapshot_file": "FBNM-06_hogback_heavy_mineral_ridge_4panel.png"
+    }
+  ],
+  "master_sha256": "c8963744b4f242fc48c61dd84233983c63ce6e564687458a98850f192d123ff6"
+}

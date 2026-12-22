@@ -1,0 +1,153 @@
+{
+  "taxonomy_version": "0.1.0",
+  "project_id": "DPA-001",
+  "research_owner": "Nicole Bess",
+  "status": "Provisional Structural Archetypes (Sprint 1)",
+  "description": "Initial 16 structural archetypes capturing recurring contradiction mechanisms across logic, mathematics, physics, decision theory, and metaphysics.",
+  "archetypes": [
+    {
+      "archetype_id": "ARCH-01",
+      "name": "Self-Referential Invalidation",
+      "domain": "Logic / Semantics",
+      "mechanism": "A syntactic sentence or truth-evaluable assertion directly or diagonally asserts its own untruth or invalidity, generating cyclic truth-value negation.",
+      "canonical_examples": ["Liar Paradox", "Curry's Paradox", "Yablo's Paradox", "Berry's Paradox"],
+      "formal_predicate": "phi <-> ~T(code(phi))",
+      "conflict_signature": "diagonalization_cyclic_negation"
+    },
+    {
+      "archetype_id": "ARCH-02",
+      "name": "Impredicative Specification / Unrestricted Comprehension",
+      "domain": "Mathematical Foundations / Set Theory",
+      "mechanism": "Defining a collection by referencing the totality of collections to which it belongs, permitting members defined by self-referential non-membership.",
+      "canonical_examples": ["Russell's Paradox", "Burali-Forti Paradox", "Cantor's Paradox"],
+      "formal_predicate": "R = {x | x not in x} -> (R in R <-> R not in R)",
+      "conflict_signature": "unrestricted_comprehension_antinomy"
+    },
+    {
+      "archetype_id": "ARCH-03",
+      "name": "Infinitary Granularity & Convergence / Supertasks",
+      "domain": "Applied Mathematics / Physics",
+      "mechanism": "Modeling a continuous physical traversal as a countable or uncountable infinity of discrete sequential sub-actions, challenging physical completion.",
+      "canonical_examples": ["Zeno's Achilles and the Tortoise", "Dichotomy Paradox", "Thomson's Lamp"],
+      "formal_predicate": "Sum_{n=1}^inf (1/2)^n = 1 vs card({step_n}) = aleph_0",
+      "conflict_signature": "infinite_series_kinematic_limit"
+    },
+    {
+      "archetype_id": "ARCH-04",
+      "name": "Soritical Boundary Tolerance / Vagueness",
+      "domain": "Philosophical Logic / Epistemology",
+      "mechanism": "Repeated application of an apparently valid inductive step across imperceptible differences, eroding boundary truth values from true to false.",
+      "canonical_examples": ["Sorites Paradox", "Wang's Paradox", "Ship of Theseus (Mereological Sorites)"],
+      "formal_predicate": "P(a_0) & (forall i: P(a_i) -> P(a_{i+1})) -> P(a_N) where ~P(a_N)",
+      "conflict_signature": "inductive_tolerance_erosion"
+    },
+    {
+      "archetype_id": "ARCH-05",
+      "name": "Diachronic Mereological Identity / Reconstitution",
+      "domain": "Metaphysics / Ontology",
+      "mechanism": "Conflict between spatial-temporal spatiotemporal continuity and compositional identity under component replacement or reassembly.",
+      "canonical_examples": ["Ship of Theseus", "Grandfather's Axe", "Statue and Clay (Lump)"],
+      "formal_predicate": "Id(Obj(t_0), Obj(t_n)) under delta(Parts) = 100% vs Id(Obj(t_0), Reassembled(t_n))",
+      "conflict_signature": "mereological_continuity_fork"
+    },
+    {
+      "archetype_id": "ARCH-06",
+      "name": "Closed Timelike Curve / Causal Retro-Consistency",
+      "domain": "Relativistic Physics / Metaphysics",
+      "mechanism": "A causal chain propagates into its own past light cone, creating either self-negating histories or uncaused ontological informational loops.",
+      "canonical_examples": ["Grandfather Paradox", "Bootstrap Paradox", "Polchinski's Paradox"],
+      "formal_predicate": "Event(t_past) <= CausallyDerivedFrom(Event(t_future)) & Event(t_future) -> ~Event(t_past)",
+      "conflict_signature": "retrocausal_consistency_violation"
+    },
+    {
+      "archetype_id": "ARCH-07",
+      "name": "Information-Entropy Observer Coupling",
+      "domain": "Statistical Mechanics / Thermodynamics",
+      "mechanism": "An intelligent or microscopic agent apparently violates the Second Law of Thermodynamics by sorting molecules until information erasure energy cost is accounted for.",
+      "canonical_examples": ["Maxwell's Demon", "Szilard Engine", "Loschmidt's Paradox"],
+      "formal_predicate": "Delta S_system < 0 without work -> Delta S_total = Delta S_sys + k ln 2 >= 0",
+      "conflict_signature": "thermodynamic_information_conservation"
+    },
+    {
+      "archetype_id": "ARCH-08",
+      "name": "Epistemic Conditioning / Information Asymmetry",
+      "domain": "Probability / Decision Theory",
+      "mechanism": "Revealed information alters probability distributions in ways that violate intuitive symmetry priors due to non-random host selection protocols.",
+      "canonical_examples": ["Monty Hall Problem", "Bertrand's Box Paradox", "Three Prisoners Paradox"],
+      "formal_predicate": "P(Win | Switch) = 2/3 != P(Win | Stay) = 1/3 under conditional host protocol",
+      "conflict_signature": "asymmetric_conditioning_divergence"
+    },
+    {
+      "archetype_id": "ARCH-09",
+      "name": "Strategic Non-Zero-Sum Defection / Payoff Inversion",
+      "domain": "Game Theory / Economics",
+      "mechanism": "Dominant individual strategies strictly produce a Pareto-suboptimal outcome compared to coordinated non-dominant choices.",
+      "canonical_examples": ["Prisoner's Dilemma", "Tragedy of the Commons", "Braess's Paradox"],
+      "formal_predicate": "Dominant(D_i) forall i, but Utility(D_1...D_n) < Utility(C_1...C_n)",
+      "conflict_signature": "nash_pareto_suboptimality"
+    },
+    {
+      "archetype_id": "ARCH-10",
+      "name": "Non-Measurable Decomposition / Free-Group Action",
+      "domain": "Measure Theory / Set-Theoretic Geometry",
+      "mechanism": "Decomposing a bounded geometric solid into a finite number of disjoint non-Lebesgue measurable subsets and reconstituting them via isometries into multiple copies.",
+      "canonical_examples": ["Banach-Tarski Paradox", "Hausdorff Paradox", "Vitali Set"],
+      "formal_predicate": "Ball_3 = cup_{i=1}^k S_i, S_i non-measurable -> Ball_3 + Ball_3 via SO(3) rotations",
+      "conflict_signature": "axiom_of_choice_measure_duplication"
+    },
+    {
+      "archetype_id": "ARCH-11",
+      "name": "Predictive Decision Invariance / Evidential vs Causal Decision",
+      "domain": "Decision Theory / Epistemology",
+      "mechanism": "Conflict between causal dominance (taking both boxes because one's choice cannot physically cause the predictor's contents) and evidential expected utility.",
+      "canonical_examples": ["Newcomb's Paradox", "Kavka's Toxin Puzzle", "Sleeping Beauty Problem"],
+      "formal_predicate": "E(U | 1-Box) > E(U | 2-Box) vs CausalDominance(2-Box) > CausalDominance(1-Box)",
+      "conflict_signature": "causal_evidential_decision_split"
+    },
+    {
+      "archetype_id": "ARCH-12",
+      "name": "Epistemic Horizon / Observation Selection Effects",
+      "domain": "Astrophysics / Cosmology / Epistemology",
+      "mechanism": "Discrepancy between high a priori probability of physical occurrence and absence of observed empirical evidence, modulated by observation selection filters.",
+      "canonical_examples": ["Fermi Paradox", "Olbers' Paradox", "Doomsday Argument"],
+      "formal_predicate": "P(TechnologicalCivilization) >> 0 in V_cosmic vs Observed(Civilization) = {Earth}",
+      "conflict_signature": "observation_selection_empirical_void"
+    },
+    {
+      "archetype_id": "ARCH-13",
+      "name": "Quantum Superposition & State Vector Reduction",
+      "domain": "Quantum Foundations",
+      "mechanism": "Linear unitary Schrödinger evolution produces macroscopic entanglement with distinct states, creating tension with definite classical measurement outcomes.",
+      "canonical_examples": ["Schrödinger's Cat", "EPR Paradox", "Wigner's Friend"],
+      "formal_predicate": "|Psi> = 1/sqrt(2) (|Dead> + |Alive>) -> Incompatible with classical definiteness",
+      "conflict_signature": "macroscopic_superposition_measurement"
+    },
+    {
+      "archetype_id": "ARCH-14",
+      "name": "Epistemic Backward Induction / Surprise Invalidation",
+      "domain": "Epistemic Logic / Metatheory",
+      "mechanism": "Backward induction from a bounded time horizon inductively eliminates the possibility of an event being a surprise, generating self-defeating knowledge states.",
+      "canonical_examples": ["Unexpected Hanging Paradox", "Surprise Examination", "Bottle Imp Paradox"],
+      "formal_predicate": "K_announcement(Surprise(t)) & K(t <= T) -> Inductive collapse of K(Surprise)",
+      "conflict_signature": "backward_induction_epistemic_collapse"
+    },
+    {
+      "archetype_id": "ARCH-15",
+      "name": "Intensional Identity Substitution / Sense vs Reference",
+      "domain": "Philosophical Logic / Philosophy of Language",
+      "mechanism": "Substitution of coreferential terms fails within epistemic, doxastic, or modal contexts without preserving truth value.",
+      "canonical_examples": ["The Hooded Man", "Frege's Morning Star / Evening Star", "Quine's Modal Paradox"],
+      "formal_predicate": "a = b & Believes(x, F(a)) does not imply Believes(x, F(b))",
+      "conflict_signature": "intensional_opacity_substitution_failure"
+    },
+    {
+      "archetype_id": "ARCH-16",
+      "name": "Incommensurate Social Choice / Preference Aggregation",
+      "domain": "Social Choice / Applied Combinatorics",
+      "mechanism": "Aggregating individual rational transitive preferences through any non-dictatorial ordinal voting rule inevitably produces intransitive cycles or violations of independence of irrelevant alternatives.",
+      "canonical_examples": ["Condorcet Paradox", "Arrow's Impossibility Theorem", "Simpson's Paradox"],
+      "formal_predicate": "A > B, B > C, C > A in pairwise majority under rational voters",
+      "conflict_signature": "intransitive_aggregation_cycle"
+    }
+  ]
+}

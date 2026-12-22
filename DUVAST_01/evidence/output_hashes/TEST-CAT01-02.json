@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT01-02",
+  "sha256": "f0ec6bc39d352a2405062db262f6c4c308b8f2ca41e226521556ef888b83da77",
+  "payload": {
+    "anti_commutativity_verified": true
+  }
+}

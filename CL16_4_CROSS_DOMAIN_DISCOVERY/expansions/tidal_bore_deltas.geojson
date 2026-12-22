@@ -1,0 +1,174 @@
+{
+  "type": "FeatureCollection",
+  "name": "DISC-GEOG-d1a9eb33_Tidal_Bore_Deltas_vs_Controls",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.72,
+          30.32
+        ]
+      },
+      "properties": {
+        "id": "DELTA-01",
+        "name": "Qiantang Estuary / Hangzhou Bay (China)",
+        "group": "tidal_bore_delta",
+        "lat": 30.32,
+        "lon": 120.72,
+        "mean_tidal_range_m": 5.5,
+        "bore_height_m": 3.5,
+        "nearby_relief_m": 650.0,
+        "mean_rel_humidity_pct": 79.0,
+        "diurnal_temp_swing_c": 7.8,
+        "annual_precip_mm": 1450.0,
+        "passive_condensation_index": 0.8506,
+        "estuarine_nutrient_flux_index": 0.7679,
+        "watershed_resilience_score": 0.7675,
+        "latitude_only_baseline": 0.5647,
+        "delta_over_latitude_baseline": 0.2028
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3,
+          30.59
+        ]
+      },
+      "properties": {
+        "id": "CTRL-01",
+        "name": "Wuhan Inland Basin (Latitude Control ~30.5N)",
+        "group": "latitude_control",
+        "lat": 30.59,
+        "lon": 114.3,
+        "mean_tidal_range_m": 0.0,
+        "bore_height_m": 0.0,
+        "nearby_relief_m": 120.0,
+        "mean_rel_humidity_pct": 75.0,
+        "diurnal_temp_swing_c": 8.2,
+        "annual_precip_mm": 1260.0,
+        "passive_condensation_index": 0.7526,
+        "estuarine_nutrient_flux_index": 0.0,
+        "watershed_resilience_score": 0.4395,
+        "latitude_only_baseline": 0.5631,
+        "delta_over_latitude_baseline": -0.1236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.1,
+          0.03
+        ]
+      },
+      "properties": {
+        "id": "DELTA-02",
+        "name": "Amazon River Mouth / Pororoca Delta (Brazil)",
+        "group": "tidal_bore_delta",
+        "lat": 0.03,
+        "lon": -50.1,
+        "mean_tidal_range_m": 4.8,
+        "bore_height_m": 4.0,
+        "nearby_relief_m": 250.0,
+        "mean_rel_humidity_pct": 85.0,
+        "diurnal_temp_swing_c": 7.2,
+        "annual_precip_mm": 2500.0,
+        "passive_condensation_index": 0.8158,
+        "estuarine_nutrient_flux_index": 0.7714,
+        "watershed_resilience_score": 0.8371,
+        "latitude_only_baseline": 0.7498,
+        "delta_over_latitude_baseline": 0.0873
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.02,
+          -3.11
+        ]
+      },
+      "properties": {
+        "id": "CTRL-02",
+        "name": "Manaus Central Amazonia (Latitude Control ~3.1S)",
+        "group": "latitude_control",
+        "lat": -3.11,
+        "lon": -60.02,
+        "mean_tidal_range_m": 0.0,
+        "bore_height_m": 0.0,
+        "nearby_relief_m": 92.0,
+        "mean_rel_humidity_pct": 81.0,
+        "diurnal_temp_swing_c": 8.5,
+        "annual_precip_mm": 2280.0,
+        "passive_condensation_index": 0.7718,
+        "estuarine_nutrient_flux_index": 0.0,
+        "watershed_resilience_score": 0.5297,
+        "latitude_only_baseline": 0.731,
+        "delta_over_latitude_baseline": -0.2013
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.62,
+          45.88
+        ]
+      },
+      "properties": {
+        "id": "DELTA-03",
+        "name": "Petitcodiac / Bay of Fundy Estuary (Canada)",
+        "group": "tidal_bore_delta",
+        "lat": 45.88,
+        "lon": -64.62,
+        "mean_tidal_range_m": 11.7,
+        "bore_height_m": 1.5,
+        "nearby_relief_m": 380.0,
+        "mean_rel_humidity_pct": 82.0,
+        "diurnal_temp_swing_c": 9.4,
+        "annual_precip_mm": 1180.0,
+        "passive_condensation_index": 0.8681,
+        "estuarine_nutrient_flux_index": 0.9964,
+        "watershed_resilience_score": 0.8338,
+        "latitude_only_baseline": 0.4696,
+        "delta_over_latitude_baseline": 0.3642
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.69,
+          45.42
+        ]
+      },
+      "properties": {
+        "id": "CTRL-03",
+        "name": "Ottawa Valley Inland (Latitude Control ~45.4N)",
+        "group": "latitude_control",
+        "lat": 45.42,
+        "lon": -75.69,
+        "mean_tidal_range_m": 0.0,
+        "bore_height_m": 0.0,
+        "nearby_relief_m": 140.0,
+        "mean_rel_humidity_pct": 70.0,
+        "diurnal_temp_swing_c": 10.1,
+        "annual_precip_mm": 920.0,
+        "passive_condensation_index": 0.7741,
+        "estuarine_nutrient_flux_index": 0.0,
+        "watershed_resilience_score": 0.4219,
+        "latitude_only_baseline": 0.4724,
+        "delta_over_latitude_baseline": -0.0505
+      }
+    }
+  ]
+}

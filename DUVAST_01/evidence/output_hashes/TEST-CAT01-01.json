@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT01-01",
+  "sha256": "2a1504adeed4262a399f43824180dd0b47cc4e1a26eadd5c12b3a44b9e83a413",
+  "payload": {
+    "all_squared_to_one": true
+  }
+}

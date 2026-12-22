@@ -1,0 +1,338 @@
+{
+  "code": "DAXDA-SEN",
+  "title": "Open-System Biological Senescence & Partial Reprogramming Audit",
+  "engine": "DAXDA Cl(16,4) Open-System Biological Senescence & Partial Reprogramming Audit (DAXDA-SEN)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "source_workspace_file": "docs/epistemic_horizon_cl16_4/Q06_BIOLOGICAL_SENESCENCE_OPEN_THERMODYNAMICS.md",
+  "nicole_gate": "ACTIVE",
+  "epistemic_status": "COMPUTATIONAL LITERATURE AUDIT. Evidence scores are human-assigned; Q ranks them. Confirmed vs hypothesis status comes from the documented evidence level, not from Q. No new experimental evidence is produced. Not medical advice; not a treatment protocol.",
+  "verdict": "The Q06 Epistemic Horizon report correctly rejected zero-entropy-increase immortality under the Second Law (~0.29 W/K minimum entropy export). Grounded geroscience levers (mTOR inhibition, senolytics, cyclic partial epigenetic reprogramming) have strong preclinical evidence in mice and early human biomarker trials, but none is yet a confirmed human aging-reversal therapy. The V11.1 Longevity Grand Suite file is generic template text with no biological content.",
+  "summary": {
+    "total_evaluated": 6,
+    "strong_band_count": 0,
+    "developing_band_count": 4,
+    "obstructed_count": 2,
+    "all_controls_rejected": true,
+    "confirmed_by_documented_evidence": [
+      "SEN-01"
+    ]
+  },
+  "hypotheses_ranked": [
+    {
+      "hypothesis_id": "SEN-01",
+      "name": "mTOR inhibition (rapamycin) extends mammalian lifespan in multi-site mouse trials",
+      "evidence_level": "CONFIRMED IN MICE (NIA ITP multi-site replication) - human lifespan effect unproven",
+      "rationale": "Most robustly replicated pharmacological lifespan extension in genetically heterogeneous mice; human aging-endpoint RCTs not yet completed.",
+      "is_control": false,
+      "vec16": [
+        0.92,
+        0.92,
+        0.88,
+        0.78,
+        0.72,
+        0.94,
+        0.96,
+        0.55,
+        0.25,
+        0.95,
+        0.8,
+        0.82,
+        0.95,
+        0.98,
+        0.85,
+        0.97
+      ],
+      "obs4": [
+        0.05,
+        0.05,
+        0.15,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          6,
+          9,
+          13,
+          15
+        ],
+        "config_index_of_1820": 1672,
+        "bitmask": 41536
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.924402,
+        "evidence_norm": 12.018521,
+        "obstruction_norm": 0.094119,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 1
+    },
+    {
+      "hypothesis_id": "SEN-04",
+      "name": "Mitophagy enhancement (urolithin A / NAD+ precursors) improves muscle mitochondrial function",
+      "evidence_level": "HYPOTHESIS - human biomarker/endurance trials positive; lifespan impact unproven",
+      "rationale": "Safe oral compounds with measurable human mitochondrial gene/strength signals, modest effect size.",
+      "is_control": false,
+      "vec16": [
+        0.82,
+        0.9,
+        0.85,
+        0.65,
+        0.8,
+        0.88,
+        0.85,
+        0.68,
+        0.25,
+        0.72,
+        0.8,
+        0.92,
+        0.9,
+        0.96,
+        0.85,
+        0.88
+      ],
+      "obs4": [
+        0.1,
+        0.05,
+        0.2,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          11,
+          12,
+          13
+        ],
+        "config_index_of_1820": 809,
+        "bitmask": 14338
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 10.739534,
+        "evidence_norm": 10.919215,
+        "obstruction_norm": 0.179681,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 2
+    },
+    {
+      "hypothesis_id": "SEN-02",
+      "name": "Senolytic clearance (dasatinib + quercetin / BCL-xL inhibitors) reduces senescent cell burden",
+      "evidence_level": "HYPOTHESIS - strong mouse data, small human pilot trials, Phase 2/3 efficacy pending",
+      "rationale": "Clears p16+/SA-beta-gal+ cells and lowers SASP markers in mice and small human cohorts; off-target platelet/tissue toxicity limits some agents.",
+      "is_control": false,
+      "vec16": [
+        0.85,
+        0.85,
+        0.8,
+        0.7,
+        0.65,
+        0.9,
+        0.9,
+        0.45,
+        0.1,
+        0.78,
+        0.78,
+        0.68,
+        0.8,
+        0.96,
+        0.8,
+        0.92
+      ],
+      "obs4": [
+        0.1,
+        0.1,
+        0.3,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          6,
+          13,
+          15
+        ],
+        "config_index_of_1820": 1524,
+        "bitmask": 41056
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 9.57744,
+        "evidence_norm": 9.953915,
+        "obstruction_norm": 0.376475,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 3
+    },
+    {
+      "hypothesis_id": "SEN-03",
+      "name": "Cyclic partial epigenetic reprogramming (OSK) resets methylation age without losing cell identity",
+      "evidence_level": "HYPOTHESIS - promising preclinical mouse/NHP work; teratoma & delivery risks unresolved",
+      "rationale": "Resets epigenetic clock and restores optic nerve regeneration in mice, but systemic delivery and oncogenic/dedifferentiation safety require strict control.",
+      "is_control": false,
+      "vec16": [
+        0.8,
+        0.55,
+        0.55,
+        0.65,
+        0.6,
+        0.88,
+        0.78,
+        0.05,
+        0.0,
+        0.65,
+        0.85,
+        0.4,
+        0.45,
+        0.95,
+        0.55,
+        0.9
+      ],
+      "obs4": [
+        0.25,
+        0.4,
+        0.55,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          10,
+          13,
+          15
+        ],
+        "config_index_of_1820": 1598,
+        "bitmask": 42016
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 5.473057,
+        "evidence_norm": 7.278426,
+        "obstruction_norm": 1.805369,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 4
+    },
+    {
+      "hypothesis_id": "SEN-C2",
+      "name": "V11.1 Longevity Grand Suite ('10x efficiency leap in 90 days') is a biological protocol",
+      "evidence_level": "REJECTED AS EVIDENCE - generic boilerplate template, zero biological mechanisms",
+      "rationale": "Identical boilerplate text to the BCI Grand Suite file ('Unknown Subject Matter Expert', '50 PetaFLOPS').",
+      "is_control": true,
+      "vec16": [
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        0.0
+      ],
+      "obs4": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          13
+        ],
+        "config_index_of_1820": 10,
+        "bitmask": 8199
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.677498,
+        "evidence_norm": 0.012502,
+        "obstruction_norm": 13.69,
+        "regime": "OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 5
+    },
+    {
+      "hypothesis_id": "SEN-C1",
+      "name": "Localized biological immortality without increasing systemic entropy",
+      "evidence_level": "REJECTED - violates Second Law of Thermodynamics (Prigogine entropy export >= 0.29 W/K)",
+      "rationale": "Open living systems maintain low internal entropy strictly by exporting greater entropy as heat and waste.",
+      "is_control": true,
+      "vec16": [
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "obs4": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.6875,
+        "evidence_norm": 0.0025,
+        "obstruction_norm": 13.69,
+        "regime": "OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 6
+    }
+  ],
+  "first_principles_physics": {
+    "prigogine_entropy_export": {
+      "basal_metabolic_power_W": 90.0,
+      "body_temperature_K": 310.15,
+      "min_entropy_export_W_per_K": 0.2902,
+      "second_law_verdict": "dS_systemic/dt > 0 is mandatory; zero-entropy-increase immortality is impossible."
+    },
+    "gompertz_makeham": {
+      "human_alpha_per_yr": 0.085,
+      "mortality_rate_doubling_time_yr": 8.15,
+      "extrinsic_hazard_per_yr": 0.0005,
+      "median_lifespan_if_alpha_zero_yr": 1386.0
+    },
+    "key_finding": "Maintaining low biological entropy is physically allowed only as an open dissipative system exporting >= 0.29 W/K to the environment. Real longevity levers (senolytics, mTOR modulation, cyclic partial reprogramming) have measurable biomarkers but remain preclinical or early-phase in humans."
+  },
+  "literature_to_verify": [
+    "Harrison et al., 'Rapamycin fed late in life extends lifespan in genetically heterogeneous mice', Nature 460, 392-395 (2009) [NIA ITP].",
+    "Ocampo et al., 'In Vivo Amelioration of Age-Associated Hallmarks by Partial Reprogramming', Cell 167(7), 1719-1733 (2016).",
+    "Justice et al., 'Senolytics in idiopathic pulmonary fibrosis: Results from a first-in-human, open-label, pilot study', EBioMedicine 40, 554-563 (2019).",
+    "Prigogine, 'Time, Structure, and Fluctuations', Nobel Lecture (1977)."
+  ],
+  "master_sha256": "aaf2a185f40948eab7cd46705d371f571ef760eb2a1755e3c22ed96dc605ec24"
+}

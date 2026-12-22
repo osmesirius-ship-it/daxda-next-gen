@@ -1,0 +1,107 @@
+{
+  "center": {
+    "lat": 39.8283,
+    "lon": -98.5795,
+    "location": "Near Lebanon, Smith County, Kansas (Geographic Center of Contiguous US)"
+  },
+  "bbox": [
+    -98.5925,
+    39.8193,
+    -98.56649999999999,
+    39.8373
+  ],
+  "usgs_3dep_catalog_note": "Latest USGS 3DEP 1m Bare-Earth LiDAR is KS_Statewide_2018_A18 (published 2020-07-25; prior survey was 2010 ~3.4m). No separate 2022 or 2025 USGS LiDAR flights exist for this coordinate.",
+  "wayback_2022": {
+    "release_id": 13851,
+    "date": "2022-07-21"
+  },
+  "wayback_2025": {
+    "release_id": 49999,
+    "date": "2025-07-31"
+  },
+  "change_2022_to_2025": {
+    "mean_rms_rgb": 4.758,
+    "max_rms_rgb": 46.051,
+    "pct_pixels_gt_18": 0.69
+  },
+  "elevation_m": {
+    "min": 546.83,
+    "max": 590.11,
+    "center": 574.67,
+    "relief": 43.28
+  },
+  "lrm_anomalies": [
+    {
+      "label": "H1",
+      "polarity": "HIGH",
+      "lat": 39.831161,
+      "lon": -98.590954,
+      "elev_m": 575.08,
+      "lrm_m": 3.57,
+      "px": [
+        38,
+        177
+      ]
+    },
+    {
+      "label": "H2",
+      "polarity": "HIGH",
+      "lat": 39.830294,
+      "lon": -98.575574,
+      "elev_m": 568.32,
+      "lrm_m": 2.7,
+      "px": [
+        416,
+        202
+      ]
+    },
+    {
+      "label": "H3",
+      "polarity": "HIGH",
+      "lat": 39.829011,
+      "lon": -98.577649,
+      "elev_m": 571.36,
+      "lrm_m": 2.65,
+      "px": [
+        365,
+        239
+      ]
+    },
+    {
+      "label": "L1",
+      "polarity": "LOW",
+      "lat": 39.82804,
+      "lon": -98.587414,
+      "elev_m": 570.15,
+      "lrm_m": -4.97,
+      "px": [
+        125,
+        267
+      ]
+    },
+    {
+      "label": "L2",
+      "polarity": "LOW",
+      "lat": 39.827693,
+      "lon": -98.581921,
+      "elev_m": 569.75,
+      "lrm_m": -4.97,
+      "px": [
+        260,
+        277
+      ]
+    },
+    {
+      "label": "L3",
+      "polarity": "LOW",
+      "lat": 39.832202,
+      "lon": -98.587821,
+      "elev_m": 569.39,
+      "lrm_m": -4.71,
+      "px": [
+        115,
+        147
+      ]
+    }
+  ]
+}

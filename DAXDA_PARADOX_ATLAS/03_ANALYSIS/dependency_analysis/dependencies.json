@@ -1,0 +1,4967 @@
+{
+  "DPA-LOG-000001": {
+    "paradox_id": "DPA-LOG-000001",
+    "canonical_name": "The Liar Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Principle of Bivalence: Every declarative proposition is either True or False.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Tarskian Semantic Schema: T('P') <-> P for all well-formed propositions.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Unrestricted syntactic self-reference is admissible in declarative natural language.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Classical Modus Ponens",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Law of Excluded Middle: P or ~P",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R3",
+        "label": "Reductio ad Absurdum",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Cyclic truth-predicate negation via semantic diagonalization",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "\\lambda = \\neg T(\\ulcorner \\lambda \\urcorner) \\implies (T(\\ulcorner \\lambda \\urcorner) \\leftrightarrow \\neg T(\\ulcorner \\lambda \\urcorner))"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R3",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000002": {
+    "paradox_id": "DPA-MAT-000002",
+    "canonical_name": "Russell's Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Naive Set Theory (Frege's Basic Law V): Unrestricted Comprehension Axiom: exists y forall x (x in y <-> phi(x)).",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Universal membership predicate applicability.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Classical First-Order Logic with Identity",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Universal Instantiation",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Direct contradiction from unrestricted comprehension over self-membership",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "R = \\{x \\mid x \\notin x\\} \\implies (R \\in R \\leftrightarrow R \\notin R)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHY-000003": {
+    "paradox_id": "DPA-PHY-000003",
+    "canonical_name": "Zeno's Paradox of Achilles and the Tortoise",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Space and time are infinitely divisible continuous manifolds.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Traversing a spatial distance requires completing infinitely many sequential sub-traversals.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "An infinite sequence of discrete acts cannot be completed in finite time.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Kinematic motion: distance = velocity * time",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Archimedean ordering of the real continuum",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Countable supertask vs finite convergent geometric series in Archimedean metric",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "t_{\\mathrm{catch}} = \\sum_{n=0}^{\\infty} \\frac{d_0 (v_T / v_A)^n}{v_A} = \\frac{d_0}{v_A - v_T} < \\infty \\quad \\text{vs.} \\quad \\mathrm{card}(\\{step_n\\}) = \\aleph_0"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHI-000004": {
+    "paradox_id": "DPA-PHI-000004",
+    "canonical_name": "The Sorites Paradox",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Tolerance Principle: For vague predicate H, forall n (H(n) -> H(n+1)) under sufficiently small delta n.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Base premise: H(1) is false.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Boundary premise: H(10^6) is true.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Mathematical Induction / Repeated Modus Ponens across N steps",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Classical Bivalent Semantics",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Inductive propagation over vague boundary eroding bivalent truth assignments",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "H(1) \\land \\forall n \\, (H(n) \\implies H(n+1)) \\vdash H(10^6) \\quad (\\text{where } \\neg H(10^6))"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHI-000005": {
+    "paradox_id": "DPA-PHI-000005",
+    "canonical_name": "The Ship of Theseus",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Mereological replacement preserves identity under gradual continuous modification (Identity by Spatiotemporal Continuity).",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Mereological collection of original parts preserves identity upon reassembly (Identity by Material Composition).",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Transitivity of Identity: If A = B and A = C, then B = C.",
+        "type": "assumption"
+      },
+      {
+        "id": "P4",
+        "label": "Non-duplication principle: One object cannot be identical to two distinct objects at t_1.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Leibniz's Law of the Indiscernibility of Identicals",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Classical Mereology",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Mereological divergence between spatiotemporal continuity and constituent substrate origin",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "S_0 \\xrightarrow{\\text{gradual replace}} S_1 \\land S_0 \\xrightarrow{\\text{reassemble parts}} S_2 \\implies (S_1 = S_0 \\land S_2 = S_0) \\vdash S_1 = S_2 \\quad (\\text{where } S_1 \\neq S_2)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P4",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P4",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHY-000006": {
+    "paradox_id": "DPA-PHY-000006",
+    "canonical_name": "The Grandfather Paradox",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Closed Timelike Curves (CTCs) are physically admissible in general relativity.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Local physical actions in the past are unconstrained by global future history (Local Autonomy).",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "History is a unique single-sheeted spacetime manifold.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Einstein Field Equations: G_{mu nu} + Lambda g_{mu nu} = 8 pi T_{mu nu}",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Principle of Local Causal Independence",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Retrocausal cyclic negation over closed timelike curve",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "\\mathrm{Kill}(t_0) \\implies \\neg \\mathrm{Born}(t_1) \\implies \\neg \\mathrm{Travel}(t_2) \\implies \\neg \\mathrm{Kill}(t_0) \\implies \\mathrm{Born}(t_1) \\implies \\dots"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHY-000007": {
+    "paradox_id": "DPA-PHY-000007",
+    "canonical_name": "Maxwell's Demon",
+    "consistency_regime": "PHYSICAL_OR_HORIZON_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Molecules in gas possess Maxwell-Boltzmann velocity distribution.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "A microscopic entity can observe molecule velocities and operate a frictionless shutter with negligible direct energy transfer.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Second Law of Thermodynamics: Isolated system entropy delta S >= 0.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Classical Hamiltonian Dynamics",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Clausius inequality dS >= dQ/T",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Apparent microscopic thermodynamic entropy reduction without macroscopic work expenditure",
+        "type": "physical_or_horizon_tension",
+        "formal_expression": "\\Delta S_{\\mathrm{gas}} = -k_B N \\ln 2 < 0 \\quad (\\text{with work } W = 0) \\quad \\text{vs.} \\quad \\Delta S_{\\mathrm{total}} = \\Delta S_{\\mathrm{gas}} + \\Delta S_{\\mathrm{demon}} \\ge 0"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PRB-000008": {
+    "paradox_id": "DPA-PRB-000008",
+    "canonical_name": "The Monty Hall Problem",
+    "consistency_regime": "PROBABILISTIC_CONDITIONING",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Car placed behind one of 3 doors with uniform probability 1/3.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Player selects door 1 without opening it.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Host MUST open an unchosen door revealing a goat.",
+        "type": "assumption"
+      },
+      {
+        "id": "P4",
+        "label": "Host MUST choose uniformly at random among remaining goat doors if player chose car.",
+        "type": "assumption"
+      },
+      {
+        "id": "P5",
+        "label": "Host always offers option to switch.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Kolmogorov Axioms of Probability",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Bayes' Theorem: P(A|B) = P(B|A)P(A)/P(B)",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Cognitive symmetry heuristic (1/2 vs 1/2) in violation of asymmetric conditioning protocol",
+        "type": "probabilistic_conditioning",
+        "formal_expression": "P(C_1 \\mid O_3) = \\frac{P(O_3 \\mid C_1) P(C_1)}{P(O_3)} = \\frac{(1/2)(1/3)}{1/2} = \\frac{1}{3}, \\quad P(C_2 \\mid O_3) = \\frac{1 \\cdot (1/3)}{1/2} = \\frac{2}{3}"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P4",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P5",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P4",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P5",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-DEC-000009": {
+    "paradox_id": "DPA-DEC-000009",
+    "canonical_name": "The Prisoner's Dilemma",
+    "consistency_regime": "STRATEGIC_EQUILIBRIUM_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Rational agents maximize individual expected utility.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Simultaneous, non-cooperative play with no binding commitment contracts.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Strict dominance: Utility(Defect | Opponent Cooperates) > Utility(Cooperate | Opponent Cooperates) and Utility(Defect | Opponent Defects) > Utility(Cooperate | Opponent Defects).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Nash Equilibrium Concept",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Strict Dominance Principle",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Strict individual rational dominance guarantees Pareto-suboptimal collective outcome",
+        "type": "strategic_equilibrium_tension",
+        "formal_expression": "u_i(D, s_{-i}) > u_i(C, s_{-i}) \\, \\forall s_{-i} \\implies \\text{Nash eq} = (D, D), \\quad \\text{yet } u_i(C, C) > u_i(D, D)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000010": {
+    "paradox_id": "DPA-MAT-000010",
+    "canonical_name": "The Banach–Tarski Paradox",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Zermelo-Fraenkel Set Theory with Axiom of Choice (ZFC).",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Euclidean Metric Space R^3.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Rigid motions / Isometries group SO(3) containing free non-abelian subgroup of rank 2.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Group action of SO(3)",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Finite partition and translation/rotation invariance of metric",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Decomposition into non-measurable point-sets yielding volume duplication under rigid rotations",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "B \\subset \\mathbb{R}^3, \\quad B = \\bigcup_{i=1}^k A_i, \\quad \\exists g_i, h_j \\in \\mathrm{SO}(3) : \\bigcup g_i(A_i) = B_1 \\land \\bigcup h_j(A_j) = B_2, \\quad B_1 \\cap B_2 = \\emptyset"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-LOG-000011": {
+    "paradox_id": "DPA-LOG-000011",
+    "canonical_name": "Curry's Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Classical conditional deduction rule (Deduction Theorem): If A entails B, then (A -> B) is true.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Contraction Rule: (A -> (A -> B)) entails (A -> B).",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Self-referential proposition construction: Sentence C asserts (C -> Y).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Modus Ponens",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Rule of Contraction",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R3",
+        "label": "Semantic Truth Equivalence",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Trivialization of formal system deriving arbitrary proposition Y without using negation",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "C \\leftrightarrow (C \\to Y) \\vdash (C \\to (C \\to Y)) \\implies (C \\to Y) \\equiv C \\implies Y"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R3",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-LOG-000012": {
+    "paradox_id": "DPA-LOG-000012",
+    "canonical_name": "Yablo's Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Countably infinite ordered sequence of propositions indexed by N.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Tarskian truth equivalence applies uniformly across all S_n.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Classical bivalence.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Universal Instantiation",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Classical Negation",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R3",
+        "label": "Well-Ordering Principle",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Infinite well-founded chain generating cyclic-free semantic antinomy",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "\\forall n \\in \\mathbb{N}, \\quad S_n \\leftrightarrow \\forall k > n \\, (\\neg S_k) \\implies S_n \\land \\neg S_n"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R3",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-LOG-000013": {
+    "paradox_id": "DPA-LOG-000013",
+    "canonical_name": "Berry's Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Finite vocabulary generates a finite number of phrases under length N syllables.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Well-ordering of natural numbers guarantees least element.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Definability predicate is unrestrictedly definable within the object language.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Well-Ordering of N",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Finite Combinatorial Pigeonhole Principle",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Meta-linguistic definability diagonal contradiction",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "n = \\min \\{x \\in \\mathbb{N} \\mid \\text{DefinableSyllables}(x) \\ge 19\\} \\implies \\text{DefinableSyllables}(n) \\le 18"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-LOG-000014": {
+    "paradox_id": "DPA-LOG-000014",
+    "canonical_name": "Grelling–Nelson Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Adjectives can be partitioned into autological (self-describing) and heterological (non-self-describing).",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Unrestricted semantic application of predicates to their own lexical tokens.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Classical Modus Ponens",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Bivalent Definition Equivalence",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Semantic predicate self-application inversion",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "\\mathrm{Het}(w) \\leftrightarrow \\neg w(w) \\implies \\mathrm{Het}(\\text{'heterological'}) \\leftrightarrow \\neg \\mathrm{Het}(\\text{'heterological'})"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-LOG-000022": {
+    "paradox_id": "DPA-LOG-000022",
+    "canonical_name": "The Unexpected Hanging Paradox",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "The judge's announcement is true and known to be true.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "An execution on day t is a surprise if and only if at t-1 noon the prisoner does not know execution occurs at t.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Epistemic closure and backward induction across discrete finite time horizon.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Epistemic Logic S5 / KD45",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Backward Induction",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R3",
+        "label": "Reductio ad Absurdum",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Epistemic collapse of surprise conditions under backward induction",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "K(Hang \\land Surprise) \\land (t \\le 5) \\vdash K(\\neg Hang(5)) \\implies \\dots \\implies K(\\forall t, \\, \\neg Hang(t)) \\vdash Hang(Wed) \\land Surprise(Wed)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R3",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000028": {
+    "paradox_id": "DPA-MAT-000028",
+    "canonical_name": "Cantor's Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Existence of a universal set U containing all sets.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Cantor's Theorem: For any set X, |P(X)| > |X|.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Subset inclusion implies cardinality inequality: A subset of B -> |A| <= |B|.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Classical Set Theory",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Cantor's Diagonal Argument",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Cardinality inequality contradiction from universal set existence",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "U = \\{x \\mid x=x\\} \\implies \\mathcal{P}(U) \\subseteq U \\implies |\\mathcal{P}(U)| \\le |U| \\quad \\text{vs.} \\quad |\\mathcal{P}(U)| > |U|"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000029": {
+    "paradox_id": "DPA-MAT-000029",
+    "canonical_name": "Burali-Forti Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "The collection of all ordinal numbers forms a set Omega.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Every well-ordered set possesses a unique ordinal type.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "The ordinal type of the set of all ordinals up to alpha is alpha.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Order Theory",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Transfinite Induction",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Well-ordered totality yielding strictly self-exceeding ordinal number",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "\\Omega = \\{\\alpha \\mid \\alpha \\text{ is ordinal}\\} \\implies \\text{ord}(\\Omega) = \\Omega \\implies \\Omega < \\Omega + 1 \\in \\Omega \\implies \\Omega < \\Omega"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000033": {
+    "paradox_id": "DPA-MAT-000033",
+    "canonical_name": "Gabriel's Horn",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Euclidean 3D space with standard calculus of solid revolutions.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Infinitesimal slicing integration (Cavalieri's principle).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Improper Riemann Integration",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Differential Area / Volume Integrals",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Asymptotic divergence of 2D boundary measure enclosing finite 3D volume measure",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "V = \\pi \\int_1^\\infty \\frac{1}{x^2} dx = \\pi < \\infty, \\quad A = 2\\pi \\int_1^\\infty \\frac{1}{x}\\sqrt{1 + \\frac{1}{x^4}} dx > 2\\pi \\int_1^\\infty \\frac{1}{x} dx = \\infty"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000035": {
+    "paradox_id": "DPA-MAT-000035",
+    "canonical_name": "Hilbert's Grand Hotel",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Countably infinite set of rooms indexed by natural numbers N.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Bijection between N and proper subsets of N exists under Dedekind infinity.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Dedekind Infinite Definition",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Transfinite Arithmetic of Aleph_0",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Equipotent bijection between infinite totality and its strictly proper subcollections",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "f(n) = n + 1 \\implies \\aleph_0 + 1 = \\aleph_0, \\quad g(n) = 2n \\implies 2\\aleph_0 = \\aleph_0"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHY-000046": {
+    "paradox_id": "DPA-PHY-000046",
+    "canonical_name": "Olbers' Paradox",
+    "consistency_regime": "PHYSICAL_OR_HORIZON_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Universe is spatially infinite and static.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Stars are uniformly distributed with average luminosity L and density n.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Light travels without redshifting or absorption dissipation forever.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Inverse-square radiation law",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Euclidean spherical shell integration",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Integral divergence of integrated cosmic starlight vs nocturnal darkness observation",
+        "type": "physical_or_horizon_tension",
+        "formal_expression": "J = \\int_0^\\infty n L \\cdot 4\\pi r^2 \\left(\\frac{1}{4\\pi r^2}\\right) dr = \\int_0^\\infty n L \\, dr = \\infty \\quad \\text{vs.} \\quad J_{\\text{observed}} \\approx 0"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHY-000047": {
+    "paradox_id": "DPA-PHY-000047",
+    "canonical_name": "The Fermi Paradox",
+    "consistency_regime": "PHYSICAL_OR_HORIZON_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Billions of stars in Milky Way are older than the Sun; Earth is not uniquely rare.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Interstellar travel or self-replicating probes (von Neumann probes) are technologically feasible within 10^6 to 10^8 years.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Technological civilizations expand exponentially.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Drake Equation",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Exponential Spatial Diffusion",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Discrepancy between high probabilistic expectation and null empirical detection",
+        "type": "physical_or_horizon_tension",
+        "formal_expression": "N = R_* f_p n_e f_l f_i f_c L \\gg 1 \\land t_{\\text{colonize}} \\ll t_{\\text{galaxy}} \\implies \\text{Observed}(AlienCivilizations) \\gg 0 \\quad \\text{vs.} \\quad \\text{Observed} = \\emptyset"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHY-000048": {
+    "paradox_id": "DPA-PHY-000048",
+    "canonical_name": "The Twin Paradox",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Special Relativity: Lorentz invariance of spacetime interval ds^2 = c^2 dt^2 - dx^2.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Principle of Relativity applies strictly between inertial frames of reference.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Lorentz Transformation",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Spacetime Metric Invariance",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Apparent kinematic symmetry broken by worldline acceleration asymmetry",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "\\Delta \\tau_{\\text{traveler}} = \\int_0^T \\sqrt{1 - \\frac{v(t)^2}{c^2}} \\, dt < \\Delta \\tau_{\\text{stay}} = T"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHY-000052": {
+    "paradox_id": "DPA-PHY-000052",
+    "canonical_name": "Schrödinger's Cat",
+    "consistency_regime": "PHYSICAL_OR_HORIZON_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Linear unitary evolution (Schrödinger equation) applies without scale cutoff.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Entanglement between microscopic quantum state and macroscopic detector.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Copenhagen interpretation: Wavefunction collapse occurs upon measurement.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Unitary Schrödinger Evolution",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Born Rule",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R3",
+        "label": "Principle of Superposition",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Linear quantum superposition coupling into mutually exclusive macroscopic states",
+        "type": "physical_or_horizon_tension",
+        "formal_expression": "|\\Psi\\rangle = \\frac{1}{\\sqrt{2}}(|e\\rangle \\otimes |\\text{decayed}\\rangle \\otimes |\\text{dead}\\rangle + |g\\rangle \\otimes |\\text{undecayed}\\rangle \\otimes |\\text{alive}\\rangle)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R3",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHY-000053": {
+    "paradox_id": "DPA-PHY-000053",
+    "canonical_name": "The EPR Paradox",
+    "consistency_regime": "PHYSICAL_OR_HORIZON_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Locality Principle (Einstein Separability): No physical action at distance faster than light.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Criterion of Physical Reality: If without disturbing a system we can predict with certainty a physical quantity, there is an element of reality.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Completeness: Every element of reality must have a counterpart in the physical theory.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Heisenberg Uncertainty Principle",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Quantum State Projection",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Local realism tension with quantum entanglement and non-commuting observables",
+        "type": "physical_or_horizon_tension",
+        "formal_expression": "\\Delta(x_1 - x_2) = 0 \\land \\Delta(p_1 + p_2) = 0 \\implies [x_1, p_1] = 0 \\text{ under remote element of reality}"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHY-000056": {
+    "paradox_id": "DPA-PHY-000056",
+    "canonical_name": "Black Hole Information Paradox",
+    "consistency_regime": "PHYSICAL_OR_HORIZON_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "General Relativity: Spacetime singularity and event horizon.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Quantum Field Theory in Curved Spacetime: Hawking radiation is exact thermal spectrum.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Unitary S-matrix evolution: Quantum pure states must evolve into pure states.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Von Neumann Entropy",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Schrödinger Unitarity",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R3",
+        "label": "Bekenstein-Hawking Entropy",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Pure-to-mixed density matrix evolution violating quantum unitarity in gravitational collapse",
+        "type": "physical_or_horizon_tension",
+        "formal_expression": "\\rho_{\\text{pure}} \\xrightarrow{\\text{evaporation}} \\rho_{\\text{thermal}} \\implies \\text{Tr}(\\rho^2) < 1 \\quad \\text{vs.} \\quad U^\\dagger U = \\mathbf{1}"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R3",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHI-000067": {
+    "paradox_id": "DPA-PHI-000067",
+    "canonical_name": "Teletransportation Paradox",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Physicalism: Psychological properties supervene entirely on physical molecular configuration.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Diachronic personal identity requires either physical continuity or psychological continuity.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Non-branching requirement: You cannot be identical to two distinct simultaneous persons.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Leibniz's Law",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Mereological Composition",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R3",
+        "label": "Transitivity of Identity",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Psychological continuity bifurcation conflicting with numerical identity",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "\\mathrm{Scan}(A) \\land \\mathrm{Destroy}(A) \\land \\mathrm{Reconstruct}(B) \\implies \\text{Identity}(A, B)? \\quad \\text{vs.} \\quad \\mathrm{Duplicate}(B) \\land \\mathrm{Duplicate}(C)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R3",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHI-000071": {
+    "paradox_id": "DPA-PHI-000071",
+    "canonical_name": "The Gettier Problem",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Traditional Analysis of Knowledge (JTB): S knows P if and only if P is true, S believes P, and S is justified in believing P.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Justification principle: If S is justified in believing P, and P entails Q, S is justified in believing Q.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Classical Epistemic Deduction",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Modus Ponens",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Accidental epistemic alignment defeating justified true belief sufficiency",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "K(S, P) \\iff (P \\land B(S, P) \\land J(S, P)) \\quad \\text{vs.} \\quad \\exists P \\, (P \\land B(S, P) \\land J(S, P) \\land \\neg K(S, P))"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PRB-000078": {
+    "paradox_id": "DPA-PRB-000078",
+    "canonical_name": "Bertrand's Paradox (Probability)",
+    "consistency_regime": "PROBABILISTIC_CONDITIONING",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Principle of Indifference: Equal probabilities assigned to symmetrical geometric events.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Circle with fixed radius R and inscribed equilateral triangle with chord length sqrt(3)R.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Measure Theory",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Uniform Geometric Probability Distribution",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Incompatible probability distributions under non-isomorphic symmetry measures",
+        "type": "probabilistic_conditioning",
+        "formal_expression": "P(L > \\sqrt{3}R) = \\begin{cases} 1/3 & \\text{random endpoints} \\\\ 1/2 & \\text{random radial distance} \\\\ 1/4 & \\text{random midpoint in circle} \\end{cases}"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PRB-000080": {
+    "paradox_id": "DPA-PRB-000080",
+    "canonical_name": "The Two Envelopes Problem",
+    "consistency_regime": "PROBABILISTIC_CONDITIONING",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "One envelope contains y, the other contains 2y.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Prior distribution over y is uniform across the positive reals (improper prior).",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Conditional probabilities P(other = 2X | X) = P(other = X/2 | X) = 1/2.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Bayesian Expected Value Calculation",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Kolmogorov Axioms",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Improper uniform prior across infinite interval producing perpetual expected utility increase",
+        "type": "probabilistic_conditioning",
+        "formal_expression": "E(\\text{other} \\mid X) = \\frac{1}{2}(2X) + \\frac{1}{2}\\left(\\frac{X}{2}\\right) = \\frac{5}{4}X > X \\implies \\text{Always Switch}"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PRB-000082": {
+    "paradox_id": "DPA-PRB-000082",
+    "canonical_name": "Simpson's Paradox",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Confounding variable C influences both independent variable B and outcome A.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Subgroup sample sizes are distributed unevenly across treatment categories.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Conditional Probability",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Convex Combination of Fractions",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Directional reversal between marginal and conditional distributions due to confounding weights",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "P(A \\mid B, C) > P(A \\mid \\neg B, C) \\land P(A \\mid B, \\neg C) > P(A \\mid \\neg B, \\neg C) \\quad \\text{yet} \\quad P(A \\mid B) < P(A \\mid \\neg B)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-DEC-000088": {
+    "paradox_id": "DPA-DEC-000088",
+    "canonical_name": "Newcomb's Paradox",
+    "consistency_regime": "AXIOMATIC_DECISION_VIOLATION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Predictor has near 100% predictive accuracy over your decision.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Causal independence: Your physical act of choosing now cannot retroactively alter the contents of the boxes.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Causal Decision Theory (Dominance)",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Evidential Decision Theory (Expected Utility)",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Divergence between causal dominance principle and evidential expected utility",
+        "type": "axiomatic_decision_violation",
+        "formal_expression": "\\text{Dominance}(2\\text{-Box}) > \\text{Dominance}(1\\text{-Box}) \\quad \\text{vs.} \\quad E(U \\mid 1\\text{-Box}) \\gg E(U \\mid 2\\text{-Box})"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-DEC-000090": {
+    "paradox_id": "DPA-DEC-000090",
+    "canonical_name": "Braess's Paradox",
+    "consistency_regime": "STRATEGIC_EQUILIBRIUM_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Network routing with selfish non-cooperative drivers choosing shortest path (Wardrop User Equilibrium).",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Congestion-dependent link travel times.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Wardrop's First Principle",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Nash Equilibrium in Routing Games",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Non-cooperative routing equilibrium degradation upon capacity enhancement",
+        "type": "strategic_equilibrium_tension",
+        "formal_expression": "G' = G \\cup \\{e\\}, \\quad \\text{Cost}(e) \\approx 0 \\implies T_{\\text{Nash}}(G') > T_{\\text{Nash}}(G)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-DEC-000095": {
+    "paradox_id": "DPA-DEC-000095",
+    "canonical_name": "Arrow's Impossibility Theorem",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "At least three distinct alternatives and two voters with complete, transitive preference rankings.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Unrestricted Domain, Pareto Efficiency, Independence of Irrelevant Alternatives (IIA), and Non-Dictatorship.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Order Theory",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Social Choice Theory Axiomatics",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Combinatorial impossibility of non-dictatorial ordinal preference aggregation",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "\\forall F: \\mathcal{L}^N \\to \\mathcal{L}, \\quad (\\text{Domain} \\land \\text{Pareto} \\land \\text{IIA}) \\implies \\exists i : F(P) = P_i \\quad (\\text{Dictator})"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-DEC-000096": {
+    "paradox_id": "DPA-DEC-000096",
+    "canonical_name": "The Tragedy of the Commons",
+    "consistency_regime": "STRATEGIC_EQUILIBRIUM_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Shared rivalrous, non-excludable common-pool resource.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Individual utility maximizers without binding communal property institutions.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Marginal Cost-Benefit Analysis",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Nash Equilibrium",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Asymmetry between private marginal gain and shared socialized degradation",
+        "type": "strategic_equilibrium_tension",
+        "formal_expression": "\\Delta u_i(\\text{add}) = +1, \\quad \\Delta C_i(\\text{degradation}) = -\\frac{1}{N} \\implies \\text{Nash} = \\sum \\text{overgraze} \\implies \\text{Total Utility} \\to 0"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-DEC-000100": {
+    "paradox_id": "DPA-DEC-000100",
+    "canonical_name": "The Centipede Game",
+    "consistency_regime": "STRATEGIC_EQUILIBRIUM_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Extensive-form game with finite stages and perfect information.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Common knowledge of rationality (CKR).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Subgame Perfect Nash Equilibrium",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Backward Induction",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Common knowledge of rationality forcing Pareto-ruinous immediate defection",
+        "type": "strategic_equilibrium_tension",
+        "formal_expression": "\\text{SPE}(G_{\\text{centipede}}) = (\\text{Take}_1, \\text{Take}_2) \\implies \\text{Payoff} = (1, 1) \\quad \\text{vs.} \\quad \\text{Cooperative Payoff} = (100, 100)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000030": {
+    "paradox_id": "DPA-MAT-000030",
+    "canonical_name": "Skolem's Paradox",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "First-order ZFC is consistent.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Downward Löwenheim–Skolem Theorem applies to countable first-order theories.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Uncountability inside a model means no bijection with N exists within that model's domain.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "First-Order Model Theory",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Downward Löwenheim–Skolem Theorem",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R3",
+        "label": "Cantor's Theorem inside ZFC",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Model-theoretic non-categoricity separating internal uncountability from external meta-theoretic countability",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "|\\mathfrak{M}| = \\aleph_0 \\land \\mathfrak{M} \\models \\exists x \\, \\neg \\mathrm{Countable}(x) \\iff \\neg \\exists f \\in \\mathfrak{M} \\, (f: \\mathbb{N}^{\\mathfrak{M}} \\xrightarrow{\\sim} x)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R3",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000031": {
+    "paradox_id": "DPA-MAT-000031",
+    "canonical_name": "Hausdorff Paradox",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Axiom of Choice selects orbit representatives of SO(3) action on S^2 \\ D.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "SO(3) embeds the free product Z_2 * Z_3 via two irrational-angle rotations.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Rigid Rotation Group SO(3)",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Axiom of Choice",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Free-group rotational orbit decomposition precluding finitely additive rotation-invariant measure on S^2",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "S^2 \\setminus D = A \\sqcup B \\sqcup C, \\quad A \\cong_{\\mathrm{SO}(3)} B \\cong_{\\mathrm{SO}(3)} C \\cong_{\\mathrm{SO}(3)} (B \\sqcup C)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000032": {
+    "paradox_id": "DPA-MAT-000032",
+    "canonical_name": "Vitali's Non-Measurable Set Paradox",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Axiom of Choice over the uncountable quotient R / Q.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Translation invariance of length measure mu(V + q) = mu(V).",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Countable additivity (sigma-additivity) over disjoint rational translates.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Abelian Quotient Group R/Q",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Countable Additivity of Lebesgue Measure",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Quotient coset transversal obstructing countably additive translation-invariant measure on R",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "[0,1] \\subseteq \\bigsqcup_{q \\in \\mathbb{Q} \\cap [-1,1]} (V + q) \\subseteq [-1,2] \\implies 1 \\le \\sum_{k=1}^\\infty \\mu(V) \\le 3 \\quad (\\text{impossible for } \\mu(V) \\in [0,\\infty])"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000101": {
+    "paradox_id": "DPA-MAT-000101",
+    "canonical_name": "Mirimanoff's Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Unrestricted comprehension permits forming the set W of all well-founded sets.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "A set is well-founded iff every element in it is well-founded.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Classical First-Order Logic",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Well-Founded Membership Induction",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Well-founded rank totality generating infinite descending self-membership contradiction",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "W = \\{x \\mid \\neg \\exists (x_k)_{k \\in \\mathbb{N}} \\, (x \\ni x_1 \\ni x_2 \\ni \\dots)\\} \\implies (W \\in W \\leftrightarrow W \\notin W)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000102": {
+    "paradox_id": "DPA-MAT-000102",
+    "canonical_name": "König's Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "The continuum (or an uncountable ordinal class) is well-ordered.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "A finite alphabet generates at most aleph_0 finite definitions.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "'Finitely definable' is treated as an unrestricted mathematical predicate within the language.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Well-Ordering Principle",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Cardinality Inequality aleph_0 < 2^{aleph_0}",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Well-ordered least-element selection diagonalizing over countable finite definability",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "\\alpha_* = \\min \\{\\alpha \\in W \\mid \\neg \\mathrm{FinDef}(\\alpha)\\} \\implies \\mathrm{FinDef}(\\alpha_*) \\land \\neg \\mathrm{FinDef}(\\alpha_*)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000040": {
+    "paradox_id": "DPA-MAT-000040",
+    "canonical_name": "Thomson's Lamp Supertask",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Countably infinite discrete state transitions occur at t_n = 1 - 2^{-n} within [0, 1).",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Lamp state S(t) in {0, 1} must be uniquely determined at t=1 solely by the supertask schedule on [0, 1).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Convergent Geometric Time Schedule",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Continuity vs Discrete Limit Evaluation",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Oscillatory binary sequence lacking Cesàro-independent topological limit at supertask completion",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "t_n = 1 - 2^{-n}, \\quad S(t_n) = \\frac{1 + (-1)^n}{2} \\implies \\lim_{n \\to \\infty} S(t_n) \\text{ does not exist at } t = 1"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHI-000063": {
+    "paradox_id": "DPA-PHI-000063",
+    "canonical_name": "The Statue and the Clay",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Extensionality of Material Objects: Two material objects sharing identical parts across their entire existence are identical.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "De re Modal Persistence: Clay lumps survive radical reshaping; statues do not.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Leibniz's Law (Indiscernibility of Identicals): x = y -> (Phi(x) <-> Phi(y)).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Modal Logic with Identity",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Classical Extensional Mereology",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Synchronic spatiotemporal coincidence colliding with modal persistence indiscernibility",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "\\forall t \\, (\\mathrm{Parts}(\\mathrm{Lumpl}, t) = \\mathrm{Parts}(\\mathrm{Goliath}, t)) \\land \\Diamond \\mathrm{Flattened}(\\mathrm{Lumpl}) \\land \\neg \\Diamond \\mathrm{Flattened}(\\mathrm{Goliath}) \\vdash \\mathrm{Lumpl} \\neq \\mathrm{Goliath}"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHI-000064": {
+    "paradox_id": "DPA-PHI-000064",
+    "canonical_name": "The Paradox of the 1,001 Cats",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Ordinary macroscopic organisms have vague atomic/cellular boundaries.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Every slightly pruned candidate fusion c_i = c \\ {h_i} satisfies sufficient conditions for cat-hood.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Extensional Mereology: Distinct proper parts imply numerically distinct fusions (c_i != c_j).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Classical Extensional Mereology",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Counting by Numerical Identity",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Extensional mereological boundary multiplicity inflating object counts from one to thousands",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "\\forall i \\in \\{1,\\dots,1000\\}, \\, \\mathrm{Cat}(c \\setminus \\{h_i\\}) \\land (i \\neq j \\implies c_i \\neq c_j) \\vdash |\\{x \\mid \\mathrm{Cat}(x) \\land \\mathrm{OnMat}(x)\\}| \\ge 1001"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHI-000066": {
+    "paradox_id": "DPA-PHI-000066",
+    "canonical_name": "The Swampman Thought Experiment",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Causal-Historical Semantic Externalism: Mental states and words refer only via causal history of interaction/learning.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Intrinsic Physical Supervenience Intuition: Two molecule-for-molecule identical brains possess identical conscious thoughts and beliefs.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Content Externalism (Putnam-Burge-Davidson)",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Microphysical Supervenience",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Causal-historical semantic externalism colliding with narrow physical supervenience of mental content",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "\\mathrm{MicroIdentical}(\\mathrm{Swampman}, \\mathrm{Davidson}) \\land \\mathrm{CausalHistory}(\\mathrm{Swampman}) = \\emptyset \\implies \\neg \\mathrm{HasThoughts}(\\mathrm{Swampman}) \\text{ vs. Narrow Supervenience}"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000043": {
+    "paradox_id": "DPA-MAT-000043",
+    "canonical_name": "Zeno's Dichotomy Paradox",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Spatial intervals are infinitely divisible by repeated bisection.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Traversing [0, d] requires sequentially traversing infinitely many sub-intervals.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Completing infinitely many sequential sub-traversals in finite time is impossible.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Recursive Spatial Bisection",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Additivity of Traversal Durations",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Countable recursive bisection supertask vs finite convergent geometric sum",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "d = \\sum_{n=1}^{\\infty} \\frac{d}{2^n} = d \\quad \\text{vs.} \\quad \\mathrm{card}(\\{[d(1-2^{-n+1}), d(1-2^{-n})]\\}_{n \\in \\mathbb{N}}) = \\aleph_0"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-MAT-000044": {
+    "paradox_id": "DPA-MAT-000044",
+    "canonical_name": "Zeno's Arrow Paradox",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Time is composed strictly of durationless point-instants t in R.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "At any single durationless instant t_0, an arrow occupies a spatial volume congruent to itself and traverses zero distance.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "If an object is at rest at every instant of an interval, it moves nowhere across the interval.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Point-Set Continuum Decomposition",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Additivity of Zero Displacements",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Durationless instantaneous rest locus vs neighborhood differential velocity",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "\\forall t_0 \\in [a,b], \\, \\Delta x(\\{t_0\\}) = 0 \\quad \\text{vs.} \\quad v(t_0) = \\lim_{\\Delta t \\to 0} \\frac{x(t_0 + \\Delta t) - x(t_0)}{\\Delta t} \\neq 0"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PRB-000077": {
+    "paradox_id": "DPA-PRB-000077",
+    "canonical_name": "Bertrand's Box Paradox",
+    "consistency_regime": "PROBABILISTIC_CONDITIONING",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Uniform selection among the three chests (1/3 each) and between the two drawers (1/2 each).",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Observed coin is Gold, eliminating Chest 2 (SS).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Kolmogorov Conditional Probability",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Bayes' Theorem over Ordered Coin Draws",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Equiprobability illusion over remaining boxes ignoring 2:1 drawer-level likelihood ratio",
+        "type": "probabilistic_conditioning",
+        "formal_expression": "P(\\text{Chest}_{GG} \\mid G_1) = \\frac{P(G_1 \\mid \\text{Chest}_{GG}) P(\\text{Chest}_{GG})}{P(G_1)} = \\frac{1 \\cdot (1/3)}{1/2} = \\frac{2}{3} \\neq \\frac{1}{2}"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PRB-000079": {
+    "paradox_id": "DPA-PRB-000079",
+    "canonical_name": "The Three Prisoners Problem",
+    "consistency_regime": "PROBABILISTIC_CONDITIONING",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Uniform prior pardon probability: P(A) = P(B) = P(C) = 1/3.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Warden never names A and never names the pardoned prisoner.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "If A is pardoned, warden chooses uniformly between naming B and naming C.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Bayes' Theorem",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Protocol-Conditioned Likelihood Update",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Asymmetric warden-naming protocol concentrating 2/3 survival posterior onto unmentioned prisoner C",
+        "type": "probabilistic_conditioning",
+        "formal_expression": "P(\\text{Pardon}_A \\mid W_B) = \\frac{(1/2)(1/3)}{1/2} = \\frac{1}{3}, \\quad P(\\text{Pardon}_C \\mid W_B) = \\frac{1 \\cdot (1/3)}{1/2} = \\frac{2}{3}"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PRB-000083": {
+    "paradox_id": "DPA-PRB-000083",
+    "canonical_name": "Berkson's Paradox",
+    "consistency_regime": "PROBABILISTIC_CONDITIONING",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "General population independence: P(X cap Y) = P(X)P(Y) with 0 < P(X), P(Y) < 1.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Selection event Z (hospitalization) occurs with higher probability when X or Y holds (idealized Z = X lor Y).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Conditional Probability Truncation",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Causal DAG Collider Conditioning (X -> Z <- Y)",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Causal collider conditioning inducing spurious negative association between independent causes",
+        "type": "probabilistic_conditioning",
+        "formal_expression": "X \\perp Y \\land Z = (X \\lor Y) \\implies P(X \\mid Y, Z) = P(X) < \\frac{P(X)}{P(X \\lor Y)} = P(X \\mid Z)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PRB-000084": {
+    "paradox_id": "DPA-PRB-000084",
+    "canonical_name": "St. Petersburg Paradox",
+    "consistency_regime": "AXIOMATIC_DECISION_VIOLATION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Unbounded casino bankroll and arbitrarily small tail probabilities 2^{-k}.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Classical norm that fair price of a lottery equals its linear expected monetary value E[X].",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Infinite Series Expectation",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Expected Utility Theory",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Divergent linear monetary expectation colliding with bounded rational willingness-to-pay",
+        "type": "axiomatic_decision_violation",
+        "formal_expression": "E[X] = \\sum_{k=1}^{\\infty} 2^{-k} \\cdot 2^k = \\infty \\quad \\text{vs.} \\quad E[\\ln(w_0 + 2^k)] = \\sum_{k=1}^{\\infty} 2^{-k} \\ln(w_0 + 2^k) < \\infty"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PRB-000085": {
+    "paradox_id": "DPA-PRB-000085",
+    "canonical_name": "The Sleeping Beauty Problem",
+    "consistency_regime": "PROBABILISTIC_CONDITIONING",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Sleeping Beauty knows the experimental protocol and that the coin was fair (P_Sunday(Heads) = 1/2).",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Monday and Tuesday awakenings are subjectively indistinguishable due to memory erasure.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Bayesian Conditionalization",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "De Se / Centered Indexical Probability Updating",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Indexical self-locating credence split between uncentered reflection (1/2) and centered awakening frequency (1/3)",
+        "type": "probabilistic_conditioning",
+        "formal_expression": "P_{\\mathrm{Halfer}}(H \\mid \\text{Awake}) = \\frac{1}{2} \\quad \\text{vs.} \\quad P_{\\mathrm{Thirder}}(H \\mid \\text{Awake}_{\\text{now}}) = \\frac{1}{3}"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-DEC-000092": {
+    "paradox_id": "DPA-DEC-000092",
+    "canonical_name": "Allais Paradox",
+    "consistency_regime": "AXIOMATIC_DECISION_VIOLATION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Known objective lottery probabilities.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "von Neumann–Morgenstern Independence Axiom: mixing two lotteries with a common third outcome preserves preference order.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "von Neumann–Morgenstern Expected Utility Axioms",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Linearity in Probabilities",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Objective risk certainty effect violating von Neumann–Morgenstern Independence linearity",
+        "type": "axiomatic_decision_violation",
+        "formal_expression": "u(1) > 0.10 u(5) + 0.89 u(1) + 0.01 u(0) \\iff 0.11 u(1) + 0.89 u(0) > 0.10 u(5) + 0.90 u(0) \\quad (\\text{contradicted by } 2B \\succ 2A)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-DEC-000093": {
+    "paradox_id": "DPA-DEC-000093",
+    "canonical_name": "Ellsberg Paradox",
+    "consistency_regime": "AXIOMATIC_DECISION_VIOLATION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Savage's Subjective Expected Utility (SEU) Sure-Thing Principle.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Existence of a single additive subjective probability distribution P(R) + P(B) + P(Y) = 1.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Savage's Sure-Thing Principle",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Finite Additivity of Subjective Probability",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Knightian ambiguity aversion precluding any additive subjective probability representation",
+        "type": "axiomatic_decision_violation",
+        "formal_expression": "f_R \\succ f_B \\implies P(R) > P(B), \\quad \\text{while} \\quad f_{B \\cup Y} \\succ f_{R \\cup Y} \\implies P(B) + P(Y) > P(R) + P(Y) \\implies P(B) > P(R)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHI-000074": {
+    "paradox_id": "DPA-PHI-000074",
+    "canonical_name": "The Raven Paradox",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Nicod's Criterion: Universal conditional forall x (F(x) -> G(x)) is confirmed by any positive instance F(a) & G(a).",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Equivalence Condition: If E confirms H_1 and H_1 is logically equivalent to H_2, then E confirms H_2.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Classical First-Order Contraposition",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Qualitative Confirmation Logic",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Contrapositive syntactic equivalence allowing arbitrary non-instances to confirm universal empirical laws",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "(\\forall x \\, (Rx \\to Bx)) \\equiv (\\forall x \\, (\\neg Bx \\to \\neg Rx)) \\land \\mathrm{Conf}(\\neg Ba \\land \\neg Ra, \\forall x (\\neg Bx \\to \\neg Rx)) \\vdash \\mathrm{Conf}(\\neg Ba \\land \\neg Ra, \\forall x (Rx \\to Bx))"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHI-000075": {
+    "paradox_id": "DPA-PHI-000075",
+    "canonical_name": "Goodman's New Riddle of Induction",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Purely syntactic enumerative induction treats all well-formed one-place predicates symmetrically.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Symmetry: relative to {grue, bleen}, 'green' and 'blue' are equally time-indexed.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Enumerative Inductive Projection",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Interdefinability of {Green, Blue} and {Grue, Bleen}",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Time-indexed non-projectible predicate underdetermining inductive law projection",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "\\mathrm{Grue}(x) \\iff ((t(x) < t_0 \\land \\mathrm{Green}(x)) \\lor (t(x) \\ge t_0 \\land \\mathrm{Blue}(x))) \\implies \\forall e \\in E_{<t_0}, \\, \\mathrm{Green}(e) \\land \\mathrm{Grue}(e)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHI-000072": {
+    "paradox_id": "DPA-PHI-000072",
+    "canonical_name": "The Lottery Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Lockean Thesis: Rational outright belief B(phi) is warranted whenever P(phi) >= t for threshold t < 1.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Deductive Conjunctive Closure: B(phi) & B(psi) -> B(phi & psi).",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Epistemic Consistency: Rational belief set cannot simultaneously contain psi and ~psi.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Finite Probability Partition",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Multi-Premise Conjunctive Closure",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Lockean high-probability acceptance threshold colliding with deductive conjunctive closure",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "\\forall i \\in \\{1,\\dots,N\\}, \\, P(\\neg W_i) = 1 - \\frac{1}{N} \\ge t \\implies B(\\neg W_i) \\vdash B\\left(\\bigwedge_{i=1}^N \\neg W_i\\right) \\land B\\left(\\bigvee_{i=1}^N W_i\\right) \\vdash \\bot"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-PHI-000073": {
+    "paradox_id": "DPA-PHI-000073",
+    "canonical_name": "The Preface Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "First-order evidential rationality warrants believing each carefully researched claim s_i.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Higher-order inductive humility warrants believing at least one error exists across large n.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Conjunctive closure and consistency norms on rational belief.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Multi-Premise Conjunctive Closure",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Classical Propositional Consistency",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Reflective epistemic fallibilism colliding with deductive conjunctive closure over accepted claims",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "\\{B(s_1), \\dots, B(s_n), B(\\neg(s_1 \\land \\dots \\land s_n))\\} \\vdash B(s_1 \\land \\dots \\land s_n) \\land B(\\neg(s_1 \\land \\dots \\land s_n))"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-LOG-000019": {
+    "paradox_id": "DPA-LOG-000019",
+    "canonical_name": "Fitch's Paradox of Knowability",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Knowability Principle: forall p (p -> Diamond K p).",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Factivity of Knowledge: K q -> q.",
+        "type": "assumption"
+      },
+      {
+        "id": "P3",
+        "label": "Distribution of Knowledge over Conjunction: K(p & q) -> (K p & K q), plus Modal Necessitation.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Normal Modal Logic K / T",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Epistemic Factivity & Conjunction Elimination",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Modal epistemic knowability collapsing into actual omniscience via Moorean unknown-truth substitution",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "\\forall q (q \\to \\Diamond K q), \\text{ let } q = (p \\land \\neg K p) \\implies \\Diamond K(p \\land \\neg K p) \\implies \\Diamond(K p \\land \\neg K p) \\implies \\bot \\vdash \\forall p (p \\to K p)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P3",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-LOG-000020": {
+    "paradox_id": "DPA-LOG-000020",
+    "canonical_name": "Moore's Paradox",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Contingent Independence: Facts p and an agent's belief B_i(p) are logically independent (p & ~B_i p is satisfiable).",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Norm of Assertion / Doxastic Consistency: Sincere assertion expresses belief B_i(phi), and rational belief distributes over conjunction with positive introspection (B_i p -> B_i B_i p).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Doxastic Logic KD45",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Speech-Act Norm of Sincere Assertion",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Truth-consistent conjunction becoming doxastically self-defeating under first-person belief or assertion",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "\\Diamond(p \\land \\neg B_i p) \\quad \\text{yet} \\quad B_i(p \\land \\neg B_i p) \\vdash B_i p \\land B_i \\neg B_i p \\vdash B_i \\bot"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-LOG-000015": {
+    "paradox_id": "DPA-LOG-000015",
+    "canonical_name": "Richard's Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Finite natural-language expressions defining real numbers can be effectively enumerated.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Unrestricted semantic definability predicate inside the same language.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Cantor's Diagonal Digit Alteration",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Countable Lexicographic Enumeration",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Cantorian diagonalization over finitely definable real numbers self-refuting its own enumeration membership",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "d_n(N) = \\mathrm{alter}(d_n(E_n)) \\land N = \\mathrm{Denote}(\\ulcorner \\text{this definition} \\urcorner) = E_k \\implies d_k(N) \\neq d_k(N)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-LOG-000018": {
+    "paradox_id": "DPA-LOG-000018",
+    "canonical_name": "Quine's Paradox",
+    "consistency_regime": "ANTINOMY_INCONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Syntactic quotation of an open predicate phrase produces a well-formed singular subject.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Classical Bivalence and Tarskian Truth Schema T('P') <-> P.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Syntactic Self-Norming (Quotation Substitution)",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Classical Bivalent Negation",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Indexical-free syntactic self-quotation reproducing monadic truth-predicate diagonal negation",
+        "type": "antinomy_inconsistent",
+        "formal_expression": "Q = \\text{'yields falsehood when preceded by its quotation'}, \\quad S = \\ulcorner Q \\urcorner \\frown Q \\implies (T(\\ulcorner S \\urcorner) \\leftrightarrow \\neg T(\\ulcorner S \\urcorner))"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-LOG-000021": {
+    "paradox_id": "DPA-LOG-000021",
+    "canonical_name": "Carroll's What the Tortoise Said to Achilles",
+    "consistency_regime": "METAPHYSICAL_OR_EPISTEMIC_TENSION",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Attempt to justify or compel application of an inference rule solely by adding conditional axioms to the premise set.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Conflation of metalogical inference rule (A, A -> Z |- Z) with object-language tautology ((A & (A -> Z)) -> Z).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Distinction between Axiomatic Premise and Metalogical Rule of Inference",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Infinite metalogical regress triggered by reducing Modus Ponens detachment to an axiomatic premise",
+        "type": "metaphysical_or_epistemic_tension",
+        "formal_expression": "\\Gamma_0 = \\{A, A \\to Z\\}, \\quad \\Gamma_{k+1} = \\Gamma_k \\cup \\left\\{\\big(\\bigwedge \\Gamma_k\\big) \\to Z\\right\\} \\implies \\bigcup_{k=0}^\\infty \\Gamma_k \\text{ never detaches } Z \\text{ without Modus Ponens}"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-CMP-000103": {
+    "paradox_id": "DPA-CMP-000103",
+    "canonical_name": "Turing's Halting Problem",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Universal Turing Machine encoding represents programs as finite integer/string data <M>.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Reductio Hypothesis: A single total computable decider H(<M>, x) in {0, 1} decides halting for all pairs.",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Universal Computation",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Cantor-Turing Diagonal Self-Application",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R3",
+        "label": "Reductio ad Absurdum",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Diagonal self-application reductio proving recursive undecidability of program termination",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "D(\\langle M \\rangle) = \\begin{cases} \\uparrow & \\text{if } H(\\langle M \\rangle, \\langle M \\rangle) = 1 \\\\ \\downarrow & \\text{if } H(\\langle M \\rangle, \\langle M \\rangle) = 0 \\end{cases} \\implies (D(\\langle D \\rangle)\\downarrow \\iff D(\\langle D \\rangle)\\uparrow) \\vdash \\neg \\exists \\text{ computable } H"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R3",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R3",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-CMP-000104": {
+    "paradox_id": "DPA-CMP-000104",
+    "canonical_name": "Gödel's First Incompleteness Theorem",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "T is an effectively axiomatized, consistent (and omega-consistent, weakened to simple consistency by Rosser 1936) formal theory containing Robinson arithmetic Q.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Primitive recursive syntax arithmetization represents provability as Sigma^0_1 predicate Prov_T(x).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Carnap-Gödel Diagonal Lemma",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Representability of Primitive Recursive Relations",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Diagonalization of syntactic provability converting Liar self-reference into formal incompleteness",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "T \\vdash G_T \\leftrightarrow \\neg \\mathrm{Prov}_T(\\ulcorner G_T \\urcorner) \\implies (\\mathrm{Con}(T) \\implies T \\nvdash G_T) \\land (\\omega\\text{-}\\mathrm{Con}(T) \\implies T \\nvdash \\neg G_T)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  },
+  "DPA-CMP-000105": {
+    "paradox_id": "DPA-CMP-000105",
+    "canonical_name": "Löb's Theorem",
+    "consistency_regime": "LIMITATIVE_THEOREM_CONSISTENT",
+    "nodes": [
+      {
+        "id": "P1",
+        "label": "Theory T satisfies the three Hilbert–Bernays–Löb derivability conditions for Prov_T.",
+        "type": "assumption"
+      },
+      {
+        "id": "P2",
+        "label": "Diagonal Lemma constructs Löb sentence L <-> (Prov_T(code(L)) -> phi).",
+        "type": "assumption"
+      },
+      {
+        "id": "R1",
+        "label": "Hilbert–Bernays–Löb Derivability Conditions (GL Modal Logic)",
+        "type": "inference_rule"
+      },
+      {
+        "id": "R2",
+        "label": "Diagonal Lemma",
+        "type": "inference_rule"
+      },
+      {
+        "id": "CONFLICT_NODE",
+        "label": "Arithmetized Curry conditional restricting formal soundness reflection to already-provable sentences",
+        "type": "limitative_theorem_consistent",
+        "formal_expression": "T \\vdash L \\leftrightarrow (\\mathrm{Prov}_T(\\ulcorner L \\urcorner) \\to \\phi) \\implies \\Big(T \\vdash (\\mathrm{Prov}_T(\\ulcorner \\phi \\urcorner) \\to \\phi) \\implies T \\vdash \\phi\\Big)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "P1",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R1",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P1",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "P2",
+        "to": "R2",
+        "relation": "consumed_by"
+      },
+      {
+        "from": "R1",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      },
+      {
+        "from": "R2",
+        "to": "CONFLICT_NODE",
+        "relation": "derives"
+      }
+    ]
+  }
+}

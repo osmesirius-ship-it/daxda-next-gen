@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Norm squared cannot be negative in Cl(7,0)",
+  "contradiction_detected": true
+}

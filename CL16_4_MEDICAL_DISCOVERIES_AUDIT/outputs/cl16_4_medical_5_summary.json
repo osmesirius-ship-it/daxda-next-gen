@@ -1,0 +1,97 @@
+{
+  "campaign_suite": "DAXDA Cl(16,4) Five-Domain Medical Discoveries Audit",
+  "nicole_gate": "ACTIVE",
+  "campaigns": [
+    {
+      "code": "DAXDA-EMO",
+      "title": "Electromagnetic Waveform & Bioelectric Oncology Feasibility Audit",
+      "master_sha256": "7707e1652b39cceb9f464c51114a19484d9aaace025fe7a737c6cd98a67e7411",
+      "summary": {
+        "total_evaluated": 9,
+        "strong_band_count": 3,
+        "developing_band_count": 2,
+        "obstructed_count": 4,
+        "all_controls_rejected": true,
+        "confirmed_by_documented_evidence": [
+          "EMO-03",
+          "EMO-01",
+          "EMO-02"
+        ]
+      },
+      "report_md": "DAXDA_EMO_EM_ONCOLOGY_REPORT.md",
+      "report_json": "cl16_4_em_oncology_report.json"
+    },
+    {
+      "code": "DAXDA-MSR",
+      "title": "Multiple Sclerosis Remyelination Trifecta Feasibility Audit",
+      "master_sha256": "ff1474da7cd0bd50355e2ae60298bb3c7c5c6319cf90218f6150f9b3bc498e37",
+      "summary": {
+        "total_evaluated": 7,
+        "strong_band_count": 0,
+        "developing_band_count": 5,
+        "obstructed_count": 2,
+        "all_controls_rejected": true,
+        "confirmed_by_documented_evidence": [
+          "MSR-01"
+        ]
+      },
+      "report_md": "DAXDA_MSR_MS_REMYELINATION_REPORT.md",
+      "report_json": "cl16_4_ms_remyelination_report.json"
+    },
+    {
+      "code": "DAXDA-CRC",
+      "title": "Cellular Regeneration Chamber (PBM + Bioelectric + SQUID) Feasibility Audit",
+      "master_sha256": "15e01c21f7486906b2311c312e6e2f04019d887d3272e3de8cb4e1d9c2646be2",
+      "summary": {
+        "total_evaluated": 6,
+        "strong_band_count": 1,
+        "developing_band_count": 3,
+        "obstructed_count": 2,
+        "all_controls_rejected": true,
+        "confirmed_by_documented_evidence": [
+          "CRC-02",
+          "CRC-01"
+        ]
+      },
+      "report_md": "DAXDA_CRC_CELLULAR_REGEN_REPORT.md",
+      "report_json": "cl16_4_cellular_regen_report.json"
+    },
+    {
+      "code": "DAXDA-SEN",
+      "title": "Open-System Biological Senescence & Partial Reprogramming Audit",
+      "master_sha256": "aaf2a185f40948eab7cd46705d371f571ef760eb2a1755e3c22ed96dc605ec24",
+      "summary": {
+        "total_evaluated": 6,
+        "strong_band_count": 0,
+        "developing_band_count": 4,
+        "obstructed_count": 2,
+        "all_controls_rejected": true,
+        "confirmed_by_documented_evidence": [
+          "SEN-01"
+        ]
+      },
+      "report_md": "DAXDA_SEN_SENESCENCE_REPAIR_REPORT.md",
+      "report_json": "cl16_4_senescence_repair_report.json"
+    },
+    {
+      "code": "DAXDA-BCI",
+      "title": "Cognitive Neuroscience, Neuro-fMRI Decoding & Clinical Support Audit",
+      "master_sha256": "101da5c8faa31d3e46b04f1c22d78cab4ab60970f3e08114ff27623b68b36577",
+      "summary": {
+        "total_evaluated": 6,
+        "strong_band_count": 2,
+        "developing_band_count": 2,
+        "obstructed_count": 2,
+        "all_controls_rejected": true,
+        "confirmed_by_documented_evidence": [
+          "BCI-01",
+          "BCI-02"
+        ]
+      },
+      "report_md": "DAXDA_BCI_NEURO_BCI_REPORT.md",
+      "report_json": "cl16_4_neuro_bci_report.json"
+    }
+  ],
+  "suite_sha256": "060a9f94efe89723bbcd81f6e1386a2fdf550b2e6f9518a18a8bf927f03e83b7",
+  "execution_time_s": 0.0171
+}

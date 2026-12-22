@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Contradictory equality constraints",
+  "contradiction_detected": true
+}

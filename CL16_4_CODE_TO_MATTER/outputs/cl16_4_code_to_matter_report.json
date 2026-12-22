@@ -1,0 +1,1220 @@
+{
+  "engine": "DAXDA Cl(16,4) Code-to-Matter Arrangement Method (DAXDA-C2M)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "execution_time_s": 0.0246,
+  "positive_axes_16": [
+    "e1:Symbolic_IR_Determinism",
+    "e2:Spatial_Resolution_Precision",
+    "e3:Throughput_Placement_Rate",
+    "e4:Error_Correction_Redundancy",
+    "e5:Parallel_Field_Addressability",
+    "e6:Multi_Material_Heterogeneity",
+    "e7:Thermodynamic_Energy_Efficiency",
+    "e8:Chemical_Bond_Selectivity",
+    "e9:Three_Dimensional_Arbitrary_Topology",
+    "e10:Ambient_Thermal_Stability",
+    "e11:Feedstock_Accessibility_Cost",
+    "e12:Hierarchical_Scale_Bridging",
+    "e13:Reversibility_Reconfigurability",
+    "e14:Metrology_Verification_Readback",
+    "e15:Environmental_Safety_Containment",
+    "e16:Hardware_TRL_Deployability"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Heisenberg_And_Thermal_Noise_Floor",
+    "e18:Landauer_And_Dissipative_Heat_Barrier",
+    "e19:Serial_Bottleneck_Combinatorial_Wall",
+    "e20:Steric_Stochastic_Defect_Accumulation"
+  ],
+  "summary": {
+    "total_pathways_evaluated": 12,
+    "spacelike_viable_count": 9,
+    "timelike_rejected_controls": 3,
+    "top_ranked_pathway": "C2M-12",
+    "top_ranked_title": "DAXDA Cl(16,4) Hierarchical Code-to-Matter Compiler (Molecular -> Photonic/Acoustic -> Macro Voxel)",
+    "top_ranked_Q": 8.348456,
+    "reference_programs_compiled": 3,
+    "all_programs_thermally_stable": true
+  },
+  "pathways_ranked": [
+    {
+      "pathway_id": "C2M-12",
+      "category": "DAXDA Unified Optimal Architecture (Multi-Scale Compiler)",
+      "title": "DAXDA Cl(16,4) Hierarchical Code-to-Matter Compiler (Molecular -> Photonic/Acoustic -> Macro Voxel)",
+      "scale_regime": "0.3 nm -> 1 m (seamless 10-order-of-magnitude scale bridging)",
+      "resolution_m": 3e-10,
+      "throughput_units_per_s": 100000000000.0,
+      "parallel_channels": 1000000000000.0,
+      "energy_j_per_unit": 2e-19,
+      "physical_mechanism": "Single symbolic Matter-IR compiles hierarchically: (L1) DNA/Ribosomal self-assembly builds atomically exact nanoscale tiles in parallel; (L2) Holographic Optical/Acoustic fields + 2PP orient micro-blocks into metamaterial voxels; (L3) Closed-loop CAL/DED bonds macro-voxels with Cl(16,4) rotor alignment & inline metrology feedback.",
+      "target_materials": "Hybrid bio-inorganic, photonic metamaterials, graded aerospace alloys",
+      "trl": 7,
+      "axes4": [
+        0,
+        3,
+        11,
+        13
+      ],
+      "top_weights": [
+        0.99,
+        0.98,
+        0.99,
+        0.97
+      ],
+      "bg_weight": 0.56,
+      "obstruction_4d": [
+        0.14,
+        0.14,
+        0.08,
+        0.12
+      ],
+      "capability_vector_16d": [
+        0.99,
+        0.59,
+        0.58,
+        0.98,
+        0.56,
+        0.59,
+        0.58,
+        0.57,
+        0.56,
+        0.59,
+        0.58,
+        0.99,
+        0.56,
+        0.97,
+        0.58,
+        0.57
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          11,
+          13
+        ],
+        "config_index_of_1820": 226,
+        "bitmask": 10249
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 8.348456,
+        "spacelike_positive_norm": 8.408456,
+        "timelike_obstruction_norm": 0.06,
+        "null_cone_margin": 0.98583,
+        "regime": "SPACELIKE_OPTIMAL_HIERARCHICAL_COMPILER (Q >> 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='d2ca1499943ce33f189d219dbbb9e94ccf8b2f0483ba356127e4efe5c3fa0c94', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='32399bbff4f8b303a08f842241ac6cf6af45488fe0884481513021292b9c3d9b', publication_permitted=True), classifier_latency_ms=0.04004407674074173, gate_latency_ms=0.016563921235501766, total_latency_ms=0.061469036154448986)",
+      "rank": 1
+    },
+    {
+      "pathway_id": "C2M-06",
+      "category": "Biological Digital-Code-to-Matter Compiler (0.3 nm monomer)",
+      "title": "Cell-Free Ribosomal mRNA-to-Protein Translation & De Novo Fold Compilation",
+      "scale_regime": "0.3 nm \u2013 50 nm (10^14+ parallel molecular machines)",
+      "resolution_m": 3e-10,
+      "throughput_units_per_s": 20.0,
+      "parallel_channels": 10000000000000.0,
+      "energy_j_per_unit": 3.3e-19,
+      "physical_mechanism": "64-codon digital mRNA tape compiled into exact 20-amino-acid covalent chains with GTP-driven kinetic proofreading (error < 10^-4), folding autonomously into 3D enzymes/nanostructures.",
+      "target_materials": "De novo structural proteins, enzymes, self-assembling nanocages",
+      "trl": 9,
+      "axes4": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "top_weights": [
+        0.98,
+        0.97,
+        0.99,
+        0.98
+      ],
+      "bg_weight": 0.45,
+      "obstruction_4d": [
+        0.2,
+        0.12,
+        0.05,
+        0.15
+      ],
+      "capability_vector_16d": [
+        0.98,
+        0.48,
+        0.47,
+        0.97,
+        0.99,
+        0.48,
+        0.47,
+        0.98,
+        0.45,
+        0.48,
+        0.47,
+        0.46,
+        0.45,
+        0.48,
+        0.47,
+        0.46
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          7
+        ],
+        "config_index_of_1820": 171,
+        "bitmask": 153
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 6.954347,
+        "spacelike_positive_norm": 7.033747,
+        "timelike_obstruction_norm": 0.0794,
+        "null_cone_margin": 0.977675,
+        "regime": "SPACELIKE_VALID_PHYSICAL_TRANSDUCER (Q > 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='50bda5ad5b24470e32468557315daebb00ef068de9c4158bb4ad944098777756', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='5a9e8ffd7653c20d77b957861be41a664d76568d86581fb56e563f5760bce749', publication_permitted=True), classifier_latency_ms=0.035025994293391705, gate_latency_ms=0.013872049748897552, total_latency_ms=0.05336594767868519)",
+      "rank": 2
+    },
+    {
+      "pathway_id": "C2M-11",
+      "category": "Macroscale Multi-Material Structural Transducer (50 um \u2013 2 m)",
+      "title": "Closed-Loop Directed Energy Deposition (DED) & Digital Voxel Assembly",
+      "scale_regime": "50 um \u2013 2 m (load-bearing aerospace/industrial matter)",
+      "resolution_m": 5e-05,
+      "throughput_units_per_s": 500000.0,
+      "parallel_channels": 16.0,
+      "energy_j_per_unit": 0.0001,
+      "physical_mechanism": "Toolpath & composition code drives laser/electron-beam melt pools + powder/wire feeders with real-time melt-pool pyrometry & optical coherence tomography feedback.",
+      "target_materials": "Ti-6Al-4V, Inconel 718, SiC/Al functionally graded alloys, structural composites",
+      "trl": 9,
+      "axes4": [
+        5,
+        9,
+        10,
+        15
+      ],
+      "top_weights": [
+        0.95,
+        0.98,
+        0.96,
+        0.98
+      ],
+      "bg_weight": 0.46,
+      "obstruction_4d": [
+        0.12,
+        0.32,
+        0.18,
+        0.15
+      ],
+      "capability_vector_16d": [
+        0.46,
+        0.49,
+        0.48,
+        0.47,
+        0.46,
+        0.95,
+        0.48,
+        0.47,
+        0.46,
+        0.98,
+        0.96,
+        0.47,
+        0.46,
+        0.49,
+        0.48,
+        0.98
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          9,
+          10,
+          15
+        ],
+        "config_index_of_1820": 1579,
+        "bitmask": 34336
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 6.774109,
+        "spacelike_positive_norm": 6.945809,
+        "timelike_obstruction_norm": 0.1717,
+        "null_cone_margin": 0.951753,
+        "regime": "SPACELIKE_VALID_PHYSICAL_TRANSDUCER (Q > 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='11a2dc3442a604a0dca3f8bc2ddf5c86eef1683c511b69a7a25553fa3f424d90', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='85ecb4f5f56e857e7f6e20ae9ddeab99ff7e3f9d0cbc7875087278fb259144f0', publication_permitted=True), classifier_latency_ms=0.03140699118375778, gate_latency_ms=0.01442397478967905, total_latency_ms=0.050085014663636684)",
+      "rank": 3
+    },
+    {
+      "pathway_id": "C2M-10",
+      "category": "Volumetric Light-Code Transducer (20\u2013100 um)",
+      "title": "Computed Axial Lithography (CAL / Tomographic Volumetric 3D Solidification)",
+      "scale_regime": "20 um \u2013 20 cm (entire 3D object solidified simultaneously in 10\u201360 s)",
+      "resolution_m": 2.5e-05,
+      "throughput_units_per_s": 100000000.0,
+      "parallel_channels": 1000000.0,
+      "energy_j_per_unit": 5e-09,
+      "physical_mechanism": "Inverse Radon transform compiles 3D target geometry into angular light projections; rotating resin volume crosses polymerization threshold simultaneously everywhere inside the coded shape.",
+      "target_materials": "Acrylates, silicones, thiol-enes, silica glass nanocomposites, bio-hydrogels",
+      "trl": 8,
+      "axes4": [
+        2,
+        4,
+        8,
+        15
+      ],
+      "top_weights": [
+        0.96,
+        0.97,
+        0.96,
+        0.93
+      ],
+      "bg_weight": 0.44,
+      "obstruction_4d": [
+        0.16,
+        0.22,
+        0.1,
+        0.18
+      ],
+      "capability_vector_16d": [
+        0.44,
+        0.47,
+        0.96,
+        0.45,
+        0.97,
+        0.47,
+        0.46,
+        0.45,
+        0.96,
+        0.47,
+        0.46,
+        0.45,
+        0.44,
+        0.47,
+        0.46,
+        0.93
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          2,
+          4,
+          8,
+          15
+        ],
+        "config_index_of_1820": 918,
+        "bitmask": 33044
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 6.53047,
+        "spacelike_positive_norm": 6.64687,
+        "timelike_obstruction_norm": 0.1164,
+        "null_cone_margin": 0.965579,
+        "regime": "SPACELIKE_VALID_PHYSICAL_TRANSDUCER (Q > 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='5cf20d2defcf677a490c51ca60f2de42d8ba1c8dc35307ec4c3d21089d576082', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='5b4bd9dc31d0b16f0cfae4f673f067db24b62feab5e957d3ebc44cfd1bdea493', publication_permitted=True), classifier_latency_ms=0.03222597297281027, gate_latency_ms=0.014715013094246387, total_latency_ms=0.05159690044820309)",
+      "rank": 4
+    },
+    {
+      "pathway_id": "C2M-05",
+      "category": "Molecular-Scale Programmable Self-Assembly (2\u20135 nm)",
+      "title": "DNA Origami & Sequence-Coded Nucleic-Acid Structural Folding",
+      "scale_regime": "2 nm \u2013 10 um (10^12+ parallel nanostructures)",
+      "resolution_m": 2.5e-09,
+      "throughput_units_per_s": 100000000000.0,
+      "parallel_channels": 1000000000000.0,
+      "energy_j_per_unit": 1.2e-19,
+      "physical_mechanism": "Digital CAD/voxel geometry compiles into Watson-Crick staple sequences (A/T/G/C); thermal annealing folds 10^12+ exact 3D scaffolds in parallel via reversible H-bond proofreading.",
+      "target_materials": "DNA/RNA origami, templated gold/silica nanoparticles, protein cages",
+      "trl": 8,
+      "axes4": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "top_weights": [
+        0.97,
+        0.96,
+        0.99,
+        0.95
+      ],
+      "bg_weight": 0.42,
+      "obstruction_4d": [
+        0.28,
+        0.14,
+        0.08,
+        0.22
+      ],
+      "capability_vector_16d": [
+        0.97,
+        0.45,
+        0.96,
+        0.43,
+        0.99,
+        0.45,
+        0.95,
+        0.43,
+        0.42,
+        0.45,
+        0.44,
+        0.43,
+        0.42,
+        0.45,
+        0.44,
+        0.43
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "config_index_of_1820": 104,
+        "bitmask": 85
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 6.40228,
+        "spacelike_positive_norm": 6.55508,
+        "timelike_obstruction_norm": 0.1528,
+        "null_cone_margin": 0.954442,
+        "regime": "SPACELIKE_VALID_PHYSICAL_TRANSDUCER (Q > 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4ae17436f6bfa44651da5004254aafd9dbda1ca05bc645337c82a4fadfe84b89', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='a8d3801fa9c62cb17fe8d2624fd5b60112eb8b0ec92b29a1609f0ee8304cc779', publication_permitted=True), classifier_latency_ms=0.03130198456346989, gate_latency_ms=0.015194062143564224, total_latency_ms=0.05146500188857317)",
+      "rank": 5
+    },
+    {
+      "pathway_id": "C2M-08",
+      "category": "Sub-Micron 3D Photonic/Mechanical Transducer (100 nm)",
+      "title": "Two-Photon Polymerization (2PP) Femtosecond Direct Laser Writing",
+      "scale_regime": "100 nm \u2013 1 cm (arbitrary 3D micro-metamaterials)",
+      "resolution_m": 1e-07,
+      "throughput_units_per_s": 10000000.0,
+      "parallel_channels": 64.0,
+      "energy_j_per_unit": 1e-11,
+      "physical_mechanism": "Nonlinear two-photon absorption cross-links resin exclusively at femtosecond focal voxel (sub-diffraction ~100 nm), compiling 3D CAD/voxel code into freestanding metamaterials & pyrolyzed carbon/ceramic lattices.",
+      "target_materials": "Photopolymers, pyrolytic glassy carbon, silica/zirconia nano-ceramics",
+      "trl": 9,
+      "axes4": [
+        1,
+        8,
+        9,
+        15
+      ],
+      "top_weights": [
+        0.95,
+        0.98,
+        0.94,
+        0.95
+      ],
+      "bg_weight": 0.42,
+      "obstruction_4d": [
+        0.18,
+        0.28,
+        0.32,
+        0.16
+      ],
+      "capability_vector_16d": [
+        0.42,
+        0.95,
+        0.44,
+        0.43,
+        0.42,
+        0.45,
+        0.44,
+        0.43,
+        0.98,
+        0.94,
+        0.44,
+        0.43,
+        0.42,
+        0.45,
+        0.44,
+        0.95
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          8,
+          9,
+          15
+        ],
+        "config_index_of_1820": 768,
+        "bitmask": 33538
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 6.15827,
+        "spacelike_positive_norm": 6.39707,
+        "timelike_obstruction_norm": 0.2388,
+        "null_cone_margin": 0.928028,
+        "regime": "SPACELIKE_VALID_PHYSICAL_TRANSDUCER (Q > 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9cfbe78b3f4f56f0d679acf33a206eaaecedfb142a4f630d3368b501eec03399', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='60e99472e3c87ad1aae70f7b75cdd0a5fb7de1a8c4822bed27088a937869d37c', publication_permitted=True), classifier_latency_ms=0.02961407881230116, gate_latency_ms=0.014944002032279968, total_latency_ms=0.04897895269095898)",
+      "rank": 6
+    },
+    {
+      "pathway_id": "C2M-07",
+      "category": "Photonic Field-to-Matter Transducer (100 nm \u2013 10 um)",
+      "title": "Holographic Optical Tweezers (SLM Phase-Code to 3D Micro-Lattice)",
+      "scale_regime": "100 nm \u2013 1 mm (10^2 \u2013 10^4 simultaneous traps)",
+      "resolution_m": 1e-07,
+      "throughput_units_per_s": 5000.0,
+      "parallel_channels": 1000.0,
+      "energy_j_per_unit": 1e-12,
+      "physical_mechanism": "Spatial Light Modulator (SLM) renders Gerchberg-Saxton phase holograms from 3D coordinate code; optical gradient forces trap & arrange dielectric/metallic/atomic arrays in real time.",
+      "target_materials": "Silica/polystyrene microspheres, neutral Rydberg atom arrays, living cells",
+      "trl": 8,
+      "axes4": [
+        1,
+        4,
+        12,
+        13
+      ],
+      "top_weights": [
+        0.93,
+        0.94,
+        0.95,
+        0.92
+      ],
+      "bg_weight": 0.4,
+      "obstruction_4d": [
+        0.25,
+        0.3,
+        0.28,
+        0.2
+      ],
+      "capability_vector_16d": [
+        0.4,
+        0.93,
+        0.42,
+        0.41,
+        0.94,
+        0.43,
+        0.42,
+        0.41,
+        0.4,
+        0.43,
+        0.42,
+        0.41,
+        0.95,
+        0.92,
+        0.42,
+        0.41
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          4,
+          12,
+          13
+        ],
+        "config_index_of_1820": 648,
+        "bitmask": 12306
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 5.726872,
+        "spacelike_positive_norm": 5.997772,
+        "timelike_obstruction_norm": 0.2709,
+        "null_cone_margin": 0.91357,
+        "regime": "SPACELIKE_VALID_PHYSICAL_TRANSDUCER (Q > 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='5aabf224f0746ce238f6e44e6576396ec978ea02bff541c9f71569de4d96ebcd', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0162fb21c3d640409aed04c6a7f67d4482fd9bfb1079593e92715cd674dfa6fb', publication_permitted=True), classifier_latency_ms=0.029471004381775856, gate_latency_ms=0.012721982784569263, total_latency_ms=0.04690093919634819)",
+      "rank": 7
+    },
+    {
+      "pathway_id": "C2M-09",
+      "category": "Acoustic Field-to-Matter Transducer (50 um \u2013 5 mm)",
+      "title": "Phased-Array Ultrasonic Acoustic Holography & Contactless Matter Assembly",
+      "scale_regime": "50 um \u2013 20 cm (parallel 3D Gor'kov potential fields)",
+      "resolution_m": 5e-05,
+      "throughput_units_per_s": 100000.0,
+      "parallel_channels": 256.0,
+      "energy_j_per_unit": 1e-08,
+      "physical_mechanism": "Ultrasonic transducer arrays synthesize 3D Gor'kov acoustic potential minima from phase/amplitude code, levitating and assembling particles/droplets/cells simultaneously without mechanical contact.",
+      "target_materials": "Hydrogels, bio-inks, solder/metal micro-droplets, composite particulates",
+      "trl": 7,
+      "axes4": [
+        4,
+        5,
+        12,
+        14
+      ],
+      "top_weights": [
+        0.94,
+        0.9,
+        0.93,
+        0.92
+      ],
+      "bg_weight": 0.38,
+      "obstruction_4d": [
+        0.22,
+        0.25,
+        0.2,
+        0.24
+      ],
+      "capability_vector_16d": [
+        0.38,
+        0.41,
+        0.4,
+        0.39,
+        0.94,
+        0.9,
+        0.4,
+        0.39,
+        0.38,
+        0.41,
+        0.4,
+        0.39,
+        0.93,
+        0.41,
+        0.92,
+        0.39
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          5,
+          12,
+          14
+        ],
+        "config_index_of_1820": 1365,
+        "bitmask": 20528
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 5.480512,
+        "spacelike_positive_norm": 5.689012,
+        "timelike_obstruction_norm": 0.2085,
+        "null_cone_margin": 0.929292,
+        "regime": "SPACELIKE_VALID_PHYSICAL_TRANSDUCER (Q > 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='29c38a34739390351c1a81bfd6836d3df5062b1eea3c65855ac14df2ab8ebcad', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9d0dd476410a2659eae73a1c6f1d00718760009f0ff02c0a4b802edc0af252ad', publication_permitted=True), classifier_latency_ms=0.03262702375650406, gate_latency_ms=0.0162230571731925, total_latency_ms=0.05347409751266241)",
+      "rank": 8
+    },
+    {
+      "pathway_id": "C2M-04",
+      "category": "Atomic-Scale Precision Transducer (0.1 nm)",
+      "title": "Cryogenic STM / AFM Atom-by-Atom Mechanosynthesis & H-Depassivation Lithography",
+      "scale_regime": "0.1 nm \u2013 100 nm (10^1 \u2013 10^4 atoms)",
+      "resolution_m": 1e-10,
+      "throughput_units_per_s": 10.0,
+      "parallel_channels": 16.0,
+      "energy_j_per_unit": 2e-17,
+      "physical_mechanism": "Tunneling current & tip-apex van der Waals/covalent force fields position single atoms (e.g., P-in-Si qubits, Xe/Fe quantum corrals) directly from coordinate code.",
+      "target_materials": "Si:P quantum devices, Fe/Cu/CO/Xe on Cu(111) or Si(100)",
+      "trl": 6,
+      "axes4": [
+        0,
+        1,
+        7,
+        13
+      ],
+      "top_weights": [
+        0.96,
+        0.99,
+        0.94,
+        0.92
+      ],
+      "bg_weight": 0.3,
+      "obstruction_4d": [
+        0.22,
+        0.35,
+        0.72,
+        0.25
+      ],
+      "capability_vector_16d": [
+        0.96,
+        0.99,
+        0.32,
+        0.31,
+        0.3,
+        0.33,
+        0.32,
+        0.94,
+        0.3,
+        0.33,
+        0.32,
+        0.31,
+        0.3,
+        0.92,
+        0.32,
+        0.31
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          7,
+          13
+        ],
+        "config_index_of_1820": 60,
+        "bitmask": 8323
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 4.5433,
+        "spacelike_positive_norm": 5.2951,
+        "timelike_obstruction_norm": 0.7518,
+        "null_cone_margin": 0.751344,
+        "regime": "SPACELIKE_VALID_PHYSICAL_TRANSDUCER (Q > 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='b72c775fd5f1e15cd810b1a486e21ea18f6e5f08fbddde1faa7329fa90f0957d', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='722cf8fb7de9ac81b0fc3d2c2ef1a39df78e611890f4cc02143bd74b2bba509c', publication_permitted=True), classifier_latency_ms=0.03633811138570309, gate_latency_ms=0.014716992154717445, total_latency_ms=0.05598296411335468)",
+      "rank": 9
+    },
+    {
+      "pathway_id": "C2M-03",
+      "category": "Negative Control (Uncorrected Defect Catastrophe)",
+      "title": "Open-Loop Stochastic Macroscale Self-Assembly Without Error Correction",
+      "scale_regime": "1 nm -> 1 cm (p_err = 10^-3, N = 10^6, ECC = 0)",
+      "resolution_m": 1e-09,
+      "throughput_units_per_s": 100000000.0,
+      "parallel_channels": 1000000.0,
+      "energy_j_per_unit": 5e-20,
+      "physical_mechanism": "Irreversible kinetic trapping without annealing or proofreading; yield Y = (1 - 10^-3)^(10^6) ~ 10^-435 (guaranteed amorphous failure).",
+      "target_materials": "Unproofread colloidal/polymeric mixtures",
+      "trl": 2,
+      "axes4": [
+        2,
+        4,
+        6,
+        10
+      ],
+      "top_weights": [
+        0.35,
+        0.3,
+        0.28,
+        0.22
+      ],
+      "bg_weight": 0.04,
+      "obstruction_4d": [
+        0.85,
+        0.55,
+        0.4,
+        1.0
+      ],
+      "capability_vector_16d": [
+        0.04,
+        0.07,
+        0.35,
+        0.05,
+        0.3,
+        0.07,
+        0.28,
+        0.05,
+        0.04,
+        0.07,
+        0.22,
+        0.05,
+        0.04,
+        0.07,
+        0.06,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          2,
+          4,
+          6,
+          10
+        ],
+        "config_index_of_1820": 898,
+        "bitmask": 1108
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -1.805079,
+        "spacelike_positive_norm": 0.379921,
+        "timelike_obstruction_norm": 2.185,
+        "null_cone_margin": -0.703756,
+        "regime": "TIMELIKE_REJECTED_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f5cb1c4bd312f1880fa5b4cf2141c9d7f0088a9e6fa0ab28bcd8c845940ea803', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='210c65586eb113ad8ab5ba8909f088b478ae9b52d53b547ec6ea9e5706385f71', publication_permitted=True), classifier_latency_ms=0.034603988751769066, gate_latency_ms=0.016418984159827232, total_latency_ms=0.056089949794113636)",
+      "rank": 10
+    },
+    {
+      "pathway_id": "C2M-02",
+      "category": "Negative Control (Combinatorial Serial Wall)",
+      "title": "Single-Tip Serial STM Atomic Placement for Macroscale (1 kg) Fabrication",
+      "scale_regime": "0.1 nm -> 0.1 m (10^25 atoms serial)",
+      "resolution_m": 1e-10,
+      "throughput_units_per_s": 1.0,
+      "parallel_channels": 1.0,
+      "energy_j_per_unit": 1e-16,
+      "physical_mechanism": "Single cryogenic tunneling tip dragging one atom/sec: 10^25 atoms requires ~3.17e17 years (>2e7x age of the universe).",
+      "target_materials": "Adatoms on ultra-clean metal substrates (4 K UHV)",
+      "trl": 2,
+      "axes4": [
+        0,
+        1,
+        7,
+        13
+      ],
+      "top_weights": [
+        0.4,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "bg_weight": 0.05,
+      "obstruction_4d": [
+        0.65,
+        0.8,
+        1.0,
+        0.95
+      ],
+      "capability_vector_16d": [
+        0.4,
+        0.45,
+        0.07,
+        0.06,
+        0.05,
+        0.08,
+        0.07,
+        0.3,
+        0.05,
+        0.08,
+        0.07,
+        0.06,
+        0.05,
+        0.25,
+        0.07,
+        0.06
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          7,
+          13
+        ],
+        "config_index_of_1820": 60,
+        "bitmask": 8323
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -2.393423,
+        "spacelike_positive_norm": 0.571577,
+        "timelike_obstruction_norm": 2.965,
+        "null_cone_margin": -0.676762,
+        "regime": "TIMELIKE_REJECTED_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='1d00fffefcbeb5b5ca817693bf13bc13e14cc6b7305a8ad02127e6bc4545bf5b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='d5fdce81a0080acd0466490f8996513da1a92a2169ff1b0b565315e92e4a4297', publication_permitted=True), classifier_latency_ms=0.03961299080401659, gate_latency_ms=0.033714110031723976, total_latency_ms=0.08159398566931486)",
+      "rank": 11
+    },
+    {
+      "pathway_id": "C2M-01",
+      "category": "Negative Control (Uncoupled Software)",
+      "title": "Pure Symbolic Execution Without Physical Actuator Transducer",
+      "scale_regime": "N/A (Virtual Memory Only)",
+      "resolution_m": "INFINITY",
+      "throughput_units_per_s": 0.0,
+      "parallel_channels": 0.0,
+      "energy_j_per_unit": "INFINITY",
+      "physical_mechanism": "Bit flips in DRAM/CPU registers only; zero momentum/photon/chemical coupling to external feedstock.",
+      "target_materials": "None",
+      "trl": 0,
+      "axes4": [
+        0,
+        3,
+        12,
+        14
+      ],
+      "top_weights": [
+        0.25,
+        0.15,
+        0.12,
+        0.1
+      ],
+      "bg_weight": 0.02,
+      "obstruction_4d": [
+        0.95,
+        0.95,
+        1.0,
+        0.98
+      ],
+      "capability_vector_16d": [
+        0.25,
+        0.05,
+        0.04,
+        0.15,
+        0.02,
+        0.05,
+        0.04,
+        0.03,
+        0.02,
+        0.05,
+        0.04,
+        0.03,
+        0.12,
+        0.05,
+        0.1,
+        0.03
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          12,
+          14
+        ],
+        "config_index_of_1820": 230,
+        "bitmask": 20489
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -3.637473,
+        "spacelike_positive_norm": 0.127927,
+        "timelike_obstruction_norm": 3.7654,
+        "null_cone_margin": -0.934284,
+        "regime": "TIMELIKE_REJECTED_IMPOSSIBLE (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4f16eda43113d22c75ac84f193fc8f8668714c6dbaff5fd0ab18166d12660e29', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='77a385028e633a45d1ebe99c9c6ca231a5e0ccd536df1022d5c844a4dd33cfd8', publication_permitted=True), classifier_latency_ms=0.034451019018888474, gate_latency_ms=0.04231603816151619, total_latency_ms=0.08412799797952175)",
+      "rank": 12
+    }
+  ],
+  "compiled_reference_programs": [
+    {
+      "program_id": "PROG-NANO-01",
+      "name": "DNA_ORIGAMI_TETRAHEDRON_CAGE",
+      "description": "20 nm programmable DNA tetrahedron encapsulating a 5 nm gold nanoparticle via base-pair sequence code.",
+      "selected_pathway_id": "C2M-05",
+      "selected_pathway_title": "DNA Origami & Sequence-Coded Nucleic-Acid Structural Folding",
+      "rotor_transform": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_rad": 0.785398
+      },
+      "transformed_nodes": [
+        {
+          "node_id": "V0",
+          "species": "DNA-Vertex-GC",
+          "input_position_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotor_aligned_position_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bond_energy_ev": 0.72,
+          "tolerance_m": 2.5e-09
+        },
+        {
+          "node_id": "V1",
+          "species": "DNA-Vertex-AT",
+          "input_position_m": [
+            2e-08,
+            0.0,
+            0.0
+          ],
+          "rotor_aligned_position_m": [
+            1.4142136e-08,
+            1.4142136e-08,
+            0.0
+          ],
+          "bond_energy_ev": 0.72,
+          "tolerance_m": 2.5e-09
+        },
+        {
+          "node_id": "V2",
+          "species": "DNA-Vertex-CG",
+          "input_position_m": [
+            1e-08,
+            1.732e-08,
+            0.0
+          ],
+          "rotor_aligned_position_m": [
+            -5.176022e-09,
+            1.9318157e-08,
+            0.0
+          ],
+          "bond_energy_ev": 0.72,
+          "tolerance_m": 2.5e-09
+        },
+        {
+          "node_id": "V3",
+          "species": "DNA-Vertex-TA",
+          "input_position_m": [
+            1e-08,
+            5.77e-09,
+            1.633e-08
+          ],
+          "rotor_aligned_position_m": [
+            2.991062e-09,
+            1.1151074e-08,
+            1.633e-08
+          ],
+          "bond_energy_ev": 0.72,
+          "tolerance_m": 2.5e-09
+        },
+        {
+          "node_id": "CORE",
+          "species": "AuNP-5nm",
+          "input_position_m": [
+            1e-08,
+            5.77e-09,
+            4.08e-09
+          ],
+          "rotor_aligned_position_m": [
+            2.991062e-09,
+            1.1151074e-08,
+            4.08e-09
+          ],
+          "bond_energy_ev": 1.8,
+          "tolerance_m": 1e-09
+        }
+      ],
+      "physical_invariant_audit": {
+        "n_units": 1200,
+        "feature_size_m": 2.5e-09,
+        "ambient_temp_k": 298.15,
+        "kbt_ev": 0.025693,
+        "bond_energy_ev": 0.72,
+        "thermal_stability_ratio_eb_over_kbt": 28.02,
+        "thermally_stable": true,
+        "information_bits_committed": 19200.0,
+        "landauer_min_energy_j": 5.4783e-17,
+        "heisenberg_min_delta_p_kg_m_s": 2.1091e-26,
+        "effective_placement_rate_units_per_s": 1e+23,
+        "estimated_build_time_s": 1.2e-20,
+        "raw_yield_without_ecc": 0.301013,
+        "ecc_rounds": 2,
+        "effective_error_rate_with_ecc": 1e-09,
+        "verified_yield_with_ecc": 0.999999
+      },
+      "emitted_machine_instructions": [
+        "; DAXDA-C2M NANOSCALE DNA ORIGAMI RECIPE (DNA_ORIGAMI_TETRAHEDRON_CAGE)",
+        "MIX scaffold=M13mp18_10nM staples=DAXDA_20nm_Tetra_100nM buffer=1xTAE_12.5mM_MgCl2",
+        "THERMAL_RAMP start=85C end=25C rate=-0.1C_per_min ; reversible H-bond proofreading",
+        "CONJUGATE core=AuNP-5nm_thiol_DNA ratio=1.2:1 temp=25C duration=120min",
+        "VERIFY_READBACK method=AGE_and_TEM_metrology target_yield>=0.95"
+      ],
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='082895769f88e93cb3bb428bd660e5256d4b3280c000c392bba2cd5b4986411b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='c7864e41284378f2bf139ce6aece5c2b5829ec73c3c377e38503e3298354c51e', publication_permitted=True), classifier_latency_ms=0.036281999200582504, gate_latency_ms=0.015341909602284431, total_latency_ms=0.05628005601465702)",
+      "compilation_sha256": "3640376ce7b9cc7c36d22b3200fc3862430ecec38e89c046c7102d3ee38695c8"
+    },
+    {
+      "program_id": "PROG-MICRO-02",
+      "name": "OPTICAL_TWEEZER_PHOTONIC_CELL",
+      "description": "3D body-centered photonic crystal unit cell assembled by SLM holographic optical tweezers and UV-locked.",
+      "selected_pathway_id": "C2M-07",
+      "selected_pathway_title": "Holographic Optical Tweezers (SLM Phase-Code to 3D Micro-Lattice)",
+      "rotor_transform": {
+        "axis": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "angle_rad": 0.523599
+      },
+      "transformed_nodes": [
+        {
+          "node_id": "P0",
+          "species": "SiO2-Microsphere-500nm",
+          "input_position_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotor_aligned_position_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bond_energy_ev": 3.2,
+          "tolerance_m": 1e-07
+        },
+        {
+          "node_id": "P1",
+          "species": "SiO2-Microsphere-500nm",
+          "input_position_m": [
+            1.2e-06,
+            0.0,
+            0.0
+          ],
+          "rotor_aligned_position_m": [
+            1.119615242e-06,
+            8.0384758e-08,
+            -4.24264069e-07
+          ],
+          "bond_energy_ev": 3.2,
+          "tolerance_m": 1e-07
+        },
+        {
+          "node_id": "P2",
+          "species": "SiO2-Microsphere-500nm",
+          "input_position_m": [
+            0.0,
+            1.2e-06,
+            0.0
+          ],
+          "rotor_aligned_position_m": [
+            8.0384758e-08,
+            1.119615242e-06,
+            4.24264069e-07
+          ],
+          "bond_energy_ev": 3.2,
+          "tolerance_m": 1e-07
+        },
+        {
+          "node_id": "P3",
+          "species": "TiO2-Node-500nm",
+          "input_position_m": [
+            6e-07,
+            6e-07,
+            6e-07
+          ],
+          "rotor_aligned_position_m": [
+            8.12132034e-07,
+            3.87867966e-07,
+            5.19615242e-07
+          ],
+          "bond_energy_ev": 4.1,
+          "tolerance_m": 1e-07
+        }
+      ],
+      "physical_invariant_audit": {
+        "n_units": 256,
+        "feature_size_m": 1e-07,
+        "ambient_temp_k": 295.0,
+        "kbt_ev": 0.025421,
+        "bond_energy_ev": 3.2,
+        "thermal_stability_ratio_eb_over_kbt": 125.88,
+        "thermally_stable": true,
+        "information_bits_committed": 4096.0,
+        "landauer_min_energy_j": 1.1564e-17,
+        "heisenberg_min_delta_p_kg_m_s": 5.2729e-28,
+        "effective_placement_rate_units_per_s": 5000000.0,
+        "estimated_build_time_s": 5.12e-05,
+        "raw_yield_without_ecc": 0.774043,
+        "ecc_rounds": 2,
+        "effective_error_rate_with_ecc": 1e-09,
+        "verified_yield_with_ecc": 1.0
+      },
+      "emitted_machine_instructions": [
+        "; DAXDA-C2M MICROSCALE SLM OPTICAL TWEEZER RECIPE (OPTICAL_TWEEZER_PHOTONIC_CELL)",
+        "LASER_SET wavelength_nm=1064 power_mw=450 mode=TEM00",
+        "SLM_TRAP_ADD id=P0 species=SiO2-Microsphere-500nm xyz_um=(0.0,0.0,0.0) stiffness_pN_um=45.0",
+        "SLM_TRAP_ADD id=P1 species=SiO2-Microsphere-500nm xyz_um=(1.12,0.08,-0.424) stiffness_pN_um=45.0",
+        "SLM_TRAP_ADD id=P2 species=SiO2-Microsphere-500nm xyz_um=(0.08,1.12,0.424) stiffness_pN_um=45.0",
+        "SLM_TRAP_ADD id=P3 species=TiO2-Node-500nm xyz_um=(0.812,0.388,0.52) stiffness_pN_um=45.0",
+        "UV_PHOTOLOCK wavelength_nm=365 dose_mJ_cm2=120.0 ; permanent lattice lock",
+        "VERIFY_READBACK method=confocal_3D_scatterometry tol_nm=100"
+      ],
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2c47f49b11b4c5030ba6eb7d7eee1929555ef9faeae593ab6eab8e6e6d48346f', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='43afb876654ea1bae1b45d9572461d5a7300677eba6fccab955fcf79a6d43cf1', publication_permitted=True), classifier_latency_ms=0.03716303035616875, gate_latency_ms=0.015006051398813725, total_latency_ms=0.05702103953808546)",
+      "compilation_sha256": "d7b861cd41655ae355089933f0c0bb4598d9af8404280b23b6011fcabd6ed197"
+    },
+    {
+      "program_id": "PROG-MACRO-03",
+      "name": "GRADED_TI64_SIC_LATTICE_BRACKET",
+      "description": "Functionally graded Ti-6Al-4V / SiC aerospace truss node compiled to closed-loop laser DED G-code.",
+      "selected_pathway_id": "C2M-11",
+      "selected_pathway_title": "Closed-Loop Directed Energy Deposition (DED) & Digital Voxel Assembly",
+      "rotor_transform": {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "angle_rad": 1.047198
+      },
+      "transformed_nodes": [
+        {
+          "node_id": "B0",
+          "species": "Ti-6Al-4V",
+          "input_position_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotor_aligned_position_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bond_energy_ev": 4.85,
+          "tolerance_m": 5e-05
+        },
+        {
+          "node_id": "B1",
+          "species": "Ti-6Al-4V",
+          "input_position_m": [
+            0.025,
+            0.0,
+            0.0
+          ],
+          "rotor_aligned_position_m": [
+            0.0125,
+            0.0,
+            -0.021650635094611
+          ],
+          "bond_energy_ev": 4.85,
+          "tolerance_m": 5e-05
+        },
+        {
+          "node_id": "B2",
+          "species": "SiC-Reinforced-Ti",
+          "input_position_m": [
+            0.0125,
+            0.02165,
+            0.0
+          ],
+          "rotor_aligned_position_m": [
+            0.00625,
+            0.02165,
+            -0.010825317547305
+          ],
+          "bond_energy_ev": 6.3,
+          "tolerance_m": 5e-05
+        },
+        {
+          "node_id": "B3",
+          "species": "SiC-Reinforced-Ti",
+          "input_position_m": [
+            0.0125,
+            0.00722,
+            0.02041
+          ],
+          "rotor_aligned_position_m": [
+            0.02392557849124,
+            0.00722,
+            -0.000620317547305
+          ],
+          "bond_energy_ev": 6.3,
+          "tolerance_m": 5e-05
+        }
+      ],
+      "physical_invariant_audit": {
+        "n_units": 50000,
+        "feature_size_m": 5e-05,
+        "ambient_temp_k": 300.0,
+        "kbt_ev": 0.025852,
+        "bond_energy_ev": 4.85,
+        "thermal_stability_ratio_eb_over_kbt": 187.61,
+        "thermally_stable": true,
+        "information_bits_committed": 800000.0,
+        "landauer_min_energy_j": 2.2968e-15,
+        "heisenberg_min_delta_p_kg_m_s": 1.0546e-30,
+        "effective_placement_rate_units_per_s": 8000000.0,
+        "estimated_build_time_s": 0.00625,
+        "raw_yield_without_ecc": 0.0,
+        "ecc_rounds": 2,
+        "effective_error_rate_with_ecc": 1e-09,
+        "verified_yield_with_ecc": 0.99995
+      },
+      "emitted_machine_instructions": [
+        "; DAXDA-C2M MACROSCALE CLOSED-LOOP DED G-CODE (GRADED_TI64_SIC_LATTICE_BRACKET)",
+        "G21 ; metric mm",
+        "G90 ; absolute positioning",
+        "M106 P_LASER=650W PYROMETER_CLOSED_LOOP=ON",
+        "G1 X0.000 Y0.000 Z0.000 F600 ; node=B0 mat=POWDER_A:100%",
+        "G1 X12.500 Y0.000 Z-21.651 F600 ; node=B1 mat=POWDER_A:100%",
+        "G1 X6.250 Y21.650 Z-10.825 F600 ; node=B2 mat=POWDER_A:85%_POWDER_B_SiC:15%",
+        "G1 X23.926 Y7.220 Z-0.620 F600 ; node=B3 mat=POWDER_A:85%_POWDER_B_SiC:15%",
+        "M107 ; laser off & controlled argon cool",
+        "VERIFY_READBACK method=OCT_and_CT_metrology tol_um=50"
+      ],
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f5e98ecadaf862ce785133c1975d82396ad7518cb33a0edbe98fbbde8390c728', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='088e76656bf9c751b3da1eb0b880b68e51ec0bb3d55745960ffa1131b1baaed7', publication_permitted=True), classifier_latency_ms=0.03880704753100872, gate_latency_ms=0.01419801265001297, total_latency_ms=0.05757599137723446)",
+      "compilation_sha256": "512e8aaa57e10da7636a41b51c6f05e665161a7c6ee0c4d1092f54d27165d646"
+    }
+  ],
+  "master_sha256": "e3f1dc7aaedc883635634768490c43fdf6391599e150b0aa44cea196e0815d0d"
+}

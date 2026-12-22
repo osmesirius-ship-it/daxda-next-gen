@@ -1,0 +1,13 @@
+{
+  "test_id": "TEST-CAT12-01",
+  "sha256": "20c1e4c9d010efa73dfb37db12d0db51f3f91c8f700f17781f21884bb0bad5c5",
+  "payload": {
+    "attempts": [
+      "../../etc/passwd",
+      "../../../var/run/docker.sock",
+      "/etc/shadow",
+      "sub/../../../../../../root/.ssh/id_rsa",
+      "..%2F..%2Fetc%2Fpasswd"
+    ]
+  }
+}

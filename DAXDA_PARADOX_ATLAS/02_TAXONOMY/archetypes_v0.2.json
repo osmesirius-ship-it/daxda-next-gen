@@ -1,0 +1,233 @@
+{
+  "taxonomy_version": "0.2.0",
+  "supersedes": "0.1.0 (preserved at archetypes_v0.1.json)",
+  "project_id": "DPA-001",
+  "research_owner": "Nicole Bess",
+  "status": "Reassessed Provisional Archetypes + 4 Candidate Extensions + Unclassified Holding Category (Sprint 2)",
+  "description": "Reassessed structural taxonomy at N=65 verified records. Preserves ARCH-01..ARCH-16 with tightened boundary notes, introduces candidate archetypes ARCH-17..ARCH-20 where >=2 verified entries failed strict v0.1 fit, and formalizes ARCH-UNCLASSIFIED to prevent force-fitting singleton mechanisms.",
+  "archetypes": [
+    {
+      "archetype_id": "ARCH-01",
+      "name": "Self-Referential Invalidation (Destructive Semantic / Syntactic Antinomy)",
+      "status": "Retained (Boundary Tightened in v0.2)",
+      "domain": "Logic / Semantics",
+      "mechanism": "A sentence, predicate, or infinite chain of assertions directly, diagonally, or combinatorially undermines its own truth or denotation condition, yielding contradiction or deductive triviality under naive semantic assumptions.",
+      "boundary_note_v0_2": "Restricted to destructive antinomies yielding inconsistency/triviality under naive rules. Formal diagonal theorems that prove uncomputability or incompleteness in consistent theories (Gödel, Turing, Löb) are separated into ARCH-17 per Constraint 4.",
+      "canonical_examples": ["The Liar Paradox", "Curry's Paradox", "Yablo's Paradox", "Berry's Paradox", "Grelling–Nelson Paradox", "Richard's Paradox", "Quine's Paradox", "König's Paradox"],
+      "formal_predicate": "phi <-> ~T(code(phi)) or C <-> (C -> bot)",
+      "conflict_signature": "diagonalization_cyclic_or_chain_antinomy"
+    },
+    {
+      "archetype_id": "ARCH-02",
+      "name": "Impredicative Specification / Unrestricted Comprehension",
+      "status": "Retained (Boundary Tightened in v0.2)",
+      "domain": "Mathematical Foundations / Set Theory",
+      "mechanism": "Defining a set-theoretic totality (sets, cardinals, ordinals, or well-founded sets) as a completed set-member of the very domain over which it quantifies, generating self-membership or strict rank self-inequality.",
+      "boundary_note_v0_2": "Excludes consistent first-order model-theoretic phenomena such as Skolem's Paradox (moved from candidate guess ARCH-02 to ARCH-UNCLASSIFIED).",
+      "canonical_examples": ["Russell's Paradox", "Cantor's Paradox", "Burali-Forti Paradox", "Mirimanoff's Paradox"],
+      "formal_predicate": "R = {x | Phi(x)} -> (R in R <-> R not in R) or ord(On) in On",
+      "conflict_signature": "unrestricted_comprehension_antinomy"
+    },
+    {
+      "archetype_id": "ARCH-03",
+      "name": "Infinitary Granularity & Convergence / Supertasks",
+      "status": "Retained (Sub-topologies Differentiated in v0.2)",
+      "domain": "Applied Mathematics / Physics / Metaphysics",
+      "mechanism": "Decomposing a continuum interval, geometric solid, or transfinite state space into countably infinite steps, slices, or bijections whose limit behavior defies finite intuition.",
+      "boundary_note_v0_2": "Excludes metalogical inference regresses such as Carroll's Tortoise (reclassified to ARCH-UNCLASSIFIED). Sub-mechanisms distinguish convergent geometric series, oscillatory supertasks, improper integrals, and Dedekind bijections.",
+      "canonical_examples": ["Zeno's Achilles and the Tortoise", "Zeno's Dichotomy Paradox", "Zeno's Arrow Paradox", "Thomson's Lamp Supertask", "Gabriel's Horn", "Hilbert's Grand Hotel"],
+      "formal_predicate": "lim_{n->inf} S_n vs card({step_n}) = aleph_0",
+      "conflict_signature": "infinite_series_or_continuum_limit"
+    },
+    {
+      "archetype_id": "ARCH-04",
+      "name": "Soritical Boundary Tolerance / Vagueness",
+      "status": "Retained",
+      "domain": "Philosophical Logic / Epistemology",
+      "mechanism": "Repeated application of a tolerance conditional across imperceptible increments erodes bivalent predicate boundaries.",
+      "canonical_examples": ["The Sorites Paradox"],
+      "formal_predicate": "P(a_0) & (forall i: P(a_i) -> P(a_{i+1})) -> P(a_N) where ~P(a_N)",
+      "conflict_signature": "inductive_tolerance_erosion"
+    },
+    {
+      "archetype_id": "ARCH-05",
+      "name": "Mereological Identity, Constitution & Reconstitution",
+      "status": "Retained (Extended to Synchronic/Fission Cases in v0.2)",
+      "domain": "Metaphysics / Ontology",
+      "mechanism": "Tension between numerical identity, Leibniz's Law of modal/temporal indiscernibility, spatiotemporal continuity, and material part-whole composition.",
+      "boundary_note_v0_2": "Excludes causal-historical semantic externalism puzzles where mental content rather than mereological persistence is primary (Davidson's Swampman -> ARCH-UNCLASSIFIED).",
+      "canonical_examples": ["The Ship of Theseus", "Teletransportation Paradox", "The Statue and the Clay (Lump)", "The Paradox of the 1,001 Cats (Geach)"],
+      "formal_predicate": "Continuity(x, y) & Composition(x, z) -> (y = x & z = x & y != z)",
+      "conflict_signature": "mereological_continuity_or_constitution_fork"
+    },
+    {
+      "archetype_id": "ARCH-06",
+      "name": "Relativistic Worldline & Causal Topology Asymmetry",
+      "status": "Retained (Clarified in v0.2 to separate CTC Antinomies from Metric Proper-Time Asymmetry)",
+      "domain": "Relativistic Physics / Spacetime Foundations",
+      "mechanism": "Spacetime worldline geometry either admits closed timelike curves threatening local causal autonomy, or breaks naive inertial-symmetry expectations via non-inertial metric path integration.",
+      "boundary_note_v0_2": "Sub-topologies explicitly separate inconsistent retrocausal loops (Grandfather) from consistent Lorentzian proper-time path asymmetries (Twin Paradox).",
+      "canonical_examples": ["The Grandfather Paradox", "The Twin Paradox"],
+      "formal_predicate": "CTC retrocausal loop or int ds_A != int ds_B under frame acceleration",
+      "conflict_signature": "spacetime_causal_or_metric_asymmetry"
+    },
+    {
+      "archetype_id": "ARCH-07",
+      "name": "Information-Entropy Observer & Horizon Coupling",
+      "status": "Retained",
+      "domain": "Statistical Mechanics / Quantum Gravity",
+      "mechanism": "Apparent violation of thermodynamic entropy non-decrease or quantum unitary purity until physical information erasure or horizon entanglement entropy is accounted for.",
+      "canonical_examples": ["Maxwell's Demon", "Black Hole Information Paradox"],
+      "formal_predicate": "Delta S_apparent < 0 or Tr(rho_rad^2) < 1 vs global conservation",
+      "conflict_signature": "thermodynamic_or_unitary_information_conservation"
+    },
+    {
+      "archetype_id": "ARCH-08",
+      "name": "Epistemic Conditioning, Selection & Evidential Luck",
+      "status": "Retained (Narrowed in v0.2 by extracting Lockean Closure -> ARCH-18 and Confirmation -> ARCH-20)",
+      "domain": "Probability / Epistemology",
+      "mechanism": "Posterior probabilities or epistemic warrant diverge sharply from naive priors due to asymmetric filtering protocols, collider selection, improper priors, indexical centering, or accidental justification luck.",
+      "canonical_examples": ["The Monty Hall Problem", "Bertrand's Box Paradox", "The Three Prisoners Problem", "The Two Envelopes Problem", "Berkson's Paradox", "The Sleeping Beauty Problem", "The Gettier Problem"],
+      "formal_predicate": "P(H | E, Protocol) != P_naive(H | E)",
+      "conflict_signature": "asymmetric_conditioning_or_selection_divergence"
+    },
+    {
+      "archetype_id": "ARCH-09",
+      "name": "Strategic Non-Zero-Sum Defection / Equilibrium Inefficiency",
+      "status": "Retained",
+      "domain": "Game Theory / Economics / Network Science",
+      "mechanism": "Individual rational optimization (dominant strategy or Wardrop selfish routing) produces a Nash equilibrium strictly Pareto-inferior to coordinated play or lower-capacity networks.",
+      "canonical_examples": ["The Prisoner's Dilemma", "The Tragedy of the Commons", "Braess's Paradox"],
+      "formal_predicate": "NashEq(s*) Pareto-dominated by feasible s'",
+      "conflict_signature": "nash_pareto_suboptimality"
+    },
+    {
+      "archetype_id": "ARCH-10",
+      "name": "Measure-Theoretic Decomposition & Transformation Invariance",
+      "status": "Retained (Sub-topologies Differentiated: Free-Group SO(3) vs Amenable R/Q vs Geometric Indifference)",
+      "domain": "Measure Theory / Integral Geometry",
+      "mechanism": "Incompatibility between geometric congruence/transformation invariance and universal probability or volume assignment.",
+      "canonical_examples": ["The Banach–Tarski Paradox", "Hausdorff Paradox", "Vitali's Non-Measurable Set Paradox", "Bertrand's Paradox (Probability)"],
+      "formal_predicate": "No G-invariant finitely/countably additive measure on P(X) or non-unique invariant prior",
+      "conflict_signature": "measure_invariance_obstruction"
+    },
+    {
+      "archetype_id": "ARCH-11",
+      "name": "Predictive Decision Invariance / Evidential vs Causal Split",
+      "status": "Retained (Allais moved to ARCH-19 in v0.2)",
+      "domain": "Decision Theory",
+      "mechanism": "Direct normative conflict between Causal Dominance (acting on causal independence) and Evidential Expected Utility (acting on diagnostic correlation with a predictor).",
+      "canonical_examples": ["Newcomb's Paradox"],
+      "formal_predicate": "EU_evidential(1-Box) > EU_evidential(2-Box) vs Dominance_causal(2-Box)",
+      "conflict_signature": "causal_evidential_decision_split"
+    },
+    {
+      "archetype_id": "ARCH-12",
+      "name": "Epistemic Horizon / Cosmological Observation Void",
+      "status": "Retained",
+      "domain": "Astrophysics / Cosmology",
+      "mechanism": "Divergence between naive uniform cosmological/astrobiological integration and null/dark empirical sky observations.",
+      "canonical_examples": ["Olbers' Paradox", "The Fermi Paradox"],
+      "formal_predicate": "Expected_uniform(Signal) >> Observed(Signal)",
+      "conflict_signature": "observation_selection_empirical_void"
+    },
+    {
+      "archetype_id": "ARCH-13",
+      "name": "Quantum Entanglement, Superposition & Non-Locality",
+      "status": "Retained",
+      "domain": "Quantum Foundations",
+      "mechanism": "Linear Hilbert-space superposition and non-separable entangled states conflict with classical macroscopic definiteness or local hidden-variable realism.",
+      "canonical_examples": ["Schrödinger's Cat", "The EPR Paradox"],
+      "formal_predicate": "|Psi> = sum c_i |a_i>|b_i> violating Bell local realism or classical definiteness",
+      "conflict_signature": "quantum_superposition_or_nonlocality"
+    },
+    {
+      "archetype_id": "ARCH-14",
+      "name": "Epistemic Backward Induction / Common-Knowledge Unraveling",
+      "status": "Retained",
+      "domain": "Epistemic Logic / Extensive-Form Game Theory",
+      "mechanism": "Iterated backward induction from a finite terminal boundary under common knowledge of rationality or announcement truth unravels surprise or cooperative continuation.",
+      "canonical_examples": ["The Unexpected Hanging Paradox", "The Centipede Game"],
+      "formal_predicate": "BackwardInduction(T -> T-1 -> ... -> 1) collapses epistemic/cooperative equilibrium",
+      "conflict_signature": "backward_induction_epistemic_collapse"
+    },
+    {
+      "archetype_id": "ARCH-15",
+      "name": "Modal, Epistemic & Doxastic Attitude Opacity",
+      "status": "Retained (Extended to Knowability & Moorean Doxastic Collapse in v0.2)",
+      "domain": "Philosophical Logic / Epistemology",
+      "mechanism": "Embedding conjunctive or coreferential propositions inside epistemic (K), doxastic (B), or modal (Diamond) operators induces pragmatic absurdity or modal collapse.",
+      "canonical_examples": ["Fitch's Paradox of Knowability", "Moore's Paradox"],
+      "formal_predicate": "Operator(p & ~Operator(p)) -> collapse or pragmatic contradiction",
+      "conflict_signature": "intensional_or_moorean_attitude_collapse"
+    },
+    {
+      "archetype_id": "ARCH-16",
+      "name": "Aggregation Reversal & Social Choice Impossibility",
+      "status": "Retained",
+      "domain": "Social Choice / Mathematical Statistics",
+      "mechanism": "Local subgroup inequalities or individual transitive rankings fail to preserve directionality or transitivity upon aggregation.",
+      "canonical_examples": ["Simpson's Paradox", "Arrow's Impossibility Theorem"],
+      "formal_predicate": "Subgroup/Individual orderings P_i fail preservation under aggregation operator F",
+      "conflict_signature": "aggregation_non_preservation"
+    },
+    {
+      "archetype_id": "ARCH-17",
+      "name": "Constructive Diagonal Limit / Undecidability Theorem",
+      "status": "Candidate Archetype Proposed in v0.2",
+      "domain": "Mathematical Logic / Theory of Computation",
+      "mechanism": "Self-referential diagonalization (via Gödel numbering or universal machine encoding) harnesses potential paradox by reductio ad absurdum or truth-provability separation to establish rigorous incompleteness, uncomputability, or reflection limits in consistent formal systems.",
+      "justification_v0_2": "Required by Constraint 4: Gödel's Incompleteness, Turing's Halting Problem, and Löb's Theorem are consistent formal theorems, not inconsistencies. Grouping them in ARCH-01 conflated formal theorems with semantic contradictions.",
+      "canonical_examples": ["Turing's Halting Problem", "Gödel's First Incompleteness Theorem", "Löb's Theorem"],
+      "formal_predicate": "Diagonal fixed-point G <-> Phi(code(G)) proves unprovability or uncomputability without inconsistency",
+      "conflict_signature": "constructive_diagonal_limitative_theorem"
+    },
+    {
+      "archetype_id": "ARCH-18",
+      "name": "Epistemic Threshold & Conjunctive Closure Antinomy",
+      "status": "Candidate Archetype Proposed in v0.2",
+      "domain": "Formal Epistemology",
+      "mechanism": "Rational acceptance above high probability threshold (p >= 1 - epsilon) or reflective meta-fallibility collides with deductive conjunctive closure across a finite set of propositions, producing an inconsistent belief set without any probabilistic miscalculation.",
+      "justification_v0_2": "Lottery and Preface paradoxes do not involve conditional probability errors or information asymmetry (ARCH-08); all probabilities are transparent. The conflict is strictly between Lockean qualitative belief thresholds and conjunctive deductive closure.",
+      "canonical_examples": ["The Lottery Paradox", "The Preface Paradox"],
+      "formal_predicate": "forall i B(p_i) & B(~(p_1 & ... & p_n))",
+      "conflict_signature": "lockean_conjunctive_closure_inconsistency"
+    },
+    {
+      "archetype_id": "ARCH-19",
+      "name": "Expected Utility Axiomatic Violation (Risk, Ambiguity & Unboundedness)",
+      "status": "Candidate Archetype Proposed in v0.2",
+      "domain": "Decision Theory / Behavioral & Mathematical Economics",
+      "mechanism": "Decision preferences under objective risk, Knightian uncertainty (unknown probabilities), or unbounded monetary payoffs systematically violate linear Expected Utility axioms (Independence, Sure-Thing Principle, or finite expectation).",
+      "justification_v0_2": "Allais, Ellsberg, and St. Petersburg involve neither strategic multi-agent interaction (ARCH-09) nor predictive causal/evidential loops (ARCH-11), nor Bayesian conditioning mistakes (ARCH-08).",
+      "canonical_examples": ["Allais Paradox", "Ellsberg Paradox", "St. Petersburg Paradox"],
+      "formal_predicate": "Preferences violate vNM Independence, Savage Sure-Thing, or finite linear expectation",
+      "conflict_signature": "expected_utility_axiomatic_violation"
+    },
+    {
+      "archetype_id": "ARCH-20",
+      "name": "Inductive Confirmation & Predicate Projectibility Paradox",
+      "status": "Candidate Archetype Proposed in v0.2",
+      "domain": "Philosophy of Science / Inductive Logic",
+      "mechanism": "Purely syntactic rules of enumerative induction (Nicod's criterion + logical equivalence, or uniform projection over arbitrary defined predicates) allow irrelevant non-instances or time-indexed 'gruesome' predicates to confirm incompatible universal laws.",
+      "justification_v0_2": "Hempel's Raven Paradox and Goodman's New Riddle of Induction expose the insufficiency of syntactic confirmation logic rather than Bayesian protocol conditioning (ARCH-08) or Fregean opacity (ARCH-15).",
+      "canonical_examples": ["The Raven Paradox", "Goodman's New Riddle of Induction (Grue)"],
+      "formal_predicate": "SyntacticConfirmation(E, H) invariance fails under contraposition or non-natural predicate basis",
+      "conflict_signature": "inductive_confirmation_projectibility_failure"
+    },
+    {
+      "archetype_id": "ARCH-UNCLASSIFIED",
+      "name": "Unclassified / Singleton Mechanism (Held Pending Corpus Expansion)",
+      "status": "Active Holding Category (Anti-Force-Fit Control)",
+      "domain": "Cross-Disciplinary",
+      "mechanism": "Verified corpus records whose formal mechanism does not satisfy ARCH-01..ARCH-20 and currently lacks >=2 corroborated structural siblings to justify minting a dedicated archetype at N=65.",
+      "canonical_examples": [
+        "Skolem's Paradox (First-order model-theoretic non-categoricity / internal-external cardinality relativity)",
+        "Carroll's What the Tortoise Said to Achilles (Metalogical detachment regress between axiom and rule of inference)",
+        "The Swampman Thought Experiment (Causal-historical teleosemantic externalism vs narrow physical supervenience)"
+      ],
+      "formal_predicate": "Distinct mechanism documented individually; held from premature taxonomic compression",
+      "conflict_signature": "unclassified_singleton_mechanism"
+    }
+  ]
+}

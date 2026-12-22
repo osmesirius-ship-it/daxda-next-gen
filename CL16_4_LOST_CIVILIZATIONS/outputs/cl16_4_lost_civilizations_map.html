@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>DAXDA Cl(16,4) Planetary Lost Civilizations Explorer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b0f17; color: #e6edf3; display: flex; height: 100vh; overflow: hidden; }
+    #sidebar { width: 390px; background: #111827; border-right: 1px solid #1f2937; display: flex; flex-direction: column; overflow: hidden; }
+    #header { padding: 16px; border-bottom: 1px solid #1f2937; background: #0f172a; }
+    #header h1 { font-size: 16px; color: #38bdf8; margin-bottom: 4px; }
+    #header p { font-size: 12px; color: #94a3b8; line-height: 1.4; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+    .stat { background: #1e293b; padding: 8px; border-radius: 6px; text-align: center; }
+    .stat .val { font-size: 16px; font-weight: 700; color: #f8fafc; }
+    .stat .lbl { font-size: 10px; color: #94a3b8; text-transform: uppercase; }
+    #list { flex: 1; overflow-y: auto; padding: 10px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; cursor: pointer; transition: border-color 0.15s; }
+    .card:hover { border-color: #38bdf8; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+    .badge { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; }
+    .badge-high { background: #064e3b; color: #34d399; }
+    .badge-mid { background: #1e3a8a; color: #60a5fa; }
+    .badge-low { background: #78350f; color: #fbbf24; }
+    .badge-rej { background: #7f1d1d; color: #f87171; }
+    .card h3 { font-size: 13px; color: #f1f5f9; margin-bottom: 3px; }
+    .card .meta { font-size: 11px; color: #94a3b8; }
+    #map { flex: 1; height: 100%; }
+    .leaflet-popup-content { color: #0f172a; font-size: 12px; line-height: 1.45; max-width: 300px; }
+    .leaflet-popup-content h4 { font-size: 13px; margin-bottom: 4px; color: #0369a1; }
+  </style>
+</head>
+<body>
+  <div id="sidebar">
+    <div id="header">
+      <h1>DAXDA Cl(16,4) Lost Civilizations Atlas</h1>
+      <p>20 Planetary Targets Audited in Cl(16,4) [2^20 blades; C(16,4)=1,820]. Click any target to fly to its coordinates.</p>
+      <div class="stats">
+        <div class="stat"><div class="val">11</div><div class="lbl">High Priority</div></div>
+        <div class="stat"><div class="val">14</div><div class="lbl">Viable (Q&gt;0)</div></div>
+        <div class="stat"><div class="val">6</div><div class="lbl">Rejected (Q&le;0)</div></div>
+      </div>
+    </div>
+    <div id="list"></div>
+  </div>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const TARGETS = [
+  {
+    "rank": 1,
+    "id": "LCV-03",
+    "name": "Mirador-Calakmul Karst Basin & Peten Unscanned LiDAR Megalopolis (Guatemala/Mexico)",
+    "region": "Mesoamerica \u2014 Northern Peten & Southern Campeche",
+    "domain": "Canopy-Concealed Tropical Urbanism",
+    "lat": 17.755,
+    "lon": -89.92,
+    "era_bp": "3,000\u20131,100 BP (1000 BCE \u2013 900 CE)",
+    "best_sensor": "Airborne LiDAR + Hyperspectral Vegetation Stress Mapping",
+    "key_evidence": "Hansen et al. (Ancient Mesoamerica 2022) & PACUNAM LiDAR mapped >960 Preclassic settlements linked by 177 km of elevated sacbe causeways, reservoirs, and pyramids (El Mirador, Valeriana). Dense canopy in eastern Campeche & southern Quintana Roo still hides hundreds of unrecorded urban nodes.",
+    "Q": 15.038125,
+    "margin": 0.999909,
+    "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)",
+    "is_control": false,
+    "cfg_idx": 104
+  },
+  {
+    "rank": 2,
+    "id": "LCV-04",
+    "name": "Greater Angkor / Mahendraparvata & Preah Khan Jungle Hydraulic Grid (Cambodia)",
+    "region": "Southeast Asia \u2014 Phnom Kulen & Northern Cambodian Plains",
+    "domain": "Canopy-Concealed Tropical Urbanism",
+    "lat": 13.567,
+    "lon": 104.112,
+    "era_bp": "1,250\u2013600 BP (750 \u2013 1400 CE)",
+    "best_sensor": "Airborne LiDAR + C/L-band SAR",
+    "key_evidence": "Evans et al. (PNAS 2013 / J. Arch. Sci. 2016) exposed vast geometric urban grids, baray reservoirs, and spiral earthen gardens beneath forest cover around Angkor and Mahendraparvata; peripheral Khmer highway nodes toward Koh Ker and Preah Vihear remain unmapped.",
+    "Q": 15.028729,
+    "margin": 0.999909,
+    "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)",
+    "is_control": false,
+    "cfg_idx": 113
+  },
+  {
+    "rank": 3,
+    "id": "LCV-12",
+    "name": "Ghaggar-Hakra (Sarasvati) Paleochannel Buried Harappan Urban Belt (India/Pakistan)",
+    "region": "South Asia \u2014 Thar Desert & Cholistan",
+    "domain": "Hyper-Arid Sand-Buried Paleoriver Network",
+    "lat": 28.85,
+    "lon": 72.45,
+    "era_bp": "5,500\u20133,300 BP (3500 \u2013 1300 BCE)",
+    "best_sensor": "L-Band SAR (NISAR / ALOS-2) + Multispectral Thermal IR + Magnetometry",
+    "key_evidence": "Satellite paleochannel mapping (Clift et al. PNAS 2012; Orengo et al. PNAS 2020) located >1,000 Harappan mounds (Rakhigarhi, Ganweriwala, Kalibangan) aligned along the extinct Ghaggar-Hakra river; hundreds of smaller buried urban tells under Cholistan dunes remain unexcavated.",
+    "Q": 14.979978,
+    "margin": 0.999772,
+    "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)",
+    "is_control": false,
+    "cfg_idx": 903
+  },
+  {
+    "rank": 4,
+    "id": "LCV-01",
+    "name": "Upano Valley & Eastern Andean Piedmont Garden-City Corridor (Ecuador/Peru)",
+    "region": "Amazon Basin \u2014 Ecuadorian & Peruvian Oriente",
+    "domain": "Canopy-Concealed Tropical Urbanism",
+    "lat": -2.285,
+    "lon": -78.105,
+    "era_bp": "2,500\u20131,400 BP (500 BCE \u2013 600 CE)",
+    "best_sensor": "Airborne Full-Waveform LiDAR (15+ pts/m^2) + L-band SAR (NISAR)",
+    "key_evidence": "Rostain et al. (Science 2024) mapped >6,000 earthen platforms, straight 10\u201320 km inter-city roads, and terraced drainage across 300 km^2; <15% of the adjacent Pastaza-Morona piedmont corridor has been LiDAR-scanned, predicting dozens of unmapped sister urban centers under dense montane rainforest.",
+    "Q": 14.646475,
+    "margin": 0.999626,
+    "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)",
+    "is_control": false,
+    "cfg_idx": 35
+  },
+  {
+    "rank": 5,
+    "id": "LCV-02",
+    "name": "Casarabe & Llanos de Moxos Hydraulic Monumental Network (Bolivia)",
+    "region": "Southwestern Amazonia \u2014 Beni Department, Bolivia",
+    "domain": "Canopy-Concealed Tropical Urbanism",
+    "lat": -14.835,
+    "lon": -64.455,
+    "era_bp": "1,500\u2013600 BP (500 \u2013 1400 CE)",
+    "best_sensor": "Airborne LiDAR + Sentinel-1/NISAR Seasonal Flood InSAR",
+    "key_evidence": "Prumers et al. (Nature 2022) revealed 22 m stepped earthen pyramids, concentric polygonal ramparts, and causeway-canal networks (Cotoca, Landivar) across 4,500 km^2. Over 80% of the surrounding Beni savanna-forest ecotone remains unscanned at high LiDAR density.",
+    "Q": 14.370809,
+    "margin": 0.999619,
+    "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)",
+    "is_control": false,
+    "cfg_idx": 35
+  },
+  {
+    "rank": 6,
+    "id": "LCV-13",
+    "name": "Green Sahara Mega-Lake Chad, Tamanrasset Paleoriver & Garamantian Oasis Network",
+    "region": "North Africa \u2014 Fezzan (Libya), Mauritania & Chad Basin",
+    "domain": "Hyper-Arid Sand-Buried Paleoriver Network",
+    "lat": 25.95,
+    "lon": 12.85,
+    "era_bp": "11,000\u20131,500 BP (African Humid Period -> Garamantian Kingdom)",
+    "best_sensor": "L-Band SAR Sand-Penetration (NISAR) + High-Res Optical + Ground-Penetrating Radar",
+    "key_evidence": "PALSAR radar revealed the 500 km Tamanrasset paleoriver and Mega-Lake Chad shorelines (340,000 km^2) active during the Holocene Humid Period, plus >100 buried Garamantian foggara-irrigated fortress towns in southern Libya mapped by satellite but largely unexcavated.",
+    "Q": 14.213616,
+    "margin": 0.998461,
+    "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)",
+    "is_control": false,
+    "cfg_idx": 1349
+  },
+  {
+    "rank": 7,
+    "id": "LCV-07",
+    "name": "Doggerland Submerged Mesolithic Paleolandscape (North Sea Shelf)",
+    "region": "Northern Europe \u2014 Southern North Sea (UK / Netherlands / Denmark)",
+    "domain": "Submerged Post-LGM Paleocoastal Shelf",
+    "lat": 54.42,
+    "lon": 2.35,
+    "era_bp": "12,000\u20138,150 BP (Inundated by Storegga Tsunami & Sea-Level Rise)",
+    "best_sensor": "3D Seismic Reflection + Sub-Bottom Profiler + AUV Multibeam + eDNA Cores",
+    "key_evidence": "Gaffney et al. (Europe's Lost Frontiers) mapped >45,000 km^2 of submerged river valleys (Shotton River), peat basins, and coastal estuaries at 15\u201350 m depth; thousands of dredged flint tools, barbed bone points, and hominin remains confirm dense Mesolithic occupation.",
+    "Q": 13.945298,
+    "margin": 0.997992,
+    "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)",
+    "is_control": false,
+    "cfg_idx": 608
+  },
+  {
+    "rank": 8,
+    "id": "LCV-05",
+    "name": "Southern Amazonian Geoglyph & Kuikuro Earthwork Belt (Acre / Upper Xingu, Brazil)",
+    "region": "South America \u2014 Acre, Rondonia & Mato Grosso, Brazil",
+    "domain": "Canopy-Concealed Tropical Urbanism",
+    "lat": -10.12,
+    "lon": -67.35,
+    "era_bp": "2,200\u2013550 BP (200 BCE \u2013 1450 CE)",
+    "best_sensor": "Airborne LiDAR + Terra Preta Soil Spectroscopy + AI Satellite Detection",
+    "key_evidence": "Peripato et al. (Science 2023) used LiDAR + ecological modeling across 5,315 km^2 to predict between 10,272 and 23,648 undiscovered pre-Columbian earthworks across the Amazon basin, concentrated along southern Amazonian paleochannels and terra preta soils.",
+    "Q": 13.827693,
+    "margin": 0.99911,
+    "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)",
+    "is_control": false,
+    "cfg_idx": 274
+  },
+  {
+    "rank": 9,
+    "id": "LCV-14",
+    "name": "Rub' al Khali (Empty Quarter) Paleolake & Frankincense Caravan Cities (Oman/Saudi Arabia)",
+    "region": "Arabian Peninsula \u2014 Empty Quarter & Dhofar Margins",
+    "domain": "Hyper-Arid Sand-Buried Paleoriver Network",
+    "lat": 18.255,
+    "lon": 53.648,
+    "era_bp": "10,000\u20131,700 BP (Neolithic Paleolakes -> Shisr/Ubar Trade Era)",
+    "best_sensor": "SIR-C / NISAR L-Band SAR + Thermal IR + Subsurface GPR",
+    "key_evidence": "Spaceborne radar (NASA SIR-C/X-SAR) traced buried caravan tracks converging on the collapsed limestone sinkhole fortress at Shisr (linked to Ubar) and mapped hundreds of Holocene paleolakes (e.g., Mundafan) bordered by buried Neolithic and Bronze Age settlements.",
+    "Q": 13.535113,
+    "margin": 0.996724,
+    "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)",
+    "is_control": false,
+    "cfg_idx": 1350
+  },
+  {
+    "rank": 10,
+    "id": "LCV-11",
+    "name": "Submerged Black Sea Paleoshoreline & Anoxic Shipwreck/Settlement Shelf (Bulgaria/Turkey)",
+    "region": "Eurasia \u2014 Western & Southern Black Sea Shelf",
+    "domain": "Submerged Post-LGM Paleocoastal Shelf",
+    "lat": 42.15,
+    "lon": 28.65,
+    "era_bp": "9,500\u20136,800 BP (Early Holocene Marine Incursion)",
+    "best_sensor": "Deep-Tow Side-Scan Sonar + AUV Photogrammetry + Anoxic Core Sampling",
+    "key_evidence": "Black Sea MAP & Ballard expeditions confirmed submerged paleoshorelines at 90\u2013155 m depth and extraordinary anaerobic preservation of timber/organic structures below the chemocline (~150 m), alongside Early Bronze Age submerged settlements (Urdoviza, Sozopol).",
+    "Q": 13.394298,
+    "margin": 0.990434,
+    "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)",
+    "is_control": false,
+    "cfg_idx": 647
+  },
+  {
+    "rank": 11,
+    "id": "LCV-09",
+    "name": "Persian Gulf / Arabo-Persian Oasis Paleobasin (Ur-Shatt Submerged Corridor)",
+    "region": "Middle East \u2014 Submerged Persian Gulf Floor",
+    "domain": "Submerged Post-LGM Paleocoastal Shelf",
+    "lat": 27.15,
+    "lon": 51.45,
+    "era_bp": "18,000\u20137,500 BP (Flooded Rapidly 10,000\u20137,500 BP)",
+    "best_sensor": "3D Marine Seismic + Sub-Bottom Profiler + ROV Sediment Coring",
+    "key_evidence": "Jeffrey Rose (Current Anthropology 2010) & marine bathymetry demonstrate the entire Persian Gulf was a dry, spring-fed fertile basin fed by the Tigris-Euphrates-Karun paleoriver until ~8,000 BP\u2014immediately preceding the sudden appearance of Ubaid coastal settlements (~7,500 BP) along the new shoreline.",
+    "Q": 13.07716,
+    "margin": 0.983071,
+    "regime": "SPACELIKE_TIER1_HIGH_PRIORITY_DISCOVERY (Q >= 12)",
+    "is_control": false,
+    "cfg_idx": 602
+  },
+  {
+    "rank": 12,
+    "id": "LCV-08",
+    "name": "Sundaland Submerged Paleoriver Shelf (Java Sea / South China Sea / Malacca)",
+    "region": "Maritime Southeast Asia \u2014 Sunda Continental Shelf",
+    "domain": "Submerged Post-LGM Paleocoastal Shelf",
+    "lat": 1.65,
+    "lon": 106.85,
+    "era_bp": "50,000\u20139,000 BP (Submerged by ~125 m Post-LGM Sea-Level Rise)",
+    "best_sensor": "Sub-Bottom Acoustic Profiling + Bathymetric Paleochannel Mapping + Marine Cores",
+    "key_evidence": "Over 1.8 million km^2 of fertile lowland savanna-forest drained by the massive Molengraaff (North Sunda) and Siam paleoriver systems was exposed until 14,500\u20138,000 BP. Genetic bottlenecks and Austronesian/early maritime dispersal point to unmapped coastal settlements along drowned river deltas at 30\u201380 m depth.",
+    "Q": 11.973132,
+    "margin": 0.966836,
+    "regime": "SPACELIKE_TIER2_FRONTIER_SUBMERGED_OR_CANOPY (0 < Q < 12)",
+    "is_control": false,
+    "cfg_idx": 602
+  },
+  {
+    "rank": 13,
+    "id": "LCV-10",
+    "name": "Gulf of Khambhat & Submerged Dwarka-Saurashtra Shelf (Northwest India)",
+    "region": "South Asia \u2014 Gujarat Continental Shelf, Arabian Sea",
+    "domain": "Submerged Post-LGM Paleocoastal Shelf",
+    "lat": 21.65,
+    "lon": 72.35,
+    "era_bp": "9,500\u20133,500 BP (Pre-Harappan to Late Harappan Maritime Horizon)",
+    "best_sensor": "Side-Scan Sonar + Sub-Bottom Profiler + Controlled Stratigraphic Coring",
+    "key_evidence": "NIOT side-scan sonar (2001) imaged ~9 km of linear/rectangular bathymetric features along submerged Narmada/Tapti paleochannels at 20\u201340 m depth, alongside verified submerged stone harbor structures off Bet Dwarka & Lothal. High tidal sedimentation requires strict stratigraphic coring to separate Harappan architecture from natural beachrock.",
+    "Q": 11.721358,
+    "margin": 0.948173,
+    "regime": "SPACELIKE_TIER2_FRONTIER_SUBMERGED_OR_CANOPY (0 < Q < 12)",
+    "is_control": false,
+    "cfg_idx": 601
+  },
+  {
+    "rank": 14,
+    "id": "LCV-06",
+    "name": "Congo Basin Inner-Riverine Pre-Bantu & Early Iron-Age Canopy Corridor (DRC/Gabon)",
+    "region": "Central Africa \u2014 Cuvette Centrale, Congo Basin",
+    "domain": "Frontier Predictive Discovery Corridor",
+    "lat": -0.45,
+    "lon": 19.65,
+    "era_bp": "3,000\u2013500 BP (1000 BCE \u2013 1500 CE)",
+    "best_sensor": "Airborne LiDAR + P-band BIOMASS SAR + River-Terrace GPR",
+    "key_evidence": "Earth's largest archaeologically undersampled rainforest (~1.5M km^2). Known iron-smelting and ceramic horizons along the Sangha, Ubangi, and Congo tributaries suggest extensive unmapped ring-ditch and riverine mound settlements obscured by peat swamp and triple-canopy forest.",
+    "Q": 10.114981,
+    "margin": 0.971852,
+    "regime": "SPACELIKE_TIER2_FRONTIER_SUBMERGED_OR_CANOPY (0 < Q < 12)",
+    "is_control": false,
+    "cfg_idx": 602
+  },
+  {
+    "rank": 15,
+    "id": "LCV-15",
+    "name": "Yonaguni Submarine Monument (Ryukyu Arc, Japan) \u2014 Disputed Tectonic vs. Quarried",
+    "region": "East Asia \u2014 Yonaguni Island, Okinawa, Japan",
+    "domain": "Disputed / Geologically Ambiguous Formation",
+    "lat": 24.434,
+    "lon": 123.012,
+    "era_bp": "Disputed (>10,000 BP claim vs. natural Miocene sandstone jointing)",
+    "best_sensor": "High-Res Photogrammetry + Petrographic Fracture-Plane Stress Analysis",
+    "key_evidence": "Submerged stepped sandstone terraces at 5\u201325 m depth show striking orthogonal planes, but marine geologists (Schoch, Kimura debate) note identical natural bedding/jointing planes on Yonaguni's subaerial cliffs, with zero stratified tools, pottery, or mortar.",
+    "Q": -1.646541,
+    "margin": -0.14985,
+    "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)",
+    "is_control": false,
+    "cfg_idx": 1597
+  },
+  {
+    "rank": 16,
+    "id": "LCV-16",
+    "name": "Bimini Road Submerged Beachrock Formation (North Bimini, Bahamas)",
+    "region": "Caribbean \u2014 Great Bahama Bank",
+    "domain": "Disputed / Geologically Ambiguous Formation",
+    "lat": 25.764,
+    "lon": -79.281,
+    "era_bp": "Radiocarbon-dated natural beachrock: ~2,000\u20134,000 BP (Shinn 1978, 2009)",
+    "best_sensor": "Core Petrography & Oolitic Cementation Stratigraphy (Already Audited)",
+    "key_evidence": "0.8 km linear alignment of sub-rectangular limestone blocks at 5.5 m depth. Core petrography proves continuous un-moved dip of natural oolitic beachrock fractured in situ by wave/karst jointing, with no tool marks or cultural stratigraphy.",
+    "Q": -3.71585,
+    "margin": -0.329095,
+    "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)",
+    "is_control": false,
+    "cfg_idx": 1542
+  },
+  {
+    "rank": 17,
+    "id": "LCV-17",
+    "name": "Richat Structure / Eye of the Sahara (Mauritania) \u2014 Geological Dome vs. Atlantis Claim",
+    "region": "West Africa \u2014 Adrar Plateau, Mauritania",
+    "domain": "Disputed / Geologically Ambiguous Formation",
+    "lat": 21.124,
+    "lon": -11.402,
+    "era_bp": "Cretaceous igneous dome (~100 Myr); surface Acheulean/Neolithic lithics only",
+    "best_sensor": "Geological Mapping + Surface Lithic Survey (Already Audited)",
+    "key_evidence": "40 km concentric eroded alkaline igneous dome at ~400 m elevation above sea level. Contains genuine surface Acheulean handaxes & Neolithic camps (hunter-gatherers), but zero urban architecture, zero canals, and zero Bronze Age maritime stratigraphy.",
+    "Q": -3.924332,
+    "margin": -0.308634,
+    "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)",
+    "is_control": false,
+    "cfg_idx": 1597
+  },
+  {
+    "rank": 18,
+    "id": "LCV-C3",
+    "name": "[CONTROL] Sunken Pacific Continent of Lemuria / Mu (Central Pacific Abyssal Plain)",
+    "region": "Central Pacific Ocean \u2014 Abyssal Oceanic Plate",
+    "domain": "Pseudohistorical / Geologically Impossible Control",
+    "lat": -12.0,
+    "lon": -155.0,
+    "era_bp": "19th-Century Pre-Plate-Tectonic Hypothesis \u2014 Completely Falsified",
+    "best_sensor": "N/A (Falsified by Plate Tectonics & Pacific Crustal Bathymetry)",
+    "key_evidence": "Originally proposed before continental drift to explain lemur biogeography; the Central Pacific plate is 4\u20135 km deep oceanic basalt with zero submerged continental crustal block (distinct from submerged Zealandia, which has been underwater for >23 Myr).",
+    "Q": -13.031224,
+    "margin": -0.998697,
+    "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)",
+    "is_control": true,
+    "cfg_idx": 685
+  },
+  {
+    "rank": 19,
+    "id": "LCV-C1",
+    "name": "[CONTROL] Sunken Mid-Atlantic Continent of Atlantis (Mid-Atlantic Ridge)",
+    "region": "North Atlantic Ocean \u2014 Azores / Mid-Atlantic Ridge",
+    "domain": "Pseudohistorical / Geologically Impossible Control",
+    "lat": 37.8,
+    "lon": -31.5,
+    "era_bp": "Alleged 11,600 BP \u2014 Falsified by Plate Tectonics & Seafloor Basalt Age",
+    "best_sensor": "N/A (Falsified by Global Multibeam Bathymetry & IODP Core Drilling)",
+    "key_evidence": "Global multibeam bathymetry, magnetic striping, and IODP ocean drilling prove the Mid-Atlantic seafloor is dense young oceanic basalt (~1\u201320 Myr), never buoyant granitic continental crust; a continent cannot sink 3 km in a day under isostasy.",
+    "Q": -13.153734,
+    "margin": -0.989909,
+    "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)",
+    "is_control": true,
+    "cfg_idx": 685
+  },
+  {
+    "rank": 20,
+    "id": "LCV-C2",
+    "name": "[CONTROL] Pre-Pleistocene Ice-Free Antarctic High-Tech Megacity (Subglacial East Antarctica)",
+    "region": "Antarctica \u2014 Subglacial Queen Maud / Wilkes Land",
+    "domain": "Pseudohistorical / Geologically Impossible Control",
+    "lat": -75.2,
+    "lon": 123.35,
+    "era_bp": "Falsified: Continuous Antarctic Ice Sheet for >14 Million Years (EPICA / ANDRILL)",
+    "best_sensor": "N/A (Falsified by BedMachine Ice-Penetrating Radar & Ice Cores)",
+    "key_evidence": "East Antarctica has been continuously buried under 2\u20134 km of glacial ice for ~14 Myr (34 Myr onset) \u2014 >13.7 Myr before Homo sapiens evolved. BedMachine radar shows only subglacial mountains, lakes, and tectonic troughs.",
+    "Q": -13.154303,
+    "margin": -0.998482,
+    "regime": "TIMELIKE_REJECTED_NATURAL_OR_PSEUDOHISTORICAL (Q <= 0)",
+    "is_control": true,
+    "cfg_idx": 784
+  }
+];
+    const map = L.map('map', { worldCopyJump: true }).setView([18, 12], 2);
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+      attribution: 'Esri World Imagery | DAXDA Cl(16,4)',
+      maxZoom: 18
+    }).addTo(map);
+
+    function colorFor(t) {
+      if (t.Q <= 0) return '#ef4444';
+      if (t.Q >= 12.0) return '#10b981';
+      if (t.Q >= 6.0) return '#3b82f6';
+      return '#f59e0b';
+    }
+    function badgeClass(t) {
+      if (t.Q <= 0) return 'badge-rej';
+      if (t.Q >= 12.0) return 'badge-high';
+      if (t.Q >= 6.0) return 'badge-mid';
+      return 'badge-low';
+    }
+
+    const listEl = document.getElementById('list');
+    const markers = {};
+
+    TARGETS.forEach(t => {
+      const col = colorFor(t);
+      const marker = L.circleMarker([t.lat, t.lon], {
+        radius: t.Q >= 12 ? 9 : (t.Q > 0 ? 7 : 6),
+        fillColor: col,
+        color: '#ffffff',
+        weight: 1.5,
+        opacity: 1,
+        fillOpacity: 0.88
+      }).addTo(map);
+
+      marker.bindPopup(`
+        <h4>#${t.rank} [${t.id}] ${t.name}</h4>
+        <b>Cl(16,4) Q-Norm:</b> ${t.Q >= 0 ? '+' : ''}${t.Q.toFixed(4)} (Margin: ${t.margin.toFixed(4)})<br/>
+        <b>Regime:</b> ${t.regime}<br/>
+        <b>Coords:</b> ${t.lat.toFixed(3)}, ${t.lon.toFixed(3)} | <b>Era:</b> ${t.era_bp}<br/>
+        <b>Best Sensor:</b> ${t.best_sensor}<br/>
+        <hr style="margin:6px 0;border:none;border-top:1px solid #cbd5e1;"/>
+        <span>${t.key_evidence}</span>
+      `);
+      markers[t.id] = marker;
+
+      const card = document.createElement('div');
+      card.className = 'card';
+      card.innerHTML = `
+        <div class="card-top">
+          <span style="font-size:11px;color:#94a3b8;font-weight:600;">#${t.rank} &middot; ${t.id}</span>
+          <span class="badge ${badgeClass(t)}">Q = ${t.Q >= 0 ? '+' : ''}${t.Q.toFixed(2)}</span>
+        </div>
+        <h3>${t.name}</h3>
+        <div class="meta">${t.domain} &middot; (${t.lat.toFixed(2)}, ${t.lon.toFixed(2)})</div>
+      `;
+      card.onclick = () => {
+        map.flyTo([t.lat, t.lon], 6, { duration: 1.2 });
+        marker.openPopup();
+      };
+      listEl.appendChild(card);
+    });
+  </script>
+</body>
+</html>

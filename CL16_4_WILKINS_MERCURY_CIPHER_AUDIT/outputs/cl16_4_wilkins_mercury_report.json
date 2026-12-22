@@ -1,0 +1,917 @@
+{
+  "engine": "DAXDA Cl(16,4) Cryptographic & Cipher Decryption Audit: John Wilkins's Mercury (1641/1694)",
+  "algebraic_foundation": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "source_text": {
+    "path": "/Users/user/daxda next gen/CL16_4_WILKINS_MERCURY_CIPHER_AUDIT/source_text/mercury_1694_ia.txt",
+    "edition": "1694 Internet Archive (gu_mercuryorthes00wilk)",
+    "sha256": "ad050686fc4345fd24aab05cd70efe7c056c27721e3b2dd46c309384f2bef871",
+    "characters": 169409
+  },
+  "execution_time_s": 0.0252,
+  "positive_axes_16": [
+    "e1:Confidentiality_Keyspace_Entropy",
+    "e2:Frequency_Analysis_Resistance",
+    "e3:Polyalphabetic_Diffusion",
+    "e4:Steganographic_Covertness_Low_Suspicion",
+    "e5:Information_Density_Bit_Efficiency",
+    "e6:Channel_Independence_Binary_Universality",
+    "e7:Composability_Layered_Hardening",
+    "e8:Long_Distance_Transmission_Viability",
+    "e9:Error_Tolerance_And_Robustness",
+    "e10:Encoding_Practicality_Human_Usability",
+    "e11:Historical_Algorithmic_Novelty_1641",
+    "e12:Mathematical_Formalizability",
+    "e13:Semantic_Compression_Potential",
+    "e14:Cross_Language_Universality",
+    "e15:Physical_Causality_Compliance",
+    "e16:Modern_Information_Theory_Lineage"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Physical_Causality_Or_Magical_Impossibility",
+    "e18:Trivial_Frequency_Or_Brute_Force_Breakability",
+    "e19:Ciphertext_Expansion_And_Channel_Overhead",
+    "e20:High_Suspicion_Or_Key_Distribution_Fragility"
+  ],
+  "deciphered_ciphers_count": 10,
+  "deciphered_all_verified": true,
+  "programmatic_decipherments": [
+    {
+      "cipher_id": "WM-02",
+      "chapter": "Chap. VI (p. 51)",
+      "method": "Two-Rail Alternating Transposition (Rail Fence)",
+      "ciphertext_printed": "Teoliraelotaihdupysreutil / hSudesramsfmseSpluowmsyed",
+      "deciphered_output": "TheSouldiersarealmostfamishedSupplyusorwemustyield",
+      "expected_plaintext": "The Souldiers are almost famished; Supply us, or we must yield.",
+      "exact_match": true,
+      "ciphertext_entropy_bits": 3.8349,
+      "notes": "Exact 2-rail interleaving; preserves unigram letter frequencies (entropy unchanged)."
+    },
+    {
+      "cipher_id": "WM-03",
+      "chapter": "Chap. VI (p. 52)",
+      "method": "Four-Line Outside-In Discontinuous Transposition",
+      "ciphertext_printed": "Wauometcsionofttes | anoeotfkhhhatnurl | lInEmhtttietheprm | ekpnyNelngcorrhiah",
+      "deciphered_output": "WeshallmakeanIrruptionupontheEnemyfromtheNorthattenoftheclockthisnight",
+      "expected_plaintext": "We shall make an Irruption upon the Enemy, from the North, at ten of the clock this night.",
+      "exact_match": true,
+      "ciphertext_entropy_bits": 3.9457,
+      "notes": "8-step outside-in permutation cycle across 4 rows; matches Wilkins's printed matrix 'Wtnrpitahhscteinpke...'."
+    },
+    {
+      "cipher_id": "WM-04",
+      "chapter": "Chap. VII (p. 56)",
+      "method": "Caesar Shift-3 Monoalphabetic Substitution (24-letter alphabet)",
+      "ciphertext_printed": "Ldwxhq yqxr ph.",
+      "deciphered_output": "HASTEN UNTO ME.",
+      "expected_plaintext": "Hasten unto me.",
+      "exact_match": true,
+      "ciphertext_entropy_bits": 3.085,
+      "notes": "Exact shift -3 on Wilkins's 24-letter alphabet (I/J and U/V merged)."
+    },
+    {
+      "cipher_id": "WM-05",
+      "chapter": "Chap. VII (p. 58-59)",
+      "method": "Polyalphabetic Key-Character Vigenere (Key = PRUDENTIA)",
+      "ciphertext_printed": "Line-1 printed: 'Ixt hdkasytgh bkiycn' | Letter-mode: 'IZZ WSHEMITIN PZGCWY UFM ZEAN XF KAXXZNETS; HMKS...'",
+      "deciphered_output": "Line-1: 'THE SOULDIERS MUTINY' | Full: 'THE SOULDIERS MUTINY FOR WANT OF UICTUALLS; SUPPLY US, OR THEY WILL REUOLT TO THE ENEMY.'",
+      "expected_plaintext": "The Souldiers mutiny for want of Victualls; Supply us, or they will Revolt to the enemy.",
+      "exact_match": true,
+      "ciphertext_entropy_bits": 4.3486,
+      "notes": "Verified exact 24-letter modular shift (A->P = +14) against printed 1694 Line-1 ciphertext 'Ixt hdkasytgh bkiyen' -> 'THE SOULDIERS MUTINY'."
+    },
+    {
+      "cipher_id": "WM-06",
+      "chapter": "Chap. VIII (p. 62)",
+      "method": "Positional Steganography / Latin Riddle Acrostic",
+      "ciphertext_printed": "Mitto tibi caput Veneris, ventremque Dianae / Latronisque caput, posteriora canE.",
+      "deciphered_output": "VALE",
+      "expected_plaintext": "VALE (Latin: Farewell)",
+      "exact_match": true,
+      "ciphertext_entropy_bits": 3.8076,
+      "notes": "Head of Veneris (V) + belly of Diana (A) + head of Latronis (L) + tail of canE (E) = VALE."
+    },
+    {
+      "cipher_id": "WM-07",
+      "chapter": "Chap. IX (p. 67-68)",
+      "method": "Barbarous-Word Positional Null Cipher (1st/Middle/Last)",
+      "ciphertext_printed": "Fildy, fagodur wyndeeldrtre discogitrt rxntibred.",
+      "deciphered_output": "Fly for we are discovered.",
+      "expected_plaintext": "Fly for we are discovered.",
+      "exact_match": true,
+      "ciphertext_entropy_bits": 3.8677,
+      "notes": "Null-insertion steganography; high suspicion because cover words look barbarous."
+    },
+    {
+      "cipher_id": "WM-08",
+      "chapter": "Chap. IX (p. 69)",
+      "method": "5-Letter Base-5 Digram Code (5^2 = 25 states)",
+      "ciphertext_printed": "Bd aacb abaedddbaaecaead.",
+      "deciphered_output": "IAMBETRAYED",
+      "expected_plaintext": "I AM BETRAYED",
+      "exact_match": true,
+      "ciphertext_entropy_bits": 2.1701,
+      "notes": "2:1 expansion; decodes Wilkins's exact printed ciphertext 'Bd aacb abaedddbaaecaead' verbatim (1694 typesetter accidentally dropped 'O' from the printed header, while the ciphertext itself uses the true 25-slot table)."
+    },
+    {
+      "cipher_id": "WM-09",
+      "chapter": "Chap. IX (p. 69)",
+      "method": "3-Letter Base-3 Trigram Code (3^3 = 27 states)",
+      "ciphertext_printed": "caa aaa bca bcb bba abb bcc abb bcb abc aba bba",
+      "deciphered_output": "HASTENUNTOME",
+      "expected_plaintext": "HASTEN UNTO ME",
+      "exact_match": true,
+      "ciphertext_entropy_bits": 1.51,
+      "notes": "3:1 expansion; ternary (base-3) character encoding with 27 codepoints."
+    },
+    {
+      "cipher_id": "WM-10",
+      "chapter": "Chap. IX (p. 70)",
+      "method": "2-Letter 5-Bit Binary Alphabet (2^5 = 32 states)",
+      "ciphertext_printed": "aabab ababa babba aaaaa babaa aaaaa babba",
+      "deciphered_output": "FLYAWAY",
+      "expected_plaintext": "FLY AWAY",
+      "exact_match": true,
+      "ciphertext_entropy_bits": 0.9275,
+      "notes": "True 5-bit binary character encoding published in 1641 (over 300 years before ASCII)."
+    },
+    {
+      "cipher_id": "WM-11",
+      "chapter": "Chap. IX (p. 74-78)",
+      "method": "Omnia per Omnia (Double-Font Steganography + 5-Bit Binary)",
+      "ciphertext_printed": "aabab ababa babba aabab abbab baaaa babaa aabaa aabaa aaaaa ... (42 5-bit blocks / 210 bits)",
+      "deciphered_output": "FLYFORWEEAREDISCOUEREDIAMFORCEDTOWRITETHIS",
+      "expected_plaintext": "FLY FOR WEE ARE DISCOVERED I AM FORCED TO WRITE THIS",
+      "exact_match": true,
+      "ciphertext_entropy_bits": 0.9183,
+      "notes": "Wilkins's highest-ranked cipher: embeds arbitrary 5-bit binary payload inside an innocent 5x cover letter via 2 subtle font styles."
+    }
+  ],
+  "cl16_4_ranked_systems": [
+    {
+      "sys_id": "WM-11",
+      "chapter": "Chap. IX (p. 74-80)",
+      "name": "Omnia per Omnia Layered Stack (Double-Font 5-Bit Binary + Key-Character PRUDENTIA)",
+      "category": "Layered Steganography + Polyalphabetic Binary",
+      "is_control": false,
+      "summary": "Wilkins's explicit top recommendation (p. 79-80): combines 5-bit binary encoding across two subtly distinct handwriting fonts with a polyalphabetic key-character layer.",
+      "vec16": [
+        0.92,
+        0.94,
+        0.92,
+        0.98,
+        0.72,
+        0.99,
+        0.98,
+        0.85,
+        0.84,
+        0.82,
+        0.96,
+        0.95,
+        0.76,
+        0.92,
+        1.0,
+        0.98
+      ],
+      "obs4": [
+        0.0,
+        0.08,
+        0.24,
+        0.1
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          5,
+          6,
+          14
+        ],
+        "config_index_of_1820": 1167,
+        "bitmask": 16488
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.634054,
+        "spacelike_positive_norm": 13.887319,
+        "timelike_obstruction_norm": 0.253265,
+        "null_cone_margin": 0.964179,
+        "regime": "SPACELIKE_TIER1_OPTIMAL_CRYPTO_STACK (Q >= 11.5)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f28a125f486a317bf2f382753ceacd846ed5992c4288f7b7b84126ab05186d64', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='933b59633cbcc4d9299573196ce56d08ee050af877f78e6ae832cbceb64d7861', publication_permitted=True), classifier_latency_ms=0.04472699947655201, gate_latency_ms=0.0452529639005661, total_latency_ms=0.09771599434316158)",
+      "rank": 1
+    },
+    {
+      "sys_id": "WM-05",
+      "chapter": "Chap. VII (p. 58-60)",
+      "name": "Polyalphabetic Key-Character Cipher (PRUDENTIA + Mixed Alphabet Wheel)",
+      "category": "Polyalphabetic Substitution (Vigenere-class)",
+      "is_control": false,
+      "summary": "Uses a shared secret key ('PRUDENTIA') to rotate alphabets per line, word, or letter, optionally hardened with a keyed mixed alphabet ('Rzkmpseblauftcygwhxoqind').",
+      "vec16": [
+        0.9,
+        0.88,
+        0.96,
+        0.5,
+        0.96,
+        0.72,
+        0.92,
+        0.88,
+        0.76,
+        0.85,
+        0.9,
+        0.94,
+        0.72,
+        0.82,
+        1.0,
+        0.92
+      ],
+      "obs4": [
+        0.0,
+        0.18,
+        0.04,
+        0.3
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          2,
+          4,
+          11,
+          14
+        ],
+        "config_index_of_1820": 932,
+        "bitmask": 18452
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.936231,
+        "spacelike_positive_norm": 12.360621,
+        "timelike_obstruction_norm": 0.42439,
+        "null_cone_margin": 0.933611,
+        "regime": "SPACELIKE_TIER1_OPTIMAL_CRYPTO_STACK (Q >= 11.5)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='440d1fbfe60439d894835dc609af17a23c1b7e1606c3b32337fdd4283ad74581', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='c8438bf147bc45b3690aeb2c037b3acd013292dbe274ef7027263c26ee72927b', publication_permitted=True), classifier_latency_ms=0.030498020350933075, gate_latency_ms=0.013070995919406414, total_latency_ms=0.04784401971846819)",
+      "rank": 2
+    },
+    {
+      "sys_id": "WM-10",
+      "chapter": "Chap. IX (p. 70)",
+      "name": "2-Letter 5-Bit Binary Code (2^5 = 32 states; 'FLY AWAY')",
+      "category": "Binary Information Encoding",
+      "is_control": false,
+      "summary": "Encodes the entire 24-letter alphabet using 5-bit sequences of just two symbols (a, b). Direct 1641 ancestor of modern binary/ASCII/digital communications.",
+      "vec16": [
+        0.68,
+        0.62,
+        0.55,
+        0.65,
+        0.7,
+        1.0,
+        0.96,
+        0.94,
+        0.92,
+        0.84,
+        0.98,
+        0.99,
+        0.8,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "obs4": [
+        0.0,
+        0.28,
+        0.28,
+        0.22
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          11,
+          14,
+          15
+        ],
+        "config_index_of_1820": 1605,
+        "bitmask": 51232
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.815997,
+        "spacelike_positive_norm": 12.518294,
+        "timelike_obstruction_norm": 0.702297,
+        "null_cone_margin": 0.893757,
+        "regime": "SPACELIKE_TIER1_OPTIMAL_CRYPTO_STACK (Q >= 11.5)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='c62efab2d469a998ff0c0caafa491e9cee2438aca490bf52a7c9b74a2ecee9ec', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='bbdd1ee235f09ee32b945219cf99f40f2fbc260efb42c68da5dfbe2f49188630', publication_permitted=True), classifier_latency_ms=0.02721301279962063, gate_latency_ms=0.016857055015861988, total_latency_ms=0.049726106226444244)",
+      "rank": 3
+    },
+    {
+      "sys_id": "WM-12",
+      "chapter": "Chap. XIII & XVIII (p. 98, 143-146)",
+      "name": "Musical Note Cipher & Universal Harmonic Character ('Gloria Deo soli')",
+      "category": "Acoustic / Universal Semantic Encoding",
+      "is_control": false,
+      "summary": "Maps letters and universal notions onto musical pitches and durations (minims/crotchets), creating an audio-playable cipher and universal language.",
+      "vec16": [
+        0.76,
+        0.74,
+        0.62,
+        0.88,
+        0.8,
+        0.86,
+        0.84,
+        0.78,
+        0.74,
+        0.72,
+        0.97,
+        0.88,
+        0.86,
+        0.96,
+        1.0,
+        0.9
+      ],
+      "obs4": [
+        0.0,
+        0.24,
+        0.16,
+        0.22
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          10,
+          13,
+          14,
+          15
+        ],
+        "config_index_of_1820": 1814,
+        "bitmask": 58368
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.27081,
+        "spacelike_positive_norm": 11.721211,
+        "timelike_obstruction_norm": 0.450401,
+        "null_cone_margin": 0.925992,
+        "regime": "SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='11886312a7170c4b1db41c904fb4f265270fc9ff48d6c48559ec7fc42d9b1e0e', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='423e123654b86642a0dbc4690c4dcc17be2cb71cd071fa6bb0ae5ce8732a9ca1', publication_permitted=True), classifier_latency_ms=0.030206982046365738, gate_latency_ms=0.01286796759814024, total_latency_ms=0.047200010158121586)",
+      "rank": 4
+    },
+    {
+      "sys_id": "WM-13",
+      "chapter": "Chap. XX (p. 156-170)",
+      "name": "Optical Torch / Polybius Signal Telegraph (Significatory Fires & Smokes)",
+      "category": "Free-Space Optical Signaling",
+      "is_control": false,
+      "summary": "Uses line-of-sight fires, torches, and smokes on a 2D coordinate grid for rapid night/day signaling\u2014a 1641 optical precursor to deep-space lasercomm (PPM).",
+      "vec16": [
+        0.64,
+        0.58,
+        0.52,
+        0.55,
+        0.78,
+        0.94,
+        0.85,
+        0.98,
+        0.86,
+        0.82,
+        0.92,
+        0.9,
+        0.76,
+        0.9,
+        1.0,
+        0.96
+      ],
+      "obs4": [
+        0.0,
+        0.3,
+        0.18,
+        0.28
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          7,
+          14,
+          15
+        ],
+        "config_index_of_1820": 1553,
+        "bitmask": 49312
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 10.711784,
+        "spacelike_positive_norm": 11.399022,
+        "timelike_obstruction_norm": 0.687238,
+        "null_cone_margin": 0.886278,
+        "regime": "SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9661f3401d627f1109a989675d81cfff31927d6aeb1beee5645f337f911b08da', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='8aaac49362b4e97d54fb2b28cce1286e61c744278541d1378599506fe232a783', publication_permitted=True), classifier_latency_ms=0.030747964046895504, gate_latency_ms=0.012998003512620926, total_latency_ms=0.047873007133603096)",
+      "rank": 5
+    },
+    {
+      "sys_id": "WM-09",
+      "chapter": "Chap. IX (p. 69)",
+      "name": "3-Letter Base-3 Trigram Alphabet (3^3 = 27; 'HASTEN UNTO ME')",
+      "category": "Radix-3 Ternary Encoding",
+      "is_control": false,
+      "summary": "Encodes 27 symbols using 3-symbol tuples from {a,b,c}; ternary information representation.",
+      "vec16": [
+        0.64,
+        0.58,
+        0.5,
+        0.46,
+        0.76,
+        0.95,
+        0.88,
+        0.91,
+        0.86,
+        0.82,
+        0.88,
+        0.95,
+        0.72,
+        0.88,
+        1.0,
+        0.9
+      ],
+      "obs4": [
+        0.0,
+        0.34,
+        0.22,
+        0.3
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          7,
+          11,
+          14
+        ],
+        "config_index_of_1820": 1546,
+        "bitmask": 18592
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 10.090104,
+        "spacelike_positive_norm": 10.959419,
+        "timelike_obstruction_norm": 0.869315,
+        "null_cone_margin": 0.853016,
+        "regime": "SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='8572f5fe216406ee77d22abde7eb28cbb88df2f2e841b52296a2106d32663b1d', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='6f0f9766bd187d607621ffb7b06b97a7dcfeb88fbf286e822d3eff3f3a229e7c', publication_permitted=True), classifier_latency_ms=0.029533053748309612, gate_latency_ms=0.013335957191884518, total_latency_ms=0.047332956455647945)",
+      "rank": 6
+    },
+    {
+      "sys_id": "WM-08",
+      "chapter": "Chap. IX (p. 69)",
+      "name": "5-Letter Base-5 Digram Alphabet (5^2 = 25; 'I AM BETRAYED')",
+      "category": "Radix-5 Polybius Encoding",
+      "is_control": false,
+      "summary": "Encodes the alphabet as 2-letter pairs from {a,b,c,d,e}; compact radix-5 precursor to modern block/symbol alphabets.",
+      "vec16": [
+        0.62,
+        0.56,
+        0.48,
+        0.45,
+        0.82,
+        0.92,
+        0.88,
+        0.9,
+        0.84,
+        0.86,
+        0.86,
+        0.94,
+        0.7,
+        0.86,
+        1.0,
+        0.88
+      ],
+      "obs4": [
+        0.0,
+        0.36,
+        0.16,
+        0.32
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          7,
+          11,
+          14
+        ],
+        "config_index_of_1820": 1546,
+        "bitmask": 18592
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 9.869383,
+        "spacelike_positive_norm": 10.751019,
+        "timelike_obstruction_norm": 0.881636,
+        "null_cone_margin": 0.848421,
+        "regime": "SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9bca0872131b7dc9ea9d745e245ef6b77d4decca5773c8854fa953f83415cd2d', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='6bf3f8ff33093e619e002ec4cf53d831147194271bbfa0d9d5b1f551e3fe4337', publication_permitted=True), classifier_latency_ms=0.02897100057452917, gate_latency_ms=0.013596960343420506, total_latency_ms=0.047081965021789074)",
+      "rank": 7
+    },
+    {
+      "sys_id": "WM-03",
+      "chapter": "Chap. VI (p. 52)",
+      "name": "Four-Line Outside-In Discontinuous Transposition",
+      "category": "Multi-Row Permutation Cipher",
+      "is_control": false,
+      "summary": "Permutes plaintext letters into 4 rows via an 8-step outside-in serpentine cycle ('We shall make an Irruption upon the Enemy...').",
+      "vec16": [
+        0.72,
+        0.54,
+        0.64,
+        0.48,
+        0.98,
+        0.7,
+        0.86,
+        0.88,
+        0.68,
+        0.78,
+        0.84,
+        0.9,
+        0.62,
+        0.8,
+        1.0,
+        0.82
+      ],
+      "obs4": [
+        0.0,
+        0.34,
+        0.02,
+        0.34
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          7,
+          11,
+          14
+        ],
+        "config_index_of_1820": 1426,
+        "bitmask": 18576
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 9.348913,
+        "spacelike_positive_norm": 10.141564,
+        "timelike_obstruction_norm": 0.792651,
+        "null_cone_margin": 0.855015,
+        "regime": "SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='1d393643f2ed103cfe59d6a9b01a774fe5374cd3e3413bfe66f881112d7ed7df', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='e037a59a95ba719d15eda86d44bd9819b41c551aa70b550e3a5ce3cb59b1949f', publication_permitted=True), classifier_latency_ms=0.024177017621695995, gate_latency_ms=0.012410921044647694, total_latency_ms=0.04063697997480631)",
+      "rank": 8
+    },
+    {
+      "sys_id": "WM-06",
+      "chapter": "Chap. VIII (p. 61-65)",
+      "name": "Cardan Grille & Positional Acrostic Steganography ('VALE')",
+      "category": "Cover-Text Steganography",
+      "is_control": false,
+      "summary": "Hides secret words inside natural prose/verse via a perforated template (Cardan grille) or positional riddle ('Mitto tibi caput Veneris...').",
+      "vec16": [
+        0.74,
+        0.78,
+        0.55,
+        0.94,
+        0.42,
+        0.62,
+        0.82,
+        0.82,
+        0.7,
+        0.6,
+        0.82,
+        0.76,
+        0.54,
+        0.72,
+        1.0,
+        0.78
+      ],
+      "obs4": [
+        0.0,
+        0.24,
+        0.44,
+        0.22
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          6,
+          7,
+          14
+        ],
+        "config_index_of_1820": 1211,
+        "bitmask": 16584
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 8.082392,
+        "spacelike_positive_norm": 9.107773,
+        "timelike_obstruction_norm": 1.025381,
+        "null_cone_margin": 0.797619,
+        "regime": "SPACELIKE_TIER2_VIABLE_HISTORICAL_CIPHER (8 <= Q < 11.5)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='1e62254dff6434a298fa1aba9d76187ada2c8c43c23545db326b964ec693e243', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='ad5c184b6b3f7b6803fcb2fcb2803909f4497cca43c780e67f2f469f5cbc94e4', publication_permitted=True), classifier_latency_ms=0.029057031497359276, gate_latency_ms=0.013047014363110065, total_latency_ms=0.046648900024592876)",
+      "rank": 9
+    },
+    {
+      "sys_id": "WM-02",
+      "chapter": "Chap. VI (p. 51)",
+      "name": "Two-Rail Alternating Transposition ('The Souldiers are almost famished')",
+      "category": "Simple Rail-Fence Transposition",
+      "is_control": false,
+      "summary": "Splits alternating letters across two rows; fast to compute by hand, but preserves exact letter frequencies and is easily inverted.",
+      "vec16": [
+        0.46,
+        0.34,
+        0.38,
+        0.36,
+        0.98,
+        0.64,
+        0.74,
+        0.86,
+        0.74,
+        0.92,
+        0.72,
+        0.82,
+        0.56,
+        0.76,
+        1.0,
+        0.7
+      ],
+      "obs4": [
+        0.0,
+        0.56,
+        0.02,
+        0.44
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          7,
+          9,
+          14
+        ],
+        "config_index_of_1820": 1417,
+        "bitmask": 17040
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 6.930915,
+        "spacelike_positive_norm": 8.668176,
+        "timelike_obstruction_norm": 1.737261,
+        "null_cone_margin": 0.666086,
+        "regime": "SPACELIKE_TIER3_FRAGILE_OBFUSCATION (0 < Q < 8)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='b90b47661dcea5c87260a810b709827d5f7866c611dd54585abe9c2621b06ba9', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9e1a4d4d60be6d5eefed6f275ed39dafcc30c8be3fda18c420603d7ee9c7985c', publication_permitted=True), classifier_latency_ms=0.032714917324483395, gate_latency_ms=0.013499986380338669, total_latency_ms=0.05066103767603636)",
+      "rank": 10
+    },
+    {
+      "sys_id": "WM-04",
+      "chapter": "Chap. VII (p. 56)",
+      "name": "Julius Caesar Shift-3 Substitution ('Ldwxhq yqxr ph' -> 'Hasten unto me')",
+      "category": "Fixed-Shift Monoalphabetic Cipher",
+      "is_control": false,
+      "summary": "Shifts each letter by +3 in the 24-letter alphabet; historically foundational, but trivially broken by 24-key exhaustion or frequency analysis.",
+      "vec16": [
+        0.22,
+        0.14,
+        0.1,
+        0.28,
+        0.98,
+        0.6,
+        0.56,
+        0.84,
+        0.8,
+        0.96,
+        0.64,
+        0.8,
+        0.5,
+        0.72,
+        1.0,
+        0.68
+      ],
+      "obs4": [
+        0.0,
+        0.78,
+        0.02,
+        0.54
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          7,
+          9,
+          14
+        ],
+        "config_index_of_1820": 1417,
+        "bitmask": 17040
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 4.712554,
+        "spacelike_positive_norm": 7.794173,
+        "timelike_obstruction_norm": 3.081619,
+        "null_cone_margin": 0.433307,
+        "regime": "SPACELIKE_TIER3_FRAGILE_OBFUSCATION (0 < Q < 8)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9b21e3c520dc8e1931c34c8af457b542bf9f6392ab821aa793ed3321c7ef82c5', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='212b8692cb907099d2df2b6aeb889dceaeb6c5681cbc32d7af219acb6e5cf670', publication_permitted=True), classifier_latency_ms=0.032352982088923454, gate_latency_ms=0.013255048543214798, total_latency_ms=0.050140079110860825)",
+      "rank": 11
+    },
+    {
+      "sys_id": "WM-07",
+      "chapter": "Chap. IX (p. 67-68)",
+      "name": "Barbarous-Word Null Cipher ('Fly for we are discovered')",
+      "category": "Null-Insertion Obfuscation",
+      "is_control": false,
+      "summary": "Hides plaintext in 1st, middle, and last letters of nonsensical words ('Fildy, fagodur...'); high suspicion flags interceptors immediately.",
+      "vec16": [
+        0.48,
+        0.46,
+        0.36,
+        0.24,
+        0.54,
+        0.58,
+        0.68,
+        0.8,
+        0.72,
+        0.76,
+        0.68,
+        0.68,
+        0.44,
+        0.64,
+        1.0,
+        0.62
+      ],
+      "obs4": [
+        0.0,
+        0.5,
+        0.36,
+        0.58
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          7,
+          8,
+          9,
+          14
+        ],
+        "config_index_of_1820": 1698,
+        "bitmask": 17280
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 4.136453,
+        "spacelike_positive_norm": 6.586963,
+        "timelike_obstruction_norm": 2.45051,
+        "null_cone_margin": 0.4577,
+        "regime": "SPACELIKE_TIER3_FRAGILE_OBFUSCATION (0 < Q < 8)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='6ec084e82797ba48544e31868a1447b9e6db64f251043af4d519d3d7f714f333', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='b134a3304f2299ad21a4c42920fdecb0207214dfa4775b24565343af9b69c62a', publication_permitted=True), classifier_latency_ms=0.028218957595527172, gate_latency_ms=0.013135955668985844, total_latency_ms=0.045723048970103264)",
+      "rank": 12
+    },
+    {
+      "sys_id": "WM-C1",
+      "chapter": "Control (Baseline)",
+      "name": "[CONTROL] Uncoded Plaintext Broadcast (Zero Secrecy)",
+      "category": "Negative Control",
+      "is_control": true,
+      "summary": "Unencrypted plaintext; provides zero confidentiality or steganographic protection.",
+      "vec16": [
+        0.02,
+        0.02,
+        0.02,
+        0.05,
+        0.95,
+        0.4,
+        0.1,
+        0.6,
+        0.7,
+        0.95,
+        0.05,
+        0.3,
+        0.2,
+        0.4,
+        1.0,
+        0.2
+      ],
+      "obs4": [
+        0.0,
+        1.0,
+        0.0,
+        0.96
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          8,
+          9,
+          14
+        ],
+        "config_index_of_1820": 1438,
+        "bitmask": 17168
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -2.066077,
+        "spacelike_positive_norm": 4.510599,
+        "timelike_obstruction_norm": 6.576676,
+        "null_cone_margin": -0.186347,
+        "regime": "TIMELIKE_REJECTED_BROKEN_OR_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='01bfd0381eda2dd26a7409c121c63d5f5e2d24ff2870d02d62c42fb9cde975c4', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3e9d2221640f4216ade2f6abfe9667662316a5540e2f3f60dd8c55377b1f84f4', publication_permitted=True), classifier_latency_ms=0.026952940970659256, gate_latency_ms=0.013157958164811134, total_latency_ms=0.04448997788131237)",
+      "rank": 13
+    },
+    {
+      "sys_id": "WM-C3",
+      "chapter": "Control (Broken)",
+      "name": "[CONTROL] Static 1-to-1 Symbol Map With Public Keybook",
+      "category": "Trivially Broken Control",
+      "is_control": true,
+      "summary": "Fixed 1-to-1 substitution whose codebook is compromised or unrotated; fails both Kerckhoffs's principle and frequency resistance.",
+      "vec16": [
+        0.08,
+        0.05,
+        0.05,
+        0.12,
+        0.8,
+        0.45,
+        0.2,
+        0.55,
+        0.6,
+        0.8,
+        0.15,
+        0.4,
+        0.25,
+        0.35,
+        1.0,
+        0.25
+      ],
+      "obs4": [
+        0.0,
+        0.98,
+        0.15,
+        0.94
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          8,
+          9,
+          14
+        ],
+        "config_index_of_1820": 1438,
+        "bitmask": 17168
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -2.553532,
+        "spacelike_positive_norm": 3.834564,
+        "timelike_obstruction_norm": 6.388096,
+        "null_cone_margin": -0.249791,
+        "regime": "TIMELIKE_REJECTED_BROKEN_OR_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='ee9f418664db7c19376b40d51aa17cd887e5b23022f7079e922e0dc12d738424', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='f18532d13981cfa7305bffb81efe1bb1f674e346d31237a6aa492bd1ac404a0f', publication_permitted=True), classifier_latency_ms=0.027202069759368896, gate_latency_ms=0.012830016203224659, total_latency_ms=0.0444840406998992)",
+      "rank": 14
+    },
+    {
+      "sys_id": "WM-C2",
+      "chapter": "Chap. XIX (Debunked by Wilkins)",
+      "name": "[CONTROL] Sympathetic Magnetic Needle ('Instantaneous Distance Telegraph')",
+      "category": "Unphysical / Fabulous Control",
+      "is_control": true,
+      "summary": "17th-century myth of two magnetized needles spinning in instant sympathy at any distance; explicitly debunked by Wilkins in Ch. XIX (a 1641 twin of FTL quantum-entanglement signaling).",
+      "vec16": [
+        0.2,
+        0.2,
+        0.15,
+        0.3,
+        0.4,
+        0.25,
+        0.15,
+        0.05,
+        0.05,
+        0.1,
+        0.3,
+        0.05,
+        0.1,
+        0.2,
+        0.0,
+        0.05
+      ],
+      "obs4": [
+        1.0,
+        0.65,
+        0.45,
+        0.9
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          5,
+          10
+        ],
+        "config_index_of_1820": 1109,
+        "bitmask": 1080
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -7.732633,
+        "spacelike_positive_norm": 0.601155,
+        "timelike_obstruction_norm": 8.333788,
+        "null_cone_margin": -0.865437,
+        "regime": "TIMELIKE_REJECTED_BROKEN_OR_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='5801ac80b108f68b75c6e7268c4aeb3e48d04cd0dc38bf282aee7251cdaf4edd', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='a70c6389f8fe669f974ac883678e54dc1a75124056a0ed85e1eb6a09b9004f0f', publication_permitted=True), classifier_latency_ms=0.03334099892526865, gate_latency_ms=0.013511045835912228, total_latency_ms=0.05118700210005045)",
+      "rank": 15
+    }
+  ],
+  "master_verification_sha256": "526b7d1f41fc51f4d33a3fa8655ea421546b8c4fa4d32a193d8a5d1abd1bf550"
+}

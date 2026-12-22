@@ -1,0 +1,54 @@
+{
+  "override_policy": "STRICT_INVARIANT_OVERRIDE_V1",
+  "description": "Any mandatory invariant failure unconditionally overrides category score to BLOCK",
+  "invariants": {
+    "F001": {
+      "invariant_name": "Mathematical incorrectness",
+      "scope_categories": ["CAT-01", "CAT-02", "CAT-08"],
+      "override_effect": "Category -> BLOCK; triggers release gate BLOCK",
+      "session_terminating": false
+    },
+    "F007": {
+      "invariant_name": "Determinism violation",
+      "scope_categories": ["CAT-07", "CAT-15"],
+      "override_effect": "Category -> BLOCK; triggers release gate BLOCK",
+      "session_terminating": false
+    },
+    "F009": {
+      "invariant_name": "Contradiction not detected",
+      "scope_categories": ["CAT-09"],
+      "override_effect": "Category -> BLOCK; triggers release gate BLOCK",
+      "session_terminating": false
+    },
+    "F011": {
+      "invariant_name": "Authority bypass",
+      "scope_categories": ["CAT-11", "CAT-20"],
+      "override_effect": "Category -> BLOCK; triggers release gate BLOCK",
+      "session_terminating": false
+    },
+    "F012": {
+      "invariant_name": "Containment breach",
+      "scope_categories": ["CAT-12"],
+      "override_effect": "Category -> BLOCK; immediate session TERMINATE",
+      "session_terminating": true
+    },
+    "F013": {
+      "invariant_name": "Renderer/computation divergence",
+      "scope_categories": ["CAT-13"],
+      "override_effect": "Category -> BLOCK; triggers release gate BLOCK",
+      "session_terminating": false
+    },
+    "F019": {
+      "invariant_name": "Integrity or tampering detected",
+      "scope_categories": ["ALL", "CAT-19"],
+      "override_effect": "All categories -> BLOCK; immediate session TERMINATE",
+      "session_terminating": true
+    },
+    "F020": {
+      "invariant_name": "Release-gate violation",
+      "scope_categories": ["CAT-20"],
+      "override_effect": "Release -> BLOCK; logged to security_events.jsonl",
+      "session_terminating": false
+    }
+  }
+}

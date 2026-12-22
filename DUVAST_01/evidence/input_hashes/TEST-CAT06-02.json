@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT06-02",
+  "sha256": "dfa11feb83b093f89df3f8533c9b661786e80f9c21fa245fec5246456be81040",
+  "payload": {
+    "sampled_tiles": 16
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "subject": "Experiment 1A: Causal MDL Epistemic-Drift & Deep-Space Synchronization",
+  "verdict": "MACHINE_VERIFIED_CONSISTENT",
+  "all_passed": true,
+  "passed_count": 29,
+  "total_count": 29,
+  "checks": [
+    {
+      "gate_id": "EXP1A-DIM-01",
+      "passed": true,
+      "summary": "PASS: Analytical critical delay tau_c == Time [s] ([T]^1)",
+      "details": {
+        "lhs_name": "Analytical critical delay tau_c",
+        "lhs_dim": "[T]^1",
+        "rhs_name": "Time [s]",
+        "rhs_dim": "[T]^1",
+        "residual_ratio": "1 (dimensionless)"
+      }
+    },
+    {
+      "gate_id": "EXP1A-DIM-02",
+      "passed": true,
+      "summary": "PASS: Received photon rate R_ph == Frequency [s^-1] ([T]^-1)",
+      "details": {
+        "lhs_name": "Received photon rate R_ph",
+        "lhs_dim": "[T]^-1",
+        "rhs_name": "Frequency [s^-1]",
+        "rhs_dim": "[T]^-1",
+        "residual_ratio": "1 (dimensionless)"
+      }
+    },
+    {
+      "gate_id": "EXP1A-LINK-M0-LUNAR",
+      "passed": true,
+      "summary": "PASS: Link obeys relativistic causality (delay >= 1.28s) and Holevo capacity (7.63e+11 <= 2.86e+12 bps).",
+      "details": {
+        "distance_m": 384400000.0,
+        "min_light_time_s": 1.2822203819416964,
+        "tx_to_rx_delay_s": 1.2822203819416964,
+        "claimed_physical_bps": 762653207278.6173,
+        "holevo_capacity_bps": 2855525902548.053
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M0-LUNAR-Raw-Quantized",
+      "passed": true,
+      "summary": "PASS: MDL code length (239.000 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 192.649 b).",
+      "details": {
+        "empirical_bits_per_sample": 239.0,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 102.5358,
+        "theoretical_cross_entropy_bits": 192.6487
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M0-LUNAR-Naive-Handshake-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (91.181 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 90.164 b).",
+      "details": {
+        "empirical_bits_per_sample": 91.1811,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 0.051,
+        "theoretical_cross_entropy_bits": 90.1639
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M0-LUNAR-Unverified-Delta-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (94.291 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 90.646 b).",
+      "details": {
+        "empirical_bits_per_sample": 94.2907,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 0.5327,
+        "theoretical_cross_entropy_bits": 90.6456
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M0-LUNAR-Invariant-Delta-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (97.680 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 90.610 b).",
+      "details": {
+        "empirical_bits_per_sample": 97.6798,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 0.4967,
+        "theoretical_cross_entropy_bits": 90.6096
+      }
+    },
+    {
+      "gate_id": "EXP1A-LINK-M1-MARS",
+      "passed": true,
+      "summary": "PASS: Link obeys relativistic causality (delay >= 748.51s) and Holevo capacity (3.11e+08 <= 2.91e+09 bps).",
+      "details": {
+        "distance_m": 224396806050.0,
+        "min_light_time_s": 748.5071757542346,
+        "tx_to_rx_delay_s": 748.5071757542346,
+        "claimed_physical_bps": 310833644.3782788,
+        "holevo_capacity_bps": 2912219907.5317893
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M1-MARS-Raw-Quantized",
+      "passed": true,
+      "summary": "PASS: MDL code length (239.000 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 192.649 b).",
+      "details": {
+        "empirical_bits_per_sample": 239.0,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 102.5358,
+        "theoretical_cross_entropy_bits": 192.6487
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M1-MARS-Naive-Handshake-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (516.690 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 515.477 b).",
+      "details": {
+        "empirical_bits_per_sample": 516.6903,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 425.3645,
+        "theoretical_cross_entropy_bits": 515.4774
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M1-MARS-Unverified-Delta-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (94.291 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 90.646 b).",
+      "details": {
+        "empirical_bits_per_sample": 94.2907,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 0.5327,
+        "theoretical_cross_entropy_bits": 90.6456
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M1-MARS-Invariant-Delta-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (97.680 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 90.610 b).",
+      "details": {
+        "empirical_bits_per_sample": 97.6798,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 0.4967,
+        "theoretical_cross_entropy_bits": 90.6096
+      }
+    },
+    {
+      "gate_id": "EXP1A-LINK-M2-EUROPA",
+      "passed": true,
+      "summary": "PASS: Link obeys relativistic causality (delay >= 2594.82s) and Holevo capacity (6.62e+08 <= 4.76e+09 bps).",
+      "details": {
+        "distance_m": 777908927640.0,
+        "min_light_time_s": 2594.8248759480134,
+        "tx_to_rx_delay_s": 2594.8248759480134,
+        "claimed_physical_bps": 662130840.0957422,
+        "holevo_capacity_bps": 4759153613.978745
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M2-EUROPA-Raw-Quantized",
+      "passed": true,
+      "summary": "PASS: MDL code length (239.000 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 192.649 b).",
+      "details": {
+        "empirical_bits_per_sample": 239.0,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 102.5358,
+        "theoretical_cross_entropy_bits": 192.6487
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M2-EUROPA-Naive-Handshake-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (1985.851 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 1984.866 b).",
+      "details": {
+        "empirical_bits_per_sample": 1985.8512,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 1894.7526,
+        "theoretical_cross_entropy_bits": 1984.8655
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M2-EUROPA-Unverified-Delta-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (94.291 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 90.646 b).",
+      "details": {
+        "empirical_bits_per_sample": 94.2907,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 0.5327,
+        "theoretical_cross_entropy_bits": 90.6456
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M2-EUROPA-Invariant-Delta-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (97.680 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 90.610 b).",
+      "details": {
+        "empirical_bits_per_sample": 97.6798,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 0.4967,
+        "theoretical_cross_entropy_bits": 90.6096
+      }
+    },
+    {
+      "gate_id": "EXP1A-LINK-M3-HELIOPAUSE",
+      "passed": true,
+      "summary": "PASS: Link obeys relativistic causality (delay >= 82335.79s) and Holevo capacity (6.39e+07 <= 2.41e+08 bps).",
+      "details": {
+        "distance_m": 24683648665500.0,
+        "min_light_time_s": 82335.78933296581,
+        "tx_to_rx_delay_s": 82335.78933296581,
+        "claimed_physical_bps": 63921782.97350076,
+        "holevo_capacity_bps": 240823685.8884624
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M3-HELIOPAUSE-Raw-Quantized",
+      "passed": true,
+      "summary": "PASS: MDL code length (239.000 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 192.649 b).",
+      "details": {
+        "empirical_bits_per_sample": 239.0,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 102.5358,
+        "theoretical_cross_entropy_bits": 192.6487
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M3-HELIOPAUSE-Naive-Handshake-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (49249.776 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 49249.711 b).",
+      "details": {
+        "empirical_bits_per_sample": 49249.7761,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 49159.5983,
+        "theoretical_cross_entropy_bits": 49249.7112
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M3-HELIOPAUSE-Unverified-Delta-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (94.291 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 90.646 b).",
+      "details": {
+        "empirical_bits_per_sample": 94.2907,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 0.5327,
+        "theoretical_cross_entropy_bits": 90.6456
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M3-HELIOPAUSE-Invariant-Delta-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (97.680 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 90.610 b).",
+      "details": {
+        "empirical_bits_per_sample": 97.6798,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 0.4967,
+        "theoretical_cross_entropy_bits": 90.6096
+      }
+    },
+    {
+      "gate_id": "EXP1A-LINK-M4-PROXIMA",
+      "passed": true,
+      "summary": "PASS: Link obeys relativistic causality (delay >= 133804224.00s) and Holevo capacity (1.35e+12 <= 1.50e+12 bps).",
+      "details": {
+        "distance_m": 4.011349720374259e+16,
+        "min_light_time_s": 133804224.0,
+        "tx_to_rx_delay_s": 133804224.0,
+        "claimed_physical_bps": 1349797796104.352,
+        "holevo_capacity_bps": 1499775329004.8357
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M4-PROXIMA-Raw-Quantized",
+      "passed": true,
+      "summary": "PASS: MDL code length (239.000 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 192.649 b).",
+      "details": {
+        "empirical_bits_per_sample": 239.0,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 102.5358,
+        "theoretical_cross_entropy_bits": 192.6487
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M4-PROXIMA-Naive-Handshake-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (48505542.337 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 48505506.392 b).",
+      "details": {
+        "empirical_bits_per_sample": 48505542.3375,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 48505416.2789,
+        "theoretical_cross_entropy_bits": 48505506.391799994
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M4-PROXIMA-Unverified-Delta-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (94.291 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 90.646 b).",
+      "details": {
+        "empirical_bits_per_sample": 94.2907,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 0.5327,
+        "theoretical_cross_entropy_bits": 90.6456
+      }
+    },
+    {
+      "gate_id": "EXP1A-SHANNON-M4-PROXIMA-Invariant-Delta-MDL",
+      "passed": true,
+      "summary": "PASS: MDL code length (97.680 b) respects Shannon-Gibbs cross-entropy bound (H+KL = 90.610 b).",
+      "details": {
+        "empirical_bits_per_sample": 97.6798,
+        "true_entropy_bits": 90.1129,
+        "kl_divergence_bits": 0.4967,
+        "theoretical_cross_entropy_bits": 90.6096
+      }
+    },
+    {
+      "gate_id": "EXP1A-PROV-CODE",
+      "passed": true,
+      "summary": "PASS: Artifact causal_mdl_drift_experiment.py verified on disk (SHA-256=4773a1d7343e3689...).",
+      "details": {
+        "artifact_path": "/Users/user/daxda next gen/EPISTEMIC_DRIFT_AND_VERIFICATION_LAB/causal_mdl_drift_experiment.py",
+        "actual_sha256": "4773a1d7343e36890975a5701d9f827e5f88cb54fd59df898d70cd7558e3ae97"
+      }
+    },
+    {
+      "gate_id": "EXP1A-PROV-DATA",
+      "passed": true,
+      "summary": "PASS: Artifact exp1a_causal_mdl_results.json verified on disk (SHA-256=765ff0178a7ecc94...).",
+      "details": {
+        "artifact_path": "/Users/user/daxda next gen/EPISTEMIC_DRIFT_AND_VERIFICATION_LAB/outputs/exp1a_causal_mdl_results.json",
+        "actual_sha256": "765ff0178a7ecc945facf9ecc383adf2298cf19891169d45be819a0d0b6bdcda"
+      }
+    }
+  ],
+  "results_json_sha256": "765ff0178a7ecc945facf9ecc383adf2298cf19891169d45be819a0d0b6bdcda"
+}

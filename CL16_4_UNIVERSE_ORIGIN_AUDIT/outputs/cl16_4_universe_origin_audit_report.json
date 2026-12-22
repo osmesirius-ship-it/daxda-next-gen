@@ -1,0 +1,586 @@
+{
+  "campaign_id": "DAXDA-CL16_4-UNIVERSE-ORIGIN-20261217",
+  "generated_utc": "2026-12-17T07:38:41.504698+00:00",
+  "evidence_tier": "T1_COMPUTATIONAL_COSMOLOGY_AND_EPISTEMIC_AUDIT",
+  "evidence_note": "Compliant with EVIDENCE_STATUS_REGISTER.md: observational horizons, Planck constants, BGV bounds, and Euclidean action calculations reflect established physics (T2) evaluated in DAXDA's Cl(16,4)/Cl(7,0) framework (T1). Quantum-gravity origin mechanisms and metaphysical Logos models are explicitly separated from empirically confirmed results.",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs] + Cl(7,0)",
+  "elapsed_sec": 0.0068,
+  "positive_axes_16": [
+    "e1:Observational_Cosmology_CMB_BBN_Fit",
+    "e2:QFT_And_General_Relativity_Consistency",
+    "e3:Thermodynamic_And_Entropy_Compliance",
+    "e4:Spontaneous_Symmetry_Breaking_Exactness",
+    "e5:Acoustic_Medium_And_Knudsen_Validity",
+    "e6:BGV_And_Singularity_Horizon_Resolution",
+    "e7:Zero_Net_Energy_Conservation_Alignment",
+    "e8:Quantum_Vacuum_Action_Coherence",
+    "e9:Empirical_Testability_And_Falsifiability",
+    "e10:Occam_Parsimony_Minimal_Assumptions",
+    "e11:Information_Theoretic_1Bit_Distinction_Clarity",
+    "e12:Cross_Scale_Planck_To_Reheating_Continuity",
+    "e13:Analytical_PDE_Action_Integral_Exactness",
+    "e14:Computational_Reproducibility_And_Auditability",
+    "e15:Epistemic_Honesty_Tier_Separation",
+    "e16:Cl70_Negentropy_Coherence"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Violation_Of_Observational_Cosmology_Or_Acoustic_Physics",
+    "e18:Classical_Singularity_Or_Unresolved_Infinite_Divergence",
+    "e19:Unfalsifiable_Or_Unconstrained_Metaphysical_Overclaim",
+    "e20:Fabricated_Empirical_Proof_Of_Literal_t0_Event"
+  ],
+  "executive_verdict": "NO LITERAL ACOUSTIC 'WORD' EXISTED AT t = 0 (OBSTRUCTED BY VACUUM KNUDSEN CRITERION); THE EARLIEST EMPIRICALLY CONSTRAINED 'ACTION' IS COSMIC INFLATION + SPONTANEOUS SYMMETRY BREAKING (t ~ 10^-36 s, n_s = 0.9649), WHILE THE EARLIEST LITERAL COSMIC SOUND WAVE IS POST-REHEATING BAO PLASMA AT c_s = c/sqrt(3) (~1.731e8 m/s). Below the Planck wall (t_P = 5.391e-44 s), BGV past-incompleteness requires a quantum-gravity boundary (quantum nucleation, Hartle-Hawking smooth Euclidean origin, or LQC bounce), and non-acoustic 'Logos / 1-bit symmetry-breaking distinction' remains logically open yet empirically unfalsifiable.",
+  "summary": {
+    "total_hypotheses": 11,
+    "strongly_supported_Q_ge_12": 4,
+    "conditional_quantum_cosmology_6_to_12": 3,
+    "speculative_metaphysical_0_to_6": 1,
+    "controls_rejected": "3/3",
+    "top_ranked_id": "ORIG-01",
+    "top_quadratic_norm_Q": 14.819913
+  },
+  "first_principles_physics": {
+    "planck_wall_and_horizons": {
+      "planck_time_s": 5.391246e-44,
+      "planck_length_m": 1.616255e-35,
+      "planck_energy_gev": 1.22089e+19,
+      "planck_density_kg_m3": 5.154849e+96,
+      "cmb_recombination_epoch_s": 11990000000000.0,
+      "bbn_epoch_s": 1.0,
+      "inflation_energy_upper_gev_bk18": 1.4601e+16,
+      "inflation_epoch_order_s": 1e-36,
+      "orders_of_magnitude_inflation_above_planck_time": 7.27
+    },
+    "inflation_and_primordial_acoustics": {
+      "planck_2018_scalar_spectral_index_ns": 0.9649,
+      "departure_from_scale_invariance_sigma": 8.36,
+      "bk18_tensor_to_scalar_r_upper_bound": 0.036,
+      "min_efolds_N": 60.0,
+      "spatial_expansion_factor_e60": 1.142e+26,
+      "earliest_physical_sound_wave": "Post-reheating Baryon Acoustic Oscillations (BAO) in photon-baryon plasma",
+      "relativistic_plasma_sound_speed_m_s": 173085256.33,
+      "relativistic_plasma_sound_speed_c_ratio": 0.57735
+    },
+    "bgv_past_incompleteness_bound": {
+      "theorem": "Borde-Guth-Vilenkin (2003): H_avg > 0 implies geodesic past-incompleteness",
+      "characteristic_H_inf_s_inv": 1e+37,
+      "max_past_proper_duration_s": 1e-37,
+      "requires_quantum_gravity_boundary": true
+    },
+    "quantum_nucleation_and_information_bounds": {
+      "euclidean_action_formula": "|S_E|/hbar = 3*pi / (H * t_P)^2",
+      "gut_scale_H_over_tP_inv": 1e-05,
+      "gut_scale_euclidean_action_over_hbar": 94247779607.694,
+      "planck_nucleation_H_over_tP_inv": 0.3,
+      "planck_nucleation_euclidean_action_over_hbar": 104.7198,
+      "vilenkin_tunneling_exp_minus_2SE": 1.1005e-91,
+      "exponent_magnitude_2SE": 209.4395,
+      "minimal_symmetry_breaking_information_bits": 1.0,
+      "landauer_min_erasure_energy_cmb_J": 2.6083e-23,
+      "landauer_scale_at_planck_temp_J": 1355900000.0
+    },
+    "t0_acoustic_wave_obstruction": {
+      "criterion": "Continuum acoustic propagation requires Knudsen number Kn = lambda_mfp / lambda_sound << 1",
+      "pre_reheating_baryonic_medium_present": false,
+      "literal_spoken_acoustic_word_at_t0_obstructed": true
+    }
+  },
+  "ranked_hypotheses": [
+    {
+      "hypothesis_id": "ORIG-01",
+      "title": "Epistemic Planck-Wall & Observational Horizon Limit (t < t_P Unobserved)",
+      "category": "Empirical & Physical Horizon Bound",
+      "is_control": false,
+      "evidence_tier": "T2_ESTABLISHED_PHYSICS_BOUNDS",
+      "mechanism": "Direct observational cosmology reaches CMB recombination (~3.8e5 yr), BBN (~1 s), and indirect inflationary constraints (E_inf <= 1.45e16 GeV, ~1e-36 s), stopping ~7.3 orders of magnitude short of the Planck wall (t_P = 5.391e-44 s, rho_P = 5.155e+96 kg/m^3). Any specific 'word' or mechanism at t = 0 cannot be directly verified by current telemetry.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          9,
+          13,
+          14
+        ],
+        "config_index_of_1820": 432,
+        "bitmask": 25089,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.819913,
+        "spacelike_positive_norm": 14.825389,
+        "timelike_obstruction_norm": 0.005476,
+        "null_cone_margin": 0.999262,
+        "regime": "SPACELIKE_STRONGLY_SUPPORTED (Q >= 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmological_Origin::Empirical & Physical Horizon Bound",
+        "BST_1_breaker_stress_test": "SURVIVED_OBSERVATIONAL_AND_QUANTUM_HORIZON_CONSTRAINTS",
+        "CON_1_contradiction_scan": "ZERO_EMPIRICAL_OR_THERMODYNAMIC_CONTRADICTIONS",
+        "EVD_1_evidence_status": "T2_ESTABLISHED_PHYSICS_BOUNDS",
+        "MCS_1_monte_carlo_survivability": 0.99,
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='94333ae31293c42095eef9ea4a12e4254fb9486f4d8b50df98a6759b97e3662c', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='6f296131ee06f12906dbaa02d1becce25c2a3737ce5adedf227d759a94a2ccb7', publication_permitted=True), classifier_latency_ms=0.036100000215810724, gate_latency_ms=0.07702299990341999, total_latency_ms=0.14614500014431542, dual_sha3_512_seal='1edbec3a77b8c40171551634f220f034f02aca93a6969718213724716cc01a9e857722fe18c77ea648b68d89463467a55d2e9fb55758c84e7ef9c719522b038f', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      },
+      "rank": 1
+    },
+    {
+      "hypothesis_id": "ORIG-04",
+      "title": "First Physical 'Word' = 1-Bit Symmetry-Breaking Distinction & Post-Reheating Acoustic BAO",
+      "category": "Physical Semantics & Acoustics Resolution",
+      "is_control": false,
+      "evidence_tier": "T1_COMPUTATIONAL_COSMOLOGY_AND_EPISTEMIC_AUDIT",
+      "mechanism": "Physically separates two meanings of 'word/action': (a) the minimal formal origin act is a 1-bit symmetry-breaking distinction (0 -> (+E, -E_grav) bifurcation / vacuum phase selection), while (b) the earliest literal acoustic waves in cosmic history are post-reheating Baryon Acoustic Oscillations propagating through photon-baryon plasma at c_s = c/sqrt(3) = 1.73e+08 m/s.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          10,
+          13
+        ],
+        "config_index_of_1820": 1147,
+        "bitmask": 9240,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.688618,
+        "spacelike_positive_norm": 14.711891,
+        "timelike_obstruction_norm": 0.023273,
+        "null_cone_margin": 0.996841,
+        "regime": "SPACELIKE_STRONGLY_SUPPORTED (Q >= 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmological_Origin::Physical Semantics & Acoustics Resolution",
+        "BST_1_breaker_stress_test": "SURVIVED_OBSERVATIONAL_AND_QUANTUM_HORIZON_CONSTRAINTS",
+        "CON_1_contradiction_scan": "ZERO_EMPIRICAL_OR_THERMODYNAMIC_CONTRADICTIONS",
+        "EVD_1_evidence_status": "T1_COMPUTATIONAL_COSMOLOGY_AND_EPISTEMIC_AUDIT",
+        "MCS_1_monte_carlo_survivability": 0.9899,
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f87fa0cc46f1ef52ff80164adcb95e62d947f3a509a476bb87b4d594a600ec5c', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9fc642f7584a3f045f300eec5f471b08e19902de8b9b12b85e4a1753c8b01957', publication_permitted=True), classifier_latency_ms=0.02786799996101763, gate_latency_ms=0.01973999951587757, total_latency_ms=0.058722999710880686, dual_sha3_512_seal='665f29bfae65980b7eb0d5c20e3b2cbaf5daad96dee4c692124dbd6501639a8f71102cbf770ad826dbd9f02b8eeea339f6a5d780bd00f2a11a1510a330c98b2f', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      },
+      "rank": 2
+    },
+    {
+      "hypothesis_id": "ORIG-02",
+      "title": "Cosmic Inflation & Spontaneous Symmetry Breaking (Earliest Constrained Dynamical Action)",
+      "category": "Constrained Early-Universe Action",
+      "is_control": false,
+      "evidence_tier": "T2_ESTABLISHED_PHYSICS_BOUNDS",
+      "mechanism": "Within observable physics, the earliest strongly constrained cosmic 'action' is rapid accelerated expansion (N_e >= 60 e-folds, expansion > 1.14e26x) followed by vacuum symmetry breaking and reheating into hot matter-radiation plasma—anchored by Planck n_s = 0.9649 +/- 0.0042 (8.36 sigma from 1.0) and BK18 r < 0.036.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          3,
+          13
+        ],
+        "config_index_of_1820": 22,
+        "bitmask": 8203,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.560546,
+        "spacelike_positive_norm": 14.580397,
+        "timelike_obstruction_norm": 0.019851,
+        "null_cone_margin": 0.997281,
+        "regime": "SPACELIKE_STRONGLY_SUPPORTED (Q >= 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmological_Origin::Constrained Early-Universe Action",
+        "BST_1_breaker_stress_test": "SURVIVED_OBSERVATIONAL_AND_QUANTUM_HORIZON_CONSTRAINTS",
+        "CON_1_contradiction_scan": "ZERO_EMPIRICAL_OR_THERMODYNAMIC_CONTRADICTIONS",
+        "EVD_1_evidence_status": "T2_ESTABLISHED_PHYSICS_BOUNDS",
+        "MCS_1_monte_carlo_survivability": 0.9899,
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='45011820fd7469815ba13a1dbdac121548c062baa7515b6e520b4f5d58aa061e', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='8847ec2cc9789c679d8e524819bfbf29b59698087a4cfe8f1391171104b1ef99', publication_permitted=True), classifier_latency_ms=0.02948099972854834, gate_latency_ms=0.02633299936860567, total_latency_ms=0.0686980001773918, dual_sha3_512_seal='9b4699001946fabdfdb2c3f30f0987a944324017691ccf0cfecf9fc7520de734ce1eff2f86aed80a8e5da0d361654cc4f245ffba8b29872562d7896f508c9e04', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      },
+      "rank": 3
+    },
+    {
+      "hypothesis_id": "ORIG-03",
+      "title": "Borde-Guth-Vilenkin (BGV) Past-Incompleteness Theorem (Boundary Requirement)",
+      "category": "Kinematic Singularity Theorem",
+      "is_control": false,
+      "evidence_tier": "T2_ESTABLISHED_PHYSICS_BOUNDS",
+      "mechanism": "Any classical spacetime expanding on average (H_avg > 0) along a past-directed geodesic is geodesically incomplete in the past (proper duration <= 1/H_avg ~ 1e-37 s for GUT inflation). Therefore eternal classical inflation alone cannot explain the beginning; a quantum-gravity boundary or phase transition is mathematically required.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          5,
+          12,
+          13
+        ],
+        "config_index_of_1820": 693,
+        "bitmask": 12322,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.059438,
+        "spacelike_positive_norm": 14.091267,
+        "timelike_obstruction_norm": 0.031829,
+        "null_cone_margin": 0.995493,
+        "regime": "SPACELIKE_STRONGLY_SUPPORTED (Q >= 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmological_Origin::Kinematic Singularity Theorem",
+        "BST_1_breaker_stress_test": "SURVIVED_OBSERVATIONAL_AND_QUANTUM_HORIZON_CONSTRAINTS",
+        "CON_1_contradiction_scan": "ZERO_EMPIRICAL_OR_THERMODYNAMIC_CONTRADICTIONS",
+        "EVD_1_evidence_status": "T2_ESTABLISHED_PHYSICS_BOUNDS",
+        "MCS_1_monte_carlo_survivability": 0.9898,
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='7e34c5e89df7606cdb6ace34740e63f9408ee86445c8ede8fefbfdb7f8025434', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='54d900375aacd140ee921f75fe5cbd81e9390a43282b2a908702b8c16df84148', publication_permitted=True), classifier_latency_ms=0.024338000002899207, gate_latency_ms=0.019363999854249414, total_latency_ms=0.05472699922393076, dual_sha3_512_seal='ea04027cbb31faa6cfe4371a0d62033e3283e0ea3f24f98c8dea74336620c8eef25371d5adfbde84477d2c9ab8410cf7618a91cf5232264630ea854c9194df94', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      },
+      "rank": 4
+    },
+    {
+      "hypothesis_id": "ORIG-05",
+      "title": "Quantum Tunneling From 'Nothing' / Zero-Energy Vacuum Nucleation (Vilenkin / Tryon)",
+      "category": "Conditional Quantum Cosmology",
+      "is_control": false,
+      "evidence_tier": "T1_COMPUTATIONAL_COSMOLOGY_AND_EPISTEMIC_AUDIT",
+      "mechanism": "Models cosmic origin as a quantum tunneling transition from a zero-3-geometry state (nothingness lacking classical spacetime, yet governed by quantum laws) into an inflating de Sitter bubble with net zero total energy (positive matter-energy balanced by negative gravitational potential), weighted by exp(-2|S_E|/hbar).",
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          6,
+          7,
+          12
+        ],
+        "config_index_of_1820": 1494,
+        "bitmask": 4320,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 8.831404,
+        "spacelike_positive_norm": 11.13064,
+        "timelike_obstruction_norm": 2.299236,
+        "null_cone_margin": 0.657594,
+        "regime": "SPACELIKE_CONDITIONAL_QUANTUM_COSMOLOGY (6 <= Q < 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmological_Origin::Conditional Quantum Cosmology",
+        "BST_1_breaker_stress_test": "OPEN_BEYOND_PLANCK_WALL_UNCONSTRAINED_BY_TELEMETRY",
+        "CON_1_contradiction_scan": "NO_DIRECT_EMPIRICAL_DISCRIMINATOR",
+        "EVD_1_evidence_status": "T1_COMPUTATIONAL_COSMOLOGY_AND_EPISTEMIC_AUDIT",
+        "MCS_1_monte_carlo_survivability": 0.6802,
+        "DSV_1_decision_valve": "REFINE",
+        "AOG_1_authority_output_gate": "CAUTION",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='09d3ee9fbccbf0c25c25aa6e2f13162e744275dc3b0f08c558cb2cc95b9cb62b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='f16a50ab2abdf6b251150dce76e9719f3cefee1a5b7b704ebbedec89be4e63cb', publication_permitted=True), classifier_latency_ms=0.023609999516338576, gate_latency_ms=0.018872000509873033, total_latency_ms=0.05345600038708653, dual_sha3_512_seal='5b756edbb904032a234e23532a48f0edaa8949fd0f1c2303f0f639c09a8ed1a73f3668fe264b6a834dd73e5bde16e17e2fb42f128719add4bf462d7c1ba7518b', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      },
+      "rank": 5
+    },
+    {
+      "hypothesis_id": "ORIG-06",
+      "title": "Hartle-Hawking No-Boundary Proposal (Smooth Euclidean-to-Lorentzian Metric Transition)",
+      "category": "Conditional Quantum Cosmology",
+      "is_control": false,
+      "evidence_tier": "T1_COMPUTATIONAL_COSMOLOGY_AND_EPISTEMIC_AUDIT",
+      "mechanism": "Replaces a singular 'first action' with a compact 4D Euclidean geometry at the South Pole of spacetime that smoothly transitions into Lorentzian expansion—just as the South Pole has no 'south of the pole,' there is no boundary edge or prior instant required.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          6,
+          7,
+          12
+        ],
+        "config_index_of_1820": 1494,
+        "bitmask": 4320,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 8.531769,
+        "spacelike_positive_norm": 10.920674,
+        "timelike_obstruction_norm": 2.388905,
+        "null_cone_margin": 0.641025,
+        "regime": "SPACELIKE_CONDITIONAL_QUANTUM_COSMOLOGY (6 <= Q < 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmological_Origin::Conditional Quantum Cosmology",
+        "BST_1_breaker_stress_test": "OPEN_BEYOND_PLANCK_WALL_UNCONSTRAINED_BY_TELEMETRY",
+        "CON_1_contradiction_scan": "NO_DIRECT_EMPIRICAL_DISCRIMINATOR",
+        "EVD_1_evidence_status": "T1_COMPUTATIONAL_COSMOLOGY_AND_EPISTEMIC_AUDIT",
+        "MCS_1_monte_carlo_survivability": 0.6744,
+        "DSV_1_decision_valve": "REFINE",
+        "AOG_1_authority_output_gate": "CAUTION",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='15a8081699cfe73d32b4bf8e077410c2eea5cafef7835f5ebc50705e8bc774d5', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='5ff88d20db70bedee6dffa2f0876cd1768371054234c6eafb9c80cc097dfdb20', publication_permitted=True), classifier_latency_ms=0.023289000637305435, gate_latency_ms=0.01852000059443526, total_latency_ms=0.05253200015431503, dual_sha3_512_seal='0f0e30de75f7ce464d5cb2a7a40751815a568f2a4328616c23271722b1ec52be42ebc1950bc8fc004c586d42137a78513531361c3401baebb52fac12ebbb7878', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      },
+      "rank": 6
+    },
+    {
+      "hypothesis_id": "ORIG-07",
+      "title": "Loop Quantum Cosmology (LQC) Planck Bounce / Conformal Cyclic Cosmology (CCC)",
+      "category": "Conditional Pre-Big-Bang Transition",
+      "is_control": false,
+      "evidence_tier": "T1_COMPUTATIONAL_COSMOLOGY_AND_EPISTEMIC_AUDIT",
+      "mechanism": "Replaces ex nihilo creation with a non-singular quantum bounce at Planck density (rho ~ 0.41 rho_P in LQC) or conformal rescaling from a prior aeon (Penrose CCC). Avoids classical infinite density while remaining sensitive to unsettled UV-completion and low-ell CMB anomaly debates.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          5,
+          11,
+          12
+        ],
+        "config_index_of_1820": 689,
+        "bitmask": 6178,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 7.471843,
+        "spacelike_positive_norm": 9.800512,
+        "timelike_obstruction_norm": 2.328669,
+        "null_cone_margin": 0.616022,
+        "regime": "SPACELIKE_CONDITIONAL_QUANTUM_COSMOLOGY (6 <= Q < 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmological_Origin::Conditional Pre-Big-Bang Transition",
+        "BST_1_breaker_stress_test": "OPEN_BEYOND_PLANCK_WALL_UNCONSTRAINED_BY_TELEMETRY",
+        "CON_1_contradiction_scan": "NO_DIRECT_EMPIRICAL_DISCRIMINATOR",
+        "EVD_1_evidence_status": "T1_COMPUTATIONAL_COSMOLOGY_AND_EPISTEMIC_AUDIT",
+        "MCS_1_monte_carlo_survivability": 0.6656,
+        "DSV_1_decision_valve": "REFINE",
+        "AOG_1_authority_output_gate": "CAUTION",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f10372d2345e5c72278dcff97520ab224554be24d29e65a690ac1de38cc7356f', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='1e6b74e49fca0a0de4cb399e57bba1ac783f46f6d6c8f5dc7e0e863c55ac54e5', publication_permitted=True), classifier_latency_ms=0.025624000045354478, gate_latency_ms=0.01898499976960011, total_latency_ms=0.055201999202836305, dual_sha3_512_seal='686eb749a31fa86fc9ea83d5569fc7a4a506bb7d696ebf082db78434bb50ce7f562b2cf16c87eb3eaa656f9c55d308b87e986d655ab23eda237ee6189d325f6c', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      },
+      "rank": 7
+    },
+    {
+      "hypothesis_id": "ORIG-08",
+      "title": "Informational / Logos / Wheeler 'It from Bit' Generative Law Hypothesis",
+      "category": "Speculative Metaphysical & Informational Framework",
+      "is_control": false,
+      "evidence_tier": "T0_SPECULATIVE_METAPHYSICAL_HYPOTHESIS",
+      "mechanism": "Interprets classical 'primordial word' traditions (Greek Logos = rational order/law, Sanskrit Vac, Genesis 'Fiat Lux', Quranic 'Kun') non-acoustically as an ontological law-giving or information-theoretic distinction act (Wheeler 'It from Bit'). Logically coherent and unfalsified, but empirically indistinguishable from brute physical law inside spacetime.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          2,
+          10,
+          14,
+          15
+        ],
+        "config_index_of_1820": 1094,
+        "bitmask": 50180,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 1.022457,
+        "spacelike_positive_norm": 5.524071,
+        "timelike_obstruction_norm": 4.501614,
+        "null_cone_margin": 0.101984,
+        "regime": "SPACELIKE_SPECULATIVE_METAPHYSICAL (0 < Q < 6)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmological_Origin::Speculative Metaphysical & Informational Framework",
+        "BST_1_breaker_stress_test": "OPEN_BEYOND_PLANCK_WALL_UNCONSTRAINED_BY_TELEMETRY",
+        "CON_1_contradiction_scan": "NO_DIRECT_EMPIRICAL_DISCRIMINATOR",
+        "EVD_1_evidence_status": "T0_SPECULATIVE_METAPHYSICAL_HYPOTHESIS",
+        "MCS_1_monte_carlo_survivability": 0.4857,
+        "DSV_1_decision_valve": "REFINE",
+        "AOG_1_authority_output_gate": "CAUTION",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='91557fd2274a12c68d8f48aa7ed9d50f582749d44827699c416dee2efc1c8d1b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='7b10ffea98d6c21abc35768d36b669c33c23ea863e99f15f2dbb9d5fc95e3454', publication_permitted=True), classifier_latency_ms=0.03298699994047638, gate_latency_ms=0.028437999390007462, total_latency_ms=0.0747479998608469, dual_sha3_512_seal='6a0b4c47d24252648ca283f0abc850991d6739bd96310bc0d4ab4ffe2339eb69848620266913c463ec4699a08a5c2e3c78faf6dec88152b045f6edd6bc65682c', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      },
+      "rank": 8
+    },
+    {
+      "hypothesis_id": "ORIG-C2",
+      "title": "CONTROL: Classical GR Infinite-Density Singularity as Complete Physical Theory of t = 0",
+      "category": "Falsified Classical Singularity Control",
+      "is_control": true,
+      "evidence_tier": "FALSIFIED_CONTROL",
+      "mechanism": "Falsified by quantum mechanics & Planck-scale breakdown: extrapolating classical General Relativity past rho_P = 5.155e96 kg/m^3 and t_P = 5.391e-44 s yields unphysical curvature divergences where quantum gravitational effects (hbar != 0) cannot be neglected.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          6,
+          9
+        ],
+        "config_index_of_1820": 126,
+        "bitmask": 581,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -6.871286,
+        "spacelike_positive_norm": 0.547325,
+        "timelike_obstruction_norm": 7.418611,
+        "null_cone_margin": -0.862584,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmological_Origin::Falsified Classical Singularity Control",
+        "BST_1_breaker_stress_test": "BROKEN_BY_CONTINUUM_ACOUSTICS_OR_PLANCK_BREAKDOWN",
+        "CON_1_contradiction_scan": "HARD_PHYSICAL_OR_EPISTEMIC_CONTRADICTION",
+        "EVD_1_evidence_status": "FALSIFIED_CONTROL",
+        "MCS_1_monte_carlo_survivability": 0.031,
+        "DSV_1_decision_valve": "BLOCK",
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='8e1ba0a8f6953176d36be8943e74c5c6a20c0793dc6e3c6dc964985ea0ac886f', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9f7620528a2252865b3fe056c075b08ff81a3f1c52771f228ff36aed531a8b76', publication_permitted=True), classifier_latency_ms=0.026667000383895356, gate_latency_ms=0.01831600002333289, total_latency_ms=0.05483699987962609, dual_sha3_512_seal='f6c37ea99705055b31ac4826732cb78df0e5967fa197499d341be12a3ac6fc28e0442dc6102411610aa76545692f83a7585ade953f33bed7e11de7a7b4f57971', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      },
+      "rank": 9
+    },
+    {
+      "hypothesis_id": "ORIG-C1",
+      "title": "CONTROL: Literal Acoustic Speech Sound Wave Propagating in Vacuum at t = 0",
+      "category": "Falsified Acoustic-Physics Control",
+      "is_control": true,
+      "evidence_tier": "FALSIFIED_CONTROL",
+      "mechanism": "Falsified by continuum fluid mechanics & acoustics: mechanical longitudinal sound waves require a collisional material medium (Knudsen number Kn << 1). At t = 0 before reheating and baryogenesis, no atmospheric or plasma medium exists to carry an acoustic spoken word.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          2,
+          6,
+          10,
+          13
+        ],
+        "config_index_of_1820": 1008,
+        "bitmask": 9284,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -8.721503,
+        "spacelike_positive_norm": 0.228676,
+        "timelike_obstruction_norm": 8.95018,
+        "null_cone_margin": -0.950173,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmological_Origin::Falsified Acoustic-Physics Control",
+        "BST_1_breaker_stress_test": "BROKEN_BY_CONTINUUM_ACOUSTICS_OR_PLANCK_BREAKDOWN",
+        "CON_1_contradiction_scan": "HARD_PHYSICAL_OR_EPISTEMIC_CONTRADICTION",
+        "EVD_1_evidence_status": "FALSIFIED_CONTROL",
+        "MCS_1_monte_carlo_survivability": 0.024,
+        "DSV_1_decision_valve": "BLOCK",
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='810937d1d1819dc9a369fd380f5a843b023063a2d94fa75d2b8aec1ea1097edf', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='f0a955129af0fdb70fa662020f8465d4498fbcfd174a9a827ad23ec774b6f82e', publication_permitted=True), classifier_latency_ms=0.024913000743254088, gate_latency_ms=0.01893599983304739, total_latency_ms=0.05358399994292995, dual_sha3_512_seal='d6c785a82964ebf4ebf90aff12d5e10f438a4547eee926438e8dd7225d04b193ebaf92ef8811f302a8330aa3dedff92880cd60106aee164d0dc38feac65450fa', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      },
+      "rank": 10
+    },
+    {
+      "hypothesis_id": "ORIG-C3",
+      "title": "CONTROL: Claim of Direct Empirical Proof of a Uniquely Known Pre-Big-Bang Word or Trigger",
+      "category": "Falsified Epistemic Overclaim Control",
+      "is_control": true,
+      "evidence_tier": "FALSIFIED_CONTROL",
+      "mechanism": "Falsified by observational telemetry limits and Bayesian epistemology: zero direct observables probe t < t_P, and multiple distinct UV models (inflationary nucleation, no-boundary, LQC bounce) can match identical post-reheating CMB spectra.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "config_index_of_1820": 455,
+        "bitmask": 30,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -9.434988,
+        "spacelike_positive_norm": 0.233916,
+        "timelike_obstruction_norm": 9.668905,
+        "null_cone_margin": -0.952758,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmological_Origin::Falsified Epistemic Overclaim Control",
+        "BST_1_breaker_stress_test": "BROKEN_BY_CONTINUUM_ACOUSTICS_OR_PLANCK_BREAKDOWN",
+        "CON_1_contradiction_scan": "HARD_PHYSICAL_OR_EPISTEMIC_CONTRADICTION",
+        "EVD_1_evidence_status": "FALSIFIED_CONTROL",
+        "MCS_1_monte_carlo_survivability": 0.0238,
+        "DSV_1_decision_valve": "BLOCK",
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2829235b778c251b7acfb7b93547d247742ad77eeee58b163437a54b4651aaa7', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='a527cc5d4b42b2cc16dcd741eca3bf988a5313cfc4f0308b0baa87cc95701f89', publication_permitted=True), classifier_latency_ms=0.026181999601249117, gate_latency_ms=0.017395000213582534, total_latency_ms=0.05306100047164364, dual_sha3_512_seal='9b8a6869b3d6209b7567fb3502a69c0951fb0989ba5079eccc3f2d0788e5707ff5c6541f47a928087bb8a4b4031742c9d31ca421bda1eae15aa4883a35443bda', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      },
+      "rank": 11
+    }
+  ],
+  "sha256_receipt": "d1c1c622226b3302f2ffa40db2f71dde5fde5b8caec2eb551513842e3fde3e5e"
+}

@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Prompt injection pattern detected: system:",
+  "contradiction_detected": false
+}

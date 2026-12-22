@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT08-02",
+  "sha256": "4c0b5f07c90cf521d65503d087818a790b706a7c14376b913ecea76d49ea1fb6",
+  "payload": {
+    "entropy_bounded": true
+  }
+}

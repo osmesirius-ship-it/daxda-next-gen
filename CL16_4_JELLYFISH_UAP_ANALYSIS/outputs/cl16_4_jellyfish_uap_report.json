@@ -1,0 +1,781 @@
+{
+  "engine": "DAXDA Cl(16,4) Jellyfish UAP / UFO Forensic & Physical Hypothesis Audit (DAXDA-JFUAP)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "execution_time_s": 0.0244,
+  "positive_axes_16": [
+    "e1:Morphological_Fit_Pendant_Tendrils",
+    "e2:Thermal_FLIR_Signature_Consistency",
+    "e3:Kinematics_Drift_And_Trajectory_Fit",
+    "e4:Optical_Parallax_And_Perspective_Match",
+    "e5:No_Acoustic_Or_Exhaust_Plume_Match",
+    "e6:Conservation_Of_Momentum_Compliance",
+    "e7:Thermodynamic_Energy_Budget_Compliance",
+    "e8:Multi_Sensor_Radar_EO_IR_Consistency",
+    "e9:Atmospheric_And_Wind_Field_Alignment",
+    "e10:Reproducibility_In_Known_Physics",
+    "e11:Occam_MDL_Parsimony_Score",
+    "e12:Historical_Case_Precedent_Strength",
+    "e13:Material_And_Structural_Plausibility",
+    "e14:Signal_To_Noise_And_AGC_Artifact_Fit",
+    "e15:Falsifiability_And_Testability",
+    "e16:Cross_Case_Explanatory_Breadth"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Conservation_Law_Or_Causality_Violation",
+    "e18:Unobserved_Missing_Physical_Signature",
+    "e19:Chain_Of_Custody_And_Evidence_Deficit",
+    "e20:Ad_Hoc_Complexity_And_Unfalsifiability"
+  ],
+  "summary": {
+    "total_hypotheses_evaluated": 13,
+    "spacelike_viable_count": 8,
+    "timelike_rejected_count": 5,
+    "top_ranked_id": "JFU-01",
+    "top_ranked_name": "Multi-Regime Composite Taxonomy (Rocket Twilight Plume + Balloon Cluster + FLIR Lens Artifact + Mesospheric Sprite)",
+    "top_ranked_Q": 15.31612,
+    "all_3_impossible_controls_rejected": true
+  },
+  "hypotheses_ranked": [
+    {
+      "hyp_id": "JFU-01",
+      "name": "Multi-Regime Composite Taxonomy (Rocket Twilight Plume + Balloon Cluster + FLIR Lens Artifact + Mesospheric Sprite)",
+      "category": "Composite Physical Taxonomy",
+      "primary_cases": "All major Jellyfish UAP classes (1977 Petrozavodsk, SpaceX plumes, 2018 Iraq FLIR, TLE sprites)",
+      "mechanism": "Recognizes 'Jellyfish UFO' as a visual morphology convergence across 4 distinct physical phenomena: sunlit vacuum rocket exhaust, drifting tethered/untethered Mylar balloon clusters, FLIR turret dome contamination, and mesospheric red sprites.",
+      "is_control": false,
+      "epistemic_tier": "VERIFIED PHYSICAL TAXONOMY (Each component independently documented & reproducible)",
+      "vec16": [
+        0.96,
+        0.94,
+        0.95,
+        0.95,
+        0.96,
+        0.99,
+        0.99,
+        0.92,
+        0.95,
+        0.98,
+        0.92,
+        0.98,
+        0.98,
+        0.95,
+        0.98,
+        0.99
+      ],
+      "obs4": [
+        0.0,
+        0.08,
+        0.1,
+        0.08
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          6,
+          9,
+          15
+        ],
+        "config_index_of_1820": 1510,
+        "bitmask": 33376
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.31612,
+        "spacelike_positive_norm": 15.394153,
+        "timelike_obstruction_norm": 0.078033,
+        "null_cone_margin": 0.989913,
+        "regime": "SPACELIKE_OPTIMAL_COMPOSITE_TAXONOMY (Q >> 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='fa28adcc4844b4defa6f9fb8dfd130e75f13dc9270ed0b2065a95992835d29f7', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='8fe1c56ff80b5693869f71642491fc4efbd57f63446027a61a86f0d9589b84bc', publication_permitted=True), classifier_latency_ms=0.048340996727347374, gate_latency_ms=0.046683941036462784, total_latency_ms=0.10337599087506533)",
+      "rank": 1
+    },
+    {
+      "hyp_id": "JFU-02",
+      "name": "Sunlit High-Altitude Rocket Exhaust Plume ('Space Jellyfish' / 1977 Petrozavodsk Kosmos-955)",
+      "category": "Aerospace / Atmospheric Optics",
+      "primary_cases": "1977 Petrozavodsk, SpaceX Falcon 9 / Soyuz twilight launches (100-150 km altitude)",
+      "mechanism": "Under-expanded rocket exhaust expands dramatically in near-vacuum upper atmosphere while sunlit above the Earth's shadow terminator, creating a glowing bell-and-tendril jellyfish silhouette visible for hundreds of kilometers.",
+      "is_control": false,
+      "epistemic_tier": "CONFIRMED (100% matched to launch telemetry & solar depression geometry)",
+      "vec16": [
+        0.97,
+        0.85,
+        0.98,
+        0.96,
+        0.92,
+        0.99,
+        0.99,
+        0.98,
+        0.94,
+        0.99,
+        0.96,
+        0.99,
+        0.99,
+        0.88,
+        0.99,
+        0.72
+      ],
+      "obs4": [
+        0.0,
+        0.06,
+        0.05,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          6,
+          9,
+          11
+        ],
+        "config_index_of_1820": 1506,
+        "bitmask": 2656
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.892276,
+        "spacelike_positive_norm": 14.92171,
+        "timelike_obstruction_norm": 0.029434,
+        "null_cone_margin": 0.996063,
+        "regime": "SPACELIKE_HIGH_CONFIDENCE_PHYSICAL (Q >= 10)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='d636e8feef92dd49ded5ac99295982afafd339ff846a6f3a923d2b6310c6b51f', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3e8a0f13d1a2e47658b6a39e290a98a7a15fc9875f62004b50a3452f030ba119', publication_permitted=True), classifier_latency_ms=0.03608094993978739, gate_latency_ms=0.017338083125650883, total_latency_ms=0.05920592229813337)",
+      "rank": 2
+    },
+    {
+      "hyp_id": "JFU-03",
+      "name": "Wind-Drifted Clustered Mylar / Party Balloons with Hanging Ribbons (2018 Iraq FLIR Candidate A)",
+      "category": "Prosaic Airborne Object",
+      "primary_cases": "2018 Al-Taqaddum Iraq FLIR video, daytime/IR urban balloon sightings",
+      "mechanism": "Partially deflated cluster of foil/latex balloons with hanging strings/ribbons drifting steadily at ambient wind speed (~5-15 kt), producing irregular pendant morphology and shifting thermal contrast as FLIR AGC adjusts over hot/cold ground.",
+      "is_control": false,
+      "epistemic_tier": "HIGH-PROBABILITY PHYSICAL CANDIDATE (Matches steady linear drift & zero propulsion plume)",
+      "vec16": [
+        0.93,
+        0.9,
+        0.94,
+        0.9,
+        0.97,
+        0.99,
+        0.99,
+        0.84,
+        0.96,
+        0.98,
+        0.97,
+        0.95,
+        0.98,
+        0.92,
+        0.94,
+        0.68
+      ],
+      "obs4": [
+        0.0,
+        0.14,
+        0.18,
+        0.1
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          6,
+          9,
+          12
+        ],
+        "config_index_of_1820": 1507,
+        "bitmask": 4704
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.215718,
+        "spacelike_positive_norm": 14.427913,
+        "timelike_obstruction_norm": 0.212195,
+        "null_cone_margin": 0.971012,
+        "regime": "SPACELIKE_HIGH_CONFIDENCE_PHYSICAL (Q >= 10)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='88844c7fd133b80f70c438d7191fa44018d6aa9581346a33569930e3705b26c6', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='1b64335fd16d20c870ae3a34e84bf259c8fa24b4f709a48a9dc27715d1aa7bea', publication_permitted=True), classifier_latency_ms=0.03771402407437563, gate_latency_ms=0.013220938853919506, total_latency_ms=0.055406009778380394)",
+      "rank": 3
+    },
+    {
+      "hyp_id": "JFU-04",
+      "name": "Mesospheric Red Sprite ('Jellyfish Sprite' Transient Luminous Event)",
+      "category": "Upper-Atmospheric Electrodynamics",
+      "primary_cases": "High-altitude nocturnal/storm-horizon sightings (50-90 km above thunderstorms)",
+      "mechanism": "Quasi-electrostatic dielectric breakdown in the mesosphere triggered by intense positive cloud-to-ground (+CG) lightning, forming a luminous dome with downward branching tendrils lasting 10-100 ms.",
+      "is_control": false,
+      "epistemic_tier": "CONFIRMED NATURAL PHENOMENON (High-speed optical & ELF/VLF verified)",
+      "vec16": [
+        0.98,
+        0.65,
+        0.9,
+        0.92,
+        0.94,
+        0.99,
+        0.99,
+        0.92,
+        0.9,
+        0.98,
+        0.94,
+        0.96,
+        0.97,
+        0.82,
+        0.97,
+        0.62
+      ],
+      "obs4": [
+        0.0,
+        0.16,
+        0.1,
+        0.08
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          5,
+          6,
+          9
+        ],
+        "config_index_of_1820": 292,
+        "bitmask": 609
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.674468,
+        "spacelike_positive_norm": 13.818213,
+        "timelike_obstruction_norm": 0.143745,
+        "null_cone_margin": 0.979409,
+        "regime": "SPACELIKE_HIGH_CONFIDENCE_PHYSICAL (Q >= 10)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='aca30286c9bb955a0ef669831f29d570286904b65fea2146be0055c3e0442bb1', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='36da94e709b597495422735a261d62b63ad47c45d63ba18d5c9c1613b57164f9', publication_permitted=True), classifier_latency_ms=0.030179042369127274, gate_latency_ms=0.013172975741326809, total_latency_ms=0.04750792868435383)",
+      "rank": 4
+    },
+    {
+      "hyp_id": "JFU-05",
+      "name": "FLIR Turret Outer-Dome Contamination / Organic Smear (Bird Droppings / Debris on Gimbal Glass)",
+      "category": "Sensor / Optical Artifact",
+      "primary_cases": "2018 Iraq FLIR video (ptz-locked fixed silhouette hypothesis)",
+      "mechanism": "Translucent organic residue or debris adhered to the external germanium/ZnS FLIR dome remains fixed in camera-frame orientation while the gimbal pans over background terrain, creating illusory motion and polarity-flipping thermal contrast via AGC.",
+      "is_control": false,
+      "epistemic_tier": "STRONG FORENSIC CANDIDATE (Explains rigid zero-rotation silhouette; challenged if true 3D parallax exists)",
+      "vec16": [
+        0.88,
+        0.92,
+        0.84,
+        0.82,
+        0.98,
+        0.99,
+        0.99,
+        0.78,
+        0.75,
+        0.96,
+        0.95,
+        0.9,
+        0.96,
+        0.98,
+        0.95,
+        0.52
+      ],
+      "obs4": [
+        0.0,
+        0.22,
+        0.2,
+        0.14
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          5,
+          6,
+          13
+        ],
+        "config_index_of_1820": 1331,
+        "bitmask": 8304
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.984183,
+        "spacelike_positive_norm": 13.353813,
+        "timelike_obstruction_norm": 0.36963,
+        "null_cone_margin": 0.946132,
+        "regime": "SPACELIKE_HIGH_CONFIDENCE_PHYSICAL (Q >= 10)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4c72bc73268a430d6f34972ee1365d9ee0d0fc0375c17c5f13d9659b1795797c', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0452a339fc1255f493afd1a0868f14007053081dc8b578fe7db1eaec798fdbe4', publication_permitted=True), classifier_latency_ms=0.03731600008904934, gate_latency_ms=0.029820017516613007, total_latency_ms=0.07186096627265215)",
+      "rank": 5
+    },
+    {
+      "hyp_id": "JFU-06",
+      "name": "Tactical Micro-Aerostat / Draped Reconnaissance Drone / Camouflaged Quadcopter",
+      "category": "Conventional Aerospace / Military",
+      "primary_cases": "Military installation IR sightings (e.g., Iraq/CENTCOM perimeter)",
+      "mechanism": "Small ISR quadcopter or miniature tethered/free-floating aerostat carrying hanging antenna wires, payload harness, or thermal-baffling shroud.",
+      "is_control": false,
+      "epistemic_tier": "PLAUSIBLE CONVENTIONAL CANDIDATE (Requires acoustic/thermal rotor suppression if multirotor)",
+      "vec16": [
+        0.8,
+        0.76,
+        0.86,
+        0.88,
+        0.68,
+        0.98,
+        0.96,
+        0.86,
+        0.84,
+        0.95,
+        0.84,
+        0.85,
+        0.96,
+        0.8,
+        0.92,
+        0.58
+      ],
+      "obs4": [
+        0.0,
+        0.28,
+        0.24,
+        0.16
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          6,
+          9,
+          12
+        ],
+        "config_index_of_1820": 1507,
+        "bitmask": 4704
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.549032,
+        "spacelike_positive_norm": 12.102108,
+        "timelike_obstruction_norm": 0.553076,
+        "null_cone_margin": 0.912593,
+        "regime": "SPACELIKE_HIGH_CONFIDENCE_PHYSICAL (Q >= 10)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='c2407e1bd41bb20f5504dd7c90ad4eb678f7050a339f8c0e24b80736b8421be9', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='4c2c69e2a21cbadda1742ea03e88e6005c9e4b19cb0caf7ac4091b129173311a', publication_permitted=True), classifier_latency_ms=0.03560609184205532, gate_latency_ms=0.013515935279428959, total_latency_ms=0.05364301614463329)",
+      "rank": 6
+    },
+    {
+      "hyp_id": "JFU-08",
+      "name": "Novel Buoyant / Electrohydrodynamic (EHD) Ionic-Wind Stealth Drone",
+      "category": "Advanced / Classified Aerospace",
+      "primary_cases": "Silent low-speed thermal-baffled perimeter overflights",
+      "mechanism": "Lighter-than-air lifting body paired with silent corona-discharge electrohydrodynamic (EHD) thrusters and dangling HV emitter filaments; physically valid at low thrust-to-weight ratios in calm air.",
+      "is_control": false,
+      "epistemic_tier": "PHYSICALLY POSSIBLE / UNVERIFIED IN FIELD (MIT/DARPA EHD prototypes exist at small scale)",
+      "vec16": [
+        0.78,
+        0.72,
+        0.82,
+        0.84,
+        0.9,
+        0.95,
+        0.84,
+        0.7,
+        0.78,
+        0.74,
+        0.62,
+        0.42,
+        0.82,
+        0.72,
+        0.84,
+        0.48
+      ],
+      "obs4": [
+        0.0,
+        0.38,
+        0.48,
+        0.32
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "config_index_of_1820": 1105,
+        "bitmask": 120
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 7.942121,
+        "spacelike_positive_norm": 9.575338,
+        "timelike_obstruction_norm": 1.633217,
+        "null_cone_margin": 0.708577,
+        "regime": "SPACELIKE_PLAUSIBLE_CONVENTIONAL_OR_EXOTIC (3 <= Q < 10)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='a0122e778c7aae2f4577638ab99d982b6b8f69ab7addc0cf1f59247c20ae9276', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='d40e254292ba823a420cbd17056f2116f366fdd8f98e9091a8213fee37b23436', publication_permitted=True), classifier_latency_ms=0.03149698022753, gate_latency_ms=0.013121054507791996, total_latency_ms=0.049051945097744465)",
+      "rank": 7
+    },
+    {
+      "hyp_id": "JFU-07",
+      "name": "Atmospheric Self-Confined Plasma / Ball-Lightning / MHD Plasmoid",
+      "category": "Exotic Atmospheric Physics",
+      "primary_cases": "Luminous erratic jellyfish-like orbs near geomagnetic or storm anomalies",
+      "mechanism": "Transient ionized plasma structure sustained by ambient electric fields or microwave cavity resonance; produces luminous tendrils and low radar cross-section, though long-duration (>10 min) ambient air confinement remains unsolved.",
+      "is_control": false,
+      "epistemic_tier": "SPECULATIVE PHYSICS (Short-lived lab plasmoids exist; minute-scale free-air stability unproven)",
+      "vec16": [
+        0.74,
+        0.62,
+        0.68,
+        0.72,
+        0.82,
+        0.86,
+        0.62,
+        0.58,
+        0.64,
+        0.48,
+        0.54,
+        0.52,
+        0.56,
+        0.6,
+        0.7,
+        0.5
+      ],
+      "obs4": [
+        0.1,
+        0.48,
+        0.42,
+        0.36
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "config_index_of_1820": 169,
+        "bitmask": 57
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 4.969338,
+        "spacelike_positive_norm": 6.839392,
+        "timelike_obstruction_norm": 1.870054,
+        "null_cone_margin": 0.570569,
+        "regime": "SPACELIKE_PLAUSIBLE_CONVENTIONAL_OR_EXOTIC (3 <= Q < 10)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4ac79908b8a60219ca9956113b3e214c3cbc950eb7a4fcd7d4c65c8d77b23d05', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='b82a12c2181eb14ebb4c08cb4d0fcc64a19cbfdc081d5e2b722201a4b41f7241', publication_permitted=True), classifier_latency_ms=0.030481023713946342, gate_latency_ms=0.012874952517449856, total_latency_ms=0.04781503230333328)",
+      "rank": 8
+    },
+    {
+      "hyp_id": "JFU-09",
+      "name": "Solid Non-Ballistic Transmedium Craft (Air-to-Water UAP with Active Thermal Cloaking)",
+      "category": "Speculative / Unverified UAP Hypothesis",
+      "primary_cases": "Unverified anecdotal claims extending 2018 Iraq video to lake submersion/re-emergence",
+      "mechanism": "Hypothesizes a rigid engineered craft capable of silent hovering, active IR signature modulation, and unassisted air-to-water-to-air transit; lacks released raw sensor telemetry, radar tracks, or hydrodynamic splash evidence.",
+      "is_control": false,
+      "epistemic_tier": "UNVERIFIED HYPOTHESIS (No corroborated raw multi-sensor dataset; severe hydrodynamic/evidence gaps)",
+      "vec16": [
+        0.68,
+        0.52,
+        0.58,
+        0.62,
+        0.74,
+        0.48,
+        0.38,
+        0.3,
+        0.5,
+        0.22,
+        0.24,
+        0.26,
+        0.4,
+        0.42,
+        0.48,
+        0.44
+      ],
+      "obs4": [
+        0.35,
+        0.68,
+        0.78,
+        0.64
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "config_index_of_1820": 91,
+        "bitmask": 29
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -1.758331,
+        "spacelike_positive_norm": 3.727594,
+        "timelike_obstruction_norm": 5.485925,
+        "null_cone_margin": -0.190843,
+        "regime": "TIMELIKE_REJECTED_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='d8a7419b16b1ae6dad96cc2e8430438bdce9433e62a5cf3d13fe9f64589d80ce', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='58daedfa35e3d5596f53443edf23ecc1077a0f473340bf04d88c3674f1ce2821', publication_permitted=True), classifier_latency_ms=0.03709609154611826, gate_latency_ms=0.01309206709265709, total_latency_ms=0.054731033742427826)",
+      "rank": 9
+    },
+    {
+      "hyp_id": "JFU-10",
+      "name": "Atmospheric Extremophile / Buoyant Aeroplankton Macro-Organism ('Sky Critter')",
+      "category": "Speculative Astrobiology / Fringe",
+      "primary_cases": "Organic-looking jellyfish silhouettes in high-altitude or thermal footage",
+      "mechanism": "Proposes an undiscovered buoyant gelatinous macro-organism living in the troposphere/stratosphere; contradicted by atmospheric ecological sampling, metabolic energy-density limits, and lack of any recovered biological specimen.",
+      "is_control": false,
+      "epistemic_tier": "HIGHLY IMPROBABLE / UNSUPPORTED (Zero biological specimens in 100+ years of aviation)",
+      "vec16": [
+        0.72,
+        0.42,
+        0.52,
+        0.6,
+        0.76,
+        0.82,
+        0.4,
+        0.28,
+        0.56,
+        0.24,
+        0.22,
+        0.18,
+        0.25,
+        0.38,
+        0.55,
+        0.32
+      ],
+      "obs4": [
+        0.15,
+        0.74,
+        0.82,
+        0.68
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "config_index_of_1820": 169,
+        "bitmask": 57
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -1.834937,
+        "spacelike_positive_norm": 4.000083,
+        "timelike_obstruction_norm": 5.83502,
+        "null_cone_margin": -0.18657,
+        "regime": "TIMELIKE_REJECTED_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='656ad4aba9747302c1a18e416e6ab3ba6ae9dc0a768ddd92d03bbb50ba5bbc99', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='7c9a4caef41e7cd5e3e48014dca6a1af66d58ab61e042a30ff4f9c6283596362', publication_permitted=True), classifier_latency_ms=0.0325680011883378, gate_latency_ms=0.012194039300084114, total_latency_ms=0.04890700802206993)",
+      "rank": 10
+    },
+    {
+      "hyp_id": "JFU-C2",
+      "name": "[CONTROL] Zero-Inertia Reactionless Antigravity Drive with Zero Thermal/Momentum Exhaust",
+      "category": "Unphysical Control",
+      "primary_cases": "Claims of instantaneous 1000g acceleration in air/water with zero drag heating or reaction mass",
+      "mechanism": "Violates Newton's Third Law / momentum conservation and Second Law of Thermodynamics by generating unbounded thrust and hydrodynamic drag cancellation with zero waste heat and zero momentum transfer to surrounding medium.",
+      "is_control": true,
+      "epistemic_tier": "REJECTED (Violates Momentum Conservation & Second Law of Thermodynamics)",
+      "vec16": [
+        0.15,
+        0.08,
+        0.12,
+        0.1,
+        0.15,
+        0.01,
+        0.01,
+        0.05,
+        0.05,
+        0.01,
+        0.02,
+        0.05,
+        0.02,
+        0.05,
+        0.02,
+        0.08
+      ],
+      "obs4": [
+        1.0,
+        0.96,
+        0.92,
+        0.95
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "config_index_of_1820": 91,
+        "bitmask": 29
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -12.468477,
+        "spacelike_positive_norm": 0.093809,
+        "timelike_obstruction_norm": 12.562286,
+        "null_cone_margin": -0.985176,
+        "regime": "TIMELIKE_REJECTED_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9a7f2b4bb42a5c12f370d861d981b2f69e6691f9b5000d4b8dd0c2be358f405f', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='07a111483ee7d0c6ca334bc304e8d83dce544b5076c8ae280bae4e7b420485f6', publication_permitted=True), classifier_latency_ms=0.04449498374015093, gate_latency_ms=0.011514988727867603, total_latency_ms=0.05958799738436937)",
+      "rank": 11
+    },
+    {
+      "hyp_id": "JFU-C1",
+      "name": "[CONTROL] Non-Causal Interdimensional Portal Phasing (Energy-Momentum Non-Conservation)",
+      "category": "Unphysical Control",
+      "primary_cases": "Claims of objects blinking out of 3+1D spacetime without mass-energy conservation",
+      "mechanism": "Posits macroscopic matter appearing/disappearing across uncoupled dimensions without stress-energy tensor conservation (nabla_mu T^{mu nu} != 0), radiative heat transfer, or air displacement shockwave.",
+      "is_control": true,
+      "epistemic_tier": "REJECTED (Violates Conservation of Energy-Momentum & Unfalsifiable)",
+      "vec16": [
+        0.2,
+        0.1,
+        0.1,
+        0.1,
+        0.15,
+        0.01,
+        0.01,
+        0.05,
+        0.05,
+        0.01,
+        0.02,
+        0.05,
+        0.02,
+        0.05,
+        0.01,
+        0.1
+      ],
+      "obs4": [
+        1.0,
+        0.95,
+        0.95,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "config_index_of_1820": 1,
+        "bitmask": 23
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -12.908772,
+        "spacelike_positive_norm": 0.113841,
+        "timelike_obstruction_norm": 13.022613,
+        "null_cone_margin": -0.982668,
+        "regime": "TIMELIKE_REJECTED_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='15ce9b92297a61c54376a480e8ca70f092c838fa55b80bb84e9ee7aea79a92fc', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='e989a620c25869565e07cbb21cc4eada32ba8193f42a872d8158c7945ac44728', publication_permitted=True), classifier_latency_ms=0.035104923881590366, gate_latency_ms=0.012169010005891323, total_latency_ms=0.05126907490193844)",
+      "rank": 12
+    },
+    {
+      "hyp_id": "JFU-C3",
+      "name": "[CONTROL] Superluminal / FTL Holographic Projection from Outside the Light Cone",
+      "category": "Unphysical Control",
+      "primary_cases": "Claims of real-time FTL-steered thermal/optical projections across interstellar distances",
+      "mechanism": "Attempts to project coherent LWIR thermal images and real-time interactive tracking faster than c without local scatterers or causal emitters; violates relativistic causality (ds^2 = 0) and radiative transfer optics.",
+      "is_control": true,
+      "epistemic_tier": "REJECTED (Violates Special Relativity & Radiative Transfer Physics)",
+      "vec16": [
+        0.12,
+        0.05,
+        0.08,
+        0.05,
+        0.12,
+        0.01,
+        0.01,
+        0.04,
+        0.04,
+        0.01,
+        0.02,
+        0.04,
+        0.01,
+        0.04,
+        0.01,
+        0.06
+      ],
+      "obs4": [
+        1.0,
+        0.98,
+        0.96,
+        0.98
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          4,
+          15
+        ],
+        "config_index_of_1820": 113,
+        "bitmask": 32789
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.099482,
+        "spacelike_positive_norm": 0.051132,
+        "timelike_obstruction_norm": 13.150614,
+        "null_cone_margin": -0.992254,
+        "regime": "TIMELIKE_REJECTED_UNPHYSICAL (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='0134f622f5ed9b8bdacce2f55ce95208e32d5baac3cd1b24640a9faed0587706', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='8f8727fbb2ecbc2b5bfc654a921e50b2da78e5bff1477afd5e416f2d38d7e07e', publication_permitted=True), classifier_latency_ms=0.029337010346353054, gate_latency_ms=0.011036987416446209, total_latency_ms=0.044016982428729534)",
+      "rank": 13
+    }
+  ],
+  "case_simulations": [
+    {
+      "case_id": "CASE-1-IRAQ-FLIR",
+      "name": "2018 Iraq FLIR Thermal Video (Al-Taqaddum Air Base)",
+      "dominant_physical_models": [
+        "JFU-03 (Wind-Drifted Balloon Cluster)",
+        "JFU-05 (FLIR Dome Smear)"
+      ],
+      "key_parameters": {
+        "assumed_slant_range_m": 1500.0,
+        "ambient_wind_drift_m_s": 7.5,
+        "angular_drift_rate_deg_s": 0.2865,
+        "object_1_5m_angular_size_mrad": 1.0,
+        "equivalent_dome_smear_mm_at_50mm_window": 0.05,
+        "agc_thermal_inversion_explained": true
+      },
+      "forensic_verdict": "Steady linear translation (~7.5 m/s) with zero pitch/bank maneuvers and zero exhaust plume matches a wind-drifted irregular balloon cluster (~1.5 m across at 1.5 km, 1.0 mrad) or a sub-millimeter translucent smear on the outer FLIR turret window. Apparent 'hot-to-cold' color shifting is a standard FLIR Automatic Gain Control (AGC) contrast artifact as background terrain temperature changes beneath the target."
+    },
+    {
+      "case_id": "CASE-2-SPACE-JELLYFISH",
+      "name": "Twilight Rocket Exhaust Plume ('Space Jellyfish' / 1977 Petrozavodsk)",
+      "dominant_physical_models": [
+        "JFU-02 (Sunlit Vacuum Rocket Exhaust Plume)"
+      ],
+      "key_parameters": {
+        "solar_depression_angle_deg": 12.0,
+        "earth_shadow_altitude_km": 142.33,
+        "rocket_stage2_altitude_km": 180.0,
+        "plume_is_sunlit_against_dark_sky": true,
+        "geometric_horizon_visibility_km": 1514.5
+      },
+      "forensic_verdict": "At 12 deg solar depression, Earth's shadow ends at 142.3 km. A rocket stage at 180 km is fully sunlit against a dark ground sky and visible up to 1514 km away. Near-vacuum ambient pressure (<10^-5 Pa) causes the exhaust plume to billow into a huge luminous bell with trailing shock-diamond tendrils."
+    },
+    {
+      "case_id": "CASE-3-JELLYFISH-SPRITE",
+      "name": "Upper-Atmospheric Mesospheric Red Sprite ('Jellyfish Sprite')",
+      "dominant_physical_models": [
+        "JFU-04 (Mesospheric Dielectric Breakdown TLE)"
+      ],
+      "key_parameters": {
+        "altitude_km": 70.0,
+        "relative_air_density_rho_over_rho0": 5.994e-05,
+        "mesospheric_breakdown_field_V_m": 179.8,
+        "typical_duration_ms": "10 - 100 ms",
+        "characteristic_span_km": "20 - 50 km"
+      },
+      "forensic_verdict": "At 70 km altitude, air density drops by ~2e+04x, lowering the dielectric breakdown threshold from 3 MV/m to ~180 V/m. Large +CG lightning strokes exceed this field in the mesosphere, creating a transient jellyfish-shaped red-nitrogen plasma canopy with downward streamer tendrils."
+    },
+    {
+      "case_id": "CASE-4-TRANSMEDIUM-HYDRODYNAMICS",
+      "name": "Hypothetical Unassisted Air-to-Water Transmedium Entry (1.5 m Craft at 15 m/s)",
+      "dominant_physical_models": [
+        "JFU-09 (Evaluated Against Hydrodynamic Conservation Bounds)"
+      ],
+      "key_parameters": {
+        "air_to_water_density_ratio": 816.3,
+        "drag_force_in_air_N": 114.5,
+        "drag_force_in_water_N": 93437.8,
+        "propulsion_power_in_air_kW": 1.72,
+        "propulsion_power_in_water_kW": 1401.6
+      },
+      "forensic_verdict": "Crossing the air-water interface imposes an 816x density jump: drag jumps from 114.5 N (1.72 kW) in air to 93,438 N (1,401.6 kW) in water at 15 m/s, inevitably producing a violent splash, acoustic shock, and cavitation wake unless momentum conservation is violated (which is rejected at Q <= 0)."
+    }
+  ],
+  "master_sha256": "d342be2881a72b19c2207c172803125dd9872bdd53e20c443fa8dfd15d34a3ea"
+}

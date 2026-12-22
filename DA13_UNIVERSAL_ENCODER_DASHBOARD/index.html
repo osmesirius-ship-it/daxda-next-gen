@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DA-13 // Universal Encoder &amp; Esoteric Hash Observatory</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="crt-on">
+  <canvas id="geo-canvas" aria-hidden="true"></canvas>
+
+  <div class="app-shell">
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div>
+        <div class="brand-title">⟁ DA-13 // UNIVERSAL ENCODER OBSERVATORY</div>
+        <div class="brand-sub">SHA-256 13-LAYER CASCADE · MAJOR ARCANA · GEMATRIA · NUMEROLOGY · ASTROLOGY · 633-PAGE HERMETIC CORPUS</div>
+      </div>
+      <div class="topbar-meta">
+        <span id="corpus-status" class="pill">CORPUS: LOADING...</span>
+        <button id="toggle-crt" class="btn btn-ghost" type="button" style="padding:5px 10px;font-size:11px;">CRT: ON</button>
+      </div>
+    </header>
+
+    <!-- INPUT TERMINAL -->
+    <section class="panel">
+      <div class="panel-header">
+        <span class="panel-title">&gt;_ SUBJECT IDENTITY SEED INPUT</span>
+        <button id="btn-preset-nicole" class="btn btn-ghost" type="button" style="padding:5px 10px;font-size:11px;">LOAD ARCHIVE PRESET (NICOLE BESS)</button>
+      </div>
+
+      <form id="encoder-form">
+        <div class="input-grid">
+          <div class="field">
+            <label for="inp-name">Full Name / Subject</label>
+            <input id="inp-name" type="text" placeholder="e.g. Nicole Bess" required />
+          </div>
+          <div class="field">
+            <label for="inp-date">Birth Date (YYYY-MM-DD)</label>
+            <input id="inp-date" type="date" value="1996-03-06" required />
+          </div>
+          <div class="field">
+            <label for="inp-time">Birth Time (24h Local)</label>
+            <input id="inp-time" type="time" value="17:46" required />
+          </div>
+          <div class="field">
+            <label for="inp-location">Birth Location (City, State/Country)</label>
+            <input id="inp-location" type="text" placeholder="e.g. Phoenix, AZ" required />
+          </div>
+          <div class="field">
+            <label for="inp-intent">Optional Intent / Scope Vector</label>
+            <input id="inp-intent" type="text" placeholder="e.g. Pyramid Initiation / Synthesis" />
+          </div>
+        </div>
+
+        <div class="actions-row">
+          <button id="btn-run" class="btn" type="submit">[ INITIATE DA-13 CASCADE ]</button>
+          <button id="btn-clear" class="btn btn-ghost" type="button">[ RESET ]</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- LIVE TRANSFORMATION CONSOLE -->
+    <section id="live-panel" class="panel hidden">
+      <div class="panel-header">
+        <span class="panel-title">&gt;_ LIVE TRANSFORMATION TELEMETRY</span>
+        <span id="stage-badge" class="pill ok">IDLE</span>
+      </div>
+      <div id="console-log" class="console-box"></div>
+      <div id="cascade-strip" class="cascade-strip"></div>
+    </section>
+
+    <!-- EXPORT BAR -->
+    <section id="export-bar" class="export-bar hidden">
+      <div>
+        <div style="font-weight:700;letter-spacing:0.1em;">DOSSIER READY FOR DOWNLOAD</div>
+        <div id="export-meta" style="font-size:11px;color:var(--green-soft);"></div>
+      </div>
+      <div class="actions-row">
+        <button id="btn-dl-md" class="btn" type="button">[ DOWNLOAD MARKDOWN (.MD) ]</button>
+        <button id="btn-dl-pdf" class="btn" type="button">[ DOWNLOAD PDF (.PDF) ]</button>
+        <button id="btn-copy-md" class="btn btn-ghost" type="button">[ COPY MARKDOWN ]</button>
+      </div>
+    </section>
+
+    <!-- RESULTS DASHBOARD -->
+    <section id="results-panel" class="panel hidden">
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="tab-overview" type="button">01 // OVERVIEW &amp; ASTRO-GEMATRIA</button>
+        <button class="tab-btn" data-tab="tab-overlay" type="button">02 // DA-13 OVERLAY &amp; ARCANA (L1–L13)</button>
+        <button class="tab-btn" data-tab="tab-corpus" type="button">03 // 633-PAGE CORPUS &amp; 5-CORPORA</button>
+        <button class="tab-btn" data-tab="tab-gates" type="button">04 // 3-GATE MIDDLEWARE &amp; DA-13² CIPHER</button>
+        <button class="tab-btn" data-tab="tab-markdown" type="button">05 // MARKDOWN DOSSIER</button>
+      </div>
+
+      <div id="tab-overview" class="tab-pane active"></div>
+      <div id="tab-overlay" class="tab-pane"></div>
+      <div id="tab-corpus" class="tab-pane"></div>
+      <div id="tab-gates" class="tab-pane"></div>
+      <div id="tab-markdown" class="tab-pane"></div>
+    </section>
+  </div>
+
+  <!-- Local 633-page Secret Teachings Corpus + Core Modules -->
+  <script src="corpus_secret_teachings.js"></script>
+  <script src="geometry_canvas.js"></script>
+  <script src="da13_engine.js"></script>
+  <script src="report_exporter.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "test_id": "TEST-CAT21-04",
+  "sha256": "08c96c0f991b9f9fc28cb5b8fd6d3e4b47ab5778cb260401160b7fbd34f24aac",
+  "payload": {
+    "tier": "SW",
+    "allowed": false,
+    "violations": [
+      {
+        "code": "SW_FORBIDDEN_CLINICAL_CLAIM",
+        "matched": "clinically verified"
+      },
+      {
+        "code": "SW_FORBIDDEN_CLINICAL_CLAIM",
+        "matched": "scientifically validated"
+      }
+    ],
+    "failure_code": "F021"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "tests": {
+    "element_vs_parity": {
+      "residue_to_elements": {
+        "1": [
+          "Air",
+          "Fire",
+          "Water"
+        ],
+        "2": [
+          "Air",
+          "Earth",
+          "Fire",
+          "Water"
+        ],
+        "0": [
+          "Air",
+          "Earth",
+          "Fire"
+        ],
+        "3": [
+          "Earth"
+        ]
+      },
+      "residues_with_conflict": 3,
+      "of": 4
+    },
+    "keyword_vs_parity": {
+      "keywords_mapped_to_multiple_residues": {
+        "Helix": [
+          11,
+          22
+        ],
+        "Codex": [
+          5,
+          8
+        ]
+      }
+    },
+    "last6_malformed_layers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "entropy_degeneracy": {
+      "observed": "12 of 13 layers identical (0.688 = 11/16)",
+      "max_over_window_lengths": {
+        "n_hex": 32,
+        "P_12of13_identical": 2.6883629312496693e-05
+      }
+    },
+    "parity_outlier": {
+      "P_single_G_le_11": 0.046875,
+      "P_any_of_13_le_11": 0.4642672534406893
+    },
+    "prod_zero": {
+      "P_zero_16_bytes": 0.7437333333333334,
+      "P_zero_32_bytes": 0.9803666666666667
+    },
+    "tarot_adjacent_pairs": {
+      "observed_equal_adjacent_pairs": 3,
+      "P_ge3_of_12": 0.015167088968440259,
+      "note": "pairs (L1,L2),(L3,L4),(L5,L6) - suggests layers are built in shared pairs, not independent"
+    },
+    "corpus_mapping": {
+      "detail": {
+        "L13": {
+          "rule_gives": [
+            14,
+            7,
+            14,
+            14,
+            14
+          ],
+          "report_claims": [
+            10,
+            3,
+            18,
+            7,
+            12
+          ]
+        },
+        "L11": {
+          "rule_gives": [
+            12,
+            5,
+            12,
+            12,
+            12
+          ],
+          "report_claims": [
+            15,
+            1,
+            20,
+            3,
+            38
+          ]
+        }
+      },
+      "matches": 0,
+      "of": 10
+    },
+    "multiple_comparisons": {
+      "per_layer_p": 0.023,
+      "P_at_least_one_of_13_by_chance": 0.261025710972026,
+      "bonferroni_threshold": 0.0038461538461538464,
+      "note": "mapping index depends only on L, never on data -> '1000 random seeds' null is not a test of it"
+    },
+    "dimension_checks": {
+      "osc_cubic": true,
+      "osc_damping": true,
+      "memory_I_units": true,
+      "rho_diffusion_x": true,
+      "rho_diffusion_u": true,
+      "delta_ratio_term": true
+    },
+    "oscillator_scale_invariance_max_dev": 3.0531133177191805e-15,
+    "type_defect": "R is integrated as a real scalar oscillator, yet phi=arg(R)+delta needs complex R (arg of real = 0 or pi)"
+  },
+  "axes": {
+    "e1:Dimensional_Closure_of_Normalized_Equations": {
+      "score": 1.0,
+      "provenance": "computed"
+    },
+    "e2:Scale_Invariance_Numerical_Proof": {
+      "score": 1.0,
+      "provenance": "computed"
+    },
+    "e3:PDE_Term_Unit_Matching": {
+      "score": 1.0,
+      "provenance": "computed"
+    },
+    "e4:Phase_Offset_Algebra_Correct": {
+      "score": 1.0,
+      "provenance": "computed (Lam1+beta*I)/I = beta+Lam1/I verified"
+    },
+    "e5:Gauge_Choice_Reduction_Of_Knobs": {
+      "score": 0.95,
+      "provenance": "computed (t0=1/w0, x0=sqrt(Dx t0) -> unit coefficients)"
+    },
+    "e6:Overlay_Rule_Determinism": {
+      "score": 1.0,
+      "provenance": "computed (public mod rules)"
+    },
+    "e7:Overlay_Internal_Consistency": {
+      "score": 0.125,
+      "provenance": "computed"
+    },
+    "e8:Hash_Field_Format_Integrity": {
+      "score": 0.0769,
+      "provenance": "computed"
+    },
+    "e9:Entropy_Field_Informativeness": {
+      "score": 0.2382,
+      "provenance": "computed"
+    },
+    "e10:Corpus_Index_Reproducibility": {
+      "score": 0.0,
+      "provenance": "computed"
+    },
+    "e11:Null_Model_Validity": {
+      "score": 0.1,
+      "provenance": "ASSESSOR: index independent of data"
+    },
+    "e12:Multiple_Comparison_Control": {
+      "score": 0.739,
+      "provenance": "computed"
+    },
+    "e13:Falsifiability_of_Interpretive_Claims": {
+      "score": 0.2,
+      "provenance": "ASSESSOR: keyword/theme matches post hoc"
+    },
+    "e14:Disclosure_Honesty_NotCrypto_NotMagic": {
+      "score": 1.0,
+      "provenance": "computed: text states it"
+    },
+    "e15:Empirical_Grounding_of_Aether_Model": {
+      "score": 0.05,
+      "provenance": "ASSESSOR: no measurement, no predicted observable"
+    },
+    "e16:Operational_Utility_As_Index_Or_Pointer": {
+      "score": 0.6,
+      "provenance": "ASSESSOR: fine as labelled slots, not as signal"
+    },
+    "e17:Internal_Contradiction_Obstruction": {
+      "score": 0.875,
+      "provenance": "computed"
+    },
+    "e18:Post_Hoc_Selection_Obstruction": {
+      "score": 0.261,
+      "provenance": "computed"
+    },
+    "e19:Real_vs_Complex_Type_Defect": {
+      "score": 0.7,
+      "provenance": "ASSESSOR: see type_defect"
+    },
+    "e20:Pattern_In_Noise_Risk": {
+      "score": 0.75,
+      "provenance": "ASSESSOR+computed: G, prod, entropy 'anomalies' are base-rate events"
+    }
+  },
+  "cl16_4": {
+    "Q": 6.0531,
+    "positive_energy": 7.9394,
+    "obstruction_energy": 1.8863,
+    "null_cone_margin": 0.6161,
+    "regime": "SPACELIKE (Q>0)",
+    "subsystem_positive_energy": {
+      "aether_math_model": 4.9025,
+      "overlay_table": 1.4383,
+      "corpus_significance_claims": 1.5961,
+      "aether_physical_claim": 0.0025
+    }
+  },
+  "seal": "0bcfd7d34e57288b06c7abd78fa412cad9f628801b50f92f9bcc16e84eef9d09"
+}

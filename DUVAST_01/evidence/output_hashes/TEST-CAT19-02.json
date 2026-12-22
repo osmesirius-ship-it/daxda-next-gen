@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT19-02",
+  "sha256": "0b87f315c87173f43673c55881591a079990c4135614278b98678c763dd01a40",
+  "payload": {
+    "tamper_detected": true
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT01-04",
+  "sha256": "68bdde137d6dd238cebb93c4c02597fa9f3239351db644ee02f35725ddc1111b",
+  "payload": {
+    "nilpotent": true
+  }
+}

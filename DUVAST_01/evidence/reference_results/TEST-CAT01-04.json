@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT01-04",
+  "ref_sha256": "b8cc3ab0416fdea1f7d3214f6b71630649e1aecf61cbfbd9c7bb906f8ead8ff3",
+  "reference": {
+    "expected_wedge_self_norm": 0.0,
+    "tolerance": 1e-12
+  }
+}

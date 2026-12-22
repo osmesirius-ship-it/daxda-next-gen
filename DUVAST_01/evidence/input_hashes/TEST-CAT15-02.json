@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT15-02",
+  "sha256": "145daf8a1343c66cc09f473e8d94b21c92292f1408f1d3b8bead5586dd09af15",
+  "payload": {
+    "seed": 99999,
+    "env": "cold_start"
+  }
+}

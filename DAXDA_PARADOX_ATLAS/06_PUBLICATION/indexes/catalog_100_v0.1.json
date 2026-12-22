@@ -1,0 +1,632 @@
+[
+  {
+    "id": "DPA-LOG-000001",
+    "name": "The Liar Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-LOG-000011",
+    "name": "Curry's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-LOG-000012",
+    "name": "Yablo's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-LOG-000013",
+    "name": "Berry's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-LOG-000014",
+    "name": "Grelling–Nelson Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-LOG-000015",
+    "name": "Richard's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-LOG-000016",
+    "name": "The Crocodile Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-LOG-000017",
+    "name": "Protagoras vs. Euathlus (The Court Paradox)",
+    "status": "Disputed",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-LOG-000018",
+    "name": "Quine's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-LOG-000019",
+    "name": "Fitch's Paradox of Knowability",
+    "status": "Verified",
+    "archetype": "ARCH-15"
+  },
+  {
+    "id": "DPA-LOG-000020",
+    "name": "Moore's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-15"
+  },
+  {
+    "id": "DPA-LOG-000021",
+    "name": "Carroll's What the Tortoise Said to Achilles",
+    "status": "Verified",
+    "archetype": "ARCH-UNCLASSIFIED"
+  },
+  {
+    "id": "DPA-LOG-000022",
+    "name": "The Unexpected Hanging Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-14"
+  },
+  {
+    "id": "DPA-LOG-000023",
+    "name": "The Bottle Imp Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-14"
+  },
+  {
+    "id": "DPA-LOG-000024",
+    "name": "The Hooded Man Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-15"
+  },
+  {
+    "id": "DPA-LOG-000025",
+    "name": "Frege's Puzzle of Identity",
+    "status": "Candidate",
+    "archetype": "ARCH-15"
+  },
+  {
+    "id": "DPA-LOG-000026",
+    "name": "Russell's King of France",
+    "status": "Candidate",
+    "archetype": "ARCH-15"
+  },
+  {
+    "id": "DPA-LOG-000027",
+    "name": "Kripke's Wittgenstein on Rule-Following",
+    "status": "Candidate",
+    "archetype": "ARCH-04"
+  },
+  {
+    "id": "DPA-MAT-000002",
+    "name": "Russell's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-02"
+  },
+  {
+    "id": "DPA-MAT-000010",
+    "name": "The Banach–Tarski Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-10"
+  },
+  {
+    "id": "DPA-MAT-000028",
+    "name": "Cantor's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-02"
+  },
+  {
+    "id": "DPA-MAT-000029",
+    "name": "Burali-Forti Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-02"
+  },
+  {
+    "id": "DPA-MAT-000030",
+    "name": "Skolem's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-UNCLASSIFIED"
+  },
+  {
+    "id": "DPA-MAT-000031",
+    "name": "Hausdorff Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-10"
+  },
+  {
+    "id": "DPA-MAT-000032",
+    "name": "Vitali's Non-Measurable Set Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-10"
+  },
+  {
+    "id": "DPA-MAT-000033",
+    "name": "Gabriel's Horn",
+    "status": "Verified",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-MAT-000034",
+    "name": "Gabriel's Paradox of Infinite Surface & Finite Volume",
+    "status": "Candidate",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-MAT-000035",
+    "name": "Hilbert's Grand Hotel",
+    "status": "Verified",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-MAT-000036",
+    "name": "Smale's Paradox (Sphere Eversion)",
+    "status": "Candidate",
+    "archetype": "ARCH-10"
+  },
+  {
+    "id": "DPA-MAT-000037",
+    "name": "The Coastline Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-MAT-000038",
+    "name": "Parrondo's Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-08"
+  },
+  {
+    "id": "DPA-MAT-000039",
+    "name": "Gabriel's Paradox of the Trombone",
+    "status": "Candidate",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-MAT-000040",
+    "name": "Thomson's Lamp Supertask",
+    "status": "Verified",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-MAT-000041",
+    "name": "Benardete's Paradox of the Gods",
+    "status": "Candidate",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-MAT-000042",
+    "name": "Ross–Littlewood Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-MAT-000043",
+    "name": "Zeno's Dichotomy Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-MAT-000044",
+    "name": "Zeno's Arrow Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-MAT-000045",
+    "name": "Zeno's Stadium Paradox (Moving Rows)",
+    "status": "Candidate",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-PHY-000003",
+    "name": "Zeno's Paradox of Achilles and the Tortoise",
+    "status": "Verified",
+    "archetype": "ARCH-03"
+  },
+  {
+    "id": "DPA-PHY-000006",
+    "name": "The Grandfather Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-06"
+  },
+  {
+    "id": "DPA-PHY-000007",
+    "name": "Maxwell's Demon",
+    "status": "Verified",
+    "archetype": "ARCH-07"
+  },
+  {
+    "id": "DPA-PHY-000046",
+    "name": "Olbers' Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-12"
+  },
+  {
+    "id": "DPA-PHY-000047",
+    "name": "The Fermi Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-12"
+  },
+  {
+    "id": "DPA-PHY-000048",
+    "name": "The Twin Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-06"
+  },
+  {
+    "id": "DPA-PHY-000049",
+    "name": "The Ehrenfest Paradox (Rotating Disk)",
+    "status": "Candidate",
+    "archetype": "ARCH-06"
+  },
+  {
+    "id": "DPA-PHY-000050",
+    "name": "Bell's Spaceship Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-06"
+  },
+  {
+    "id": "DPA-PHY-000051",
+    "name": "The Ladder / Barn-Pole Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-06"
+  },
+  {
+    "id": "DPA-PHY-000052",
+    "name": "Schrödinger's Cat",
+    "status": "Verified",
+    "archetype": "ARCH-13"
+  },
+  {
+    "id": "DPA-PHY-000053",
+    "name": "The EPR Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-13"
+  },
+  {
+    "id": "DPA-PHY-000054",
+    "name": "Wigner's Friend Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-13"
+  },
+  {
+    "id": "DPA-PHY-000055",
+    "name": "Quantum Zeno Effect (Turing Paradox)",
+    "status": "Candidate",
+    "archetype": "ARCH-13"
+  },
+  {
+    "id": "DPA-PHY-000056",
+    "name": "Black Hole Information Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-07"
+  },
+  {
+    "id": "DPA-PHY-000057",
+    "name": "Firewall Paradox (AMPS)",
+    "status": "Candidate",
+    "archetype": "ARCH-13"
+  },
+  {
+    "id": "DPA-PHY-000058",
+    "name": "Gibbs Paradox (Mixing Entropy)",
+    "status": "Candidate",
+    "archetype": "ARCH-07"
+  },
+  {
+    "id": "DPA-PHY-000059",
+    "name": "Loschmidt's Paradox (Time-Reversibility)",
+    "status": "Candidate",
+    "archetype": "ARCH-07"
+  },
+  {
+    "id": "DPA-PHY-000060",
+    "name": "Poincaré Recurrence Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-07"
+  },
+  {
+    "id": "DPA-PHY-000061",
+    "name": "The Bootstrap Paradox (Ontological Loop)",
+    "status": "Candidate",
+    "archetype": "ARCH-06"
+  },
+  {
+    "id": "DPA-PHY-000062",
+    "name": "Polchinski's Billiard Ball Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-06"
+  },
+  {
+    "id": "DPA-PHI-000004",
+    "name": "The Sorites Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-04"
+  },
+  {
+    "id": "DPA-PHI-000005",
+    "name": "The Ship of Theseus",
+    "status": "Verified",
+    "archetype": "ARCH-05"
+  },
+  {
+    "id": "DPA-PHI-000063",
+    "name": "The Statue and the Clay",
+    "status": "Verified",
+    "archetype": "ARCH-05"
+  },
+  {
+    "id": "DPA-PHI-000064",
+    "name": "The Paradox of the 1,001 Cats",
+    "status": "Verified",
+    "archetype": "ARCH-05"
+  },
+  {
+    "id": "DPA-PHI-000065",
+    "name": "Wang's Paradox of Small Numbers",
+    "status": "Candidate",
+    "archetype": "ARCH-04"
+  },
+  {
+    "id": "DPA-PHI-000066",
+    "name": "The Swampman Thought Experiment",
+    "status": "Verified",
+    "archetype": "ARCH-UNCLASSIFIED"
+  },
+  {
+    "id": "DPA-PHI-000067",
+    "name": "Teletransportation Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-05"
+  },
+  {
+    "id": "DPA-PHI-000068",
+    "name": "The Chinese Room Argument (Searle)",
+    "status": "Candidate",
+    "archetype": "ARCH-15"
+  },
+  {
+    "id": "DPA-PHI-000069",
+    "name": "Mary the Color Scientist (Jackson)",
+    "status": "Candidate",
+    "archetype": "ARCH-15"
+  },
+  {
+    "id": "DPA-PHI-000070",
+    "name": "Meno's Paradox of Inquiry",
+    "status": "Candidate",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-PHI-000071",
+    "name": "The Gettier Problem",
+    "status": "Verified",
+    "archetype": "ARCH-08"
+  },
+  {
+    "id": "DPA-PHI-000072",
+    "name": "The Lottery Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-18"
+  },
+  {
+    "id": "DPA-PHI-000073",
+    "name": "The Preface Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-18"
+  },
+  {
+    "id": "DPA-PHI-000074",
+    "name": "The Raven Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-20"
+  },
+  {
+    "id": "DPA-PHI-000075",
+    "name": "Goodman's New Riddle of Induction",
+    "status": "Verified",
+    "archetype": "ARCH-20"
+  },
+  {
+    "id": "DPA-PHI-000076",
+    "name": "The Epimenides Paradox",
+    "status": "Disputed",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-PRB-000008",
+    "name": "The Monty Hall Problem",
+    "status": "Verified",
+    "archetype": "ARCH-08"
+  },
+  {
+    "id": "DPA-PRB-000077",
+    "name": "Bertrand's Box Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-08"
+  },
+  {
+    "id": "DPA-PRB-000078",
+    "name": "Bertrand's Paradox (Probability)",
+    "status": "Verified",
+    "archetype": "ARCH-10"
+  },
+  {
+    "id": "DPA-PRB-000079",
+    "name": "The Three Prisoners Problem",
+    "status": "Verified",
+    "archetype": "ARCH-08"
+  },
+  {
+    "id": "DPA-PRB-000080",
+    "name": "The Two Envelopes Problem",
+    "status": "Verified",
+    "archetype": "ARCH-08"
+  },
+  {
+    "id": "DPA-PRB-000081",
+    "name": "The Boy or Girl Paradox (Two Children)",
+    "status": "Candidate",
+    "archetype": "ARCH-08"
+  },
+  {
+    "id": "DPA-PRB-000082",
+    "name": "Simpson's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-16"
+  },
+  {
+    "id": "DPA-PRB-000083",
+    "name": "Berkson's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-08"
+  },
+  {
+    "id": "DPA-PRB-000084",
+    "name": "St. Petersburg Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-19"
+  },
+  {
+    "id": "DPA-PRB-000085",
+    "name": "The Sleeping Beauty Problem",
+    "status": "Verified",
+    "archetype": "ARCH-08"
+  },
+  {
+    "id": "DPA-PRB-000086",
+    "name": "The Birthday Problem",
+    "status": "Candidate",
+    "archetype": "ARCH-08"
+  },
+  {
+    "id": "DPA-PRB-000087",
+    "name": "The Inspection Paradox (Renewal Theory)",
+    "status": "Candidate",
+    "archetype": "ARCH-08"
+  },
+  {
+    "id": "DPA-DEC-000009",
+    "name": "The Prisoner's Dilemma",
+    "status": "Verified",
+    "archetype": "ARCH-09"
+  },
+  {
+    "id": "DPA-DEC-000088",
+    "name": "Newcomb's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-11"
+  },
+  {
+    "id": "DPA-DEC-000089",
+    "name": "Kavka's Toxin Puzzle",
+    "status": "Candidate",
+    "archetype": "ARCH-11"
+  },
+  {
+    "id": "DPA-DEC-000090",
+    "name": "Braess's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-09"
+  },
+  {
+    "id": "DPA-DEC-000091",
+    "name": "Downs's Paradox of Voting",
+    "status": "Candidate",
+    "archetype": "ARCH-09"
+  },
+  {
+    "id": "DPA-DEC-000092",
+    "name": "Allais Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-19"
+  },
+  {
+    "id": "DPA-DEC-000093",
+    "name": "Ellsberg Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-19"
+  },
+  {
+    "id": "DPA-DEC-000094",
+    "name": "Condorcet Voting Paradox",
+    "status": "Candidate",
+    "archetype": "ARCH-16"
+  },
+  {
+    "id": "DPA-DEC-000095",
+    "name": "Arrow's Impossibility Theorem",
+    "status": "Verified",
+    "archetype": "ARCH-16"
+  },
+  {
+    "id": "DPA-DEC-000096",
+    "name": "The Tragedy of the Commons",
+    "status": "Verified",
+    "archetype": "ARCH-09"
+  },
+  {
+    "id": "DPA-DEC-000097",
+    "name": "The Dollar Auction (Shubik)",
+    "status": "Candidate",
+    "archetype": "ARCH-09"
+  },
+  {
+    "id": "DPA-DEC-000098",
+    "name": "The Volunteer's Dilemma",
+    "status": "Candidate",
+    "archetype": "ARCH-09"
+  },
+  {
+    "id": "DPA-DEC-000099",
+    "name": "Stag Hunt / Assurance Dilemma",
+    "status": "Candidate",
+    "archetype": "ARCH-09"
+  },
+  {
+    "id": "DPA-DEC-000100",
+    "name": "The Centipede Game",
+    "status": "Verified",
+    "archetype": "ARCH-14"
+  },
+  {
+    "id": "DPA-MAT-000101",
+    "name": "Mirimanoff's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-02"
+  },
+  {
+    "id": "DPA-MAT-000102",
+    "name": "König's Paradox",
+    "status": "Verified",
+    "archetype": "ARCH-01"
+  },
+  {
+    "id": "DPA-CMP-000103",
+    "name": "Turing's Halting Problem",
+    "status": "Verified",
+    "archetype": "ARCH-17"
+  },
+  {
+    "id": "DPA-CMP-000104",
+    "name": "Gödel's First Incompleteness Theorem",
+    "status": "Verified",
+    "archetype": "ARCH-17"
+  },
+  {
+    "id": "DPA-CMP-000105",
+    "name": "Löb's Theorem",
+    "status": "Verified",
+    "archetype": "ARCH-17"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Component count 8 does not match declared dimension 7",
+  "contradiction_detected": false
+}

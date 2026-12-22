@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+
+Dual-licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
+OR a separately executed formal Commercial License Contract with Nicole Bess.
+See LICENSE and COMMERCIAL_LICENSE_CONTRACT_TEMPLATE.md for full terms.
+-->
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>DAXDA Cl(16,4) Dual-Book Treasure Hunt Atlas (There's Treasure Inside + The Secret)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b0f17; color: #e2e8f0; display: flex; height: 100vh; overflow: hidden; }
+    #sidebar { width: 410px; background: #111827; border-right: 1px solid #1f2937; display: flex; flex-direction: column; overflow: hidden; }
+    #header { padding: 16px; border-bottom: 1px solid #1f2937; background: #0f172a; }
+    #header h1 { font-size: 16px; color: #fbbf24; margin-bottom: 4px; }
+    #header p { font-size: 12px; color: #94a3b8; line-height: 1.4; }
+    .filters { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+    .fbtn { background: #1e293b; color: #cbd5e1; border: 1px solid #334155; padding: 5px 9px; border-radius: 6px; font-size: 11px; cursor: pointer; font-weight: 600; }
+    .fbtn.active { background: #f59e0b; color: #0f172a; border-color: #f59e0b; }
+    #list { flex: 1; overflow-y: auto; padding: 10px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; cursor: pointer; }
+    .card:hover { border-color: #fbbf24; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+    .badge { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; }
+    .b-tti { background: #064e3b; color: #34d399; }
+    .b-sec { background: #1e3a8a; color: #60a5fa; }
+    .b-cal { background: #78350f; color: #fbbf24; }
+    .b-rej { background: #7f1d1d; color: #f87171; }
+    .card h3 { font-size: 13px; color: #f8fafc; margin-bottom: 3px; }
+    .card .meta { font-size: 11px; color: #94a3b8; }
+    #map { flex: 1; height: 100%; }
+    .leaflet-popup-content { color: #0f172a; font-size: 12px; line-height: 1.45; max-width: 320px; }
+  </style>
+</head>
+<body>
+  <div id="sidebar">
+    <div id="header">
+      <h1>DAXDA Cl(16,4) Dual-Book Treasure Atlas</h1>
+      <p><b>There's Treasure Inside (2024)</b> + <b>The Secret (1982)</b>. Includes Nov 25, 2026 Arkansas Pokemon Box exclusion rule.</p>
+      <div class="filters">
+        <button class="fbtn active" onclick="renderFilter('ALL', this)">All (18)</button>
+        <button class="fbtn" onclick="renderFilter('TTI', this)">There's Treasure Inside</button>
+        <button class="fbtn" onclick="renderFilter('SEC', this)">The Secret (1982)</button>
+        <button class="fbtn" onclick="renderFilter('ACTIVE', this)">Unfound Only</button>
+      </div>
+    </div>
+    <div id="list"></div>
+  </div>
+  <div id="map"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const TARGETS = [
+  {
+    "rank": 1,
+    "id": "SEC-04-CAL",
+    "book": "The Secret (Byron Preiss, 1982)",
+    "name": "[CALIBRATION \u2014 FOUND 2004] Cleveland, OH Casque \u2014 Greek Cultural Garden",
+    "status": "FOUND (2004 \u2014 Ohio Benchmark)",
+    "value": "Recovered (Aquamarine Gem Claimed)",
+    "region": "Rockefeller Park / Greek Cultural Garden, Cleveland, OH",
+    "clue_pair": "Image 4 (Terminal Tower / Centaur) + Verse 4 (Beneath Two Countries / Socrates)",
+    "lat": 41.5222,
+    "lon": -81.6226,
+    "key_evidence": "Recovered in 2004 by Brian Zinn & Andy Abrams in Cleveland, Ohio! Proves Preiss's exact geometric puzzle grammar: painting hides city coordinates + silhouette, verse gives literal pacing steps to a wall corner in a public cultural park.",
+    "Q": 15.665,
+    "margin": 1.0,
+    "is_control": false
+  },
+  {
+    "rank": 2,
+    "id": "TTI-CAL",
+    "book": "There's Treasure Inside (2024)",
+    "name": "[CALIBRATION \u2014 FOUND NOV 25, 2026] The Pokemon Box (Arkansas)",
+    "status": "FOUND (Nov 25, 2026)",
+    "value": "Six-Figure Prize Box (Recovered)",
+    "region": "Ozarks / Buffalo National River Corridor, Arkansas",
+    "clue_pair": "Pokemon Chapter \u2014 Official Find Confirmed Nov 25, 2026",
+    "lat": 36.028,
+    "lon": -93.368,
+    "key_evidence": "Confirmed recovered in pristine condition in Arkansas on Nov 25, 2026. Serves as the Cl(16,4) ground-truth calibration anchor AND legally eliminates Arkansas plus all 6 bordering states (MO, TN, MS, LA, TX, OK) for the 4 remaining boxes.",
+    "Q": 15.2153,
+    "margin": 1.0,
+    "is_control": false
+  },
+  {
+    "rank": 3,
+    "id": "TTI-01",
+    "book": "There's Treasure Inside (2024)",
+    "name": "Appalachian Footpath Box \u2014 Little Rock Pond Corridor (Vermont)",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Six-Figure Prize Box",
+    "region": "Green Mountain National Forest, Vermont",
+    "clue_pair": "Chapter 25 Map (Appalachian Trail / Long Trail loop geometry)",
+    "lat": 43.3685,
+    "lon": -72.9565,
+    "key_evidence": "The chapter map's trail silhouette closely mirrors the Little Rock Pond Loop along the Appalachian Trail / Long Trail in VT, matching compass bearings, pond shape, public USFS land, non-buried rock-nook hiding rules, and zero adjacency to Arkansas.",
+    "Q": 14.824687,
+    "margin": 0.990125,
+    "is_control": false
+  },
+  {
+    "rank": 4,
+    "id": "SEC-10",
+    "book": "The Secret (Byron Preiss, 1982)",
+    "name": "Milwaukee, WI Casque \u2014 Lake Park (Image 10 / Verse 8)",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Ceramic Key -> Gem / Historic Collector Value",
+    "region": "Lake Park (North Point Lighthouse / Lion Bridges), Milwaukee, WI",
+    "clue_pair": "Image 10 (Juggler / Mill-Walk-Key) + Verse 8 (Mitchell / Birch / 92 Steps)",
+    "lat": 43.0688,
+    "lon": -87.8712,
+    "key_evidence": "Highest-consensus unfound casque in The Secret. Image 10 encodes Milwaukee's exact lat/lon (43, 87) and City Hall; Verse 8 traces Lake Park's Grand Staircase, Lion Bridges, and ravine trees with low urban concrete disturbance compared to NYC/SF.",
+    "Q": 14.010102,
+    "margin": 0.938898,
+    "is_control": false
+  },
+  {
+    "rank": 5,
+    "id": "TTI-02",
+    "book": "There's Treasure Inside (2024)",
+    "name": "Forrest Fenn Box \u2014 Northern New Mexico / Southern Colorado Rockies Corridor",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Six-Figure Prize Box",
+    "region": "Carson National Forest / Taos\u2013Sangre de Cristo Corridor, NM (or CO/WY/MT)",
+    "clue_pair": "Forrest Fenn Tribute Chapter (Author-confirmed: NM, CO, WY, or MT; NOT Yellowstone)",
+    "lat": 36.685,
+    "lon": -105.425,
+    "key_evidence": "Jon Collins-Black explicitly narrowed this box to NM, CO, WY, or MT (excluding Yellowstone). None of these 4 states border Arkansas; public national forest trails in northern NM and southern CO satisfy every safety, non-burial, and 2WD-access constraint.",
+    "Q": 13.739532,
+    "margin": 0.971164,
+    "is_control": false
+  },
+  {
+    "rank": 6,
+    "id": "TTI-03",
+    "book": "There's Treasure Inside (2024)",
+    "name": "Past & Future Box \u2014 Lake Tahoe / Sierra Nevada & Ohio/Great Lakes Cipher Corridor",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Six-Figure Prize Box",
+    "region": "Lake Tahoe Basin (CA/NV) \u2014 Secondary Eligible Candidate: Ohio/Great Lakes",
+    "clue_pair": "Word Search Cipher + Cryptogram + Ready Player One / Back to the Future Motifs",
+    "lat": 39.242,
+    "lon": -119.952,
+    "key_evidence": "Word-search acrostics and cryptogram decodes strongly cluster around Lake Tahoe (e.g., Tahoe Rim / Incline / Emerald Bay public trails), with secondary non-adjacent theories in Ohio/NC. Completely unaffected by the Nov 2026 Arkansas exclusion zone.",
+    "Q": 13.199047,
+    "margin": 0.958447,
+    "is_control": false
+  },
+  {
+    "rank": 7,
+    "id": "SEC-08",
+    "book": "The Secret (Byron Preiss, 1982)",
+    "name": "Houston, TX Casque \u2014 Hermann Park (Image 8 / Verse 1)",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Ceramic Key -> Gem / Historic Collector Value",
+    "region": "Hermann Park (Miller Outdoor Theatre / Miniature Train), Houston, TX",
+    "clue_pair": "Image 8 (Rhino / Persian / 29, 95) + Verse 1 (Fortress North / Small of Scale)",
+    "lat": 29.7185,
+    "lon": -95.3895,
+    "key_evidence": "Image 8 embeds 29\u00b0N 95\u00b0W and Hermann Park's water-fountain geometry; Verse 1 matches the Hermann Park miniature train ('small of scale') and Miller Theatre hill. Moderate landscaping changes since 1982 add some disturbance risk.",
+    "Q": 12.979072,
+    "margin": 0.890817,
+    "is_control": false
+  },
+  {
+    "rank": 8,
+    "id": "SEC-01",
+    "book": "The Secret (Byron Preiss, 1982)",
+    "name": "San Francisco, CA Casque \u2014 Golden Gate Park (Image 1 / Verse 7)",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Ceramic Key -> Gem / Historic Collector Value",
+    "region": "Golden Gate Park (Dutch Windmill / Giant Pole / Ghirardelli), SF, CA",
+    "clue_pair": "Image 1 (Golden Gate silhouette, 37, 122) + Verse 7 (At Stone Wall's Door / Giant Pole)",
+    "lat": 37.7694,
+    "lon": -122.4862,
+    "key_evidence": "Image 1 unambiguously encodes San Francisco (37\u00b0N, 122\u00b0W, Golden Gate Park outline in dress). Verse 7 aligns with the western end of Golden Gate Park (stone wall, windmill, Pacific horizon), though strict SF park dig bans require formal permit clearance.",
+    "Q": 12.499139,
+    "margin": 0.863399,
+    "is_control": false
+  },
+  {
+    "rank": 9,
+    "id": "SEC-06",
+    "book": "The Secret (Byron Preiss, 1982)",
+    "name": "St. Augustine, FL Casque \u2014 Fountain of Youth / Castillo Corridor (Image 6 / Verse 9)",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Ceramic Key -> Gem / Historic Collector Value",
+    "region": "Fountain of Youth Park / Castillo de San Marcos, St. Augustine, FL",
+    "clue_pair": "Image 6 (Conquistador / Florida outline / 29, 81) + Verse 9 (The First Chapter)",
+    "lat": 29.9042,
+    "lon": -81.3125,
+    "key_evidence": "Image 6 unmistakably depicts Florida (29\u00b0N, 81\u00b0W) and Spanish heritage; Fountain of Youth Archaeological Park matches 'the first chapter' and Ponce de Leon's spring, but active archaeological protection restricts excavation.",
+    "Q": 12.109665,
+    "margin": 0.841029,
+    "is_control": false
+  },
+  {
+    "rank": 10,
+    "id": "TTI-04",
+    "book": "There's Treasure Inside (2024)",
+    "name": "The Lion's Share Box \u2014 Book-Wide Grand Prize ($1M+ Multi-State Meta-Puzzle)",
+    "status": "ACTIVE (UNFOUND \u2014 GRAND PRIZE)",
+    "value": "$1,000,000+ Grand Prize",
+    "region": "Continental US (Excludes AR + MO, TN, MS, LA, TX, OK; Meta-Clues in Small Boxes)",
+    "clue_pair": "Cover-to-Cover Clues + Laminated Meta-Clue inside Found Pokemon Box",
+    "lat": 39.8283,
+    "lon": -98.5795,
+    "key_evidence": "Highest prize value in modern US treasure hunting. Each smaller box contains a laminated clue pointing toward the Lion's Share; once the Nov 2026 Arkansas Pokemon Box solution/clue is published, spatial convergence will sharpen dramatically.",
+    "Q": 11.963021,
+    "margin": 0.906954,
+    "is_control": false
+  },
+  {
+    "rank": 11,
+    "id": "SEC-02",
+    "book": "The Secret (Byron Preiss, 1982)",
+    "name": "Charleston, SC Casque \u2014 White Point Garden / The Battery (Image 2 / Verse 6)",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Ceramic Key -> Gem / Historic Collector Value",
+    "region": "White Point Garden (The Battery), Charleston, SC",
+    "clue_pair": "Image 2 (Charleston peninsula mask, 32, 79, Fort Sumter) + Verse 6 (Of All the Romance)",
+    "lat": 32.7704,
+    "lon": -79.9296,
+    "key_evidence": "Image 2 clearly maps Charleston's peninsula and Fort Sumter; White Point Garden fits the African-American & maritime heritage clues, though Hurricane Hugo (1989) and seawall restoration pose moderate disturbance risk.",
+    "Q": 11.75085,
+    "margin": 0.812716,
+    "is_control": false
+  },
+  {
+    "rank": 12,
+    "id": "SEC-09",
+    "book": "The Secret (Byron Preiss, 1982)",
+    "name": "Montreal, QC Casque \u2014 Mount Royal / Golden Square Mile (Image 9 / Verse 5)",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Ceramic Key -> Gem / Historic Collector Value",
+    "region": "Mount Royal Park / Golden Square Mile, Montreal, QC, Canada",
+    "clue_pair": "Image 9 (Le Penseur / 45, 73 / Dutch-Canadian) + Verse 5 (Lane / Two Twenty Two)",
+    "lat": 45.5015,
+    "lon": -73.5818,
+    "key_evidence": "Image 9 embeds 45\u00b0N, 73\u00b0W and the exact Legget/Mount Stephen architectural leg motif in Montreal. Verse 5 points to Golden Square Mile / Mount Royal, though urban redevelopment of small pocket parks since 1982 raises concrete-burial risk.",
+    "Q": 11.214163,
+    "margin": 0.798431,
+    "is_control": false
+  },
+  {
+    "rank": 13,
+    "id": "SEC-07",
+    "book": "The Secret (Byron Preiss, 1982)",
+    "name": "New Orleans, LA Casque \u2014 Lafayette Square / Armstrong Park (Image 7 / Verse 2)",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Ceramic Key -> Gem / Historic Collector Value",
+    "region": "Lafayette Square / Louis Armstrong Park / City Park, New Orleans, LA",
+    "clue_pair": "Image 7 (Preservation Hall clock / 29, 90 / Louisiana) + Verse 2 (At the Place Where Jewels)",
+    "lat": 29.9488,
+    "lon": -90.0702,
+    "key_evidence": "Image 7 unambiguously identifies New Orleans (29\u00b0N, 90\u00b0W, French Quarter ironwork & jazz clock). However, Hurricane Katrina flooding and post-2005 park reconstruction elevate physical survival uncertainty.",
+    "Q": 11.132498,
+    "margin": 0.787523,
+    "is_control": false
+  },
+  {
+    "rank": 14,
+    "id": "SEC-03",
+    "book": "The Secret (Byron Preiss, 1982)",
+    "name": "Roanoke Island, NC Casque \u2014 Fort Raleigh / Elizabethan Gardens (Image 3 / Verse 11)",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Ceramic Key -> Gem / Historic Collector Value",
+    "region": "Fort Raleigh National Historic Site / Elizabethan Gardens, Manteo, NC",
+    "clue_pair": "Image 3 (Scarecrow / Outer Banks / 35, 75) + Verse 11 (Pass Two Friends of Octave)",
+    "lat": 35.9382,
+    "lon": -75.7098,
+    "key_evidence": "Image 3 matches Roanoke Island (35\u00b0N, 75\u00b0W, Lost Colony Elizabethan motifs) and Verse 11 references the Wright Brothers ('two friends of Octave [Chanute]'). High coastal erosion and NPS protection create strong access/survival obstructions.",
+    "Q": 11.061272,
+    "margin": 0.761793,
+    "is_control": false
+  },
+  {
+    "rank": 15,
+    "id": "SEC-12",
+    "book": "The Secret (Byron Preiss, 1982)",
+    "name": "New York City, NY Casque \u2014 Brooklyn / Verrazzano-Narrows View (Image 12 / Verse 10)",
+    "status": "ACTIVE (UNFOUND)",
+    "value": "Ceramic Key -> Gem / Historic Collector Value",
+    "region": "Bay Ridge / Owl's Head Park / Shore Road, Brooklyn, NY",
+    "clue_pair": "Image 12 (Statue of Liberty / 40, 74 / Russian) + Verse 10 (In the Shadow of the Grey Giant)",
+    "lat": 40.6185,
+    "lon": -74.0365,
+    "key_evidence": "Image 12 clearly depicts NYC (40\u00b0N, 74\u00b0W, Ellis Island / Liberty). Verse 10's 'grey giant' & 'whirring sound' point to Bay Ridge / Verrazzano-Narrows Bridge parks, with high 44-year urban landscaping turnover.",
+    "Q": 10.666376,
+    "margin": 0.759291,
+    "is_control": false
+  },
+  {
+    "rank": 16,
+    "id": "ATH-C2",
+    "book": "There's Treasure Inside (2024)",
+    "name": "[CONTROL] Remaining TTI Box in Tennessee / Missouri (Eliminated by Nov 2026 AR Find)",
+    "status": "ELIMINATED CONTROL",
+    "value": "$0 (Eliminated by No-Adjacent-States Rule)",
+    "region": "Great Smoky Mountains (TN Side) / Ozarks (MO Side)",
+    "clue_pair": "Violates No-Adjacent-States Rule After Nov 25, 2026 Arkansas Pokemon Box Find",
+    "lat": 35.6118,
+    "lon": -83.4895,
+    "key_evidence": "Because the Pokemon Box was officially found in Arkansas (Nov 25, 2026) and the author confirmed no two boxes are in adjacent states, AR + MO, TN, MS, LA, TX, OK are ruled out.",
+    "Q": -4.2888,
+    "margin": -0.462085,
+    "is_control": true
+  },
+  {
+    "rank": 17,
+    "id": "ATH-C3",
+    "book": "There's Treasure Inside (2024)",
+    "name": "[CONTROL] TTI Forrest Fenn Box Inside Yellowstone National Park",
+    "status": "ELIMINATED CONTROL",
+    "value": "$0 (Explicitly Excluded by Author)",
+    "region": "Yellowstone National Park, Wyoming",
+    "clue_pair": "Explicitly Excluded by Jon Collins-Black",
+    "lat": 44.428,
+    "lon": -110.5885,
+    "key_evidence": "Jon Collins-Black explicitly announced the Forrest Fenn Box is NOT inside Yellowstone National Park (even though the original 2010\u20132020 Fenn chest was).",
+    "Q": -7.073824,
+    "margin": -0.709495,
+    "is_control": true
+  },
+  {
+    "rank": 18,
+    "id": "ATH-C1",
+    "book": "There's Treasure Inside (2024)",
+    "name": "[CONTROL] Buried 3-ft Underground on Private Property (TTI Rule Violation)",
+    "status": "ELIMINATED CONTROL",
+    "value": "$0 (Disqualified by Author Rules)",
+    "region": "Generic Private Farm / Subterranean Dig Claim",
+    "clue_pair": "Violates Jon Collins-Black's 2 Hard Rules: Never Buried + Never Private Property",
+    "lat": 39.5,
+    "lon": -84.0,
+    "key_evidence": "Jon Collins-Black explicitly stated none of the 5 boxes are buried underground and none are on private property. Any solve requiring a shovel or trespassing is invalid.",
+    "Q": -10.316844,
+    "margin": -0.970645,
+    "is_control": true
+  }
+];
+    const map = L.map('map').setView([38.8, -94.0], 4);
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+      attribution: 'Esri World Imagery | DAXDA Cl(16,4)', maxZoom: 18
+    }).addTo(map);
+
+    let layerGroup = L.layerGroup().addTo(map);
+
+    function colorFor(t) {
+      if (t.Q <= 0) return '#ef4444';
+      if (t.status.startsWith('FOUND')) return '#f59e0b';
+      if (t.book.startsWith("There's")) return '#10b981';
+      return '#3b82f6';
+    }
+    function badgeFor(t) {
+      if (t.Q <= 0) return 'b-rej';
+      if (t.status.startsWith('FOUND')) return 'b-cal';
+      if (t.book.startsWith("There's")) return 'b-tti';
+      return 'b-sec';
+    }
+
+    function renderFilter(mode, btn) {
+      document.querySelectorAll('.fbtn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      layerGroup.clearLayers();
+      const listEl = document.getElementById('list');
+      listEl.innerHTML = '';
+
+      TARGETS.filter(t => {
+        if (mode === 'TTI') return t.book.startsWith("There's");
+        if (mode === 'SEC') return t.book.startsWith("The Secret");
+        if (mode === 'ACTIVE') return t.status.startsWith('ACTIVE');
+        return true;
+      }).forEach(t => {
+        const m = L.circleMarker([t.lat, t.lon], {
+          radius: t.Q >= 12 ? 9 : 7, fillColor: colorFor(t), color: '#fff', weight: 1.5, fillOpacity: 0.9
+        }).addTo(layerGroup);
+        m.bindPopup(`
+          <b>#${t.rank} [${t.id}] ${t.name}</b><br/>
+          <b>Book:</b> ${t.book} | <b>Status:</b> ${t.status}<br/>
+          <b>Cl(16,4) Q:</b> ${t.Q >= 0 ? '+' : ''}${t.Q.toFixed(4)}<br/>
+          <b>Coords:</b> ${t.lat.toFixed(4)}, ${t.lon.toFixed(4)}<br/>
+          <b>Clues:</b> ${t.clue_pair}<hr style="margin:5px 0;"/>${t.key_evidence}
+        `);
+        const c = document.createElement('div');
+        c.className = 'card';
+        c.innerHTML = `
+          <div class="card-top">
+            <span style="font-size:11px;color:#94a3b8;font-weight:600;">#${t.rank} &middot; ${t.id} &middot; ${t.status}</span>
+            <span class="badge ${badgeFor(t)}">Q = ${t.Q >= 0 ? '+' : ''}${t.Q.toFixed(2)}</span>
+          </div>
+          <h3>${t.name}</h3>
+          <div class="meta">${t.book} &middot; (${t.lat.toFixed(2)}, ${t.lon.toFixed(2)})</div>
+        `;
+        c.onclick = () => { map.flyTo([t.lat, t.lon], 10, { duration: 1.1 }); m.openPopup(); };
+        listEl.appendChild(c);
+      });
+    }
+    renderFilter('ALL', document.querySelector('.fbtn'));
+  </script>
+</body>
+</html>

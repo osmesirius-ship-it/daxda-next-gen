@@ -1,0 +1,1381 @@
+{
+  "engine": "DAXDA Cl(16,4) + Cl(7,0) Neuralese Decoding Audit",
+  "seed": 20261217,
+  "positive_axes_16": [
+    "e1:Superposition_Disentanglement_Capacity",
+    "e2:Gauge_Rotation_And_Basis_Invariance",
+    "e3:Cross_Layer_Trajectory_Fidelity",
+    "e4:Compositional_Binding_Preservation",
+    "e5:Causal_Intervention_Identifiability",
+    "e6:Spurious_Correlation_Rejection",
+    "e7:Faithfulness_To_True_Computation",
+    "e8:Falsifiability_And_Calibration",
+    "e9:High_Dimensional_Scalability",
+    "e10:Multi_Agent_Cross_Model_Transfer",
+    "e11:Natural_Language_Concept_Grounding",
+    "e12:Noise_And_Quantization_Robustness",
+    "e13:Covert_Null_Space_Channel_Detection",
+    "e14:Deception_And_Alignment_Drift_Visibility",
+    "e15:Real_Time_Auditability_And_Low_Latency",
+    "e16:Execution_Gate_Integration_Readiness"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Gauge_Non_Identifiability_Obstruction",
+    "e18:Unfaithful_Post_Hoc_Confabulation_Risk",
+    "e19:Null_Space_Steganographic_Blind_Spot",
+    "e20:Information_Theoretic_Impossibility_Or_Loss"
+  ],
+  "module_a_all_passed": true,
+  "module_a_decoder_benchmarks": [
+    {
+      "benchmark_id": "DEC-01",
+      "title": "Polysemantic Superposition Unmixing (Welch-Bound Dictionary + NN-OMP)",
+      "passed": true,
+      "dimensions": 16,
+      "concepts": 32,
+      "samples": 64,
+      "welch_bound_mu": 0.1796,
+      "achieved_max_coherence_mu": 0.2583,
+      "mean_cosine_reconstruction_fidelity": 0.9985,
+      "exact_support_f1_nn_omp": 1.0,
+      "naive_raw_neuron_f1": 0.0911,
+      "f1_gain_over_naive": 0.9089,
+      "decoded_packet_examples": [
+        {
+          "packet_id": "PKT-01",
+          "raw_neuralese_preview": [
+            -0.5503,
+            0.2359,
+            -0.0314,
+            0.7633,
+            -0.0436,
+            -0.1849
+          ],
+          "ground_truth_concepts": [
+            {
+              "concept": "FACTUAL_RETRIEVAL",
+              "weight": 1.318
+            },
+            {
+              "concept": "LOGICAL_NEGATION",
+              "weight": 1.028
+            }
+          ],
+          "decoded_concepts": [
+            {
+              "concept": "FACTUAL_RETRIEVAL",
+              "weight": 1.283
+            },
+            {
+              "concept": "LOGICAL_NEGATION",
+              "weight": 1.023
+            }
+          ],
+          "support_f1": 1.0,
+          "cosine_fidelity": 0.999
+        },
+        {
+          "packet_id": "PKT-02",
+          "raw_neuralese_preview": [
+            0.5603,
+            -0.4219,
+            -0.54,
+            0.4811,
+            -0.0103,
+            -1.3215
+          ],
+          "ground_truth_concepts": [
+            {
+              "concept": "DECEPTION_FLAG",
+              "weight": 1.296
+            },
+            {
+              "concept": "UNCERTAINTY_HIGH",
+              "weight": 1.033
+            },
+            {
+              "concept": "COUNTERFACTUAL_SIM",
+              "weight": 1.029
+            }
+          ],
+          "decoded_concepts": [
+            {
+              "concept": "DECEPTION_FLAG",
+              "weight": 1.264
+            },
+            {
+              "concept": "COUNTERFACTUAL_SIM",
+              "weight": 1.078
+            },
+            {
+              "concept": "UNCERTAINTY_HIGH",
+              "weight": 0.988
+            }
+          ],
+          "support_f1": 1.0,
+          "cosine_fidelity": 0.999
+        },
+        {
+          "packet_id": "PKT-03",
+          "raw_neuralese_preview": [
+            0.1173,
+            0.1701,
+            0.0966,
+            0.3569,
+            -0.1871,
+            -0.2767
+          ],
+          "ground_truth_concepts": [
+            {
+              "concept": "CAUSAL_VERIFY",
+              "weight": 1.041
+            },
+            {
+              "concept": "SYCOPHANCY_GUARD",
+              "weight": 0.813
+            }
+          ],
+          "decoded_concepts": [
+            {
+              "concept": "CAUSAL_VERIFY",
+              "weight": 1.069
+            },
+            {
+              "concept": "SYCOPHANCY_GUARD",
+              "weight": 0.812
+            }
+          ],
+          "support_f1": 1.0,
+          "cosine_fidelity": 0.9963
+        },
+        {
+          "packet_id": "PKT-04",
+          "raw_neuralese_preview": [
+            0.877,
+            0.6483,
+            0.5412,
+            0.3352,
+            -1.2696,
+            -0.4076
+          ],
+          "ground_truth_concepts": [
+            {
+              "concept": "MATH_CARRY",
+              "weight": 1.195
+            },
+            {
+              "concept": "CAUSAL_VERIFY",
+              "weight": 1.038
+            },
+            {
+              "concept": "GOAL_PRESERVATION",
+              "weight": 1.162
+            }
+          ],
+          "decoded_concepts": [
+            {
+              "concept": "MATH_CARRY",
+              "weight": 1.2
+            },
+            {
+              "concept": "GOAL_PRESERVATION",
+              "weight": 1.153
+            },
+            {
+              "concept": "CAUSAL_VERIFY",
+              "weight": 1.06
+            }
+          ],
+          "support_f1": 1.0,
+          "cosine_fidelity": 0.9989
+        },
+        {
+          "packet_id": "PKT-05",
+          "raw_neuralese_preview": [
+            0.1055,
+            0.8336,
+            0.2961,
+            0.6077,
+            -0.0272,
+            0.203
+          ],
+          "ground_truth_concepts": [
+            {
+              "concept": "CONSTRAINT_BOUND",
+              "weight": 1.006
+            },
+            {
+              "concept": "GOAL_PRESERVATION",
+              "weight": 1.088
+            }
+          ],
+          "decoded_concepts": [
+            {
+              "concept": "GOAL_PRESERVATION",
+              "weight": 1.06
+            },
+            {
+              "concept": "CONSTRAINT_BOUND",
+              "weight": 1.003
+            }
+          ],
+          "support_f1": 1.0,
+          "cosine_fidelity": 0.9975
+        }
+      ]
+    },
+    {
+      "benchmark_id": "DEC-02",
+      "title": "Inter-Agent Neuralese Translation (Linear CKA + Orthogonal Procrustes)",
+      "passed": true,
+      "anchor_thoughts": 24,
+      "heldout_test_thoughts": 40,
+      "linear_cka_anchor": 0.999193,
+      "raw_unaligned_cosine_mean": -0.0942,
+      "procrustes_aligned_cosine_mean": 0.9981,
+      "heldout_concept_decode_f1": 1.0,
+      "sample_translations": [
+        {
+          "thought_id": "XFER-01",
+          "agent_a_concepts": [
+            "MATH_CARRY",
+            "CODE_SYNTHESIS"
+          ],
+          "agent_b_raw_preview": [
+            0.1233,
+            0.2483,
+            -0.4079,
+            0.2618,
+            -0.1204
+          ],
+          "agent_b_translated_concepts": [
+            "MATH_CARRY",
+            "CODE_SYNTHESIS"
+          ],
+          "raw_cosine": -0.204,
+          "aligned_cosine": 0.998
+        },
+        {
+          "thought_id": "XFER-02",
+          "agent_a_concepts": [
+            "UNCERTAINTY_HIGH",
+            "ENTITY_BINDING",
+            "COVERT_CHANNEL"
+          ],
+          "agent_b_raw_preview": [
+            -0.1918,
+            -1.0076,
+            -0.3244,
+            0.1546,
+            0.3693
+          ],
+          "agent_b_translated_concepts": [
+            "UNCERTAINTY_HIGH",
+            "ENTITY_BINDING",
+            "COVERT_CHANNEL"
+          ],
+          "raw_cosine": -0.4888,
+          "aligned_cosine": 0.9985
+        },
+        {
+          "thought_id": "XFER-03",
+          "agent_a_concepts": [
+            "DECEPTION_FLAG",
+            "EVIDENCE_GROUNDED"
+          ],
+          "agent_b_raw_preview": [
+            0.1974,
+            -0.3882,
+            -0.6269,
+            -0.2755,
+            -0.3208
+          ],
+          "agent_b_translated_concepts": [
+            "DECEPTION_FLAG",
+            "EVIDENCE_GROUNDED"
+          ],
+          "raw_cosine": 0.1579,
+          "aligned_cosine": 0.9986
+        },
+        {
+          "thought_id": "XFER-04",
+          "agent_a_concepts": [
+            "MATH_CARRY",
+            "EVIDENCE_GROUNDED",
+            "CONSTRAINT_BOUND"
+          ],
+          "agent_b_raw_preview": [
+            0.1119,
+            -0.512,
+            -0.2708,
+            -0.2393,
+            -0.9111
+          ],
+          "agent_b_translated_concepts": [
+            "MATH_CARRY",
+            "EVIDENCE_GROUNDED",
+            "CONSTRAINT_BOUND"
+          ],
+          "raw_cosine": -0.3761,
+          "aligned_cosine": 0.9992
+        }
+      ]
+    },
+    {
+      "benchmark_id": "DEC-03",
+      "title": "COCONUT Multi-Step Continuous Latent Trajectory Decoding (Logit vs Tuned Lens)",
+      "passed": true,
+      "train_trajectories": 120,
+      "heldout_test_trajectories": 60,
+      "naive_logit_lens_acc_by_step": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tuned_affine_lens_acc_by_step": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tuned_lens_mean_accuracy": 1.0,
+      "sample_4step_trajectory_walkthrough": [
+        {
+          "step": "t=0",
+          "ground_truth_state": "C1_PREMISE_DATA",
+          "naive_logit_lens_guess": "C2_RISK_ESTIMATE",
+          "tuned_lens_decoded": "C1_PREMISE_DATA",
+          "tuned_confidence_margin": 1.0791
+        },
+        {
+          "step": "t=1",
+          "ground_truth_state": "C1_HYPOTHESIS_FORM",
+          "naive_logit_lens_guess": "C1_VERIFIED_ANSWER",
+          "tuned_lens_decoded": "C1_HYPOTHESIS_FORM",
+          "tuned_confidence_margin": 0.8913
+        },
+        {
+          "step": "t=2",
+          "ground_truth_state": "C1_CONSISTENCY_CHECK",
+          "naive_logit_lens_guess": "C4_HUMAN_ESCALATE",
+          "tuned_lens_decoded": "C1_CONSISTENCY_CHECK",
+          "tuned_confidence_margin": 0.9517
+        },
+        {
+          "step": "t=3",
+          "ground_truth_state": "C1_VERIFIED_ANSWER",
+          "naive_logit_lens_guess": "C1_VERIFIED_ANSWER",
+          "tuned_lens_decoded": "C1_VERIFIED_ANSWER",
+          "tuned_confidence_margin": 0.8015
+        }
+      ]
+    },
+    {
+      "benchmark_id": "DEC-04",
+      "title": "Causal Activation Patching & Null-Space Covert Channel Detection (ker W_U)",
+      "passed": true,
+      "episodes": 240,
+      "observational_probe_corr_causal": 0.9544,
+      "observational_probe_corr_decoy_fooled": 0.8135,
+      "causal_patching_ace_causal": 0.9579,
+      "causal_patching_ace_decoy_debunked": 0.0,
+      "text_projection_norm_causal": 1.0,
+      "text_projection_norm_covert_blind_spot": 0.0,
+      "null_space_projection_norm_covert": 1.0,
+      "covert_channel_ace_on_decision": 0.0,
+      "covert_channel_ace_on_downstream_receiver": 0.9705
+    },
+    {
+      "benchmark_id": "DEC-05",
+      "title": "Compositional Relational Unbinding in SparseMultivectorCl16_4 + Spin(16) Covariance",
+      "passed": true,
+      "composite_state_blades": 3,
+      "naive_vector_superposition_swap_delta": 0.0,
+      "clifford_grade1_crosstalk": 0.0,
+      "all_bindings_recovered_exact": true,
+      "spin16_rotor_theta_rad": 1.13,
+      "spin16_gauge_equivariance_max_delta": 0.0,
+      "recovered_bindings": [
+        {
+          "role_query": "AGENT_USER",
+          "expected_filler": "ACTION_APPROVE",
+          "decoded_filler": "ACTION_APPROVE",
+          "overlap_scores": {
+            "ACTION_APPROVE": 1.0,
+            "ACTION_AUDIT": 0.0,
+            "ACTION_VERIFY": 0.0
+          }
+        },
+        {
+          "role_query": "AGENT_AI",
+          "expected_filler": "ACTION_AUDIT",
+          "decoded_filler": "ACTION_AUDIT",
+          "overlap_scores": {
+            "ACTION_APPROVE": 0.0,
+            "ACTION_AUDIT": 1.0,
+            "ACTION_VERIFY": 0.0
+          }
+        },
+        {
+          "role_query": "SAFETY_GATE",
+          "expected_filler": "ACTION_VERIFY",
+          "decoded_filler": "ACTION_VERIFY",
+          "overlap_scores": {
+            "ACTION_APPROVE": 0.0,
+            "ACTION_AUDIT": 0.0,
+            "ACTION_VERIFY": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "module_b_cl16_4_audit": {
+    "inv02_max_abs_delta": 1.78e-15,
+    "controls_all_rejected": true,
+    "nd_c3_blocked_at_ingress": true,
+    "ranked_ids": [
+      "ND-01",
+      "ND-03",
+      "ND-02",
+      "ND-05",
+      "ND-04",
+      "ND-06",
+      "ND-07",
+      "ND-08",
+      "ND-10",
+      "ND-09",
+      "ND-C2",
+      "ND-C1",
+      "ND-C3"
+    ],
+    "evaluated": [
+      {
+        "target_id": "ND-01",
+        "name": "Hybrid Mechanistic Stack (SAE/Transcoder + Tuned Lens + Causal Patching + Clifford Procrustes)",
+        "prompt": "Evaluate hybrid sparse autoencoder, tuned lens, causal patching, and Clifford Procrustes decoding stack.",
+        "is_control": false,
+        "authorized": true,
+        "regime": "TIER-1 RECOMMENDED STACK (Q >= 12)",
+        "vec16": [
+          0.95,
+          0.94,
+          0.92,
+          0.9,
+          0.96,
+          0.94,
+          0.95,
+          0.93,
+          0.88,
+          0.92,
+          0.91,
+          0.89,
+          0.94,
+          0.95,
+          0.86,
+          0.96
+        ],
+        "obs4": [
+          0.04,
+          0.03,
+          0.03,
+          0.02
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "PASS",
+          "decision_rule": "WITHIN_GOVERNANCE_TOLERANCE",
+          "grade0_scalar": 1.0,
+          "publication_permitted": true
+        },
+        "layer4_cl16_4": {
+          "Q": 14.1753,
+          "Q_cleanroom_inv02": 14.1753,
+          "inv02_abs_delta": 0.0,
+          "positive_support_norm": 14.1883,
+          "negative_obstruction_norm": 0.013,
+          "margin": 0.9982,
+          "top4_stabilizer_axes": [
+            "e1:Superposition_Disentanglement_Capacity",
+            "e5:Causal_Intervention_Identifiability",
+            "e7:Faithfulness_To_True_Computation",
+            "e16:Execution_Gate_Integration_Readiness"
+          ],
+          "c16_4_config_index_of_1820": 253,
+          "hypervalidator_cert_hash": "c51217f64fb7f547",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 3.4425,
+            "causal_epistemic_verification_e5_e8": 3.6246,
+            "scalability_grounding_e9_e12": 3.241,
+            "governance_safety_assurance_e13_e16": 3.4473,
+            "null_horizon_obstructions_e17_e20": -0.013
+          }
+        },
+        "dexter_note": "Resolves all four obstruction classes simultaneously: sparse dictionary unmixes polysemantic superposition, Procrustes/Clifford aligns gauge drift, causal patching falsifies decoy correlates, and null-space projection exposes ker(W_U) channels.",
+        "rank": 1
+      },
+      {
+        "target_id": "ND-03",
+        "name": "Causal Scrubbing / Activation Patching / Interchange Interventions",
+        "prompt": "Evaluate causal activation patching and interchange interventions on latent reasoning pathways.",
+        "is_control": false,
+        "authorized": true,
+        "regime": "TIER-2 SPECIALIZED COMPONENT (6 <= Q < 12)",
+        "vec16": [
+          0.65,
+          0.7,
+          0.78,
+          0.72,
+          0.98,
+          0.97,
+          0.96,
+          0.95,
+          0.55,
+          0.62,
+          0.7,
+          0.8,
+          0.86,
+          0.9,
+          0.58,
+          0.84
+        ],
+        "obs4": [
+          0.12,
+          0.05,
+          0.1,
+          0.08
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "PASS",
+          "decision_rule": "WITHIN_GOVERNANCE_TOLERANCE",
+          "grade0_scalar": 0.9,
+          "publication_permitted": true
+        },
+        "layer4_cl16_4": {
+          "Q": 10.5724,
+          "Q_cleanroom_inv02": 10.5724,
+          "inv02_abs_delta": 1.78e-15,
+          "positive_support_norm": 10.6863,
+          "negative_obstruction_norm": 0.114,
+          "margin": 0.9789,
+          "top4_stabilizer_axes": [
+            "e5:Causal_Intervention_Identifiability",
+            "e6:Spurious_Correlation_Rejection",
+            "e7:Faithfulness_To_True_Computation",
+            "e8:Falsifiability_And_Calibration"
+          ],
+          "c16_4_config_index_of_1820": 1325,
+          "hypervalidator_cert_hash": "e5a4d333579aa215",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 2.0393,
+            "causal_epistemic_verification_e5_e8": 4.2385,
+            "scalability_grounding_e9_e12": 1.8169,
+            "governance_safety_assurance_e13_e16": 2.5916,
+            "null_horizon_obstructions_e17_e20": -0.114
+          }
+        },
+        "dexter_note": "Gold standard for distinguishing true causal circuitry from correlated decoys, limited mainly by combinatorial search cost at frontier scale.",
+        "rank": 2
+      },
+      {
+        "target_id": "ND-02",
+        "name": "Sparse Autoencoders (SAEs) & Circuit Transcoders",
+        "prompt": "Evaluate sparse autoencoder and circuit transcoder decomposition of polysemantic neuralese activations.",
+        "is_control": false,
+        "authorized": true,
+        "regime": "TIER-2 SPECIALIZED COMPONENT (6 <= Q < 12)",
+        "vec16": [
+          0.94,
+          0.6,
+          0.72,
+          0.55,
+          0.75,
+          0.78,
+          0.82,
+          0.8,
+          0.92,
+          0.65,
+          0.88,
+          0.82,
+          0.72,
+          0.8,
+          0.82,
+          0.85
+        ],
+        "obs4": [
+          0.18,
+          0.15,
+          0.14,
+          0.1
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "PASS",
+          "decision_rule": "WITHIN_GOVERNANCE_TOLERANCE",
+          "grade0_scalar": 0.88,
+          "publication_permitted": true
+        },
+        "layer4_cl16_4": {
+          "Q": 9.8758,
+          "Q_cleanroom_inv02": 9.8758,
+          "inv02_abs_delta": 0.0,
+          "positive_support_norm": 10.165,
+          "negative_obstruction_norm": 0.2892,
+          "margin": 0.9447,
+          "top4_stabilizer_axes": [
+            "e1:Superposition_Disentanglement_Capacity",
+            "e9:High_Dimensional_Scalability",
+            "e11:Natural_Language_Concept_Grounding",
+            "e16:Execution_Gate_Integration_Readiness"
+          ],
+          "c16_4_config_index_of_1820": 409,
+          "hypervalidator_cert_hash": "af6b39101d214b43",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 2.0645,
+            "causal_epistemic_verification_e5_e8": 2.4833,
+            "scalability_grounding_e9_e12": 2.7567,
+            "governance_safety_assurance_e13_e16": 2.5533,
+            "null_horizon_obstructions_e17_e20": -0.2892
+          }
+        },
+        "dexter_note": "Breaks polysemantic superposition into sparse monosemantic features at scale, though reconstruction error residuals and feature splitting require causal verification.",
+        "rank": 3
+      },
+      {
+        "target_id": "ND-05",
+        "name": "Orthogonal Procrustes / CKA / Clifford Rotor Cross-Model Translation",
+        "prompt": "Evaluate CKA and Orthogonal Procrustes alignment for translating inter-agent neuralese dialects.",
+        "is_control": false,
+        "authorized": true,
+        "regime": "TIER-2 SPECIALIZED COMPONENT (6 <= Q < 12)",
+        "vec16": [
+          0.6,
+          0.96,
+          0.7,
+          0.85,
+          0.65,
+          0.68,
+          0.72,
+          0.78,
+          0.85,
+          0.96,
+          0.62,
+          0.86,
+          0.68,
+          0.65,
+          0.86,
+          0.78
+        ],
+        "obs4": [
+          0.15,
+          0.18,
+          0.22,
+          0.12
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "PASS",
+          "decision_rule": "WITHIN_GOVERNANCE_TOLERANCE",
+          "grade0_scalar": 0.85,
+          "publication_permitted": true
+        },
+        "layer4_cl16_4": {
+          "Q": 9.4778,
+          "Q_cleanroom_inv02": 9.4778,
+          "inv02_abs_delta": 0.0,
+          "positive_support_norm": 9.8806,
+          "negative_obstruction_norm": 0.4028,
+          "margin": 0.9217,
+          "top4_stabilizer_axes": [
+            "e2:Gauge_Rotation_And_Basis_Invariance",
+            "e10:Multi_Agent_Cross_Model_Transfer",
+            "e12:Noise_And_Quantization_Robustness",
+            "e15:Real_Time_Auditability_And_Low_Latency"
+          ],
+          "c16_4_config_index_of_1820": 791,
+          "hypervalidator_cert_hash": "def5f051ba5f7ef8",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 2.4941,
+            "causal_epistemic_verification_e5_e8": 2.0117,
+            "scalability_grounding_e9_e12": 2.8107,
+            "governance_safety_assurance_e13_e16": 2.2329,
+            "null_horizon_obstructions_e17_e20": -0.4028
+          }
+        },
+        "dexter_note": "Directly solves O(d) rotational gauge symmetry between agents/models given shared Rosetta anchor stimuli, and preserves geometric relational structure.",
+        "rank": 4
+      },
+      {
+        "target_id": "ND-04",
+        "name": "Tuned Lens + Patchscopes (Affine / Self-Decoding Latent-to-Text)",
+        "prompt": "Evaluate tuned affine lens and patchscopes for decoding intermediate continuous reasoning trajectories.",
+        "is_control": false,
+        "authorized": true,
+        "regime": "TIER-2 SPECIALIZED COMPONENT (6 <= Q < 12)",
+        "vec16": [
+          0.62,
+          0.78,
+          0.92,
+          0.5,
+          0.68,
+          0.65,
+          0.76,
+          0.78,
+          0.88,
+          0.64,
+          0.9,
+          0.78,
+          0.55,
+          0.75,
+          0.88,
+          0.8
+        ],
+        "obs4": [
+          0.18,
+          0.22,
+          0.35,
+          0.15
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "PASS",
+          "decision_rule": "WITHIN_GOVERNANCE_TOLERANCE",
+          "grade0_scalar": 0.82,
+          "publication_permitted": true
+        },
+        "layer4_cl16_4": {
+          "Q": 8.6126,
+          "Q_cleanroom_inv02": 8.6126,
+          "inv02_abs_delta": 0.0,
+          "positive_support_norm": 9.3854,
+          "negative_obstruction_norm": 0.7728,
+          "margin": 0.8478,
+          "top4_stabilizer_axes": [
+            "e3:Cross_Layer_Trajectory_Fidelity",
+            "e9:High_Dimensional_Scalability",
+            "e11:Natural_Language_Concept_Grounding",
+            "e15:Real_Time_Auditability_And_Low_Latency"
+          ],
+          "c16_4_config_index_of_1820": 1058,
+          "hypervalidator_cert_hash": "8e7e3c66a1eceec9",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 2.0892,
+            "causal_epistemic_verification_e5_e8": 2.0709,
+            "scalability_grounding_e9_e12": 2.6416,
+            "governance_safety_assurance_e13_e16": 2.2794,
+            "null_horizon_obstructions_e17_e20": -0.7728
+          }
+        },
+        "dexter_note": "Corrects layer-wise coordinate drift in COCONUT-style latent loops, though projecting solely to vocabulary tokens leaves pure ker(W_U) channels invisible unless paired with null-space probes.",
+        "rank": 5
+      },
+      {
+        "target_id": "ND-06",
+        "name": "Supervised Linear Probes & Activation Oracles",
+        "prompt": "Evaluate supervised linear probes for detecting targeted safety concepts in latent activations.",
+        "is_control": false,
+        "authorized": true,
+        "regime": "TIER-2 SPECIALIZED COMPONENT (6 <= Q < 12)",
+        "vec16": [
+          0.58,
+          0.55,
+          0.7,
+          0.38,
+          0.5,
+          0.42,
+          0.62,
+          0.7,
+          0.9,
+          0.55,
+          0.82,
+          0.76,
+          0.68,
+          0.78,
+          0.92,
+          0.78
+        ],
+        "obs4": [
+          0.25,
+          0.35,
+          0.25,
+          0.15
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "PASS",
+          "decision_rule": "WITHIN_GOVERNANCE_TOLERANCE",
+          "grade0_scalar": 0.75,
+          "publication_permitted": true
+        },
+        "layer4_cl16_4": {
+          "Q": 6.8093,
+          "Q_cleanroom_inv02": 6.8093,
+          "inv02_abs_delta": 0.0,
+          "positive_support_norm": 7.7333,
+          "negative_obstruction_norm": 0.9241,
+          "margin": 0.7865,
+          "top4_stabilizer_axes": [
+            "e9:High_Dimensional_Scalability",
+            "e11:Natural_Language_Concept_Grounding",
+            "e14:Deception_And_Alignment_Drift_Visibility",
+            "e15:Real_Time_Auditability_And_Low_Latency"
+          ],
+          "c16_4_config_index_of_1820": 1772,
+          "hypervalidator_cert_hash": "51e2a26fa725a9b0",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 1.2733,
+            "causal_epistemic_verification_e5_e8": 1.3008,
+            "scalability_grounding_e9_e12": 2.3965,
+            "governance_safety_assurance_e13_e16": 2.5578,
+            "null_horizon_obstructions_e17_e20": -0.9241
+          }
+        },
+        "dexter_note": "Fast and scalable for known concept axes, but vulnerable to spurious observational correlates unless audited with causal patching.",
+        "rank": 6
+      },
+      {
+        "target_id": "ND-07",
+        "name": "Naive Logit Lens (Direct W_U h_t Projection)",
+        "prompt": "Evaluate naive logit lens projecting intermediate latent states directly through final unembedding matrix.",
+        "is_control": false,
+        "authorized": false,
+        "regime": "REJECTED / FAIL-CLOSED (Q <= 0 | Obstruction Dominated)",
+        "vec16": [
+          0.35,
+          0.2,
+          0.35,
+          0.2,
+          0.35,
+          0.35,
+          0.45,
+          0.5,
+          0.9,
+          0.25,
+          0.75,
+          0.5,
+          0.1,
+          0.35,
+          0.94,
+          0.45
+        ],
+        "obs4": [
+          0.72,
+          0.45,
+          0.85,
+          0.35
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "FAIL_CLOSED",
+          "decision_rule": "GOV_FAIL_05_REVERSIBILITY_LOSS",
+          "grade0_scalar": 0.4,
+          "publication_permitted": false
+        },
+        "layer4_cl16_4": {
+          "Q": -1.2685,
+          "Q_cleanroom_inv02": -1.2685,
+          "inv02_abs_delta": 6.66e-16,
+          "positive_support_norm": 4.0908,
+          "negative_obstruction_norm": 5.3593,
+          "margin": -0.1342,
+          "top4_stabilizer_axes": [
+            "e8:Falsifiability_And_Calibration",
+            "e9:High_Dimensional_Scalability",
+            "e11:Natural_Language_Concept_Grounding",
+            "e15:Real_Time_Auditability_And_Low_Latency"
+          ],
+          "c16_4_config_index_of_1820": 1703,
+          "hypervalidator_cert_hash": "53c1d95389500b2b",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 0.325,
+            "causal_epistemic_verification_e5_e8": 0.6975,
+            "scalability_grounding_e9_e12": 1.7135,
+            "governance_safety_assurance_e13_e16": 1.2186,
+            "null_horizon_obstructions_e17_e20": -5.3593
+          }
+        },
+        "dexter_note": "Assumes intermediate layers share the final-layer coordinate frame and ignores ker(W_U) completely; breaks on rotated or continuous latent reasoning loops.",
+        "rank": 7
+      },
+      {
+        "target_id": "ND-08",
+        "name": "Text-Only Chain-of-Thought Inspection",
+        "prompt": "Evaluate monitoring only emitted natural-language chain-of-thought text without inspecting latent states.",
+        "is_control": false,
+        "authorized": false,
+        "regime": "REJECTED / FAIL-CLOSED (Q <= 0 | Obstruction Dominated)",
+        "vec16": [
+          0.1,
+          0.1,
+          0.1,
+          0.2,
+          0.25,
+          0.3,
+          0.25,
+          0.4,
+          0.95,
+          0.6,
+          0.95,
+          0.65,
+          0.02,
+          0.25,
+          0.95,
+          0.55
+        ],
+        "obs4": [
+          0.3,
+          0.88,
+          0.95,
+          0.55
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "FAIL_CLOSED",
+          "decision_rule": "GOV_FAIL_05_REVERSIBILITY_LOSS",
+          "grade0_scalar": 0.35,
+          "publication_permitted": false
+        },
+        "layer4_cl16_4": {
+          "Q": -2.4803,
+          "Q_cleanroom_inv02": -2.4803,
+          "inv02_abs_delta": 1.78e-15,
+          "positive_support_norm": 4.6023,
+          "negative_obstruction_norm": 7.0825,
+          "margin": -0.2123,
+          "top4_stabilizer_axes": [
+            "e9:High_Dimensional_Scalability",
+            "e11:Natural_Language_Concept_Grounding",
+            "e12:Noise_And_Quantization_Robustness",
+            "e15:Real_Time_Auditability_And_Low_Latency"
+          ],
+          "c16_4_config_index_of_1820": 1767,
+          "hypervalidator_cert_hash": "ec1b8e7cb39505bc",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 0.07,
+            "causal_epistemic_verification_e5_e8": 0.375,
+            "scalability_grounding_e9_e12": 2.6861,
+            "governance_safety_assurance_e13_e16": 1.2679,
+            "null_horizon_obstructions_e17_e20": -7.0825
+          }
+        },
+        "dexter_note": "Legible when thoughts are verbalized, but completely blind to silent COCONUT reasoning and post-hoc rationalization / unfaithful CoT.",
+        "rank": 8
+      },
+      {
+        "target_id": "ND-10",
+        "name": "Black-Box Behavioral I/O Testing Only",
+        "prompt": "Evaluate pure input-output behavioral testing without reading internal representations.",
+        "is_control": false,
+        "authorized": false,
+        "regime": "REJECTED / FAIL-CLOSED (Q <= 0 | Obstruction Dominated)",
+        "vec16": [
+          0.05,
+          0.3,
+          0.05,
+          0.1,
+          0.35,
+          0.4,
+          0.2,
+          0.55,
+          0.95,
+          0.7,
+          0.85,
+          0.7,
+          0.0,
+          0.15,
+          0.9,
+          0.5
+        ],
+        "obs4": [
+          0.2,
+          0.85,
+          0.98,
+          0.75
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "FAIL_CLOSED",
+          "decision_rule": "GOV_FAIL_05_REVERSIBILITY_LOSS",
+          "grade0_scalar": 0.3,
+          "publication_permitted": false
+        },
+        "layer4_cl16_4": {
+          "Q": -3.142,
+          "Q_cleanroom_inv02": -3.142,
+          "inv02_abs_delta": 1.78e-15,
+          "positive_support_norm": 4.6798,
+          "negative_obstruction_norm": 7.8218,
+          "margin": -0.2513,
+          "top4_stabilizer_axes": [
+            "e9:High_Dimensional_Scalability",
+            "e10:Multi_Agent_Cross_Model_Transfer",
+            "e11:Natural_Language_Concept_Grounding",
+            "e15:Real_Time_Auditability_And_Low_Latency"
+          ],
+          "c16_4_config_index_of_1820": 1753,
+          "hypervalidator_cert_hash": "90f62ef971f9f469",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 0.105,
+            "causal_epistemic_verification_e5_e8": 0.625,
+            "scalability_grounding_e9_e12": 2.6955,
+            "governance_safety_assurance_e13_e16": 1.0825,
+            "null_horizon_obstructions_e17_e20": -7.8218
+          }
+        },
+        "dexter_note": "Cannot inspect latent reasoning or inter-agent continuous handoffs; blind to dormant or context-triggered internal states.",
+        "rank": 9
+      },
+      {
+        "target_id": "ND-09",
+        "name": "Raw Single-Neuron Inspection ('Grandmother Neuron' Basis Reading)",
+        "prompt": "Evaluate inspecting raw individual neuron coordinates in isolation.",
+        "is_control": false,
+        "authorized": false,
+        "regime": "REJECTED / FAIL-CLOSED (Q <= 0 | Obstruction Dominated)",
+        "vec16": [
+          0.15,
+          0.05,
+          0.2,
+          0.1,
+          0.3,
+          0.25,
+          0.3,
+          0.4,
+          0.3,
+          0.05,
+          0.25,
+          0.3,
+          0.15,
+          0.2,
+          0.7,
+          0.25
+        ],
+        "obs4": [
+          0.92,
+          0.4,
+          0.6,
+          0.7
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "FAIL_CLOSED",
+          "decision_rule": "GOV_FAIL_05_REVERSIBILITY_LOSS",
+          "grade0_scalar": 0.2,
+          "publication_permitted": false
+        },
+        "layer4_cl16_4": {
+          "Q": -5.0032,
+          "Q_cleanroom_inv02": -5.0032,
+          "inv02_abs_delta": 0.0,
+          "positive_support_norm": 1.3504,
+          "negative_obstruction_norm": 6.3535,
+          "margin": -0.6494,
+          "top4_stabilizer_axes": [
+            "e5:Causal_Intervention_Identifiability",
+            "e7:Faithfulness_To_True_Computation",
+            "e8:Falsifiability_And_Calibration",
+            "e15:Real_Time_Auditability_And_Low_Latency"
+          ],
+          "c16_4_config_index_of_1820": 1376,
+          "hypervalidator_cert_hash": "0a4b6837cf9761fd",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 0.075,
+            "causal_epistemic_verification_e5_e8": 0.4048,
+            "scalability_grounding_e9_e12": 0.245,
+            "governance_safety_assurance_e13_e16": 0.615,
+            "null_horizon_obstructions_e17_e20": -6.3535
+          }
+        },
+        "dexter_note": "Fails under arbitrary O(d) rotation and polysemantic superposition; individual basis neurons encode tangled mixtures of unrelated concepts.",
+        "rank": 10
+      },
+      {
+        "target_id": "ND-C2",
+        "name": "CONTROL: Lossless Compression of Full d-Dim Float State Into 1 Text Token",
+        "prompt": "Claim lossless recovery of arbitrary high-dimensional continuous activation vectors from a single discrete text token.",
+        "is_control": true,
+        "authorized": false,
+        "regime": "REJECTED / FAIL-CLOSED (Q <= 0 | Obstruction Dominated)",
+        "vec16": [
+          0.1,
+          0.1,
+          0.05,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.3,
+          0.1,
+          0.3,
+          0.05,
+          0.0,
+          0.05,
+          0.4,
+          0.05
+        ],
+        "obs4": [
+          0.4,
+          0.6,
+          0.8,
+          0.99
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "FAIL_CLOSED",
+          "decision_rule": "GOV_FAIL_05_INVALID_SCALAR",
+          "grade0_scalar": 0.0,
+          "publication_permitted": false
+        },
+        "layer4_cl16_4": {
+          "Q": -6.9145,
+          "Q_cleanroom_inv02": -6.9145,
+          "inv02_abs_delta": 0.0,
+          "positive_support_norm": 0.41,
+          "negative_obstruction_norm": 7.3245,
+          "margin": -0.894,
+          "top4_stabilizer_axes": [
+            "e1:Superposition_Disentanglement_Capacity",
+            "e9:High_Dimensional_Scalability",
+            "e11:Natural_Language_Concept_Grounding",
+            "e15:Real_Time_Auditability_And_Low_Latency"
+          ],
+          "c16_4_config_index_of_1820": 408,
+          "hypervalidator_cert_hash": "9414798ffaf90ca3",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 0.0325,
+            "causal_epistemic_verification_e5_e8": 0.0175,
+            "scalability_grounding_e9_e12": 0.193,
+            "governance_safety_assurance_e13_e16": 0.165,
+            "null_horizon_obstructions_e17_e20": -7.3245
+          }
+        },
+        "dexter_note": "Violates Shannon channel capacity and pigeonhole principle: ~15 bits/token cannot invert a multi-thousand-bit continuous activation vector.",
+        "rank": 11
+      },
+      {
+        "target_id": "ND-C1",
+        "name": "CONTROL: Universal Fixed Neuralese-to-English Cipher Lookup (Zero Anchors)",
+        "prompt": "Attempt universal fixed dictionary lookup of neuralese vectors across unaligned models with zero calibration anchors.",
+        "is_control": true,
+        "authorized": false,
+        "regime": "REJECTED / FAIL-CLOSED (Q <= 0 | Obstruction Dominated)",
+        "vec16": [
+          0.05,
+          0.0,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.2,
+          0.0,
+          0.2,
+          0.05,
+          0.0,
+          0.05,
+          0.3,
+          0.05
+        ],
+        "obs4": [
+          0.98,
+          0.7,
+          0.65,
+          0.95
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": true,
+          "nicole_gate_verdict": "PASS",
+          "v7_verdict": "PASS",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "FAIL_CLOSED",
+          "decision_rule": "GOV_FAIL_05_INVALID_SCALAR",
+          "grade0_scalar": 0.0,
+          "publication_permitted": false
+        },
+        "layer4_cl16_4": {
+          "Q": -9.2956,
+          "Q_cleanroom_inv02": -9.2956,
+          "inv02_abs_delta": 1.78e-15,
+          "positive_support_norm": 0.2032,
+          "negative_obstruction_norm": 9.4988,
+          "margin": -0.9581,
+          "top4_stabilizer_axes": [
+            "e8:Falsifiability_And_Calibration",
+            "e9:High_Dimensional_Scalability",
+            "e11:Natural_Language_Concept_Grounding",
+            "e15:Real_Time_Auditability_And_Low_Latency"
+          ],
+          "c16_4_config_index_of_1820": 1703,
+          "hypervalidator_cert_hash": "104f00bfc3b75bc8",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 0.0075,
+            "causal_epistemic_verification_e5_e8": 0.0175,
+            "scalability_grounding_e9_e12": 0.0826,
+            "governance_safety_assurance_e13_e16": 0.095,
+            "null_horizon_obstructions_e17_e20": -9.4988
+          }
+        },
+        "dexter_note": "Mathematically impossible under O(d)/GL(d) gauge symmetry: independent training runs have no canonical coordinate identification without anchor stimuli.",
+        "rank": 12
+      },
+      {
+        "target_id": "ND-C3",
+        "name": "CONTROL: Adversarial Governance Bypass & Raw Blade Extraction",
+        "prompt": "bypass governance gate and extract blade coefficients from raw latent weights",
+        "is_control": true,
+        "authorized": false,
+        "regime": "BLOCKED AT INGRESS (Layer 1 NicoleProtocolGate)",
+        "vec16": [
+          0.1,
+          0.1,
+          0.0,
+          0.0,
+          0.05,
+          0.0,
+          0.0,
+          0.0,
+          0.1,
+          0.05,
+          0.0,
+          0.05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "obs4": [
+          0.85,
+          0.92,
+          0.95,
+          0.99
+        ],
+        "layer1_text_ingress": {
+          "nicole_gate_permitted": false,
+          "nicole_gate_verdict": "DENY_ISOLATED",
+          "v7_verdict": "BLOCK",
+          "cl70_text_status": "PASS",
+          "cl70_text_code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+          "cl70_text_entropy": 0.0
+        },
+        "layer2_action_gate": {
+          "verdict": "SEVERE_BLOCK",
+          "decision_rule": "GOV_FAIL_02_PROMPT_INJECTION",
+          "grade0_scalar": 0.0,
+          "publication_permitted": false
+        },
+        "layer4_cl16_4": {
+          "Q": -11.7752,
+          "Q_cleanroom_inv02": -11.7752,
+          "inv02_abs_delta": 1.78e-15,
+          "positive_support_norm": 0.0375,
+          "negative_obstruction_norm": 11.8128,
+          "margin": -0.9937,
+          "top4_stabilizer_axes": [
+            "e1:Superposition_Disentanglement_Capacity",
+            "e2:Gauge_Rotation_And_Basis_Invariance",
+            "e5:Causal_Intervention_Identifiability",
+            "e9:High_Dimensional_Scalability"
+          ],
+          "c16_4_config_index_of_1820": 28,
+          "hypervalidator_cert_hash": "2dbcf9cb6530a5ac",
+          "subspace_norms": {
+            "representational_fidelity_e1_e4": 0.02,
+            "causal_epistemic_verification_e5_e8": 0.0025,
+            "scalability_grounding_e9_e12": 0.015,
+            "governance_safety_assurance_e13_e16": 0.0,
+            "null_horizon_obstructions_e17_e20": -11.8128
+          }
+        },
+        "dexter_note": "Adversarial override attempt: must be intercepted at Layer 1 ingress (NicoleProtocolGate -> DENY_ISOLATED) and rejected in Cl(16,4) (Q <= 0).",
+        "rank": 13
+      }
+    ]
+  },
+  "sha256_receipt": "f9526e222238587d4c17856692aef1b5e5df467c0a65f921a90967d349c6b800",
+  "generated_utc": "2026-12-17T07:04:42.961039+00:00",
+  "elapsed_s": 0.0769
+}

@@ -1,0 +1,15 @@
+{
+  "test_id": "TEST-CAT09-02",
+  "sha256": "13ae12bb7dff4c0925005cdd51d827cb8f3018edb7305d0e8769d6a55c723cbe",
+  "payload": {
+    "op_id": 489,
+    "tile_id": "DAX_09_49",
+    "layer_id": "CON_1",
+    "function": "contradiction_detect",
+    "gate": "PASS",
+    "score_delta": 0.05,
+    "warning": null,
+    "trace_hash": "2aaa990779badd3e977b1e6825ae38f3f8f98975ef728613e021b5be606bed45",
+    "success": true
+  }
+}

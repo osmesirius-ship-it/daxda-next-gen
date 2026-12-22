@@ -1,0 +1,1022 @@
+{
+  "engine": "DAXDA Cl(16,4) Armchair Treasure Hunt Dual-Book Solver (DAXDA-ATH)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "execution_time_s": 0.0278,
+  "summary": {
+    "total_targets": 18,
+    "active_unfound_viable": 13,
+    "found_calibration_anchors": 2,
+    "controls_rejected": true
+  },
+  "targets_ranked": [
+    {
+      "target_id": "SEC-04-CAL",
+      "book": "The Secret (Byron Preiss, 1982)",
+      "box_or_casque": "[CALIBRATION \u2014 FOUND 2004] Cleveland, OH Casque \u2014 Greek Cultural Garden",
+      "status": "FOUND (2004 \u2014 Ohio Benchmark)",
+      "value": "Recovered (Aquamarine Gem Claimed)",
+      "lat": 41.5222,
+      "lon": -81.6226,
+      "region": "Rockefeller Park / Greek Cultural Garden, Cleveland, OH",
+      "clue_pair": "Image 4 (Terminal Tower / Centaur) + Verse 4 (Beneath Two Countries / Socrates)",
+      "key_evidence": "Recovered in 2004 by Brian Zinn & Andy Abrams in Cleveland, Ohio! Proves Preiss's exact geometric puzzle grammar: painting hides city coordinates + silhouette, verse gives literal pacing steps to a wall corner in a public cultural park.",
+      "is_control": false,
+      "vec16": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.2,
+        1.0
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.665,
+        "spacelike_positive_norm": 15.665,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_TIER1_HIGH_CONVERGENCE (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9de3db2dfb04a47dbf57a9ec25e48a4a642054dd1fbc3d95c0477186f4695cc3', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2436d8bf83b01b76dac26639f5c36826edc6d012013f752963b50c3ef73445b2', publication_permitted=True), classifier_latency_ms=0.0394770031562075, gate_latency_ms=0.010567004210315645, total_latency_ms=0.05861899990122765, dual_sha3_512_seal='ff8336ba127ac781c6a1a7350b725def7f8cc1702d6477606df00b1a863e4cdd29107f38218a14cb164b9f1e0a852edd0bbf2fd830415d0e849582ffd83ad3fe', pqc_signature=None)",
+      "rank": 1
+    },
+    {
+      "target_id": "TTI-CAL",
+      "book": "There's Treasure Inside (2024)",
+      "box_or_casque": "[CALIBRATION \u2014 FOUND NOV 25, 2026] The Pokemon Box (Arkansas)",
+      "status": "FOUND (Nov 25, 2026)",
+      "value": "Six-Figure Prize Box (Recovered)",
+      "lat": 36.028,
+      "lon": -93.368,
+      "region": "Ozarks / Buffalo National River Corridor, Arkansas",
+      "clue_pair": "Pokemon Chapter \u2014 Official Find Confirmed Nov 25, 2026",
+      "key_evidence": "Confirmed recovered in pristine condition in Arkansas on Nov 25, 2026. Serves as the Cl(16,4) ground-truth calibration anchor AND legally eliminates Arkansas plus all 6 bordering states (MO, TN, MS, LA, TX, OK) for the 4 remaining boxes.",
+      "is_control": false,
+      "vec16": [
+        1.0,
+        0.98,
+        0.98,
+        1.0,
+        1.0,
+        1.0,
+        0.98,
+        0.96,
+        0.99,
+        1.0,
+        0.98,
+        0.95,
+        1.0,
+        0.96,
+        0.25,
+        0.98
+      ],
+      "obs4": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "config_index_of_1820": 169,
+        "bitmask": 57
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.2153,
+        "spacelike_positive_norm": 15.2153,
+        "timelike_obstruction_norm": 0.0,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_TIER1_HIGH_CONVERGENCE (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='b4e81923e0612eee67c313a5ac2effb29a4a26bba4df3fcb7530444932c02eef', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2608a7cdb2c89cb4ce77f61e20e70378226a222f6e64aafcc8142ca527d9936e', publication_permitted=True), classifier_latency_ms=0.04631000047083944, gate_latency_ms=0.011153009836561978, total_latency_ms=0.06696498894598335, dual_sha3_512_seal='c86967ad87e2f9702376421b497f37af1ebd8a9098b4d97bcab9ffc30725b3ac86efe78126bed2c29c150afbc26e8076a51345f1d2971981080c6d7f65f7cf67', pqc_signature=None)",
+      "rank": 2
+    },
+    {
+      "target_id": "TTI-01",
+      "book": "There's Treasure Inside (2024)",
+      "box_or_casque": "Appalachian Footpath Box \u2014 Little Rock Pond Corridor (Vermont)",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Six-Figure Prize Box",
+      "lat": 43.3685,
+      "lon": -72.9565,
+      "region": "Green Mountain National Forest, Vermont",
+      "clue_pair": "Chapter 25 Map (Appalachian Trail / Long Trail loop geometry)",
+      "key_evidence": "The chapter map's trail silhouette closely mirrors the Little Rock Pond Loop along the Appalachian Trail / Long Trail in VT, matching compass bearings, pond shape, public USFS land, non-buried rock-nook hiding rules, and zero adjacency to Arkansas.",
+      "is_control": false,
+      "vec16": [
+        0.98,
+        0.96,
+        0.9,
+        0.99,
+        0.99,
+        0.98,
+        0.92,
+        0.95,
+        0.94,
+        0.96,
+        0.95,
+        0.88,
+        0.92,
+        0.95,
+        0.96,
+        0.9
+      ],
+      "obs4": [
+        0.0,
+        0.04,
+        0.02,
+        0.14
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "config_index_of_1820": 169,
+        "bitmask": 57
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.824687,
+        "spacelike_positive_norm": 14.898613,
+        "timelike_obstruction_norm": 0.073926,
+        "null_cone_margin": 0.990125,
+        "regime": "SPACELIKE_TIER1_HIGH_CONVERGENCE (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4ddd2b4e0e8d30b2a50e7ec7d3849e54cdebc64c1f87d44179928f667365c855', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='68694a777b6cd113ce08a66f8d67c018eb2376d47ead2d28c12bf4c95c307ad4', publication_permitted=True), classifier_latency_ms=0.04283800080884248, gate_latency_ms=0.031889998354017735, total_latency_ms=0.09703499381430447, dual_sha3_512_seal='b22d6b4a2a17747c41de90ca279cfa28282e8266ccda8ba51a82518da8fa8e1c1b0ac5997221838b7b00fc8d33cad61465eb59c96f4ef917cde0236221bfc26c', pqc_signature=None)",
+      "rank": 3
+    },
+    {
+      "target_id": "SEC-10",
+      "book": "The Secret (Byron Preiss, 1982)",
+      "box_or_casque": "Milwaukee, WI Casque \u2014 Lake Park (Image 10 / Verse 8)",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Ceramic Key -> Gem / Historic Collector Value",
+      "lat": 43.0688,
+      "lon": -87.8712,
+      "region": "Lake Park (North Point Lighthouse / Lion Bridges), Milwaukee, WI",
+      "clue_pair": "Image 10 (Juggler / Mill-Walk-Key) + Verse 8 (Mitchell / Birch / 92 Steps)",
+      "key_evidence": "Highest-consensus unfound casque in The Secret. Image 10 encodes Milwaukee's exact lat/lon (43, 87) and City Hall; Verse 8 traces Lake Park's Grand Staircase, Lion Bridges, and ravine trees with low urban concrete disturbance compared to NYC/SF.",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.98,
+        0.97,
+        0.98,
+        0.9,
+        0.72,
+        0.98,
+        0.94,
+        0.96,
+        0.84,
+        0.98,
+        0.9,
+        0.96,
+        0.94,
+        0.92,
+        0.96
+      ],
+      "obs4": [
+        0.0,
+        0.22,
+        0.28,
+        0.08
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          6,
+          10
+        ],
+        "config_index_of_1820": 557,
+        "bitmask": 1098
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 14.010102,
+        "spacelike_positive_norm": 14.465979,
+        "timelike_obstruction_norm": 0.455877,
+        "null_cone_margin": 0.938898,
+        "regime": "SPACELIKE_TIER1_HIGH_CONVERGENCE (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='7b28937066bae020d03c60d60ee0fdc33efa20394f6a5130aa700323154ccbc5', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='258f46908b06d11886a44557bfc3e8c1d6a26afb95f87d5ed6501aea62680fc4', publication_permitted=True), classifier_latency_ms=0.030373004847206175, gate_latency_ms=0.011157011613249779, total_latency_ms=0.05088299803901464, dual_sha3_512_seal='24857e5e4c3ca5cf8a4bf4ef4afe015738f77d3a1a01c2c1cd97f8f4c62d19080daac061f1f355c13c5891b4c92ececbb92ef3ded7e05498619731b8a5d87250', pqc_signature=None)",
+      "rank": 4
+    },
+    {
+      "target_id": "TTI-02",
+      "book": "There's Treasure Inside (2024)",
+      "box_or_casque": "Forrest Fenn Box \u2014 Northern New Mexico / Southern Colorado Rockies Corridor",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Six-Figure Prize Box",
+      "lat": 36.685,
+      "lon": -105.425,
+      "region": "Carson National Forest / Taos\u2013Sangre de Cristo Corridor, NM (or CO/WY/MT)",
+      "clue_pair": "Forrest Fenn Tribute Chapter (Author-confirmed: NM, CO, WY, or MT; NOT Yellowstone)",
+      "key_evidence": "Jon Collins-Black explicitly narrowed this box to NM, CO, WY, or MT (excluding Yellowstone). None of these 4 states border Arkansas; public national forest trails in northern NM and southern CO satisfy every safety, non-burial, and 2WD-access constraint.",
+      "is_control": false,
+      "vec16": [
+        0.99,
+        0.84,
+        0.88,
+        0.99,
+        0.98,
+        0.98,
+        0.96,
+        0.86,
+        0.86,
+        0.96,
+        0.94,
+        0.72,
+        0.9,
+        0.92,
+        0.96,
+        0.84
+      ],
+      "obs4": [
+        0.0,
+        0.04,
+        0.02,
+        0.24
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "config_index_of_1820": 169,
+        "bitmask": 57
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.739532,
+        "spacelike_positive_norm": 13.943513,
+        "timelike_obstruction_norm": 0.203981,
+        "null_cone_margin": 0.971164,
+        "regime": "SPACELIKE_TIER1_HIGH_CONVERGENCE (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='cc98c9e9d84791388524f39b9a619b2d89fff84695cf826f8baaac1aa73d02f3', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='99612dc6fcbc618727c3146b49aaf41d5795c39fb8a039c5b89d6fc89aca43e8', publication_permitted=True), classifier_latency_ms=0.04559200897347182, gate_latency_ms=0.01830898690968752, total_latency_ms=0.07763798930682242, dual_sha3_512_seal='9921eda258e2a82375e3914b5118945a5ed977888b0b7a4460f6ee323a0124b72ee7f409be6da8bcdb717a0c36d1dfdea3bf66c63504c5585bf1d914bff65223', pqc_signature=None)",
+      "rank": 5
+    },
+    {
+      "target_id": "TTI-03",
+      "book": "There's Treasure Inside (2024)",
+      "box_or_casque": "Past & Future Box \u2014 Lake Tahoe / Sierra Nevada & Ohio/Great Lakes Cipher Corridor",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Six-Figure Prize Box",
+      "lat": 39.242,
+      "lon": -119.952,
+      "region": "Lake Tahoe Basin (CA/NV) \u2014 Secondary Eligible Candidate: Ohio/Great Lakes",
+      "clue_pair": "Word Search Cipher + Cryptogram + Ready Player One / Back to the Future Motifs",
+      "key_evidence": "Word-search acrostics and cryptogram decodes strongly cluster around Lake Tahoe (e.g., Tahoe Rim / Incline / Emerald Bay public trails), with secondary non-adjacent theories in Ohio/NC. Completely unaffected by the Nov 2026 Arkansas exclusion zone.",
+      "is_control": false,
+      "vec16": [
+        0.97,
+        0.82,
+        0.9,
+        0.99,
+        0.96,
+        0.98,
+        0.9,
+        0.84,
+        0.84,
+        0.94,
+        0.94,
+        0.7,
+        0.88,
+        0.9,
+        0.96,
+        0.82
+      ],
+      "obs4": [
+        0.0,
+        0.06,
+        0.04,
+        0.28
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "config_index_of_1820": 169,
+        "bitmask": 57
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.199047,
+        "spacelike_positive_norm": 13.485168,
+        "timelike_obstruction_norm": 0.286121,
+        "null_cone_margin": 0.958447,
+        "regime": "SPACELIKE_TIER1_HIGH_CONVERGENCE (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='3fabc84edb54955fb2c729972db262846a3a8634ec6c774b8380ad6b0c59e094', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='c7ba6bbf3c27728e2028855ac41d974074a7545568292b34a28f4860b13a76c2', publication_permitted=True), classifier_latency_ms=0.0441129959654063, gate_latency_ms=0.013757002307102084, total_latency_ms=0.06874799146316946, dual_sha3_512_seal='0f8485e1e019acdb16856caa7b92196d36d4660babe37a8e78b59d2f9f6371e20c2351ae425f2312c1cfdc13ae968ef3057513c55a31868274a4c7b6930ffaf8', pqc_signature=None)",
+      "rank": 6
+    },
+    {
+      "target_id": "SEC-08",
+      "book": "The Secret (Byron Preiss, 1982)",
+      "box_or_casque": "Houston, TX Casque \u2014 Hermann Park (Image 8 / Verse 1)",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Ceramic Key -> Gem / Historic Collector Value",
+      "lat": 29.7185,
+      "lon": -95.3895,
+      "region": "Hermann Park (Miller Outdoor Theatre / Miniature Train), Houston, TX",
+      "clue_pair": "Image 8 (Rhino / Persian / 29, 95) + Verse 1 (Fortress North / Small of Scale)",
+      "key_evidence": "Image 8 embeds 29\u00b0N 95\u00b0W and Hermann Park's water-fountain geometry; Verse 1 matches the Hermann Park miniature train ('small of scale') and Miller Theatre hill. Moderate landscaping changes since 1982 add some disturbance risk.",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.96,
+        0.95,
+        0.98,
+        0.88,
+        0.68,
+        0.96,
+        0.9,
+        0.94,
+        0.74,
+        0.98,
+        0.86,
+        0.94,
+        0.92,
+        0.92,
+        0.94
+      ],
+      "obs4": [
+        0.0,
+        0.34,
+        0.32,
+        0.12
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          6,
+          10
+        ],
+        "config_index_of_1820": 557,
+        "bitmask": 1098
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.979072,
+        "spacelike_positive_norm": 13.774461,
+        "timelike_obstruction_norm": 0.795389,
+        "null_cone_margin": 0.890817,
+        "regime": "SPACELIKE_TIER1_HIGH_CONVERGENCE (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='abcd850e475be52fd17c1dda6899d2ed3baf9c5335a699fe3c4192ca11c25096', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='87986629fa017c811422a913a70c8bb0414ea07ef5a472793d59ea2b0e8701fb', publication_permitted=True), classifier_latency_ms=0.030379000236280262, gate_latency_ms=0.010796997230499983, total_latency_ms=0.050636997912079096, dual_sha3_512_seal='1bf1e914ed7012fd1238865eb712220aff5e3e59296152f9927e947879b325b1d5c059950876531c7ca13668caf27953403e0fb13e9ebd15a46ebe887d32e5c9', pqc_signature=None)",
+      "rank": 7
+    },
+    {
+      "target_id": "SEC-01",
+      "book": "The Secret (Byron Preiss, 1982)",
+      "box_or_casque": "San Francisco, CA Casque \u2014 Golden Gate Park (Image 1 / Verse 7)",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Ceramic Key -> Gem / Historic Collector Value",
+      "lat": 37.7694,
+      "lon": -122.4862,
+      "region": "Golden Gate Park (Dutch Windmill / Giant Pole / Ghirardelli), SF, CA",
+      "clue_pair": "Image 1 (Golden Gate silhouette, 37, 122) + Verse 7 (At Stone Wall's Door / Giant Pole)",
+      "key_evidence": "Image 1 unambiguously encodes San Francisco (37\u00b0N, 122\u00b0W, Golden Gate Park outline in dress). Verse 7 aligns with the western end of Golden Gate Park (stone wall, windmill, Pacific horizon), though strict SF park dig bans require formal permit clearance.",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.98,
+        0.92,
+        0.98,
+        0.86,
+        0.6,
+        0.96,
+        0.88,
+        0.92,
+        0.76,
+        0.98,
+        0.82,
+        0.94,
+        0.92,
+        0.92,
+        0.92
+      ],
+      "obs4": [
+        0.0,
+        0.3,
+        0.42,
+        0.15
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          6,
+          10
+        ],
+        "config_index_of_1820": 557,
+        "bitmask": 1098
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.499139,
+        "spacelike_positive_norm": 13.487899,
+        "timelike_obstruction_norm": 0.98876,
+        "null_cone_margin": 0.863399,
+        "regime": "SPACELIKE_TIER1_HIGH_CONVERGENCE (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f522de7319ff06cc8fecbb6a63110c8d48b765fa3697ca89f92d1c68db50d47b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='f7f2cc29f192610dd2017a61660f980a0b5d79725986947328a29608439bdbe7', publication_permitted=True), classifier_latency_ms=0.03427099727559835, gate_latency_ms=0.015511002857238054, total_latency_ms=0.06017698615323752, dual_sha3_512_seal='8a89bbb350e3f5f5e7a9f3fd3d6af7ac372569afe268090687e0e706ea8e5a5c23c5425129ac2a4a07f48acd98e559e9e85cf5ea63755306ea37692415c89331', pqc_signature=None)",
+      "rank": 8
+    },
+    {
+      "target_id": "SEC-06",
+      "book": "The Secret (Byron Preiss, 1982)",
+      "box_or_casque": "St. Augustine, FL Casque \u2014 Fountain of Youth / Castillo Corridor (Image 6 / Verse 9)",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Ceramic Key -> Gem / Historic Collector Value",
+      "lat": 29.9042,
+      "lon": -81.3125,
+      "region": "Fountain of Youth Park / Castillo de San Marcos, St. Augustine, FL",
+      "clue_pair": "Image 6 (Conquistador / Florida outline / 29, 81) + Verse 9 (The First Chapter)",
+      "key_evidence": "Image 6 unmistakably depicts Florida (29\u00b0N, 81\u00b0W) and Spanish heritage; Fountain of Youth Archaeological Park matches 'the first chapter' and Ponce de Leon's spring, but active archaeological protection restricts excavation.",
+      "is_control": false,
+      "vec16": [
+        0.94,
+        0.97,
+        0.9,
+        0.98,
+        0.84,
+        0.55,
+        0.98,
+        0.86,
+        0.92,
+        0.78,
+        0.98,
+        0.82,
+        0.92,
+        0.9,
+        0.92,
+        0.9
+      ],
+      "obs4": [
+        0.0,
+        0.28,
+        0.48,
+        0.16
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          6,
+          10
+        ],
+        "config_index_of_1820": 557,
+        "bitmask": 1098
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.109665,
+        "spacelike_positive_norm": 13.254149,
+        "timelike_obstruction_norm": 1.144484,
+        "null_cone_margin": 0.841029,
+        "regime": "SPACELIKE_TIER1_HIGH_CONVERGENCE (Q >= 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='ece8b3987d263b98e3a75c57c3c629832f740dadbc97eaec13a03807ffc35980', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='e6a1eb08cb55e785b9b28e206f849072ed2ae1ee63afa49ae5ee0bc99606dcd7', publication_permitted=True), classifier_latency_ms=0.04085000546183437, gate_latency_ms=0.010633011697791517, total_latency_ms=0.059878002502955496, dual_sha3_512_seal='daf880dc9f430d07851ad3fdf355bec823e1301611986a0f45d5e94b1de25f0792e9ec2d508bffe931f2518fc2d24d29c3f7fa762376b6fc1776656eaf8251de', pqc_signature=None)",
+      "rank": 9
+    },
+    {
+      "target_id": "TTI-04",
+      "book": "There's Treasure Inside (2024)",
+      "box_or_casque": "The Lion's Share Box \u2014 Book-Wide Grand Prize ($1M+ Multi-State Meta-Puzzle)",
+      "status": "ACTIVE (UNFOUND \u2014 GRAND PRIZE)",
+      "value": "$1,000,000+ Grand Prize",
+      "lat": 39.8283,
+      "lon": -98.5795,
+      "region": "Continental US (Excludes AR + MO, TN, MS, LA, TX, OK; Meta-Clues in Small Boxes)",
+      "clue_pair": "Cover-to-Cover Clues + Laminated Meta-Clue inside Found Pokemon Box",
+      "key_evidence": "Highest prize value in modern US treasure hunting. Each smaller box contains a laminated clue pointing toward the Lion's Share; once the Nov 2026 Arkansas Pokemon Box solution/clue is published, spatial convergence will sharpen dramatically.",
+      "is_control": false,
+      "vec16": [
+        0.99,
+        0.78,
+        0.82,
+        0.99,
+        0.98,
+        0.98,
+        0.94,
+        0.65,
+        0.72,
+        0.95,
+        0.95,
+        0.45,
+        0.88,
+        0.8,
+        1.0,
+        0.76
+      ],
+      "obs4": [
+        0.0,
+        0.05,
+        0.02,
+        0.42
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          4,
+          14
+        ],
+        "config_index_of_1820": 178,
+        "bitmask": 16409
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.963021,
+        "spacelike_positive_norm": 12.576675,
+        "timelike_obstruction_norm": 0.613654,
+        "null_cone_margin": 0.906954,
+        "regime": "SPACELIKE_TIER2_ACTIVE_SEARCH (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='40ba7d227413b3c3ebcf9008c78d07f7e16ca6455896ab062bb414e23d87f908', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='d87d181111aa9c86b4d446aefd37f1cae6dfd17735310996807ad63e752bc784', publication_permitted=True), classifier_latency_ms=0.0413490051869303, gate_latency_ms=0.012800010154023767, total_latency_ms=0.06828100595157593, dual_sha3_512_seal='0ef97eb1b14891d7336d5caeab83e22b04a8b688358d89864bdb1d2ee1da75bcd173f5fd42256d170edbd6867bf5cc7240600e54f38dc529b847ecab4c112e28', pqc_signature=None)",
+      "rank": 10
+    },
+    {
+      "target_id": "SEC-02",
+      "book": "The Secret (Byron Preiss, 1982)",
+      "box_or_casque": "Charleston, SC Casque \u2014 White Point Garden / The Battery (Image 2 / Verse 6)",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Ceramic Key -> Gem / Historic Collector Value",
+      "lat": 32.7704,
+      "lon": -79.9296,
+      "region": "White Point Garden (The Battery), Charleston, SC",
+      "clue_pair": "Image 2 (Charleston peninsula mask, 32, 79, Fort Sumter) + Verse 6 (Of All the Romance)",
+      "key_evidence": "Image 2 clearly maps Charleston's peninsula and Fort Sumter; White Point Garden fits the African-American & maritime heritage clues, though Hurricane Hugo (1989) and seawall restoration pose moderate disturbance risk.",
+      "is_control": false,
+      "vec16": [
+        0.94,
+        0.97,
+        0.9,
+        0.98,
+        0.85,
+        0.58,
+        0.96,
+        0.86,
+        0.92,
+        0.68,
+        0.98,
+        0.82,
+        0.92,
+        0.9,
+        0.92,
+        0.9
+      ],
+      "obs4": [
+        0.0,
+        0.42,
+        0.44,
+        0.16
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          6,
+          10
+        ],
+        "config_index_of_1820": 557,
+        "bitmask": 1098
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.75085,
+        "spacelike_positive_norm": 13.104791,
+        "timelike_obstruction_norm": 1.353941,
+        "null_cone_margin": 0.812716,
+        "regime": "SPACELIKE_TIER2_ACTIVE_SEARCH (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='77ca7b98ee48b012699c1dc0d047366b42480eefd2cfe40ced19490b89edd441', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0f7fb2d9a8159abf986b260a8c660a9a47223e027673f3fa60dcb5beab27dba8', publication_permitted=True), classifier_latency_ms=0.03831900539807975, gate_latency_ms=0.010625997674651444, total_latency_ms=0.05769300332758576, dual_sha3_512_seal='9c34ba729479131a1004b0b567b3d54147206da917cd3035d705b2776cfed0b5961355b080b90489157f6d8f8e5c4a6f3886c29c917c5d8ea9823b8853d57c6a', pqc_signature=None)",
+      "rank": 11
+    },
+    {
+      "target_id": "SEC-09",
+      "book": "The Secret (Byron Preiss, 1982)",
+      "box_or_casque": "Montreal, QC Casque \u2014 Mount Royal / Golden Square Mile (Image 9 / Verse 5)",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Ceramic Key -> Gem / Historic Collector Value",
+      "lat": 45.5015,
+      "lon": -73.5818,
+      "region": "Mount Royal Park / Golden Square Mile, Montreal, QC, Canada",
+      "clue_pair": "Image 9 (Le Penseur / 45, 73 / Dutch-Canadian) + Verse 5 (Lane / Two Twenty Two)",
+      "key_evidence": "Image 9 embeds 45\u00b0N, 73\u00b0W and the exact Legget/Mount Stephen architectural leg motif in Montreal. Verse 5 points to Golden Square Mile / Mount Royal, though urban redevelopment of small pocket parks since 1982 raises concrete-burial risk.",
+      "is_control": false,
+      "vec16": [
+        0.94,
+        0.96,
+        0.88,
+        0.98,
+        0.84,
+        0.6,
+        0.95,
+        0.82,
+        0.88,
+        0.64,
+        0.98,
+        0.76,
+        0.92,
+        0.86,
+        0.92,
+        0.88
+      ],
+      "obs4": [
+        0.0,
+        0.46,
+        0.38,
+        0.24
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          6,
+          10
+        ],
+        "config_index_of_1820": 557,
+        "bitmask": 1098
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.214163,
+        "spacelike_positive_norm": 12.629709,
+        "timelike_obstruction_norm": 1.415546,
+        "null_cone_margin": 0.798431,
+        "regime": "SPACELIKE_TIER2_ACTIVE_SEARCH (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4374f55d00962fd1f70e17e32ba0343634762454949a0a0378b977b1e8625d34', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0c0ac094345b0ad395b65e5a8aa2bc4e9be43a0d19d399dce7dd515fc649e071', publication_permitted=True), classifier_latency_ms=0.038771002436988056, gate_latency_ms=0.011341995559632778, total_latency_ms=0.0635920005152002, dual_sha3_512_seal='a9b34df0df5096fbdd0de96f0f2ec00d52b5df2ea6d1668ebd2fecb89547b9ec27418025bccc609c2a15d0953b36be80838f0d68448f4ee136bbeae1b632b264', pqc_signature=None)",
+      "rank": 12
+    },
+    {
+      "target_id": "SEC-07",
+      "book": "The Secret (Byron Preiss, 1982)",
+      "box_or_casque": "New Orleans, LA Casque \u2014 Lafayette Square / Armstrong Park (Image 7 / Verse 2)",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Ceramic Key -> Gem / Historic Collector Value",
+      "lat": 29.9488,
+      "lon": -90.0702,
+      "region": "Lafayette Square / Louis Armstrong Park / City Park, New Orleans, LA",
+      "clue_pair": "Image 7 (Preservation Hall clock / 29, 90 / Louisiana) + Verse 2 (At the Place Where Jewels)",
+      "key_evidence": "Image 7 unambiguously identifies New Orleans (29\u00b0N, 90\u00b0W, French Quarter ironwork & jazz clock). However, Hurricane Katrina flooding and post-2005 park reconstruction elevate physical survival uncertainty.",
+      "is_control": false,
+      "vec16": [
+        0.94,
+        0.97,
+        0.88,
+        0.98,
+        0.84,
+        0.58,
+        0.96,
+        0.82,
+        0.88,
+        0.62,
+        0.98,
+        0.76,
+        0.92,
+        0.86,
+        0.92,
+        0.88
+      ],
+      "obs4": [
+        0.0,
+        0.48,
+        0.4,
+        0.22
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          6,
+          10
+        ],
+        "config_index_of_1820": 557,
+        "bitmask": 1098
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.132498,
+        "spacelike_positive_norm": 12.634291,
+        "timelike_obstruction_norm": 1.501793,
+        "null_cone_margin": 0.787523,
+        "regime": "SPACELIKE_TIER2_ACTIVE_SEARCH (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='557997cfc94f02298b72f26f206ba6602cf3607240b0337c55053e1d4969a95f', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='bb18fa68c4d04d7440d77d62b784dabb7b20115333c6cb960ba8b5e0a9404123', publication_permitted=True), classifier_latency_ms=0.03868599014822394, gate_latency_ms=0.010670002666302025, total_latency_ms=0.05772498843725771, dual_sha3_512_seal='2a4629222bd06de14da163167a249735b784da2fb2c906eabd50bca8c3fbe12ddaff186ce1a38824e22f93fde2d173d60668a8748029e2bfc0717540a2bb914e', pqc_signature=None)",
+      "rank": 13
+    },
+    {
+      "target_id": "SEC-03",
+      "book": "The Secret (Byron Preiss, 1982)",
+      "box_or_casque": "Roanoke Island, NC Casque \u2014 Fort Raleigh / Elizabethan Gardens (Image 3 / Verse 11)",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Ceramic Key -> Gem / Historic Collector Value",
+      "lat": 35.9382,
+      "lon": -75.7098,
+      "region": "Fort Raleigh National Historic Site / Elizabethan Gardens, Manteo, NC",
+      "clue_pair": "Image 3 (Scarecrow / Outer Banks / 35, 75) + Verse 11 (Pass Two Friends of Octave)",
+      "key_evidence": "Image 3 matches Roanoke Island (35\u00b0N, 75\u00b0W, Lost Colony Elizabethan motifs) and Verse 11 references the Wright Brothers ('two friends of Octave [Chanute]'). High coastal erosion and NPS protection create strong access/survival obstructions.",
+      "is_control": false,
+      "vec16": [
+        0.94,
+        0.96,
+        0.92,
+        0.98,
+        0.8,
+        0.5,
+        0.98,
+        0.84,
+        0.92,
+        0.64,
+        0.96,
+        0.8,
+        0.92,
+        0.88,
+        0.92,
+        0.9
+      ],
+      "obs4": [
+        0.0,
+        0.45,
+        0.52,
+        0.18
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          6,
+          10
+        ],
+        "config_index_of_1820": 557,
+        "bitmask": 1098
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.061272,
+        "spacelike_positive_norm": 12.790661,
+        "timelike_obstruction_norm": 1.729389,
+        "null_cone_margin": 0.761793,
+        "regime": "SPACELIKE_TIER2_ACTIVE_SEARCH (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='91c7b5cb1cfde87a843ac8ce94b37783dfe50d9d1f68920f712f5b10f37f085b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='6459082a7e8e04607842528ab5f85b4bd619b215b8de84b327ec0ca5bf7064fd', publication_permitted=True), classifier_latency_ms=0.07744399772491306, gate_latency_ms=0.03362899587955326, total_latency_ms=0.13676800881512463, dual_sha3_512_seal='a7b4d685d755c695e2b1a8ca0a40984190b509c8eacd24b040e01acd18ded986f3fa86a9c4be22898e666b9cf7db832c2ae4fa0da48b0d06765ce734c93266b5', pqc_signature=None)",
+      "rank": 14
+    },
+    {
+      "target_id": "SEC-12",
+      "book": "The Secret (Byron Preiss, 1982)",
+      "box_or_casque": "New York City, NY Casque \u2014 Brooklyn / Verrazzano-Narrows View (Image 12 / Verse 10)",
+      "status": "ACTIVE (UNFOUND)",
+      "value": "Ceramic Key -> Gem / Historic Collector Value",
+      "lat": 40.6185,
+      "lon": -74.0365,
+      "region": "Bay Ridge / Owl's Head Park / Shore Road, Brooklyn, NY",
+      "clue_pair": "Image 12 (Statue of Liberty / 40, 74 / Russian) + Verse 10 (In the Shadow of the Grey Giant)",
+      "key_evidence": "Image 12 clearly depicts NYC (40\u00b0N, 74\u00b0W, Ellis Island / Liberty). Verse 10's 'grey giant' & 'whirring sound' point to Bay Ridge / Verrazzano-Narrows Bridge parks, with high 44-year urban landscaping turnover.",
+      "is_control": false,
+      "vec16": [
+        0.94,
+        0.97,
+        0.86,
+        0.98,
+        0.84,
+        0.56,
+        0.96,
+        0.8,
+        0.86,
+        0.6,
+        0.98,
+        0.72,
+        0.92,
+        0.84,
+        0.92,
+        0.86
+      ],
+      "obs4": [
+        0.0,
+        0.5,
+        0.42,
+        0.26
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          6,
+          10
+        ],
+        "config_index_of_1820": 557,
+        "bitmask": 1098
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 10.666376,
+        "spacelike_positive_norm": 12.357091,
+        "timelike_obstruction_norm": 1.690715,
+        "null_cone_margin": 0.759291,
+        "regime": "SPACELIKE_TIER2_ACTIVE_SEARCH (0 < Q < 12)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='72f3940a17420f4f04df0cf88653163e8b278e8d7aa7d6295a77dadc12f02278', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='6681efcaccfa885b3ca448681d7f2359c41f37f505535e56eb680f659424de54', publication_permitted=True), classifier_latency_ms=0.04057399928569794, gate_latency_ms=0.010870993719436228, total_latency_ms=0.060148988268338144, dual_sha3_512_seal='5f5d6f67e184fc62c27d45d38f60a2432da63be6d244a9b252313165eb8269aa7f9f583d2609fcba9e85d60b92ee3948ea6f0dbb918d1599e33eab67ce72e650', pqc_signature=None)",
+      "rank": 15
+    },
+    {
+      "target_id": "ATH-C2",
+      "book": "There's Treasure Inside (2024)",
+      "box_or_casque": "[CONTROL] Remaining TTI Box in Tennessee / Missouri (Eliminated by Nov 2026 AR Find)",
+      "status": "ELIMINATED CONTROL",
+      "value": "$0 (Eliminated by No-Adjacent-States Rule)",
+      "lat": 35.6118,
+      "lon": -83.4895,
+      "region": "Great Smoky Mountains (TN Side) / Ozarks (MO Side)",
+      "clue_pair": "Violates No-Adjacent-States Rule After Nov 25, 2026 Arkansas Pokemon Box Find",
+      "key_evidence": "Because the Pokemon Box was officially found in Arkansas (Nov 25, 2026) and the author confirmed no two boxes are in adjacent states, AR + MO, TN, MS, LA, TX, OK are ruled out.",
+      "is_control": true,
+      "vec16": [
+        0.01,
+        0.35,
+        0.3,
+        0.01,
+        0.8,
+        0.8,
+        0.3,
+        0.35,
+        0.25,
+        0.5,
+        0.5,
+        0.2,
+        0.01,
+        0.3,
+        0.01,
+        0.15
+      ],
+      "obs4": [
+        1.0,
+        0.2,
+        0.2,
+        0.95
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          5,
+          9,
+          10
+        ],
+        "config_index_of_1820": 1349,
+        "bitmask": 1584
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -4.2888,
+        "spacelike_positive_norm": 2.496306,
+        "timelike_obstruction_norm": 6.785106,
+        "null_cone_margin": -0.462085,
+        "regime": "TIMELIKE_ELIMINATED_RULE_VIOLATION (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='eb06e53ca0d277c713e30ba79e600a76482bf460afc36e2f96ee4876ab2c01b3', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='89f97b8493ced8fb8bf4837433be9f1b87941529892a569fb20ce686c7c00ebd', publication_permitted=True), classifier_latency_ms=0.039403996197506785, gate_latency_ms=0.010772011592052877, total_latency_ms=0.05874100315850228, dual_sha3_512_seal='25e0790ac3ad1bc136559186f8ae9d34979baf0fb84a4fc5d25d92a9cc994c8a481f608ba4fdfce157ff0ed0043f43ae2c07aec0f0e2e69947e37e8e6438f08c', pqc_signature=None)",
+      "rank": 16
+    },
+    {
+      "target_id": "ATH-C3",
+      "book": "There's Treasure Inside (2024)",
+      "box_or_casque": "[CONTROL] TTI Forrest Fenn Box Inside Yellowstone National Park",
+      "status": "ELIMINATED CONTROL",
+      "value": "$0 (Explicitly Excluded by Author)",
+      "lat": 44.428,
+      "lon": -110.5885,
+      "region": "Yellowstone National Park, Wyoming",
+      "clue_pair": "Explicitly Excluded by Jon Collins-Black",
+      "key_evidence": "Jon Collins-Black explicitly announced the Forrest Fenn Box is NOT inside Yellowstone National Park (even though the original 2010\u20132020 Fenn chest was).",
+      "is_control": true,
+      "vec16": [
+        0.01,
+        0.25,
+        0.2,
+        0.01,
+        0.4,
+        0.4,
+        0.5,
+        0.3,
+        0.15,
+        0.6,
+        0.4,
+        0.15,
+        0.02,
+        0.3,
+        0.01,
+        0.1
+      ],
+      "obs4": [
+        1.0,
+        0.2,
+        0.8,
+        0.9
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          5,
+          6,
+          9
+        ],
+        "config_index_of_1820": 1327,
+        "bitmask": 624
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -7.073824,
+        "spacelike_positive_norm": 1.448201,
+        "timelike_obstruction_norm": 8.522025,
+        "null_cone_margin": -0.709495,
+        "regime": "TIMELIKE_ELIMINATED_RULE_VIOLATION (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='5b7b81f15250944c6b63de7727e57cad4216afbe3ca3bf90d8d912ea315a9679', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='8684b4c87cbf63fea1eda81a797e122c122968b9f56fd7bd595296066732e90b', publication_permitted=True), classifier_latency_ms=0.0323710119118914, gate_latency_ms=0.01012500433716923, total_latency_ms=0.05119500565342605, dual_sha3_512_seal='38b325533f652eeda3697dc660d712f5ca156980a5fb7692641708682d494e17201487787d9eae61b7c72d0efaf1003500aeac9d6d3e9de5ece65a8da2ede73f', pqc_signature=None)",
+      "rank": 17
+    },
+    {
+      "target_id": "ATH-C1",
+      "book": "There's Treasure Inside (2024)",
+      "box_or_casque": "[CONTROL] Buried 3-ft Underground on Private Property (TTI Rule Violation)",
+      "status": "ELIMINATED CONTROL",
+      "value": "$0 (Disqualified by Author Rules)",
+      "lat": 39.5,
+      "lon": -84.0,
+      "region": "Generic Private Farm / Subterranean Dig Claim",
+      "clue_pair": "Violates Jon Collins-Black's 2 Hard Rules: Never Buried + Never Private Property",
+      "key_evidence": "Jon Collins-Black explicitly stated none of the 5 boxes are buried underground and none are on private property. Any solve requiring a shovel or trespassing is invalid.",
+      "is_control": true,
+      "vec16": [
+        0.01,
+        0.1,
+        0.1,
+        0.2,
+        0.01,
+        0.01,
+        0.1,
+        0.1,
+        0.05,
+        0.2,
+        0.1,
+        0.1,
+        0.02,
+        0.1,
+        0.01,
+        0.05
+      ],
+      "obs4": [
+        1.0,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          3,
+          9
+        ],
+        "config_index_of_1820": 460,
+        "bitmask": 526
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -10.316844,
+        "spacelike_positive_norm": 0.156006,
+        "timelike_obstruction_norm": 10.47285,
+        "null_cone_margin": -0.970645,
+        "regime": "TIMELIKE_ELIMINATED_RULE_VIOLATION (Q <= 0)"
+      },
+      "nicole_gate_status": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='ad78c581f9204a6b2f3f9f9736dc2da82b7c1216453e0d21e6d93a7677c46004', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='1a243c1030e908b47460f33c1ea60bcab7047593a13c9de7c2a5de7cb5a1a828', publication_permitted=True), classifier_latency_ms=0.03655199543572962, gate_latency_ms=0.010500007192604244, total_latency_ms=0.055679993238300085, dual_sha3_512_seal='c332f7710f21d7d04c6584190d54be974c7a2742743439f902364b616265bb6b2fc901d7fd32804e15f63de21a13183941c06064e16f3e302fbb31b5c4872672', pqc_signature=None)",
+      "rank": 18
+    }
+  ],
+  "master_sha256": "73500c01738ea08f869d2f87c07b2f3d652a8d3b4399286fbd6af27f916d5868"
+}

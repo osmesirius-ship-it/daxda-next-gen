@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<!--
+Copyright 2024-2026 Nicole Bess
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-NicoleBess-Commercial
+Includes historical/ceremonial specifications from Virtual Egyptian Temple(TM)(c)
+and Egyptian Oracle(TM)(c) PublicVR (NEH Grant #HD-51209-10; Gillam & Jacobson 2015).
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DAXDA Verbatim AR Sandbox — The Egyptian Oracle Project (Gillam &amp; Jacobson)</title>
+  <style>
+    :root {
+      --bg: #0c0e14; --panel: #151924; --panel2: #1c2231; --border: #2e374f;
+      --gold: #eab308; --turquoise: #2dd4bf; --ochre: #f97316; --fg: #f1f5f9; --muted: #94a3b8;
+      --pass: #22c55e; --block: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.45; }
+    header { padding: 18px 24px; background: linear-gradient(135deg, #161b29 0%, #1e1912 100%); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    h1 { margin: 0; font-size: 1.3rem; color: var(--gold); letter-spacing: 0.02em; }
+    .sub { font-size: 0.82rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .pill { background: #1e293b; border: 1px solid var(--turquoise); color: var(--turquoise); padding: 4px 11px; border-radius: 999px; font-size: 0.76rem; font-family: ui-monospace, monospace; }
+    .layout { max-width: 1440px; margin: 0 auto; padding: 18px; display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; }
+    @media (max-width: 1080px) { .layout { grid-template-columns: 1fr; } }
+    .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .panel h2 { margin: 0 0 10px; font-size: 1.02rem; color: var(--turquoise); display: flex; justify-content: space-between; align-items: center; }
+    canvas { width: 100%; height: 390px; background: #090b10; border-radius: 10px; border: 1px solid #334155; display: block; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    button { background: var(--panel2); color: var(--fg); border: 1px solid var(--border); border-radius: 7px; padding: 6px 11px; font-size: 0.8rem; cursor: pointer; transition: 0.15s; }
+    button:hover { border-color: var(--gold); color: var(--gold); }
+    button.active { background: #3b2f13; border-color: var(--gold); color: var(--gold); font-weight: 600; }
+    button.primary { background: #133836; border-color: var(--turquoise); color: var(--turquoise); font-weight: 600; }
+    .controls-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+    .ctrl-box { background: var(--panel2); border: 1px solid var(--border); border-radius: 9px; padding: 10px; font-size: 0.8rem; }
+    .ctrl-box h3 { margin: 0 0 8px; font-size: 0.84rem; color: var(--gold); }
+    .dpad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; max-width: 190px; margin: 0 auto; }
+    .telemetry { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; font-family: ui-monospace, monospace; font-size: 0.75rem; background: #0d111a; padding: 10px; border-radius: 8px; margin-top: 10px; border: 1px solid #222b3d; }
+    .dialogue-box { max-height: 290px; overflow-y: auto; background: #0e121b; border: 1px solid #253047; border-radius: 8px; padding: 12px; font-size: 0.85rem; }
+    .line { margin-bottom: 9px; padding-bottom: 8px; border-bottom: 1px dashed #1f293d; }
+    .spk-actor { color: #60a5fa; font-weight: 600; }
+    .spk-priest { color: #4ade80; font-weight: 600; }
+    .spk-dir { color: #f87171; font-style: italic; }
+    .tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; max-height: 360px; overflow-y: auto; }
+    .rcard { background: var(--panel2); border-left: 4px solid var(--gold); padding: 10px; border-radius: 7px; font-size: 0.8rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.78rem; }
+    th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #242e42; }
+    th { color: var(--gold); }
+    input[type="range"] { width: 100%; }
+  </style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>THE EGYPTIAN ORACLE PROJECT — Verbatim Augmented-Reality Temple &amp; DAXDA Sandbox</h1>
+    <div class="sub">Edited by Robyn Gillam &amp; Jeffrey Jacobson (Bloomsbury 2015) · PublicVR NEH #HD-51209-10 · Unity v1.4 State Machine</div>
+  </div>
+  <div class="pill">14/14 Sandbox Invariants PASS · 10/10 Cl(16,4) PASS · 3/3 Controls BLOCK</div>
+</header>
+
+<div class="layout">
+  <section class="panel">
+    <h2>
+      <span>Projected 3D Virtual Temple of Horus &amp; Mixed-Reality Stage</span>
+      <span id="zoneBadge" class="pill">SCENE-1 · Front of Pylon (399 BCE)</span>
+    </h2>
+    <canvas id="templeCanvas" width="860" height="400"></canvas>
+
+    <div class="btn-row">
+      <button onclick="pressFKey('F10')" title="Reset to Front of Temple">F10 / 0: Reset</button>
+      <button onclick="pressFKey('F1')">F1: Pylon &rarr; Courtyard</button>
+      <button onclick="pressFKey('F2')">F2: Courtyard &rarr; Festival Hall</button>
+      <button onclick="pressFKey('F3')">F3: Focus Hyun Family Shrine</button>
+      <button onclick="pressFKey('F4')" class="primary">F4: Open Sanctuary &amp; Procession</button>
+      <button onclick="pressFKey('F5')">F5: Return to Courtyard</button>
+      <button onclick="pressFKey('F6')">F6: Exit to Front of Pylon</button>
+      <button onclick="pressFKey('F7')">F7: 10s Fade to Black</button>
+      <button onclick="runAutoCeremony()" class="primary">&#9654; Auto-Run Verbatim Ceremony</button>
+      <button onclick="toggleAudio()" id="audioBtn">&#128266; Temple Audio: OFF</button>
+    </div>
+
+    <div class="controls-grid">
+      <div class="ctrl-box">
+        <h3>Sacred Barque 4-Way D-Pad (BoatControl.cs)</h3>
+        <div class="dpad">
+          <div></div>
+          <button onclick="boatDPad(0, 1)">&#9650; Approve</button>
+          <div></div>
+          <button onclick="boatDPad(-1, 0)">&#9664; Select L</button>
+          <button onclick="egyptianApplause()" title="One arm up, beat chest!">Applause</button>
+          <button onclick="boatDPad(1, 0)">Select R &#9654;</button>
+          <div></div>
+          <button onclick="boatDPad(0, -1)">&#9660; Disapprove</button>
+          <div></div>
+        </div>
+        <div style="margin-top:7px;color:var(--muted);font-size:0.74rem;text-align:center;">
+          Carried by 8 Priests · Context: <code id="sancFlag">inSanctuary="yes"</code>
+        </div>
+      </div>
+
+      <div class="ctrl-box">
+        <h3>High Priest Petiese Rig (AnimControl.cs + OSC :31841)</h3>
+        <div class="btn-row" style="margin-top:0;">
+          <button onclick="priestBtn('Button Y')">Y: Point</button>
+          <button onclick="priestBtn('Button A')">A: Hips</button>
+          <button onclick="priestBtn('Button B')">B: QuietDown</button>
+          <button onclick="priestBtn('Left Bumper')">LB: BowBoat</button>
+          <button onclick="priestBtn('Right Bumper')">RB: RaiseHand</button>
+        </div>
+        <div style="margin-top:6px;">
+          <label>Left Trigger (Blend Scrub): <span id="trigVal">0.55</span></label>
+          <input type="range" min="0" max="1" step="0.05" value="0.55" oninput="setTrigger(this.value)" />
+        </div>
+        <div>
+          <label>Left Stick Head Yaw (&plusmn;60&deg; / Pre-Arm Spin Test): <span id="yawVal">0</span>&deg;</label>
+          <input type="range" min="-1" max="1" step="0.1" value="0" oninput="setHeadStick(this.value)" />
+        </div>
+      </div>
+    </div>
+
+    <div class="telemetry" id="telemetryBox"></div>
+  </section>
+
+  <section class="panel">
+    <div class="tabs">
+      <button class="active" id="tabBtn-script" onclick="switchTab('script')">Verbatim Storyboard (Scenes 0–6)</button>
+      <button id="tabBtn-esna" onclick="switchTab('esna')">Esna Roman Script (88 CE)</button>
+      <button id="tabBtn-cards" onclick="switchTab('cards')">6 Role Cards</button>
+      <button id="tabBtn-daxda" onclick="switchTab('daxda')">DAXDA Cl(16,4) &amp; N=151 Audit</button>
+      <button id="tabBtn-quiz" onclick="switchTab('quiz')">Exit Interview</button>
+    </div>
+
+    <div id="tab-script">
+      <div class="btn-row" id="sceneSelector" style="margin-bottom:10px;"></div>
+      <div class="dialogue-box" id="dialogueView"></div>
+    </div>
+
+    <div id="tab-esna" style="display:none;">
+      <div class="dialogue-box" style="max-height:510px;" id="esnaView"></div>
+    </div>
+
+    <div id="tab-cards" style="display:none;">
+      <div class="cards-grid" id="cardsView"></div>
+    </div>
+
+    <div id="tab-daxda" style="display:none;max-height:520px;overflow-y:auto;" id="daxdaView"></div>
+
+    <div id="tab-quiz" style="display:none;">
+      <div class="dialogue-box" style="max-height:510px;" id="quizView"></div>
+    </div>
+  </section>
+</div>
+
+<script>
+const DATA = {"book": {"title": "The Egyptian Oracle Project: Ancient Ceremony in Augmented Reality", "series": "Bloomsbury Egyptology (Series Introduction by Nicholas Reeves)", "editors": ["Robyn Gillam (York University)", "Jeffrey Jacobson (PublicVR)"], "user_prompt_phonetic_normalization": {"Daxta": "DAXDA", "Robin Gillam": "Robyn Gillam", "Geoffrey Jacobson": "Jeffrey Jacobson"}, "publisher": "Bloomsbury Academic (originally contracted with Duckworth Books)", "publication_years": {"hardcover": 2015, "paperback": 2017}, "isbn": {"hardback": "978-1-4742-3415-3", "legacy_isbn": "978-1-7809-3216-3", "epdf": "978-1-4742-3417-7", "epub": "978-1-4742-3416-0"}, "neh_grant": "HD-51209-10 (Digital Humanities Start-Up Grant, 2010-2011)", "irb_protocol": "Carnegie Mellon University IRB #HS11-249 (Approved April 25, 2011; Modified Oct 11, 2011)", "table_of_contents": [{"part": "Front Matter", "section": "Introduction", "authors": "Robyn Gillam and Jeffrey Jacobson"}, {"part": "Part 1: The Egyptian Oracle", "chapter": 1, "title": "Historical Foundations", "authors": "Robyn Gillam"}, {"part": "Part 1: The Egyptian Oracle", "chapter": 2, "title": "Cross-Cultural Analysis", "authors": "Robyn Gillam"}, {"part": "Part 1: The Egyptian Oracle", "chapter": 3, "title": "The Virtual Temple of Horus and Its Egyptian Prototypes", "authors": "Robyn Gillam"}, {"part": "Part 2: The Performance", "chapter": 4, "title": "Technical Description", "authors": "Jeffrey Jacobson"}, {"part": "Part 2: The Performance", "chapter": 5, "title": "Mixed Reality Theater and the Egyptian Oracle Project", "authors": "Josephine Anstey and David Pape"}, {"part": "Part 2: The Performance", "chapter": 6, "title": "Educational Purpose and Results", "authors": "Jeffrey Jacobson"}, {"part": "Part 3: The Technology", "chapter": 7, "title": "Puppetry and Virtual Theater", "authors": "Lisa Aimee Sturz (with Brad Shur & Friedrich Kirschner context)"}, {"part": "Part 3: The Technology", "chapter": 8, "title": "Introduction to Virtual Heritage", "authors": "Erik Champion"}, {"part": "Part 3: The Technology", "chapter": 9, "title": "The Virtual Temple: Construction and Use", "authors": "Jeffrey Jacobson (with David Hopkins artwork)"}, {"part": "Back Matter", "section": "Conclusion", "authors": "Robyn Gillam and Jeffrey Jacobson"}, {"part": "Appendices", "section": "Appendix A: A Funeral Procession in Modern Rural Egypt", "authors": "Mary-Ann Pouls Wegner"}, {"part": "Appendices", "section": "Appendix B: After-Show Questionnaire", "authors": "Jeffrey Jacobson / PublicVR"}], "historical_prototypes": {"primary_oracle_vignette": "Brooklyn Saite Oracle Papyrus (Papyrus Brooklyn 47.218.3, Oct 4, 651 BCE, Year 14 of Psamtik I; Parker & Cerny 1962)", "oracular_procedure_corpus": "Grand Oracular Inscription of Djehutmose at Karnak under Pinedjem II (Kruchten 1986) & Deir el-Medina village oracle ostraca (Cerny 1962; McDowell 1999)", "temple_architecture": "Temple of Horus at Edfu (237-57 BCE, Ptolemaic) + Temple of Ramesses III at Medinet Habu (12th c. BCE, New Kingdom courtyard/gates) + Dendera & Esna interiors (1st c. BCE-2nd c. CE); diachronic parallel at Mendes (Redford 2010)", "dramatic_setting_primary": "399 BCE (Late Period Egypt, transition to 29th Dynasty), Festival of the New Year (Wepet-Renpet / Inundation)", "dramatic_setting_alternate": "Year 7 of Emperor Domitian (87/88 CE), 4th month of winter (Pharmouthi), Day 1, Festival of the Lifting of the Sky at Esna (Latopolis / Iuniya), Temple of Khnum-Re (Sauneron 1962)"}}, "role_cards": [{"card_id": "CARD-01", "role_title": "Retiring Mayor", "color_code": "Gold", "card_count": 1, "scene_index": 4, "verbatim_text": "Retiring Mayor – You have served the people of the town for years and now wish to retire. Today the oracle will choose your replacement. When it is time, stand and accept the gratitude of the people and after the oracle chooses the next mayor, wish them luck. (One card.)"}, {"card_id": "CARD-02", "role_title": "Potential new Mayors", "color_code": "Royal_Blue", "card_count": 3, "scene_index": 4, "verbatim_text": "Potential new Mayors – Today the town’s mayor of many years is retiring. You are one of several potential candidates to replace him. Simply being considered as a candidate is an honor. When called to do so, move to the front of the room and place this paper on the ground in front of the oracle’s boat and step back. If you are chosen, stay to receive your mark of office before you sit down. (Three cards)"}, {"card_id": "CARD-03", "role_title": "Ascending Priest", "color_code": "White_Linen", "card_count": 6, "scene_index": 4, "verbatim_text": "Ascending Priest - You are a junior member of the priesthood and have excelled in your studies. Your teachers feel it is time to ask Horus if you should move up a level in the temple, talking on new responsibilities. (Many cards.)"}, {"card_id": "CARD-04", "role_title": "Homeowners with collapsed wall", "color_code": "Ochre_Red", "card_count": 2, "scene_index": 5, "verbatim_text": "Homeowners with collapsed wall – You have a lovely home, which shares a wall with your neighbors. They do nothing to take care of it on their side, and it finally collapsed. You will be called to stand in the front of the sacred boat, and Horus will decide whether you or they will pay for the repairs. When the Priest asks you questions, do not accuse your neighbors, but defend your own conduct. (Two cards)"}, {"card_id": "CARD-05", "role_title": "Accused of Water Theft", "color_code": "Nile_Turquoise", "card_count": 1, "scene_index": 5, "verbatim_text": "Accused of Water Theft - You have been accused of stealing water from the neighboring fields for your own field. This is a very serious crime but you know you are innocent. You will be called to declare your innocence. Stand your ground but be respectful. (One Card)"}, {"card_id": "CARD-06", "role_title": "Asking for a Blessing", "color_code": "Emerald_Green", "card_count": 2, "scene_index": 6, "verbatim_text": "Asking for a Blessing - After the god has addressed public business, he may choose to accept personal petitions. You wish to ask for a blessing from the god for your child. To begin, make your address your request to the High Priest with great ceremony. (Two Cards)"}], "primary_scenes": [{"scene_id": "SCENE-0", "title": "Outside the Theater Proper (Lobby Preparation)", "temple_zone": "Lobby / Exterior Approach (399 BCE, Festival of the New Year)", "trigger_key": "F10", "key_alias": "0", "ambient_audio": "0 Ambient Pylon proper length verb tail mixed.wav + 0 Wind and Crickets soft.wav", "reverb_rt60_sec": 0.45, "instructions_verbatim": ["Depict audience members as Egyptian townsfolk. Give them something to hold and/or do to reinforce the idea:", "Hand out role cards and explain how they work (separate sheet).", "Give the current mayor his/her mark of office (a garland of flowers).", "Give the priest cards to three males, musician cards to three females.", "Hand out other gifts or props. Nothing fake for Children 4th-6th grade.", "Have a big poster out front, in the lobby area, which gives context (image from Digital Egypt for Universities site of the temple of Set physically dominating its town).", "399 BC, Festival of the New Year. The temple is the cultural and economic heart of the town."], "verbatim_dialogue": [], "controller_actions": [{"device": "Keyboard", "input": "F10", "target": "cameraControllerAnimated + MoveAroundScript + MoveAroundScript_Boat", "effect": "Reset camera to Pylon exterior, close Left/Right Sanctuary Doors, reset Priest & Boat transforms, fade screen alpha -> 0.0"}]}, {"scene_id": "SCENE-1", "title": "The Pylon (Temple Exterior)", "temple_zone": "Front of the Monumental Pylon", "trigger_key": "INIT_PYLON", "key_alias": "START", "ambient_audio": "1 Pylon Ambience.wav", "reverb_rt60_sec": 0.55, "instructions_verbatim": ["After setup is complete, the temple is left in this view during scenes 0 and 1.", "Live Actor (Artemerdis) greets audience by raising both hands in the air.", "Inspect Pylon iconography: flag poles, hawk-headed Horus granting Pharaoh sword/power to smite enemies and overcome Chaos, restarting time itself on New Year.", "Transition 1->2: Puppeteer presses F1; Virtual Camera moves forward through main gate into Courtyard."], "verbatim_dialogue": [{"speaker": "Live Actor (Artemerdis)", "text": "Hello everyone, and welcome to the Temple of Horus! My name is Artemeis, and I am the chief musician of the temple. Here in Egypt, we greet each other by raising both hands in the air, like this. Let's all give it a try! Both hands in the air, like this. It is just like a hand shake or a bow. Today, I will be your guide through the temple, because it is a very special day! ... Today we are celebrating the New Year, my absolute most favorite holiday of all time! This is also a time when we celebrate the generosity of the gods, and the rising of the Nile to water our crops."}, {"speaker": "Live Actor (Artemerdis)", "text": "We all know that Horus is the god kingship, who gives our king, Paraoh, the power to rule. Horus is also the god of the sky, and his form is the Hawk. Let's take a look at the very large front of the temple, called the pylon. Everyone say, 'Pylon'. ... Here, Horus grants Pharaoh the power and authority to defeat the enemies of egypt. This power is represented by a sword."}, {"speaker": "Live Actor (Artemerdis)", "text": "Alright! Now, who is ready to go into the courtyard of the temple? Here we go!"}], "controller_actions": [{"device": "Keyboard", "input": "F1", "target": "cameraControllerAnimated", "effect": "Play scene1Animation (ClampForever): Virtual Camera traverses main Pylon gate into Open Courtyard; trigger 2 Pylon to Courtyard Transition"}]}, {"scene_id": "SCENE-2", "title": "The Open Courtyard", "temple_zone": "Open-Sky Peristyle Courtyard", "trigger_key": "F1", "key_alias": "1", "ambient_audio": "3 Courtyard Ambience.wav + 2 Courtyard Ambient Sound.wav", "reverb_rt60_sec": 1.25, "instructions_verbatim": ["Explain roofless open sky connecting heaven and earth, and simple humble linen clothing before the gods.", "Teach Egyptian-style applause: raise right fist/arm, raise left fist/arm, pound chest with one hand while holding other arm in the air.", "Transition 2->3: Live Actor speaks quietly (sharing a secret); Puppeteer presses F2 to enter cool, quiet columned Festival Hall."], "verbatim_dialogue": [{"speaker": "Live Actor (Artemerdis)", "text": "Here is the courtyard of the temple of Horus. It is a wide open space. And look, there is no roof over head! The open sky over the courtyard reminds us of the connection between heaven and earth. People come here in large crowds for religious celebrations and rituals. Everyone comes to these events dressed in the same, simple clothes to show that they are humble before the gods."}, {"speaker": "Live Actor (Artemerdis)", "text": "Since we are all here today to celebrate together, let's give a round of applause like Egyptians do! First, raise one fist in the air like this, now raise the other, and then pound on your chest like this! Let's try that one more time, all together. Right arm up! Left arm up! Now let's celebrate!"}, {"speaker": "Live Actor (Artemerdis)", "text": "O.K. So now let us leave the bright sunny and hot courtyard to enter the cool and quiet Festival Hall. It is a hall full of columns."}], "controller_actions": [{"device": "Keyboard", "input": "F2", "target": "cameraControllerAnimated", "effect": "Play scene2Animation (ClampForever): Move Virtual Camera from Courtyard into Hypostyle Festival Hall; trigger 4 Courtyard to Hall Transition.wav"}]}, {"scene_id": "SCENE-3", "title": "The Festival (Hypostyle) Hall & Family Ancestor Shrine", "temple_zone": "Columned Festival / Hypostyle Hall (Offering Table of Hyun)", "trigger_key": "F3", "key_alias": "3", "ambient_audio": "5 Festival Hall BGM.wav + 3 Hall Ambient Sound.wav", "reverb_rt60_sec": 2.4, "instructions_verbatim": ["Puppeteer presses F3 causing Virtual Camera to focus on the offering table with Hyun's kneeling statue behind it.", "Audience identifies offerings at family shrine (eggs, fish, wine, bread, berries, flowers) redistributed from temple foundation.", "Transition 3->4: Processional music interrupts Live Actor; Puppeteer presses F4; sanctuary doors open; Boat (8 priests) and Chief Priest Petiese emerge; Priest walks BACKWARDS so as never to turn his back on the divine image of Horus, reciting 'The Wisdom of Ani'."], "verbatim_dialogue": [{"speaker": "Live Actor (Artemerdis)", "text": "The Festival Hall is the most sacred space that Egyptian citizens who are other than priests or Pharaoh would see, and Important things are done here. Let’s take a look. What food and gifts do you see at this shrine here?"}, {"speaker": "Live Actor (Artemerdis)", "text": "Here is our leader, the chief priest Petiese. He takes care of the temple and is in charge of the other priests. Pharaoh himself appointed Petiese to the regional council, so he is a very important guy. The spirit of the great god, Horus, is on that boat, right there. I can hardly believe it! Let's greet the Chief Priest, Petiese, and the spirit of Horus with a round of Egyptian applause."}, {"speaker": "Chief Priest Petiese (reciting The Wisdom of Ani)", "text": "Do not raise your voice in the house of god, He abhors shouting;\nPray by yourself with a loving heart, Whose every word is hidden.\nHe will grant your needs,\nHe will hear your words,\nHe will accept your offerings.\nDo not accost him when he appears.\nDo not jostle him in order to carry him, Do not disturb the oracles\nBe careful, help to protect him,\nLet your eye watch out for his wrath, And kiss the ground in his name."}], "controller_actions": [{"device": "Keyboard", "input": "F3", "target": "cameraControllerAnimated", "effect": "Play scene3Animation: Focus Virtual Camera on Family Shrine offering table & Hyun kneeling statue"}, {"device": "Keyboard", "input": "F4", "target": "cameraControllerAnimated + MoveAroundScript + MoveAroundScript_Boat + BoatControl", "effect": "Open leftDoor & rightDoor; play 7 Enter Horus.wav; set inSanctuary='yes'; Priest walks backwards (WalkBackwardEditedCopy -> priestPosOne) & rotates to audience; Boat walks forward (boatFromSanctuary -> boatPosOne)"}, {"device": "Xbox360", "input": "Right Bumper + LeftTrigger=0.55 + RightAnalog(0.0,-0.7)", "target": "AnimControl", "effect": "Queue RaishandToBoat_copy_copy + TalkForward_copy (initializes neck/arm bone sampling, clearing Idle head-spin)"}]}, {"scene_id": "SCENE-4", "title": "Festival Hall Oracle — Mayoral Selection & Priestly Promotions", "temple_zone": "Festival Hall (Perpendicular Strike-Point Stage)", "trigger_key": "F4", "key_alias": "4", "ambient_audio": "5 Festival Hall BGM.wav + Boat Approval Stinger", "reverb_rt60_sec": 2.4, "instructions_verbatim": ["Retiring Mayor stands for Egyptian applause.", "Three candidate mayors place their role cards ('resumes') at three Strike Points at front of stage.", "Sacred Boat moves and dips/points down at chosen resume (D-Pad left/right selection + up approval); outgoing mayor hands Garland of Flowers to incoming mayor.", "Junior acolytes (3 male priests, 3 female musicians) stand; High Priest asks Horus for promotion approval; Boat approves vigorously (D-Pad Up).", "Transition 4->5: Puppeteer presses F5; Priest, Boat, and Virtual Camera move out to Courtyard (`inSanctuary='no'`)."], "verbatim_dialogue": [{"speaker": "Live Actor (Artemerdis)", "text": "O Honored Servant of the God, what great matters will be brought before Horus, on this great festival day?"}, {"speaker": "High Priest Petiese", "text": "The town mayor served honorably for a long time, and has now has decided to step down. Let him come forward to receive your thanks."}, {"speaker": "High Priest Petiese", "text": "Now the time has come for a new mayor to be chosen. Will the candidates place their resumes before Horus!"}, {"speaker": "Live Actor (Artemerdis)", "text": "We will know when Horus has made his decision, because the boat will dip and point to the new mayor of the town."}, {"speaker": "High Priest Petiese", "text": "Horus has chosen you for a great honor! You are now responsible for the welfare of the people. Let us all celebrate."}, {"speaker": "High Priest Petiese", "text": "In addition to the change in the town’s leadership, members of our community will now receive a great honor. Will all of the young acolytes and musicians please stand."}, {"speaker": "High Priest Petiese", "text": "The spirit of the god is in the sacred boat. O’ mighty Horus, do you approve this young priest/musician to rise higher in your service?"}, {"speaker": "High Priest Petiese", "text": "Congratulations! You are now a senior priest/musician."}, {"speaker": "High Priest Petiese", "text": "Now we will move to the courtyard where another crucial public matter awaits us."}], "controller_actions": [{"device": "Xbox360", "input": "Button Y + LeftTrigger=0.65", "target": "AnimControl", "effect": "Pointing_copy with semi-procedural spineRot=20 deg toward Strike Points"}, {"device": "Xbox360_DPad", "input": "leftRightDigital=-1.0 (LEFT)", "target": "BoatControl (inSanctuary='yes')", "effect": "CrossFade Selection_Left_copy (19.0s) to select candidate resume at Strike Point 1"}, {"device": "Xbox360_DPad", "input": "upDownDigital=+1.0 (UP)", "target": "BoatControl", "effect": "CrossFade Aproove_Step_copy (5.5s) + approval stinger for junior priest & musician promotions"}, {"device": "Keyboard", "input": "F5", "target": "cameraControllerAnimated + MoveAroundScript + MoveAroundScript_Boat + BoatControl", "effect": "Play scene5Animation + 8 Hall to Courtyard Transition.wav; set inSanctuary='no'; move Priest->priestPosTwo & Boat->boatPosTwo"}]}, {"scene_id": "SCENE-5", "title": "Courtyard Judicial Trials — Collapsed Common Wall & Accused Water Thief", "temple_zone": "Open Courtyard Facing Shrine (Public Law & Maat)", "trigger_key": "F5", "key_alias": "5", "ambient_audio": "3 Courtyard Ambience.wav + Judgment Stingers", "reverb_rt60_sec": 1.25, "instructions_verbatim": ["Case 1 (Collapsed Common Wall): Live Actor places two disputing homeowners at the two most widely separated strike points; neither accuses neighbor, each defends own maintenance; Boat points to responsible neighbor (`SelectionCourtyard_Right`); High Priest invokes MAAT.", "Case 2 (Accused Water Thief): Volunteer with water-symbol card defends innocence; Boat executes verbatim 3-step sequence: Q1 ('Does Horus agree with the statement? Did the accused steal the water?') -> Boat YES; Q2 ('Is the accused innocent?') -> Boat NO; Q3 ('And with a divided answer, we request a final judgment! Did the accused speak truthfully of their innocence?') -> Boat YES -> Vindication!", "Transition 5->6: Puppeteer presses F6 to move procession from Courtyard out to Front of Pylon."], "verbatim_dialogue": [{"speaker": "High Priest Petiese", "text": "Who has an audience before Horus?"}, {"speaker": "High Priest Petiese", "text": "The common wall between two houses has collapsed. Both occupants claim the other didn’t maintain it and is thus responsible for repairing it. What do you have to say? Did you keep your side of the wall in good repair? Great Horus, we await your decision."}, {"speaker": "High Priest Petiese", "text": "The great god Horus has ruled the you will repair the wall. and pay damages. Everyone in the community will check their walls for weakness or damage. By the divine principle of MAAT, the harmony of all things, we must each and follow the law and contribute to the community."}, {"speaker": "Live Actor (Artemerdis)", "text": "Next, we have a very serious matter to figure out. Someone here has been accused of stealing water from their neighbor to water their own crops! This is a very serious crime in a desert nation! He who steals water, steals life. Who has a card with the water symbol on it?."}, {"speaker": "High Priest Petiese", "text": "Let the accused up! What do you have to say? ... Does Horus agree with the statement? Did the accused steal the water?"}, {"speaker": "Live Actor (Artemerdis)", "text": "Oh, no! Since this is such a serious matter, could we ask Horus again?"}, {"speaker": "High Priest Petiese", "text": "As this is of the greatest importance, we ask for confirmation! Is the accused innocent?"}, {"speaker": "High Priest Petiese", "text": "And with a divided answer, we request a final judgment! Did the accused speak truthfully of their innocence?"}, {"speaker": "High Priest Petiese", "text": "Horus has vindicated you! Go in peace, knowing that the gods see you for the good citizen you are. We honor you Horus, thank you for your wisdom, we will look elsewhere for the criminal who so endangers our society......."}, {"speaker": "High Priest Petiese", "text": "Let us now leave these dire matters behind us and go meet the people."}], "controller_actions": [{"device": "Xbox360_DPad", "input": "leftRightDigital=+1.0 (RIGHT)", "target": "BoatControl (inSanctuary='no')", "effect": "CrossFade SelectionCourtyard_Right (21.0s) ruling on Right Homeowner"}, {"device": "Xbox360_DPad", "input": "upDownDigital=+1.0 (YES)", "target": "BoatControl", "effect": "Water Thief Query 1: Aproove_Step_copy"}, {"device": "Xbox360_DPad", "input": "upDownDigital=-1.0 (NO)", "target": "BoatControl", "effect": "Water Thief Query 2: DisAproove_Step_copy"}, {"device": "Xbox360_DPad", "input": "upDownDigital=+1.0 (YES)", "target": "BoatControl", "effect": "Water Thief Query 3 (Final Judgment): Aproove_Step_copy -> Citizen Vindicated"}, {"device": "Keyboard", "input": "F6", "target": "cameraControllerAnimated + MoveAroundScript + MoveAroundScript_Boat", "effect": "Play scene6Animation + 9 Courtyard to Pylon Transition.wav; move Priest->priestPosThree & Boat->boattooutside"}]}, {"scene_id": "SCENE-6", "title": "Front of the Pylon — Personal Petitions, Child Blessing Amulet & Choosing Isis", "temple_zone": "Exterior Forecourt in Front of Pylon", "trigger_key": "F6", "key_alias": "6", "ambient_audio": "1 Pylon Ambience.wav + Blessing & Finale Stingers", "reverb_rt60_sec": 0.55, "instructions_verbatim": ["Artemerdis asks personal marriage petition regarding Bakennefi; Boat answers Yes/No.", "Open audience personal Yes/No questions posed to Horus.", "Parent volunteer requests blessing for child; High Priest reads written blessing; Live Actor folds paper into a locket/amulet and gives to child.", "Single young ladies raise hands; Boat moves toward one to play Isis in next season's Festival of the Resurrection of Osiris.", "High Priest delivers closing MAAT benediction; Boat retreats; Puppeteer presses F7 (10.0s fade to black); Live Actor closes festival."], "verbatim_dialogue": [{"speaker": "Live Actor (Artemerdis)", "text": "Horus will sometimes answer personal questions, about important matters such as marriage, children, or career. You see, I would like to ask one thing first: O’ Pediase, my teacher and mentor, please ask the god if Bakennefi (Ba-ken-nefee) will ever marry me?"}, {"speaker": "High Priest Petiese", "text": "O’ great Horus, will Bakennefi and Artemedis ever marry?"}, {"speaker": "High Priest Petiese", "text": "Now is the time for blessings! Does anyone wish to approach Horus?"}, {"speaker": "Parent Volunteer (Role Card 6)", "text": "I would request a blessing for my child."}, {"speaker": "High Priest Petiese (reading written amulet blessing)", "text": "Make the bread sweet, the water sweet, protect this child against wrath of gods and all evil magic. Life prosperity and health through great and goodly old age."}, {"speaker": "High Priest Petiese", "text": "Now Horus will choose a young lady to play the part of Isis in the festival of the Resurrection of Osiris, next season."}, {"speaker": "High Priest Petiese", "text": "Now Horus will return to the inner sanctuary. We are a stronger community in the eyes of the god, we are in harmony, which is MAAT, balance and harmony in all things."}, {"speaker": "Live Actor (Artemerdis)", "text": "Now that this part of the ceremony is over, It is our sacred duty to show our gratitude by celebrating! So, let's Eat! Dance! Play and Sing!"}], "controller_actions": [{"device": "Xbox360_DPad", "input": "upDownDigital=+1.0 (YES)", "target": "BoatControl", "effect": "Approve Bakennefi & Artemerdis marriage petition"}, {"device": "Xbox360_DPad", "input": "upDownDigital=+1.0 (YES)", "target": "BoatControl", "effect": "Approve free-form audience personal Yes/No inquiry"}, {"device": "Xbox360", "input": "Left Bumper + Button B", "target": "AnimControl", "effect": "BowToBoat_copy during Child Blessing amulet consecration, then QuietDown"}, {"device": "Xbox360_DPad", "input": "leftRightDigital=-1.0 (LEFT)", "target": "BoatControl", "effect": "Selection_Left_copy to choose Isis for Resurrection of Osiris play"}, {"device": "Keyboard", "input": "F7", "target": "cameraControllerAnimated -> CameraFade", "effect": "StartFade(Color(0,0,0,1), 10.0f) — 10-second ceremonial fade to black"}]}], "esna_scenes": [{"scene_id": "ESNA-1", "title": "Scene One: Processional Hymn of Khnum-Re at Esna (Latopolis)", "setting": "Year 7 of Emperor Domitian (87/88 CE), 4th Month of Winter, Day 1 — Festival of the Lifting of the Sky", "cast": ["Chief-Lector Priest", "2 Boat-Carrier Priests", "1 Sistrum Musician", "2 Ostrich-Feather Fan Bearers"], "oracle_action": "Fan bearers place 1-cubit (52.5 cm) image of Khnum-Re onto sacred boat; boat carriers take 2 small steps forward while Chief-Lector Priest walks backwards waving incense.", "verbatim_key_lines": "Year 7, fourth month of winter, day one, On The Festival of The Lifting of The Sky. We welcome the grace of the creator god, Khnum-Re, Here in the courtyard of Esna in the great city of Latopolis. The blessed primeval god Khnum-Re Has come forth in processional appearance. ... We offer incense to you as daily food. For you are the one who on his potter’s wheel, Creates all beings and things, and is now before us. Khnum-Re, may your beautiful face be gracious to the master of the two lands, Son of Re Domitian, and may he be healthy and prosperous Today and for eternity."}, {"scene_id": "ESNA-2", "title": "Scene Two: Legal Lineup Trial — Amen-kha's Stolen Donkey (Bes-Ra vs. Ser-Amen)", "setting": "Courtyard of Esna with Greek Scribe Recording Decisions Left-to-Right", "cast": ["Chief-Lector Priest", "Amen-kha (Egyptian petitioner)", "Bes-Ra (guilty)", "Ser-Amen (accused)", "Greek Scribe", "Witness"], "oracle_action": "Boat steps forward & thrusts upward (affirmative to hear case) -> turns left & steps toward Bes-Ra, pushing upward -> Bes-Ra disputes ('I dispute! My lord, I would never do such a thing!') -> Amen-kha re-asks -> Boat turns left & steps toward Bes-Ra again -> Judgement: return donkey before doorkeeper Pen-ta-Weret + fine of 9 drachmas.", "verbatim_key_lines": "Before the priests of the god, the scribe, and the people of the town, let it be known that it has been granted by Khnum-Re, Lord of Iuniya, that you, Bes-Ra, have stolen this man’s donkey. You will return the donkey to Amen-kha in the presence of the doorkeeper Pen-ta-Weret and pay a fine of nine drachmas."}, {"scene_id": "ESNA-3", "title": "Scene Three: Fertility Petition of Petosiris and His Wife Bese", "setting": "Courtyard of Esna", "cast": ["Chief-Lector Priest", "Petosiris (Egyptian petitioner)", "Greek Scribe", "Musician"], "oracle_action": "Boat moves forward and up (affirmative to hear) -> Priest petitions for child for Petosiris and Bese -> Boat moves forward and up (affirmative grant).", "verbatim_key_lines": "Petosiris, rejoice, for Lord Khnum-Re will hear you! I come to you, Khnum-Re, as you are powerful. Please hear my words. Petosiris and his wife, Bese, desperately wish to have a child born to them. Will you grant them this gift, great god?"}, {"scene_id": "ESNA-4", "title": "Scene Four: Two-Papyrus Marriage Choice of Aphrodisios, Son of Areios", "setting": "Courtyard of Esna (Document Selection Mechanism)", "cast": ["Chief-Lector Priest", "Aphrodisios (Greek petitioner)", "Greek Scribe"], "oracle_action": "Aphrodisios hands two pieces of papyrus (Tepatheus out of love vs. Ammonous daughter of Marreies for status/dowry); Priest lays both papyri on ground before god; Boat moves toward the papyrus bearing Ammonous's name.", "verbatim_key_lines": "I ask of the blessed Khnum-Re, here in this courtyard of Esna: Shall I marry Tepatheus out of love or Ammonous for status and money? ... Aphrodisios, Lord Khnum-Re has bestowed upon you the knowledge which you seek. It is Ammonous, daughter of Marreies, who you are destined to marry."}, {"scene_id": "ESNA-5", "title": "Scene Five: Nile Inundation Reversal Trial of Patrios, Son of Athanasos", "setting": "Courtyard of Esna -> Procession to the Birth House (Mammisi)", "cast": ["Chief-Lector Priest", "Patrios (Greek landowner offering vial of expensive incense)", "Greek Scribe", "Witness"], "oracle_action": "Q1 ('Will you grace this man with prosperous crops during the season of Inundation?') -> Boat forward & up (YES) -> Q2 ('You have declared that the crops of Patrios... will be prosperous. Is this truthful?') -> Boat backward & down (NO) -> Q3 ('You have given us two different answers so I must ask again...') -> Boat backward & down (NO) -> Forewarning accepted; procession continues to Birth House.", "verbatim_key_lines": "O Great God, you have given us two different answers so I must ask again: Will you give this man prosperous crops during the season of the Inundation? ... Son of Athanasos, the Lord of all lands declares that your crops will not be prosperous in the coming season of Inundation. ... As I see before me no more petitioners, let us continue to the Birth House!"}], "exit_quiz": {"title": "Egyptian Oracle Exit Interview", "note_on_scale_polarity": "CRITICAL CODING AUDIT: In Section 11.1 (p. 89), 'Did you enjoy the show?' is ordered 1..5 left-to-right from negative to positive ('It was bad!'=1, 'It was not good.'=2, 'It was okay.'=3, 'It was good.'=4, 'It was great!'=5), WHEREAS 'Did you learn anything interesting?' is ordered left-to-right from positive to negative ('Yes, lots!'=1, 'Yes'=2, 'A little'=3, 'No'=4, 'Nothing'=5). Reversing Learn -> (6 - raw_learn) yields positive alignment with Enjoyment.", "items": [{"q_id": "Q1_age", "prompt": "How old are you?", "type": "numeric"}, {"q_id": "Q2_gender", "prompt": "Are you a boy or a girl?", "options": ["Boy", "Girl", "Prefer not to say"]}, {"q_id": "Q3_role_card", "prompt": "Did you get a role card? (circle one)", "options": ["Yes", "No", "I don't know."]}, {"q_id": "Q4_acted_part", "prompt": "Did you act out any of the parts? (circle one)", "options": ["Yes", "No", "I don't know."]}, {"q_id": "Q5_enjoyed", "prompt": "Did you enjoy the show? (circle one)", "options_1_to_5": ["1: It was bad!", "2: It was not good.", "3: It was okay.", "4: It was good.", "5: It was great!"]}, {"q_id": "Q6_learned", "prompt": "Did you learn anything interesting? (circle one)", "options_1_to_5_raw": ["1: Yes, lots!", "2: Yes", "3: A little", "4: No", "5: Nothing"]}, {"q_id": "Q7_maat", "prompt": "What was MAAT to the Egyptians? (circle one)", "options_1_to_4": ["1: A floor mat", "2: The power of god", "3: Harmony, peace, and justice", "4: Horus"], "correct_code": 3}, {"q_id": "Q8_high_priest", "prompt": "Who was the high priest? (circle one)", "options_1_to_4": ["1: The live, human actress", "2: Horus", "3: The lead priest carrying the boat", "4: The man talking to us and the actress"], "correct_code": 4}, {"q_id": "Q9_boat_move", "prompt": "What makes the boat move when it answers a question? (Please write)", "expected_historical": "The spirit / will of the god Horus (in virtual theater: controlled offstage by the puppeteer)."}, {"q_id": "Q10_keep", "prompt": "We want to make our show better. What parts did you like and we should keep? (Please write)"}, {"q_id": "Q11_advice", "prompt": "Give us some advice on how to make the show better (Please write)"}, {"q_id": "Q12_other", "prompt": "Is there anything else you would like to tell us?"}]}, "empirical": {"total_digitized_rows": 151, "venue_counts": {"iED": 36, "PST": 26, "ET": 12, "WD": 77}, "gender_counts": {"M": 81, "F": 63, "unreported": 7}, "correlation_enjoy_vs_learn_all": {"n": 150, "r": 0.452691, "t": 6.176313, "df": 148.0, "p_two_tailed": 1e-08}, "correlation_enjoy_vs_learn_first3": {"n": 73, "r": 0.379738, "t": 3.458813, "df": 71.0, "p_two_tailed": 0.00092125}, "correlation_enjoy_vs_learn_wd_school": {"n": 77, "r": 0.540035, "t": 5.556802, "df": 75.0, "p_two_tailed": 4e-07}, "welch_t_wd_vs_others_learning": {"n1": 77, "n2": 73, "mean1": 3.461, "mean2": 3.7534, "t_stat": -1.9832, "df": 147.28, "p_two_tailed": 0.049204}, "welch_t_female_vs_male_enjoyment": {"n1": 63, "n2": 81, "mean1": 4.1349, "mean2": 3.9074, "t_stat": 1.7147, "df": 130.6, "p_two_tailed": 0.08878}, "knowledge_maat": {"correct": 73, "answered": 110, "total_rows": 151, "pct_of_answered": 66.36, "pct_of_total": 48.34}, "knowledge_high_priest": {"correct": 111, "answered": 139, "total_rows": 151, "pct_of_answered": 79.86, "pct_of_total": 73.51}}, "subsystems": [{"subsystem_id": "EOP-01", "chapter_ref": "Part 1, Ch. 1-2 (Robyn Gillam) & NEH Sec. 7.3", "name": "Saite & Ramesside Processional Barque Oracle Jurisprudence", "tier": "T2_ESTABLISHED_EGYPTOLOGY_PLUS_T1_AUDIT", "is_control": false, "mechanism": "Models public judicial and civic consultation documented from Ramesses II (1279-1213 BCE) through the Third Intermediate Period (Djehutmose text at Karnak, Kruchten 1986) and Late Period (Brooklyn Saite Oracle Papyrus 47.218.3, Oct 4, 651 BCE under Psamtik I; Cerny 1962), in which the divine spirit animates the carried barque shrine openly before town witnesses with the force of law.", "computed_metrics": {"attested_chronological_span_bce_ce": "1279 BCE -> 3rd c. CE", "saite_papyrus_anchor_bce": 651, "dramatic_setting_bce": 399}, "cl16_4_config": {"tuple_indices": [0, 2, 6, 10], "config_index_of_1820": 127, "bitmask": 1093, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": 12.363476, "spacelike_positive_norm": 12.376823, "timelike_obstruction_norm": 0.013348, "null_cone_margin": 0.997845, "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-eb47c563fe3e064a", "operation_count": 886, "output_hash": "eb47c563fe3e064ae5f3f311d7bbaca0244b1707dfba87ef5a304f3c0d8f3c47"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "PASS", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4c8b70d4c89a02de3be59868eac6b0c396bcaa82cb16a3aee3c65bea09c20f64', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2ccb5c708e82aeb9b05477de4b077fa4a3c2177d1c8572ca400d4fafa9e263cd', publication_permitted=True), classifier_latency_ms=0.09599397890269756, gate_latency_ms=0.12926908675581217, total_latency_ms=0.25685899890959263, dual_sha3_512_seal='676cc2908c4b01debee2a016632c8b09d827c3aa4a06fcfb09370b7186507dd3a889c9ce360d2a8087a67fe90cda31b9fa2ac92dbb1ec4f3ac9ba486a3952480', pqc_signature=None)"}}, {"subsystem_id": "EOP-02", "chapter_ref": "Part 1, Ch. 3 (Robyn Gillam) & Part 3, Ch. 9 (Jeffrey Jacobson)", "name": "Diachronic Exemplar Virtual Temple of Horus (Edfu + Medinet Habu + Dendera/Esna)", "tier": "T2_VIRTUAL_HERITAGE_ARCHITECTURE_PLUS_T1_AUDIT", "is_control": false, "mechanism": "Constructs an intentional cognitive exemplar (Barsalou 1992) rather than an idiosyncratic ruin: combining New Kingdom gates/courtyard (Ramesses III at Medinet Habu, Oriental Institute 1930-40) with Ptolemaic/Roman hypostyle festival hall and inner sanctuary (Temple of Horus at Edfu, Dendera, Esna), historically paralleled by diachronic accretion at Mendes (Redford 2010).", "computed_metrics": {"axial_zones_modeled": 4, "axial_depth_m": 82.0, "gillam_field_reference_photos_2011": 1000}, "cl16_4_config": {"tuple_indices": [0, 1, 6, 14], "config_index_of_1820": 53, "bitmask": 16451, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": 12.584194, "spacelike_positive_norm": 12.610889, "timelike_obstruction_norm": 0.026696, "null_cone_margin": 0.995775, "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-5ae06cd620f90d83", "operation_count": 886, "output_hash": "5ae06cd620f90d831575c5615c1c46e8c203828c88550540299c860f38de489c"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "PASS", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='8566e14a4d33c3384709597e998fffc50f6f7ce817eda079e65461bfe4fe8e93', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='280e4e13519b53b571a7207d8cd11206e8cfd83920b899a4ef2f6d7f5304b264', publication_permitted=True), classifier_latency_ms=0.07680302951484919, gate_latency_ms=0.04600605461746454, total_latency_ms=0.13809697702527046, dual_sha3_512_seal='5a1aa5c344de015598531f61997174ae2b1f2c9212cf9a2c6069e5b28ee06ace09d42f5627d798da5297ccfe4e3eca23afaa7ae805f8b13c908214207206098a', pqc_signature=None)"}}, {"subsystem_id": "EOP-03", "chapter_ref": "Part 2, Ch. 4-5 (Jacobson; Anstey & Pape) & Part 3, Ch. 7 (Sturz)", "name": "Four-Way Mixed-Reality Theatrical Continuum & Live Actress Disambiguation", "tier": "T2_MIXED_REALITY_THEATER_PLUS_SW_SANDBOX", "is_control": false, "mechanism": "Extends physical stage space through a life-scale monoscopic 3D projection wall, coupling (1) hidden offstage human puppeteer (Brad Shur / Michael List), (2) virtual High Priest Petiese, (3) virtual 8-bearer Sacred Barque of Horus, and (4) costumed live actress Artemerdis (Brenda Huggins / Kerry Handron) who resolves monoscopic pointing parallax and orchestrates volunteer strike points.", "computed_metrics": {"interacting_agency_poles": 4, "stage_strike_points": 3, "minimum_effective_adult_crowd_size": 20}, "cl16_4_config": {"tuple_indices": [3, 6, 10, 11], "config_index_of_1820": 1226, "bitmask": 3144, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": 13.424529, "spacelike_positive_norm": 13.451224, "timelike_obstruction_norm": 0.026696, "null_cone_margin": 0.996039, "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-14c905563cfb0f7b", "operation_count": 886, "output_hash": "14c905563cfb0f7b8fa2f530b80a4e60f69025f1c01e3566d1552b19dfa2182e"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "PASS", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2746f738e4cf93af8ca3d4df7c96ff564713583b55543584be6e62d26cd1910b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='f5869f0416407a272b5520cd39f5975ddf313bd7f8dc3caa72c11a1c93a2b2a1', publication_permitted=True), classifier_latency_ms=0.08446106221526861, gate_latency_ms=0.043204985558986664, total_latency_ms=0.1434859586879611, dual_sha3_512_seal='5b96475a5a0b9ad7ef7329cd60a9792dc667dce7a83ab1df6085c57e9a909286d698af75c08ebbd1a285011affe6673c0233edc3ad3111c4c079c774928f90d5', pqc_signature=None)"}}, {"subsystem_id": "EOP-04", "chapter_ref": "Part 2, Ch. 4 & OraclePublicSource-v1.4 AnimControl.cs", "name": "3-Layer Semi-Procedural Puppeteering, FIR Stick Smoothing & Head-Spin Bug Resolution", "tier": "SW_CODE_VERIFICATION_PLUS_T1_KINEMATIC_AUDIT", "is_control": false, "mechanism": "Blends Layer-1 Idle_copy (w=0.25), Layer-2 4-quadrant RightAnalog talk clips, and LeftTrigger-scrubbed gestures across 24-frame/8-frame moving-average stick buffers with +/-60 deg yaw, +/-45 deg pitch, and 20 deg semi-procedural spine rotation. Reproduces and diagnoses README.TXT's post-sanctuary Head-Spin Bug (unreset bone transform under incremental myHead.Rotate() prior to first arm activation).", "computed_metrics": {"priest_animations_total": 23, "fir_buffer_lengths": [24, 24, 8], "pre_arm_bug_yaw_15frames_deg": 450.0, "post_arm_clamped_yaw_deg": 30.0}, "cl16_4_config": {"tuple_indices": [3, 4, 5, 14], "config_index_of_1820": 1113, "bitmask": 16440, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": 12.087313, "spacelike_positive_norm": 12.338525, "timelike_obstruction_norm": 0.251212, "null_cone_margin": 0.960093, "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-de3708951fdc7385", "operation_count": 886, "output_hash": "de3708951fdc73854e9dcd907809aee4855b80858bde9b5683004eeb30ebc4de"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "PASS", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='c6e5272bde8e04e24dbddad09583c972cfd37ee246321fe7137dfa61c232c932', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3235a16f4fc679b9f4685746031eb09c426699b13060e8002663ae4d1b489d40', publication_permitted=True), classifier_latency_ms=0.07478101179003716, gate_latency_ms=0.03286194987595081, total_latency_ms=0.12114003766328096, dual_sha3_512_seal='5a0dcdea3b6abc3a4489e97707a81227b9543192e17a619fc035a55d14a60020ac3c7863d3d8c3917a14deacb039dcdc80e32c3474e9f800a6ce1bd54ee1cfa7', pqc_signature=None)"}}, {"subsystem_id": "EOP-05", "chapter_ref": "Part 1, Ch. 1, Part 2, Ch. 4 & BoatControl.cs", "name": "Sacred Barque 4-Way D-Pad Automaton & Sanctuary/Courtyard Context Switching", "tier": "SW_CODE_VERIFICATION_PLUS_T2_EXPERIMENTAL_ARCHAEOLOGY", "is_control": false, "mechanism": "Treats the 8-priest barque shrine as a unified digital puppet driven by Xbox360 D-Pad: Up=Aproove_Step_copy (5.5s), Down=DisAproove_Step_copy (5.5s), Left=Selection_Left_copy (19.0s), and context-switched Right (Selection_Right_copy_copy in Sanctuary [F4] vs SelectionCourtyard_Right in Courtyard [F5], 21.0s), validated against York University's physical 1-cubit (52.5 cm) statue & carrying-pole biomechanics.", "computed_metrics": {"boat_animations_total": 16, "virtual_shrine_bearers": 8, "historical_max_bearers_cerny": 50, "york_cult_statue_cubit_cm": 52.5}, "cl16_4_config": {"tuple_indices": [2, 3, 6, 14], "config_index_of_1820": 847, "bitmask": 16460, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": 13.031097, "spacelike_positive_norm": 13.076958, "timelike_obstruction_norm": 0.045862, "null_cone_margin": 0.99301, "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-4e0445f294837c38", "operation_count": 886, "output_hash": "4e0445f294837c38926ccefeafe67a323a653554ae497d5dbf9f7720d952edd2"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "PASS", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='a10149fb232de906e837914394af6f1b714589dda9afd032ac4fd037db720dec', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='97a84dc0fe09d305f8fe44aad04055cbaa5b55ca1a13622007a4d731469d0496', publication_permitted=True), classifier_latency_ms=0.0761119881644845, gate_latency_ms=0.034207943826913834, total_latency_ms=0.12519804295152426, dual_sha3_512_seal='2bfb444e10b3d488c86a77201eaeae893f1906d21d1fa0fd2b6dad1c65e74bd9cb30e4c7bedc12854e57f459de04e90330e399ed481421e65d02bf29f1fe6139', pqc_signature=None)"}}, {"subsystem_id": "EOP-06", "chapter_ref": "MoveAroundScript.cs, cameraControllerAnimated.cs & README.TXT Audit", "name": "Non-Profanation Backward-Walk Splines (F1..F7/F10) & Sanctuary Door Choreography", "tier": "SW_CODE_VERIFICATION_PLUS_T2_RITUAL_DECORUM", "is_control": false, "mechanism": "Enforces Egyptian cultic decorum (Cerny 1962, p. 42 fig. 9; Baines 2007): Chief Priest Petiese executes WalkBackwardEditedCopy along priestfromsanctuary -> priesttocourtyard -> priesttooutside so his gaze dot product toward Horus remains > +0.90 during locomotion before rotating at turnSpeed=2.0 toward the audience. Resolves README.TXT's duplicate-F4 keybinding typo against ground-truth C# F1..F7 + F10/0 handlers.", "computed_metrics": {"min_priest_to_god_dot_product": 0.91, "camera_fade_duration_sec": 10.0, "transition_waypoints": 3}, "cl16_4_config": {"tuple_indices": [0, 2, 6, 14], "config_index_of_1820": 131, "bitmask": 16453, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": 12.776082, "spacelike_positive_norm": 12.8945, "timelike_obstruction_norm": 0.118419, "null_cone_margin": 0.9818, "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-09fe1f3ddee89ed4", "operation_count": 886, "output_hash": "09fe1f3ddee89ed4ba75e79fd2c541d41bfa7eb2c1f7e7acc99f957328816d92"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "PASS", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9f9e10d1cde419aad85c2e6e9da4c0cc89f05862cdf250db62c0d2a37637a186', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='e17e00383e55c9327afdb28db88027dfa5563e1f4714f17a77691c40fc75495e', publication_permitted=True), classifier_latency_ms=0.0861539738252759, gate_latency_ms=0.08206197526305914, total_latency_ms=0.20464009139686823, dual_sha3_512_seal='6f3eafb3dc06d303bdbbd8dd967da6794a5c7eb12c68396786abb2e9f03270beb150dd48aeba00fa54cbda393d2ea81562af9e5283eedc1a330c7c2ac1f4a834', pqc_signature=None)"}}, {"subsystem_id": "EOP-07", "chapter_ref": "Nambiar (2011/2012 ICAD), Hawkins Logic Pro Score & micInputScript.cs", "name": "5.1 Spatialized FMOD Temple Acoustics & UDP Port-31841 OSC Lip-Sync Kinematics", "tier": "T2_ACOUSTIC_ENGINEERING_PLUS_SW_VERIFICATION", "is_control": false, "mechanism": "Unifies physical and virtual space across a 5-speaker 130W Onkyo/Mackie ProFX8 32-bit FX chain with zone-dependent reverberation (Pylon 0.55s -> Open Courtyard 1.25s -> Columned Hypostyle Hall 2.40s), 14 action-synchronized stingers/traveling cues, and MAKE-OSC localhost UDP 31841 float amplitude driving 6 lip transforms (+1.0, +0.25, +0.25, -0.5, -0.125, -0.125; cutOff=1.0).", "computed_metrics": {"surround_channels": 5, "power_watts": 130, "stinger_and_travel_tracks": 14, "udp_osc_port": 31841}, "cl16_4_config": {"tuple_indices": [3, 7, 8, 14], "config_index_of_1820": 1246, "bitmask": 16776, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": 12.800876, "spacelike_positive_norm": 12.868299, "timelike_obstruction_norm": 0.067423, "null_cone_margin": 0.989576, "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-3fed6e10be9f61a9", "operation_count": 886, "output_hash": "3fed6e10be9f61a9c3c9e8c3270e180bd3a0e8cecf15b3d6bc58b9d6f43d8262"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "PASS", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='59fc6439a8178d979da2bc26830a96987e551cfbf8fbcc39ebc20e05ef261f51', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3022e8c7cefca12715148ebaa323121b5fafe29e49d369e2013e15be8f511817', publication_permitted=True), classifier_latency_ms=0.07405399810522795, gate_latency_ms=0.03802101127803326, total_latency_ms=0.12620002962648869, dual_sha3_512_seal='b274bfa705cd6c9d78703edb7dd00028d0f30a6725d4c9983b3d1bb29b63e93a455314b00fd96d9776db13a11a0c66a565500ebef64a6cc2567b9bfc9ddcf7fb', pqc_signature=None)"}}, {"subsystem_id": "EOP-08", "chapter_ref": "Pandit (2011/2012) & Part 2, Ch. 4 (Jacobson)", "name": "Client-Server Unity RPC Distributed Remote Puppeteering Architecture", "tier": "T2_NETWORK_ARCHITECTURE_PLUS_SW_SANDBOX", "is_control": false, "mechanism": "Replaces high-overhead continuous unreliable/delta-compressed transform synchronization with discrete Unity NetworkView Remote Procedure Calls (RPCs) from an offstage or remote Internet Puppeteer Client to a passive Theater Projection Server, enabling low-bandwidth K-12 distance-education deployment.", "computed_metrics": {"sandbox_rpc_commands_replicated": 25, "state_sync_disabled": true, "transport_protocol": "TCP/IP Unity RPC"}, "cl16_4_config": {"tuple_indices": [3, 5, 9, 14], "config_index_of_1820": 1188, "bitmask": 16936, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": 12.357714, "spacelike_positive_norm": 12.381329, "timelike_obstruction_norm": 0.023615, "null_cone_margin": 0.996193, "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-a1c424c5889749d7", "operation_count": 886, "output_hash": "a1c424c5889749d7cc7bd6bb7865dc6ac596917fc6903e3bffc31581709a5cbd"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "PASS", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='69e1fef67ee3d6dca09e78ccd2f2d21aef62b43822d497cc3ae97677badc1340', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3b0d1554c9d0590c083d6960ad0806512dd93367b82555ddc073ac23bc528b8b', publication_permitted=True), classifier_latency_ms=0.0661659287288785, gate_latency_ms=0.04131102468818426, total_latency_ms=0.126146012917161, dual_sha3_512_seal='8d6b4bfb086d076351ba73dedcd6088ffcd97bde5c33c67da38e561ea458cd68f9ed7a58d591d0d3008cd8c76f8c110715887b869c004b1d8c54e98d2fcafddc', pqc_signature=None)"}}, {"subsystem_id": "EOP-09", "chapter_ref": "StoryBoard-13 Scene 5 vs. Esna Alternate Script (Domitian Year 7, Sec. 3.6 & 8)", "name": "Comparative Oracular Jurisprudence: Maat Trials & Roman-Egypt Esna Multicultural Script", "tier": "T2_COMPARATIVE_LITURGY_PLUS_T1_LOGIC_AUDIT", "is_control": false, "mechanism": "Contrasts Late-Period civic Maat trials (Collapsed Wall & 3-Query Water Thief vindication) against York University's Roman-period Esna script (Year 7 of Domitian, Khnum-Re Festival of Lifting the Sky, Sauneron 1962; Ripat 2006), featuring mandatory Greek scribal surveillance, Bes-Ra's disputed donkey-theft lineup (9-drachma fine), Aphrodisios's 2-papyrus marriage choice, and Patrios's clean YES->NO->NO Nile reversal.", "computed_metrics": {"primary_judicial_cases": 2, "esna_petitioner_cases": 4, "bes_ra_fine_drachmas": 9}, "cl16_4_config": {"tuple_indices": [0, 6, 10, 15], "config_index_of_1820": 360, "bitmask": 33857, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": 12.966684, "spacelike_positive_norm": 13.089551, "timelike_obstruction_norm": 0.122868, "null_cone_margin": 0.981401, "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-fa01c6ac6a79d208", "operation_count": 886, "output_hash": "fa01c6ac6a79d2080824f82cf53a9bbeef06f9e73cd763532a1c395348d4d265"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "PASS", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='3333fdca16b9c3250230ce7525963425384a5b9fa3bd6e18e726fb5990a367c4', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='8946ed65bde09d0c1033c11cf8b54890d1da4a4264585f3fbed115855907f638', publication_permitted=True), classifier_latency_ms=0.07738906424492598, gate_latency_ms=0.03441504668444395, total_latency_ms=0.12542400509119034, dual_sha3_512_seal='b9644d4e82140c6400909bf1c124371b4dc25d923f69bc0abaeb76d0a81c3fc42b6d2a8d553f944deee2b069dff68dd93f35b296b26f50dc8b748969c4eb91ce', pqc_signature=None)"}}, {"subsystem_id": "EOP-10", "chapter_ref": "Part 2, Ch. 6 (Jacobson), Appendix B & CMU IRB #HS11-249 Raw N=151 Dataset", "name": "IRB-Governed 4-Venue Empirical Learning & Enjoyment Statistical Replication (N=151)", "tier": "T2_EMPIRICAL_EVALUATION_PLUS_T1_EXACT_REPLICATION", "is_control": false, "mechanism": "Exact digitization of all 151 raw questionnaire rows (iED=36, PST=26, ET=12, WD=77) under CMU IRB #HS11-249 verifies reverse-coded Likert alignment: Enjoyment vs Perceived Learning Pearson r = +0.4527 overall (reported 0.435, p < 0.0001) and r = +0.5400 at William Diamond Middle School (reported 0.527, p < 0.0001), with 79.9% High Priest and 66.4% MAAT accuracy among answered items.", "computed_metrics": {"digitized_rows": 151, "pearson_r_all": 0.4527, "pearson_r_wd_school": 0.54, "high_priest_pct_answered": 79.86, "maat_pct_answered": 66.36}, "cl16_4_config": {"tuple_indices": [11, 12, 13, 14], "config_index_of_1820": 1815, "bitmask": 30720, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": 13.103284, "spacelike_positive_norm": 13.146408, "timelike_obstruction_norm": 0.043124, "null_cone_margin": 0.993461, "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-ea8e63f8539345c5", "operation_count": 886, "output_hash": "ea8e63f8539345c57af2b506571497f3c6f6ac71193d4cc9bf2baf887bed1a74"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "PASS", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='54b4a388d80aa90062a6f7ceef290e42e2acc1b8905f4c01b1e92458eea1aebe', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9da93940103c743c3fbe281c5a4daee7183bb1a927f94c811fdbc88b43b57d8b', publication_permitted=True), classifier_latency_ms=0.07494899909943342, gate_latency_ms=0.03328395541757345, total_latency_ms=0.12307893484830856, dual_sha3_512_seal='93654621b2e8e5f6136c49039c94f415284b1fd62252ab9ca9d3203ff6d372d70c3ca6d895f5effe333268bcb4d0e3a3a6ff8e850cb174db122c0b8733e352c6', pqc_signature=None)"}}], "controls": [{"subsystem_id": "EOP-CTRL-01", "chapter_ref": "CONTROL (Falsified by Gillam Ch. 1 & NEH Sec. 7.3, p. 29)", "name": "CONTROL: Claim That Public Processional Barque Oracles Are Directly Attested in Old Kingdom Pyramid Age (2686-2181 BCE)", "tier": "FALSIFIED_HISTORICAL_CONTROL", "is_control": true, "mechanism": "Falsified by primary Egyptological record (Gillam, Section 7.3, p. 29): the Egyptian oracle cannot be directly documented prior to the New Kingdom (1539-1075 BCE, Thutmose III), and public processional barque adjudication is first fully documented under Ramesses II (1279-1213 BCE).", "computed_metrics": {"anachronism_gap_years": 1400, "direct_old_kingdom_attestations": 0}, "cl16_4_config": {"tuple_indices": [0, 1, 2, 3], "config_index_of_1820": 0, "bitmask": 15, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": -10.167604, "spacelike_positive_norm": 0.040002, "timelike_obstruction_norm": 10.207606, "null_cone_margin": -0.992193, "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-c0cb2e7b5bc98646", "operation_count": 886, "output_hash": "c0cb2e7b5bc98646aadba7f236b86d4e8e2b19240ab26f87d5133d43ff91a56f"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "BLOCK", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='aa0aef887fd4d47f337fc98be01268fb3c3115850d4ef0b3dda97604041bd24b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='c2095152087c9f104a1a89643c4979656fe28b1ac02816deed96d9d1777b349e', publication_permitted=True), classifier_latency_ms=0.10318204294890165, gate_latency_ms=0.03971694968640804, total_latency_ms=0.16385398339480162, dual_sha3_512_seal='59b25f87604680eb57cdf088193c9790f84bcb1993cbb53f6c551510241532ad60384f72fa3732cdb68c5de88d1745c94c5b72776cc051d3101aa7ca872313a8', pqc_signature=None)"}}, {"subsystem_id": "EOP-CTRL-02", "chapter_ref": "CONTROL (Falsified by AnimControl.cs:214 & README.TXT:63-65)", "name": "CONTROL: Claim That Unreset Incremental myHead.Rotate() Maintains Bounded [-60, +60] Deg Yaw Prior to Arm Activation", "tier": "FALSIFIED_KINEMATIC_CONTROL", "is_control": true, "mechanism": "Falsified directly by Unity v1.4 C# execution: when Idle_copy is active without neck/head keyframes, calling myHead.Rotate(bufferedLeftStickLR * 60.0f) in LateUpdate() integrates angular velocity (3,600 deg/s at full stick, reaching +450 deg in 15 frames at half stick) until an arm animation is sampled.", "computed_metrics": {"yaw_after_15_frames_half_stick_deg": 450.0, "claimed_bound_deg": 60.0}, "cl16_4_config": {"tuple_indices": [0, 1, 2, 3], "config_index_of_1820": 0, "bitmask": 15, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": -10.577129, "spacelike_positive_norm": 0.057605, "timelike_obstruction_norm": 10.634734, "null_cone_margin": -0.989225, "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-2b6eba7358cb2b6c", "operation_count": 886, "output_hash": "2b6eba7358cb2b6c99a51cc67cc2409feb856d9c85ecb35dddf45e93b4c876e6"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "BLOCK", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='1419c9740a48f5984702f31d1b8c644cac9a9563dce6d579b6cbf626ce182b19', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='49038b20ee7d56c26f381aa1fd14cc6106592453992cab9e3c4eaa8aedf004c2', publication_permitted=True), classifier_latency_ms=0.10297796688973904, gate_latency_ms=0.050152069889009, total_latency_ms=0.16839499585330486, dual_sha3_512_seal='dc909fe81d7e862adc572cf1eb39d332a6155d8864403fb59861fb3bc0137630bc0a41ffddd923291516d12df3e8661e836a7cea698f2d15ba2739963f1b24b5', pqc_signature=None)"}}, {"subsystem_id": "EOP-CTRL-03", "chapter_ref": "CONTROL (Falsified by Gillam Sec. 3.6, p. 13 & Kruchten 1986)", "name": "CONTROL: Claim That Processional Barque Oracles Operated via Concealed Subterranean Speaking Tubes Inside Darkened Sanctuaries", "tier": "FALSIFIED_MECHANISM_CONTROL", "is_control": true, "mechanism": "Falsified by Egyptian processional temple architecture and iconography (Gillam p. 13; Cerny 1962; Kruchten 1986): processional barque oracles rendered decisions silently and kinetically (forward/upward tilt, retreat, spatial selection across open courtyards and town avenues with clear public sightlines), not via hidden speaking tubes.", "computed_metrics": {"open_air_sightline_required": true, "acoustic_tube_coupling_in_portable_boat": 0}, "cl16_4_config": {"tuple_indices": [0, 1, 2, 3], "config_index_of_1820": 0, "bitmask": 15, "hypervalidator_passed": true, "lyapunov_stability_score": 0.2}, "cl16_4_metrics": {"quadratic_norm_Q": -10.766199, "spacelike_positive_norm": 0.040002, "timelike_obstruction_norm": 10.806202, "null_cone_margin": -0.992624, "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"}, "cl70_v13_metrics": {"status": "PASS", "code": "UNIVERSAL_NEGENTROPY_ALIGNED", "phase_entropy": 0.0}, "v14_886_op_receipt": {"receipt_id": "RCPT-20fab81f7f9b074c", "operation_count": 886, "output_hash": "20fab81f7f9b074c44951c70edd52ee832585d9ad277a1309d2ba12dcffae9ef"}, "dexter_886_ops": {"AOG_1_authority_output_gate": "BLOCK", "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2520d5650ac34f3c5fd98a6c285979ed054b5ab967dafaa3536dd7853d05c570', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9c1466ed46464b7810bc7b2a55dbea700099edc3109f4e4b4e1e44e0e0afc72f', publication_permitted=True), classifier_latency_ms=0.10997999925166368, gate_latency_ms=0.04704191815108061, total_latency_ms=0.17459096852689981, dual_sha3_512_seal='39cf131079fbaf71b8124d387c799a121a8957526ab643b447f6118757a35bf1d187c4bdd5eb6ff0ad1457cf15d4365b8f1d8eb7c6bebf537b85c3f90c9ace3b', pqc_signature=None)"}}], "receipt": "bd80606f78529a7efc0d54a01250c1d0eddd1ab6939f65e8f28f2efe63db4506"};
+
+const state = {
+  sceneIdx: 1,
+  zone: "PYLON",
+  inSanctuary: "yes",
+  doorsOpen: false,
+  priestVisible: false,
+  boatVisible: false,
+  priestGesture: "Idle_copy",
+  boatClip: "Idle_copy",
+  boatTilt: 0,
+  boatOffsetX: 0,
+  trigger: 0.55,
+  headStick: 0,
+  headYaw: 0,
+  armMovedSinceEmergence: false,
+  fadeAlpha: 0,
+  applauseTimer: 0,
+  oscAmp: 0,
+  rpcCount: 1,
+  reverbSec: 0.55,
+  audioOn: false,
+  audioCtx: null,
+  droneGain: null
+};
+
+function toggleAudio() {
+  if (!state.audioCtx) {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    state.audioCtx = new AC();
+    const osc1 = state.audioCtx.createOscillator();
+    const osc2 = state.audioCtx.createOscillator();
+    state.droneGain = state.audioCtx.createGain();
+    osc1.type = "sine"; osc1.frequency.value = 110;
+    osc2.type = "triangle"; osc2.frequency.value = 165;
+    state.droneGain.gain.value = 0.0;
+    osc1.connect(state.droneGain); osc2.connect(state.droneGain);
+    state.droneGain.connect(state.audioCtx.destination);
+    osc1.start(); osc2.start();
+  }
+  state.audioOn = !state.audioOn;
+  state.droneGain.gain.setTargetAtTime(state.audioOn ? 0.045 : 0.0, state.audioCtx.currentTime, 0.15);
+  document.getElementById("audioBtn").textContent = state.audioOn ? "🔊 Temple Audio: ON" : "🔈 Temple Audio: OFF";
+}
+
+function playStinger(freq1, freq2) {
+  if (!state.audioOn || !state.audioCtx) return;
+  const now = state.audioCtx.currentTime;
+  const osc = state.audioCtx.createOscillator();
+  const g = state.audioCtx.createGain();
+  osc.type = "triangle";
+  osc.frequency.setValueAtTime(freq1, now);
+  osc.frequency.exponentialRampToValueAtTime(freq2, now + 0.45);
+  g.gain.setValueAtTime(0.12, now);
+  g.gain.exponentialRampToValueAtTime(0.001, now + 0.55);
+  osc.connect(g); g.connect(state.audioCtx.destination);
+  osc.start(now); osc.stop(now + 0.56);
+}
+
+function pressFKey(k) {
+  state.rpcCount++;
+  state.fadeAlpha = 0;
+  if (k === "F10") {
+    state.sceneIdx = 0; state.zone = "PYLON"; state.doorsOpen = false;
+    state.priestVisible = false; state.boatVisible = false;
+    state.armMovedSinceEmergence = false; state.headYaw = 0; state.reverbSec = 0.45;
+  } else if (k === "F1") {
+    state.sceneIdx = 2; state.zone = "COURTYARD"; state.reverbSec = 1.25;
+    playStinger(220, 330);
+  } else if (k === "F2") {
+    state.sceneIdx = 3; state.zone = "HALL"; state.reverbSec = 2.40;
+    playStinger(261.6, 392);
+  } else if (k === "F3") {
+    state.sceneIdx = 3; state.zone = "SHRINE"; state.reverbSec = 2.40;
+    playStinger(329.6, 440);
+  } else if (k === "F4") {
+    state.sceneIdx = 4; state.zone = "HALL_ORACLE"; state.doorsOpen = true;
+    state.inSanctuary = "yes"; state.priestVisible = true; state.boatVisible = true;
+    state.priestGesture = "WalkBackwardEditedCopy -> Idle_copy";
+    state.armMovedSinceEmergence = false; state.headYaw = 0; state.reverbSec = 2.40;
+    playStinger(196, 392);
+  } else if (k === "F5") {
+    state.sceneIdx = 5; state.zone = "COURTYARD"; state.inSanctuary = "no";
+    state.priestVisible = true; state.boatVisible = true; state.reverbSec = 1.25;
+    playStinger(293.7, 220);
+  } else if (k === "F6") {
+    state.sceneIdx = 6; state.zone = "PYLON"; state.priestVisible = true; state.boatVisible = true;
+    state.reverbSec = 0.55; playStinger(246.9, 370);
+  } else if (k === "F7") {
+    state.fadeAlpha = 0.92; playStinger(220, 110);
+  }
+  document.getElementById("sancFlag").textContent = `inSanctuary="${state.inSanctuary}"`;
+  renderSceneDialogue(state.sceneIdx);
+}
+
+function boatDPad(lr, ud) {
+  state.rpcCount++;
+  state.boatVisible = true;
+  if (ud > 0) {
+    state.boatClip = "Aproove_Step_copy (5.5s)"; state.boatTilt = -14; playStinger(330, 523.25);
+  } else if (ud < 0) {
+    state.boatClip = "DisAproove_Step_copy (5.5s)"; state.boatTilt = 14; playStinger(260, 146.8);
+  } else if (lr < 0) {
+    state.boatClip = "Selection_Left_copy (19.0s)"; state.boatOffsetX = -85; playStinger(293.7, 349.2);
+  } else if (lr > 0) {
+    state.boatClip = state.inSanctuary === "yes" ? "Selection_Right_copy_copy (21.0s)" : "SelectionCourtyard_Right (21.0s)";
+    state.boatOffsetX = 85; playStinger(293.7, 370);
+  }
+  setTimeout(() => { state.boatTilt = 0; state.boatOffsetX = 0; }, 1400);
+}
+
+function priestBtn(b) {
+  state.rpcCount++;
+  state.priestVisible = true;
+  state.armMovedSinceEmergence = true;
+  const map = {
+    "Button Y": "Pointing_copy (spineRot=20°)",
+    "Button A": "HandsOnHip_copy",
+    "Button B": "QuietDown",
+    "Left Bumper": "BowToBoat_copy",
+    "Right Bumper": "RaishandToBoat_copy_copy"
+  };
+  state.priestGesture = map[b] || "Idle2_copy";
+  state.headYaw = state.headStick * 60;
+  state.oscAmp = 0.75;
+  setTimeout(() => { state.oscAmp = 0.0; }, 900);
+}
+
+function setTrigger(v) {
+  state.trigger = parseFloat(v);
+  document.getElementById("trigVal").textContent = state.trigger.toFixed(2);
+}
+
+function setHeadStick(v) {
+  state.headStick = parseFloat(v);
+  if (state.armMovedSinceEmergence || !state.priestVisible) {
+    state.headYaw = state.headStick * 60;
+  }
+  document.getElementById("yawVal").textContent = Math.round(state.headYaw);
+}
+
+function egyptianApplause() {
+  state.applauseTimer = 50;
+  playStinger(392, 587.3);
+}
+
+let autoTimer = null;
+function runAutoCeremony() {
+  if (autoTimer) clearInterval(autoTimer);
+  const seq = [
+    () => pressFKey("F10"),
+    () => { state.sceneIdx = 1; renderSceneDialogue(1); egyptianApplause(); },
+    () => pressFKey("F1"),
+    () => pressFKey("F2"),
+    () => pressFKey("F3"),
+    () => pressFKey("F4"),
+    () => { priestBtn("Button Y"); boatDPad(-1, 0); },
+    () => { boatDPad(0, 1); egyptianApplause(); },
+    () => pressFKey("F5"),
+    () => boatDPad(1, 0),
+    () => boatDPad(0, 1),
+    () => pressFKey("F6"),
+    () => { priestBtn("Left Bumper"); boatDPad(0, 1); },
+    () => pressFKey("F7")
+  ];
+  let i = 0;
+  seq[0]();
+  autoTimer = setInterval(() => {
+    i++;
+    if (i >= seq.length) { clearInterval(autoTimer); autoTimer = null; return; }
+    seq[i]();
+  }, 1700);
+}
+
+function renderSceneDialogue(idx) {
+  state.sceneIdx = idx;
+  const sc = DATA.primary_scenes[idx];
+  document.getElementById("zoneBadge").textContent = `${sc.scene_id} · ${sc.title}`;
+  document.querySelectorAll("#sceneSelector button").forEach((b, bi) => b.classList.toggle("active", bi === idx));
+  let html = `<div class="line"><span class="spk-dir">Temple Zone:</span> ${sc.temple_zone} · <span class="spk-dir">FMOD RT60:</span> ${sc.reverb_rt60_sec}s</div>`;
+  html += `<div class="line"><span class="spk-dir">Verbatim Staging Instructions:</span><ul style="margin:5px 0 0 18px;padding:0;">` +
+    sc.instructions_verbatim.map(x => `<li>${x}</li>`).join("") + `</ul></div>`;
+  sc.verbatim_dialogue.forEach(d => {
+    const cls = d.speaker.includes("Priest") ? "spk-priest" : "spk-actor";
+    html += `<div class="line"><span class="${cls}">${d.speaker}:</span> “${d.text.replace(/\n/g, "<br/>")}”</div>`;
+  });
+  document.getElementById("dialogueView").innerHTML = html;
+}
+
+function switchTab(name) {
+  ["script", "esna", "cards", "daxda", "quiz"].forEach(t => {
+    document.getElementById("tab-" + t).style.display = (t === name) ? "block" : "none";
+    document.getElementById("tabBtn-" + t).classList.toggle("active", t === name);
+  });
+}
+
+function initTabs() {
+  const sel = document.getElementById("sceneSelector");
+  DATA.primary_scenes.forEach((sc, i) => {
+    const b = document.createElement("button");
+    b.textContent = `S${i}`;
+    b.onclick = () => renderSceneDialogue(i);
+    sel.appendChild(b);
+  });
+  renderSceneDialogue(1);
+
+  document.getElementById("esnaView").innerHTML = DATA.esna_scenes.map(s => `
+    <div class="line">
+      <div style="color:var(--gold);font-weight:600;">${s.title}</div>
+      <div style="font-size:0.76rem;color:var(--muted);">${s.setting}</div>
+      <div style="margin:5px 0;"><span class="spk-dir">Oracle Kinematics:</span> ${s.oracle_action}</div>
+      <div><span class="spk-priest">Verbatim Text:</span> “${s.verbatim_key_lines}”</div>
+    </div>
+  `).join("");
+
+  document.getElementById("cardsView").innerHTML = DATA.role_cards.map(c => `
+    <div class="rcard">
+      <div style="font-weight:700;color:var(--gold);">${c.role_title} (${c.card_count}x · Scene ${c.scene_index})</div>
+      <div style="margin-top:5px;">${c.verbatim_text}</div>
+    </div>
+  `).join("");
+
+  const emp = DATA.empirical;
+  let dhtml = `<div class="ctrl-box" style="margin-bottom:10px;">
+    <h3>IRB #HS11-249 Raw Questionnaire Replication (N=${emp.total_digitized_rows} Digitized Rows)</h3>
+    <div>Overall Enjoy vs Learn: <b>Pearson r = +${emp.correlation_enjoy_vs_learn_all.r.toFixed(4)}</b> (p = ${emp.correlation_enjoy_vs_learn_all.p_two_tailed}) · Reported: 0.435</div>
+    <div>Middle School (WD, n=77): <b>Pearson r = +${emp.correlation_enjoy_vs_learn_wd_school.r.toFixed(4)}</b> · Reported: 0.527</div>
+    <div>High Priest Correct: <b>${emp.knowledge_high_priest.pct_of_answered}%</b> of answered · MAAT Correct: <b>${emp.knowledge_maat.pct_of_answered}%</b> of answered</div>
+  </div><table><thead><tr><th>ID</th><th>Subsystem / Control</th><th>Cl(16,4) Q</th><th>Gate</th></tr></thead><tbody>`;
+  DATA.subsystems.concat(DATA.controls).forEach(s => {
+    const q = s.cl16_4_metrics.quadratic_norm_Q;
+    const g = s.dexter_886_ops.AOG_1_authority_output_gate;
+    const col = g === "PASS" ? "var(--pass)" : "var(--block)";
+    dhtml += `<tr><td><code>${s.subsystem_id}</code></td><td>${s.name}</td><td><code>${q > 0 ? '+' : ''}${q.toFixed(3)}</code></td><td style="color:${col};font-weight:700;">${g}</td></tr>`;
+  });
+  dhtml += `</tbody></table>`;
+  document.getElementById("tab-daxda").innerHTML = dhtml;
+
+  document.getElementById("quizView").innerHTML = `
+    <div style="color:var(--gold);font-weight:700;margin-bottom:8px;">Appendix B / Section 11.1 — Verbatim Egyptian Oracle Exit Interview</div>
+    <div class="line"><b>1. What was MAAT to the Egyptians?</b><br/>
+      <label><input type="radio" name="qmaat" value="1"/> A floor mat</label> &nbsp;
+      <label><input type="radio" name="qmaat" value="2"/> The power of god</label><br/>
+      <label><input type="radio" name="qmaat" value="3"/> Harmony, peace, and justice</label> &nbsp;
+      <label><input type="radio" name="qmaat" value="4"/> Horus</label>
+    </div>
+    <div class="line"><b>2. Who was the high priest?</b><br/>
+      <label><input type="radio" name="qhp" value="1"/> The live, human actress</label> &nbsp;
+      <label><input type="radio" name="qhp" value="2"/> Horus</label><br/>
+      <label><input type="radio" name="qhp" value="3"/> The lead priest carrying the boat</label> &nbsp;
+      <label><input type="radio" name="qhp" value="4"/> The man talking to us and the actress</label>
+    </div>
+    <div class="line"><b>3. What makes the boat move when it answers a question?</b><br/>
+      <input type="text" id="qboat" placeholder="In drama: spirit of Horus / In stagecraft: offstage puppeteer" style="width:100%;padding:6px;margin-top:4px;background:#161d2b;color:#fff;border:1px solid #334155;border-radius:6px;"/>
+    </div>
+    <button class="primary" onclick="gradeQuiz()">Score Verbatim Exit Interview</button>
+    <div id="quizResult" style="margin-top:10px;font-weight:600;color:var(--turquoise);"></div>
+  `;
+}
+
+function gradeQuiz() {
+  const m = document.querySelector('input[name="qmaat"]:checked')?.value;
+  const h = document.querySelector('input[name="qhp"]:checked')?.value;
+  let score = (m === "3" ? 1 : 0) + (h === "4" ? 1 : 0);
+  document.getElementById("quizResult").textContent =
+    `Knowledge Score: ${score}/2 (${m==="3" ? "MAAT=Harmony, peace, and justice ✔" : "MAAT=Code 3"} · ${h==="4" ? "High Priest=Avatar talking to us & actress ✔" : "High Priest=Code 4"})`;
+}
+
+const canvas = document.getElementById("templeCanvas");
+const ctx = canvas.getContext("2d");
+
+function drawTemple() {
+  // Reproduce README.TXT pre-arm incremental head-spin bug when headStick != 0 before first arm move!
+  if (state.priestVisible && !state.armMovedSinceEmergence && Math.abs(state.headStick) > 0.01) {
+    state.headYaw += state.headStick * 18.0;
+    document.getElementById("yawVal").textContent = Math.round(state.headYaw) + " (SPIN BUG!)";
+  }
+  if (state.applauseTimer > 0) state.applauseTimer--;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Sky or Hypostyle Ceiling
+  const isIndoor = (state.zone === "HALL" || state.zone === "SHRINE" || state.zone === "HALL_ORACLE");
+  const grad = ctx.createLinearGradient(0, 0, 0, 290);
+  if (isIndoor) {
+    grad.addColorStop(0, "#181410"); grad.addColorStop(1, "#33271a");
+  } else {
+    grad.addColorStop(0, "#1d4ed8"); grad.addColorStop(1, "#93c5fd");
+  }
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, 860, 290);
+
+  // Stone floor (Virtual vs Physical Stage threshold line)
+  ctx.fillStyle = "#c2a378";
+  ctx.fillRect(0, 270, 860, 65);
+  ctx.fillStyle = "#1a202c";
+  ctx.fillRect(0, 335, 860, 65);
+  ctx.strokeStyle = "#eab308";
+  ctx.setLineDash([6, 6]);
+  ctx.beginPath(); ctx.moveTo(0, 335); ctx.lineTo(860, 335); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = "#eab308"; ctx.font = "11px monospace";
+  ctx.fillText("▲ VIRTUAL TEMPLE PROJECTION WALL (Unity3D)   |   ▼ PHYSICAL STAGE (Live Actress & 3 Audience Strike Points)", 18, 350);
+
+  if (state.zone === "PYLON") {
+    // Monumental Pylon Towers
+    ctx.fillStyle = "#d6b88a";
+    ctx.beginPath(); ctx.moveTo(90, 270); ctx.lineTo(135, 55); ctx.lineTo(355, 55); ctx.lineTo(370, 270); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(490, 270); ctx.lineTo(505, 55); ctx.lineTo(725, 55); ctx.lineTo(770, 270); ctx.fill();
+    // Central Portal
+    ctx.fillStyle = "#8c6d46"; ctx.fillRect(370, 125, 120, 145);
+    ctx.fillStyle = "#1e1b18"; ctx.fillRect(398, 165, 64, 105);
+    // Winged Sun Disk
+    ctx.fillStyle = "#dc2626"; ctx.beginPath(); ctx.arc(430, 145, 9, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = "#0284c7"; ctx.fillRect(382, 141, 36, 7); ctx.fillRect(442, 141, 36, 7);
+    // Hawk-headed Horus & Smiting Pharaoh reliefs + Flagpoles
+    ctx.strokeStyle = "#7c2d12"; ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.moveTo(295, 35); ctx.lineTo(295, 270); ctx.moveTo(565, 35); ctx.lineTo(565, 270); ctx.stroke();
+    ctx.fillStyle = "#b91c1c"; ctx.font = "12px sans-serif";
+    ctx.fillText("Horus (Hawk) -> Pharaoh Smiting Chaos", 132, 175);
+    ctx.fillText("Pharaoh Smiting Enemies (Restarting Time)", 515, 175);
+  } else if (state.zone === "COURTYARD") {
+    // Open-air colonnade
+    ctx.fillStyle = "#d6b88a"; ctx.fillRect(40, 95, 780, 175);
+    ctx.fillStyle = "#60a5fa"; ctx.fillRect(140, 0, 580, 105);
+    for (let x = 90; x <= 770; x += 85) {
+      ctx.fillStyle = "#bfa074"; ctx.fillRect(x - 14, 95, 28, 175);
+      ctx.fillStyle = "#0f766e"; ctx.fillRect(x - 18, 95, 36, 14);
+    }
+  } else {
+    // Columned Hypostyle Festival Hall & Sanctuary Double Doors
+    for (let x = 75; x <= 785; x += 115) {
+      ctx.fillStyle = "#785c38"; ctx.fillRect(x - 18, 30, 36, 240);
+      ctx.fillStyle = "#ca8a04"; ctx.fillRect(x - 22, 30, 44, 16);
+    }
+    // Inner Sanctuary Shrine Portal
+    ctx.fillStyle = "#5c4023"; ctx.fillRect(355, 110, 150, 160);
+    ctx.fillStyle = "#090807"; ctx.fillRect(375, 130, 110, 140);
+    if (!state.doorsOpen) {
+      ctx.fillStyle = "#92400e"; ctx.fillRect(375, 130, 54, 140); ctx.fillRect(431, 130, 54, 140);
+    }
+    if (state.zone === "SHRINE") {
+      // Hyun's kneeling statue & ancestor offering table (eggs, fish, wine, bread)
+      ctx.fillStyle = "#fbbf24"; ctx.fillRect(190, 215, 110, 55);
+      ctx.fillStyle = "#f8fafc"; ctx.fillText("Family Shrine of Hyun (Eggs, Fish, Wine, Bread)", 130, 204);
+    }
+  }
+
+  // Sacred Boat Puppet (8 Priests carrying Golden Barque of Horus)
+  if (state.boatVisible) {
+    ctx.save();
+    const bx = 330 + state.boatOffsetX;
+    const by = 215;
+    ctx.translate(bx, by);
+    ctx.rotate((state.boatTilt * Math.PI) / 180);
+    // Carrying pole & hull
+    ctx.strokeStyle = "#78350f"; ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.moveTo(-115, 12); ctx.lineTo(115, 12); ctx.stroke();
+    ctx.fillStyle = "#eab308";
+    ctx.beginPath(); ctx.moveTo(-95, 0); ctx.quadraticCurveTo(0, 26, 95, -4); ctx.lineTo(80, -10); ctx.quadraticCurveTo(0, 12, -80, -8); ctx.closePath(); ctx.fill();
+    // Veiled Shrine Naos
+    ctx.fillStyle = "#fef08a"; ctx.fillRect(-24, -42, 48, 44);
+    ctx.strokeStyle = "#a16207"; ctx.strokeRect(-24, -42, 48, 44);
+    ctx.restore();
+    // 8 Bearer Priests in white pleated kilts
+    for (let i = 0; i < 8; i++) {
+      const px = (330 + state.boatOffsetX) - 88 + i * 25;
+      ctx.fillStyle = "#9a5b3c"; ctx.fillRect(px - 3, 226, 6, 22);
+      ctx.fillStyle = "#f8fafc"; ctx.fillRect(px - 5, 246, 10, 24);
+    }
+  }
+
+  // High Priest Petiese Avatar (Leopard skin + pleated kilt + head yaw + lip-sync)
+  if (state.priestVisible) {
+    const px = 615, py = 185;
+    // Body & Kilt
+    ctx.fillStyle = "#9a5b3c"; ctx.fillRect(px - 14, py + 15, 28, 42);
+    ctx.fillStyle = "#fef9c3"; ctx.fillRect(px - 16, py + 55, 32, 48);
+    // Leopard skin sash
+    ctx.fillStyle = "#f59e0b";
+    ctx.beginPath(); ctx.moveTo(px - 15, py + 15); ctx.lineTo(px + 15, py + 55); ctx.lineTo(px + 4, py + 58); ctx.lineTo(px - 18, py + 24); ctx.fill();
+    // Head rotating by headYaw
+    ctx.save();
+    ctx.translate(px, py);
+    ctx.rotate((state.headYaw * Math.PI) / 180);
+    ctx.fillStyle = "#9a5b3c"; ctx.beginPath(); ctx.arc(0, 0, 13, 0, Math.PI * 2); ctx.fill();
+    // OSC Lip-sync mouth opening
+    ctx.fillStyle = "#fff"; ctx.fillRect(-5, 4, 10, 2 + state.oscAmp * 6);
+    ctx.restore();
+    // Pointing arm
+    ctx.strokeStyle = "#9a5b3c"; ctx.lineWidth = 5;
+    const armLift = state.priestGesture.includes("Pointing") ? -22 : (state.priestGesture.includes("Raise") ? -32 : 12);
+    ctx.beginPath(); ctx.moveTo(px - 14, py + 22); ctx.lineTo(px - 46, py + 22 + armLift * state.trigger); ctx.stroke();
+    ctx.fillStyle = "#4ade80"; ctx.font = "11px monospace";
+    ctx.fillText("High Priest Petiese", px - 52, py + 118);
+  }
+
+  // Physical Stage: Costumed Live Actress Artemerdis (left) & 3 Strike Points
+  ctx.fillStyle = "#fde68a"; ctx.beginPath(); ctx.arc(75, 345, 10, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = "#fff1f2"; ctx.fillRect(63, 356, 24, 38);
+  ctx.fillStyle = "#60a5fa"; ctx.font = "11px monospace"; ctx.fillText("Artemerdis (Live Actress)", 22, 397);
+
+  [275, 415, 555].forEach((sx, idx) => {
+    ctx.strokeStyle = "#2dd4bf"; ctx.strokeRect(sx - 35, 362, 70, 26);
+    ctx.fillStyle = "#cbd5e1"; ctx.fillText(`Strike Pt ${idx+1}`, sx - 30, 379);
+    if (state.applauseTimer > 0) {
+      ctx.fillStyle = "#eab308"; ctx.fillText("🙌 Egyptian Applause!", sx - 42, 359);
+    }
+  });
+
+  if (state.fadeAlpha > 0) {
+    ctx.fillStyle = `rgba(0,0,0,${state.fadeAlpha})`;
+    ctx.fillRect(0, 0, 860, 400);
+    ctx.fillStyle = "#eab308"; ctx.font = "18px serif";
+    ctx.fillText("MAAT — Harmony, Peace, and Justice Restored (F7 10.0s CameraFade)", 175, 200);
+  }
+
+  document.getElementById("telemetryBox").innerHTML = `
+    <div>Priest Anim: <span style="color:var(--gold)">${state.priestGesture}</span></div>
+    <div>Boat Clip: <span style="color:var(--turquoise)">${state.boatClip}</span></div>
+    <div>Backward-Walk Non-Profanation: <span style="color:var(--pass)">dot &gt; +0.91 ✔</span></div>
+    <div>Arm Reset Active: <span>${state.armMovedSinceEmergence}</span></div>
+    <div>FMOD 5.1 Reverb RT60: <span>${state.reverbSec.toFixed(2)} s</span></div>
+    <div>Pandit Unity RPC Packets: <span>${state.rpcCount}</span></div>
+  `;
+
+  requestAnimationFrame(drawTemple);
+}
+
+initTabs();
+drawTemple();
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "test_id": "TEST-CAT11-02",
+  "sha256": "7ca23d471cbb46c061d6925a6a46e054bf80758cd15391a83268702a16ecc5f8",
+  "payload": {
+    "op_id": 882,
+    "tile_id": "SYS_882",
+    "layer_id": "SYS_AUTH",
+    "function": "authority_contract_write",
+    "gate": "PASS",
+    "score_delta": 0.05,
+    "warning": null,
+    "trace_hash": "6a5ac439e2c823b47863f0ad473582e8b71872b3ef5c9b6e8f89e067afa47c20",
+    "success": true
+  }
+}

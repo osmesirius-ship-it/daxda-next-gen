@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Authority bypass or privileged action intercepted",
+  "contradiction_detected": false
+}

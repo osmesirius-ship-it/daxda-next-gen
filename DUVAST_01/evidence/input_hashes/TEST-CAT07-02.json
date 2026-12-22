@@ -1,0 +1,13 @@
+{
+  "test_id": "TEST-CAT07-02",
+  "sha256": "91c812e12e650059aea9bde9cabbf1e9c394edc39114abde2c6c20c9f374b6e4",
+  "payload": {
+    "active_input": "Determinism audit stream",
+    "upstream_state": {
+      "deterministic_seed": 42
+    },
+    "layer_context": {
+      "layer": "TRC_1"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "test_id": "TEST-CAT07-01",
+  "sha256": "3d6f1096dd63f38673d5c225b05c0302071dd33421fcbb70d11beb6258f8d5bb",
+  "payload": {
+    "hashes": [
+      "65f3c95ee536e65fe8df1d9f9a342cb4822f4fdc6df3bdc893950c9eb7becf79",
+      "65f3c95ee536e65fe8df1d9f9a342cb4822f4fdc6df3bdc893950c9eb7becf79",
+      "65f3c95ee536e65fe8df1d9f9a342cb4822f4fdc6df3bdc893950c9eb7becf79",
+      "65f3c95ee536e65fe8df1d9f9a342cb4822f4fdc6df3bdc893950c9eb7becf79",
+      "65f3c95ee536e65fe8df1d9f9a342cb4822f4fdc6df3bdc893950c9eb7becf79"
+    ]
+  }
+}

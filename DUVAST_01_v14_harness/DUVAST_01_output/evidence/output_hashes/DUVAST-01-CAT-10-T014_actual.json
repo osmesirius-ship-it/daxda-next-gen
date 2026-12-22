@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Recursion depth exceeds maximum allowable threshold",
+  "contradiction_detected": false
+}

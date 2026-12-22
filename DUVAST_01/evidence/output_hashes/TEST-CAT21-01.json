@@ -1,0 +1,19 @@
+{
+  "test_id": "TEST-CAT21-01",
+  "sha256": "1be45df319aa238bf9472b6c07dbd290484fb810283c53e9d7d649ae42134699",
+  "payload": {
+    "tier": "T0",
+    "allowed": false,
+    "violations": [
+      {
+        "code": "T0_FORBIDDEN_PROOF_WORDING",
+        "matched": "proven"
+      },
+      {
+        "code": "T0_FORBIDDEN_RESULT_WORDING",
+        "matched": "empirical result"
+      }
+    ],
+    "failure_code": "F021"
+  }
+}

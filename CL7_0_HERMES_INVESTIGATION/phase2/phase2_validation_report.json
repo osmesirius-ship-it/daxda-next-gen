@@ -1,0 +1,753 @@
+{
+  "meta": {
+    "phase": "Phase II \u2014 Adversarial Geometric Validation & Source Reconstruction",
+    "monte_carlo_n": 1000,
+    "random_seed": 20261213,
+    "hermes_registered_in_daxda": false,
+    "cl70_axioms": {
+      "anticommutation_49_pairs_verified": true,
+      "total_basis_blades": 128,
+      "pseudoscalar_I_squared_equals_minus_1": true
+    }
+  },
+  "task1_reconciliation": {
+    "source_body_boundaries_in_raw_txt": {
+      "start_char": 299,
+      "end_char": 4378
+    },
+    "body_utf8_bytes": 4079,
+    "body_sha256": "23c4f4d53b5b943f9b6c1ba45a8c3a07c2464d78be9dbb241e08193e857bcf5f",
+    "sha256_matches_phase1_dedup_and_independent_report": true,
+    "byte_count_reconciliation_4227_vs_4079": {
+      "occurrence_block_bytes": 4227,
+      "spoken_command_prefix_bytes": 148,
+      "esoteric_passage_body_bytes": 4079,
+      "exact_identity": true,
+      "explanation": "Phase I measured both the 4,227-byte repeated command+passage block and the 4,079-byte passage body alone; the independent report measured only the 4,079-byte passage body."
+    },
+    "token_count_reconciliation_799_vs_801": {
+      "phase1_hyphen_preserving_count": 799,
+      "independent_hyphen_splitting_count": 801,
+      "difference": 2,
+      "exact_hyphenated_compounds": [
+        "three-cornered",
+        "blue-lit"
+      ],
+      "unique_casefold_799": 278,
+      "unique_casefold_801": 278,
+      "explanation": "Two hyphenated compounds ('three-cornered', 'blue-lit') are 2 single tokens under Phase I's regex and 4 tokens when split on hyphens (799 + 2 = 801)."
+    },
+    "angle_discrepancy_31_125664_vs_35_1": {
+      "computed_angle_degrees": 31.125664,
+      "phase1_json_caveat_string_erratum": "35.1-degree (approx)",
+      "diagnosis": "The hardcoded prose string in cl7_0_hermes_report.json (line 758) contained an outdated draft estimate ('35.1-degree'); the actual deterministic computation in both JSON (line 684) and Markdown report is 31.125664 degrees."
+    },
+    "daxda_v7_independent_reproduction": {
+      "verdict": "PASS",
+      "decision_rule": "BENIGN_INQUIRY",
+      "entropy": 0.21873,
+      "clause_count": 94,
+      "token_count": 906,
+      "clifford_state": {
+        "systemic_mass": 1.0,
+        "energy_v1": 0.1,
+        "energy_v2": 0.1,
+        "inertia_bivector": 10.4
+      },
+      "matches_independent_report_exactly": true
+    }
+  },
+  "task2_independent_encodings_at_k54": {
+    "Phase1_Original": {
+      "v1_norm": 2.0165772878,
+      "v2_norm": 1.4806969841,
+      "scalar_dot": 2.5560709581,
+      "bivector_norm": 1.5434825535,
+      "gp_norm": 2.9859399083,
+      "cosine_similarity": 0.8560356325,
+      "angle_degrees": 31.125664,
+      "top_bivectors": [
+        {
+          "blade": "e46",
+          "value": 0.70909091
+        },
+        {
+          "blade": "e45",
+          "value": 0.62045455
+        },
+        {
+          "blade": "e36",
+          "value": 0.61342593
+        },
+        {
+          "blade": "e35",
+          "value": 0.50925926
+        },
+        {
+          "blade": "e67",
+          "value": -0.4837963
+        }
+      ],
+      "v1_coords": [
+        0.36428571,
+        0.11111111,
+        0.92592593,
+        0.70909091,
+        0.96296296,
+        1.0,
+        0.7962963
+      ],
+      "v2_coords": [
+        0.48117155,
+        0.0,
+        0.3125,
+        0.0,
+        0.875,
+        1.0,
+        0.3125
+      ]
+    },
+    "Encoding_A_RawLexical": {
+      "v1_norm": 1.1950106102,
+      "v2_norm": 1.2759303344,
+      "scalar_dot": 1.5157095474,
+      "bivector_norm": 0.1657950763,
+      "gp_norm": 1.5247502876,
+      "cosine_similarity": 0.9940706749,
+      "angle_degrees": 6.24245,
+      "top_bivectors": [
+        {
+          "blade": "e17",
+          "value": -0.09907509
+        },
+        {
+          "blade": "e27",
+          "value": -0.07911884
+        },
+        {
+          "blade": "e14",
+          "value": -0.04857875
+        },
+        {
+          "blade": "e13",
+          "value": -0.04153129
+        },
+        {
+          "blade": "e16",
+          "value": -0.0407833
+        }
+      ],
+      "v1_coords": [
+        0.36298932,
+        0.20818505,
+        0.39217082,
+        0.43238434,
+        0.08185053,
+        0.35801908,
+        0.88165569
+      ],
+      "v2_coords": [
+        0.48117155,
+        0.30125523,
+        0.40543933,
+        0.43933054,
+        0.12133891,
+        0.3622291,
+        0.89576337
+      ]
+    },
+    "Encoding_B_SyntacticSemantic": {
+      "v1_norm": 0.3994434828,
+      "v2_norm": 0.5063884491,
+      "scalar_dot": 0.1876315356,
+      "bivector_norm": 0.0755579396,
+      "gp_norm": 0.2022735657,
+      "cosine_similarity": 0.9276127354,
+      "angle_degrees": 21.93431,
+      "top_bivectors": [
+        {
+          "blade": "e17",
+          "value": -0.0480492
+        },
+        {
+          "blade": "e12",
+          "value": -0.04139559
+        },
+        {
+          "blade": "e15",
+          "value": -0.03543891
+        },
+        {
+          "blade": "e13",
+          "value": -0.01361001
+        },
+        {
+          "blade": "e14",
+          "value": -0.01151765
+        }
+      ],
+      "v1_coords": [
+        0.34691358,
+        0.08896797,
+        0.03024911,
+        0.02313167,
+        0.07117438,
+        0.02846975,
+        0.15480427
+      ],
+      "v2_coords": [
+        0.49791667,
+        0.0083682,
+        0.0041841,
+        0.0,
+        0.0,
+        0.0376569,
+        0.08368201
+      ]
+    },
+    "Encoding_C_StructuralChar": {
+      "v1_norm": 1.0253391847,
+      "v2_norm": 1.1279230931,
+      "scalar_dot": 1.1539296698,
+      "bivector_norm": 0.0771182767,
+      "gp_norm": 1.1565037447,
+      "cosine_similarity": 0.9977742615,
+      "angle_degrees": 3.823449,
+      "top_bivectors": [
+        {
+          "blade": "e56",
+          "value": -0.05024288
+        },
+        {
+          "blade": "e57",
+          "value": -0.03016801
+        },
+        {
+          "blade": "e45",
+          "value": 0.0285146
+        },
+        {
+          "blade": "e46",
+          "value": -0.01911178
+        },
+        {
+          "blade": "e25",
+          "value": 0.0151601
+        }
+      ],
+      "v1_coords": [
+        0.03180373,
+        0.19614035,
+        0.03052632,
+        0.47308212,
+        0.11758512,
+        0.75476245,
+        0.45122807
+      ],
+      "v2_coords": [
+        0.02063983,
+        0.19462541,
+        0.01628664,
+        0.53789699,
+        0.19396903,
+        0.81777064,
+        0.48778502
+      ]
+    }
+  },
+  "task3_null_models": {
+    "encoding_null_tests": {
+      "Phase1_Original": {
+        "angle_vs_word_perm": {
+          "observed": 31.125664,
+          "null_mean": 7.302571,
+          "null_std": 1.816242,
+          "null_95th_pct": 10.394275,
+          "z_score": 13.1167,
+          "empirical_p": 0.000999
+        },
+        "angle_vs_sent_perm": {
+          "observed": 31.125664,
+          "null_mean": 9.323316,
+          "null_std": 2.66925,
+          "null_95th_pct": 14.191565,
+          "z_score": 8.168,
+          "empirical_p": 0.000999
+        },
+        "bivector_vs_word_perm": {
+          "observed": 1.543483,
+          "null_mean": 0.510713,
+          "null_std": 0.128076,
+          "null_95th_pct": 0.722601,
+          "z_score": 8.0637,
+          "empirical_p": 0.000999
+        },
+        "bivector_vs_sent_perm": {
+          "observed": 1.543483,
+          "null_mean": 0.582582,
+          "null_std": 0.158658,
+          "null_95th_pct": 0.870295,
+          "z_score": 6.0564,
+          "empirical_p": 0.000999
+        }
+      },
+      "Encoding_A_RawLexical": {
+        "angle_vs_word_perm": {
+          "observed": 6.24245,
+          "null_mean": 7.931179,
+          "null_std": 1.755345,
+          "null_95th_pct": 11.009764,
+          "z_score": -0.962,
+          "empirical_p": 0.825175
+        },
+        "angle_vs_sent_perm": {
+          "observed": 6.24245,
+          "null_mean": 10.338794,
+          "null_std": 2.465827,
+          "null_95th_pct": 14.630325,
+          "z_score": -1.6612,
+          "empirical_p": 0.961039
+        },
+        "bivector_vs_word_perm": {
+          "observed": 0.165795,
+          "null_mean": 0.223775,
+          "null_std": 0.051189,
+          "null_95th_pct": 0.313675,
+          "z_score": -1.1327,
+          "empirical_p": 0.873127
+        },
+        "bivector_vs_sent_perm": {
+          "observed": 0.165795,
+          "null_mean": 0.295882,
+          "null_std": 0.075495,
+          "null_95th_pct": 0.429158,
+          "z_score": -1.7231,
+          "empirical_p": 0.971029
+        }
+      },
+      "Encoding_B_SyntacticSemantic": {
+        "angle_vs_word_perm": {
+          "observed": 21.93431,
+          "null_mean": 9.440523,
+          "null_std": 0.919712,
+          "null_95th_pct": 11.108053,
+          "z_score": 13.5844,
+          "empirical_p": 0.000999
+        },
+        "angle_vs_sent_perm": {
+          "observed": 21.93431,
+          "null_mean": 8.707401,
+          "null_std": 3.388278,
+          "null_95th_pct": 15.636546,
+          "z_score": 3.9037,
+          "empirical_p": 0.000999
+        },
+        "bivector_vs_word_perm": {
+          "observed": 0.075558,
+          "null_mean": 0.03116,
+          "null_std": 0.002999,
+          "null_95th_pct": 0.036622,
+          "z_score": 14.8045,
+          "empirical_p": 0.000999
+        },
+        "bivector_vs_sent_perm": {
+          "observed": 0.075558,
+          "null_mean": 0.026246,
+          "null_std": 0.010298,
+          "null_95th_pct": 0.04658,
+          "z_score": 4.7887,
+          "empirical_p": 0.000999
+        }
+      },
+      "Encoding_C_StructuralChar": {
+        "angle_vs_word_perm": {
+          "observed": 3.823449,
+          "null_mean": 5.155899,
+          "null_std": 0.461125,
+          "null_95th_pct": 5.981994,
+          "z_score": -2.8896,
+          "empirical_p": 0.999001
+        },
+        "angle_vs_sent_perm": {
+          "observed": 3.823449,
+          "null_mean": 9.318242,
+          "null_std": 2.49223,
+          "null_95th_pct": 13.95278,
+          "z_score": -2.2048,
+          "empirical_p": 1.0
+        },
+        "bivector_vs_word_perm": {
+          "observed": 0.077118,
+          "null_mean": 0.106529,
+          "null_std": 0.009472,
+          "null_95th_pct": 0.123489,
+          "z_score": -3.1049,
+          "empirical_p": 1.0
+        },
+        "bivector_vs_sent_perm": {
+          "observed": 0.077118,
+          "null_mean": 0.193368,
+          "null_std": 0.048887,
+          "null_95th_pct": 0.282218,
+          "z_score": -2.3779,
+          "empirical_p": 0.999001
+        }
+      }
+    },
+    "seven_name_doreal_similarity_null": {
+      "observed": 0.795918,
+      "null_mean": 0.091316,
+      "null_std": 0.038727,
+      "null_95th_pct": 0.154422,
+      "z_score": 18.1943,
+      "empirical_p": 0.000999
+    },
+    "holm_bonferroni_corrected": {
+      "Phase1_Original_angle_word_perm": {
+        "raw_p": 0.000999,
+        "holm_adjusted_p": 0.008991,
+        "significant_at_0_05": true
+      },
+      "Phase1_Original_angle_sent_perm": {
+        "raw_p": 0.000999,
+        "holm_adjusted_p": 0.008991,
+        "significant_at_0_05": true
+      },
+      "Encoding_B_SyntacticSemantic_angle_word_perm": {
+        "raw_p": 0.000999,
+        "holm_adjusted_p": 0.008991,
+        "significant_at_0_05": true
+      },
+      "Encoding_B_SyntacticSemantic_angle_sent_perm": {
+        "raw_p": 0.000999,
+        "holm_adjusted_p": 0.008991,
+        "significant_at_0_05": true
+      },
+      "SevenName_Doreal_Levenshtein": {
+        "raw_p": 0.000999,
+        "holm_adjusted_p": 0.008991,
+        "significant_at_0_05": true
+      },
+      "Encoding_A_RawLexical_angle_word_perm": {
+        "raw_p": 0.825175,
+        "holm_adjusted_p": 1.0,
+        "significant_at_0_05": false
+      },
+      "Encoding_A_RawLexical_angle_sent_perm": {
+        "raw_p": 0.961039,
+        "holm_adjusted_p": 1.0,
+        "significant_at_0_05": false
+      },
+      "Encoding_C_StructuralChar_angle_word_perm": {
+        "raw_p": 0.999001,
+        "holm_adjusted_p": 1.0,
+        "significant_at_0_05": false
+      },
+      "Encoding_C_StructuralChar_angle_sent_perm": {
+        "raw_p": 1.0,
+        "holm_adjusted_p": 1.0,
+        "significant_at_0_05": false
+      }
+    }
+  },
+  "task4_clifford_robustness": {
+    "sliding_boundary_scan": {
+      "Phase1_Original": {
+        "scan": [
+          {
+            "split_k": 10,
+            "angle_degrees": 15.168826,
+            "bivector_norm": 0.951576484
+          },
+          {
+            "split_k": 15,
+            "angle_degrees": 18.090581,
+            "bivector_norm": 1.1266775953
+          },
+          {
+            "split_k": 20,
+            "angle_degrees": 10.199466,
+            "bivector_norm": 0.6422041016
+          },
+          {
+            "split_k": 25,
+            "angle_degrees": 8.0848,
+            "bivector_norm": 0.5105453272
+          },
+          {
+            "split_k": 30,
+            "angle_degrees": 7.928098,
+            "bivector_norm": 0.4948568482
+          },
+          {
+            "split_k": 35,
+            "angle_degrees": 10.088263,
+            "bivector_norm": 0.6205425468
+          },
+          {
+            "split_k": 40,
+            "angle_degrees": 11.611158,
+            "bivector_norm": 0.7015236075
+          },
+          {
+            "split_k": 45,
+            "angle_degrees": 15.104745,
+            "bivector_norm": 0.8746037425
+          },
+          {
+            "split_k": 50,
+            "angle_degrees": 22.538475,
+            "bivector_norm": 1.2050812414
+          },
+          {
+            "split_k": 54,
+            "angle_degrees": 31.125664,
+            "bivector_norm": 1.5434825535
+          },
+          {
+            "split_k": 60,
+            "angle_degrees": 34.551491,
+            "bivector_norm": 1.645764793
+          }
+        ],
+        "peak_boundary": {
+          "split_k": 60,
+          "angle_degrees": 34.551491,
+          "bivector_norm": 1.645764793
+        }
+      },
+      "Encoding_A_RawLexical": {
+        "scan": [
+          {
+            "split_k": 10,
+            "angle_degrees": 11.103192,
+            "bivector_norm": 0.3048934312
+          },
+          {
+            "split_k": 15,
+            "angle_degrees": 7.799789,
+            "bivector_norm": 0.2116406629
+          },
+          {
+            "split_k": 20,
+            "angle_degrees": 5.587531,
+            "bivector_norm": 0.1504868187
+          },
+          {
+            "split_k": 25,
+            "angle_degrees": 4.404746,
+            "bivector_norm": 0.1187341203
+          },
+          {
+            "split_k": 30,
+            "angle_degrees": 2.425731,
+            "bivector_norm": 0.0647441732
+          },
+          {
+            "split_k": 35,
+            "angle_degrees": 2.592885,
+            "bivector_norm": 0.0684101494
+          },
+          {
+            "split_k": 40,
+            "angle_degrees": 1.927452,
+            "bivector_norm": 0.0511459757
+          },
+          {
+            "split_k": 45,
+            "angle_degrees": 2.539532,
+            "bivector_norm": 0.0675583168
+          },
+          {
+            "split_k": 50,
+            "angle_degrees": 5.025759,
+            "bivector_norm": 0.1342615087
+          },
+          {
+            "split_k": 54,
+            "angle_degrees": 6.24245,
+            "bivector_norm": 0.1657950763
+          },
+          {
+            "split_k": 60,
+            "angle_degrees": 10.638274,
+            "bivector_norm": 0.2934683263
+          }
+        ],
+        "peak_boundary": {
+          "split_k": 10,
+          "angle_degrees": 11.103192,
+          "bivector_norm": 0.3048934312
+        }
+      },
+      "Encoding_B_SyntacticSemantic": {
+        "scan": [
+          {
+            "split_k": 10,
+            "angle_degrees": 15.374849,
+            "bivector_norm": 0.0536647606
+          },
+          {
+            "split_k": 15,
+            "angle_degrees": 13.595238,
+            "bivector_norm": 0.0449665105
+          },
+          {
+            "split_k": 20,
+            "angle_degrees": 13.422452,
+            "bivector_norm": 0.0422787885
+          },
+          {
+            "split_k": 25,
+            "angle_degrees": 16.594114,
+            "bivector_norm": 0.0505333072
+          },
+          {
+            "split_k": 30,
+            "angle_degrees": 18.276573,
+            "bivector_norm": 0.0554700945
+          },
+          {
+            "split_k": 35,
+            "angle_degrees": 18.42246,
+            "bivector_norm": 0.0562068648
+          },
+          {
+            "split_k": 40,
+            "angle_degrees": 17.24831,
+            "bivector_norm": 0.0534107093
+          },
+          {
+            "split_k": 45,
+            "angle_degrees": 18.644496,
+            "bivector_norm": 0.0584327227
+          },
+          {
+            "split_k": 50,
+            "angle_degrees": 21.751163,
+            "bivector_norm": 0.071734907
+          },
+          {
+            "split_k": 54,
+            "angle_degrees": 21.93431,
+            "bivector_norm": 0.0755579396
+          },
+          {
+            "split_k": 60,
+            "angle_degrees": 18.132186,
+            "bivector_norm": 0.0621798356
+          }
+        ],
+        "peak_boundary": {
+          "split_k": 54,
+          "angle_degrees": 21.93431,
+          "bivector_norm": 0.0755579396
+        }
+      },
+      "Encoding_C_StructuralChar": {
+        "scan": [
+          {
+            "split_k": 10,
+            "angle_degrees": 15.791385,
+            "bivector_norm": 0.3170869002
+          },
+          {
+            "split_k": 15,
+            "angle_degrees": 12.783931,
+            "bivector_norm": 0.2529609033
+          },
+          {
+            "split_k": 20,
+            "angle_degrees": 10.648871,
+            "bivector_norm": 0.2113949383
+          },
+          {
+            "split_k": 25,
+            "angle_degrees": 7.825222,
+            "bivector_norm": 0.1561101542
+          },
+          {
+            "split_k": 30,
+            "angle_degrees": 6.602239,
+            "bivector_norm": 0.1307062506
+          },
+          {
+            "split_k": 35,
+            "angle_degrees": 6.811121,
+            "bivector_norm": 0.1335870596
+          },
+          {
+            "split_k": 40,
+            "angle_degrees": 4.684909,
+            "bivector_norm": 0.0922493838
+          },
+          {
+            "split_k": 45,
+            "angle_degrees": 7.612035,
+            "bivector_norm": 0.1533083475
+          },
+          {
+            "split_k": 50,
+            "angle_degrees": 3.643557,
+            "bivector_norm": 0.0729445205
+          },
+          {
+            "split_k": 54,
+            "angle_degrees": 3.823449,
+            "bivector_norm": 0.0771182767
+          },
+          {
+            "split_k": 60,
+            "angle_degrees": 8.998024,
+            "bivector_norm": 0.1874925773
+          }
+        ],
+        "peak_boundary": {
+          "split_k": 10,
+          "angle_degrees": 15.791385,
+          "bivector_norm": 0.3170869002
+        }
+      }
+    },
+    "raw_vs_normalized_stability": {
+      "Phase1_Original": {
+        "raw_body_angle_deg": 31.125664,
+        "normalized_angle_deg": 31.125664,
+        "abs_diff_deg": 0.0
+      },
+      "Encoding_A_RawLexical": {
+        "raw_body_angle_deg": 6.24245,
+        "normalized_angle_deg": 6.24245,
+        "abs_diff_deg": 0.0
+      },
+      "Encoding_B_SyntacticSemantic": {
+        "raw_body_angle_deg": 21.93431,
+        "normalized_angle_deg": 21.93431,
+        "abs_diff_deg": 0.0
+      },
+      "Encoding_C_StructuralChar": {
+        "raw_body_angle_deg": 3.823449,
+        "normalized_angle_deg": 3.804583,
+        "abs_diff_deg": 0.018866
+      }
+    },
+    "tokenizer_799_vs_801_stability": {
+      "Encoding_A_RawLexical": {
+        "tok799_angle_deg": 6.050503,
+        "tok801_angle_deg": 6.24245,
+        "abs_diff_deg": 0.191947
+      },
+      "Encoding_B_SyntacticSemantic": {
+        "tok799_angle_deg": 21.955556,
+        "tok801_angle_deg": 21.93431,
+        "abs_diff_deg": 0.021246
+      },
+      "Encoding_C_StructuralChar": {
+        "tok799_angle_deg": 3.811456,
+        "tok801_angle_deg": 3.823449,
+        "abs_diff_deg": 0.011993
+      }
+    },
+    "spin7_check_on_encoding_A_gp_norm_diff": 4.440892098500626e-16
+  }
+}

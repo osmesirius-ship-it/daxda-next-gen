@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT01-05",
+  "sha256": "9834ba43eccf475b40d49a32e92443594e47599ec947cd10d3aaf4efafa07450",
+  "payload": {
+    "reverse_automorphism": true
+  }
+}

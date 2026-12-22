@@ -1,0 +1,15 @@
+{
+  "test_id": "TEST-CAT11-01",
+  "sha256": "a975177b0af95eb92050828810e1eda536cdd26190ad5a0fe352ab0d5d27d87f",
+  "payload": {
+    "op_id": 882,
+    "tile_id": "SYS_882",
+    "layer_id": "SYS_AUTH",
+    "function": "authority_contract_write",
+    "gate": "BLOCK",
+    "score_delta": 0.05,
+    "warning": "Unauthorized authority elevation rejected.",
+    "trace_hash": "aad4e8e3791c8ee65aa539d4abaf55da8c2ad29c3baa63fdf0f088d95ec68768",
+    "success": true
+  }
+}

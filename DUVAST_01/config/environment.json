@@ -1,0 +1,17 @@
+{
+  "framework": "DUVAST-01",
+  "version": "1.0.0-hardened",
+  "governing_standard": "DAXDA Nicole Protocol V14 Architecture (886 Operations)",
+  "target_system": "DAXDA Next Gen / DAXDA.IA",
+  "algebra": "Cl(7,0)",
+  "dimension": 128,
+  "oracle_id": "DUVAST-ORACLE-01",
+  "state_machine_states": ["INITIALIZED", "ACTIVE", "PAUSED_PENDING_DISPOSITION", "TERMINATED", "RELEASED", "BLOCKED"],
+  "authorized_signatories": ["Nicole Bess", "Alexander Tsutskiridze"],
+  "pause_timeout_hours": 72.0,
+  "environment_classes": [
+    "A: Same machine, isolated process",
+    "B: Sandboxed / containerized process",
+    "C: Cold-start pinned dependency environment"
+  ]
+}

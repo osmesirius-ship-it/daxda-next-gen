@@ -1,0 +1,49 @@
+{
+  "mapping_version": "0.2.0",
+  "project_id": "DPA-001",
+  "research_owner": "Nicole Bess",
+  "disciplines": [
+    {
+      "code": "LOG",
+      "name": "Mathematical & Formal Logic",
+      "subdisciplines": ["Model Theory", "Proof Theory", "Semantic Truth Theories", "Epistemic & Modal Logic", "Metalogic"],
+      "primary_archetypes": ["ARCH-01", "ARCH-14", "ARCH-15", "ARCH-17", "ARCH-UNCLASSIFIED"]
+    },
+    {
+      "code": "CMP",
+      "name": "Computation & Algorithmic Information Theory",
+      "subdisciplines": ["Computability & Recursion Theory", "Formal Arithmetic Incompleteness", "Provability Logic", "Kolmogorov Complexity"],
+      "primary_archetypes": ["ARCH-17", "ARCH-01"]
+    },
+    {
+      "code": "MAT",
+      "name": "Pure Mathematics & Set Theory",
+      "subdisciplines": ["Axiomatic Set Theory", "Measure Theory", "Point-Set Topology", "Real Analysis", "Model-Theoretic Foundations"],
+      "primary_archetypes": ["ARCH-02", "ARCH-03", "ARCH-10", "ARCH-01", "ARCH-UNCLASSIFIED"]
+    },
+    {
+      "code": "PHY",
+      "name": "Theoretical Physics & Foundations",
+      "subdisciplines": ["Classical Kinematics", "Thermodynamics & Statistical Mechanics", "Special & General Relativity", "Quantum Foundations", "Cosmology"],
+      "primary_archetypes": ["ARCH-03", "ARCH-06", "ARCH-07", "ARCH-12", "ARCH-13"]
+    },
+    {
+      "code": "PHI",
+      "name": "Metaphysics, Epistemology & Philosophy of Science",
+      "subdisciplines": ["Mereology & Material Constitution", "Personal Identity", "Vagueness", "Formal Epistemology", "Inductive Confirmation", "Philosophy of Mind & Language"],
+      "primary_archetypes": ["ARCH-04", "ARCH-05", "ARCH-08", "ARCH-18", "ARCH-20", "ARCH-UNCLASSIFIED"]
+    },
+    {
+      "code": "PRB",
+      "name": "Probability & Mathematical Statistics",
+      "subdisciplines": ["Bayesian Conditioning", "Geometric Probability", "Causal & Tabular Conditioning", "Self-Locating Credences", "Stochastic Expectation"],
+      "primary_archetypes": ["ARCH-08", "ARCH-10", "ARCH-16", "ARCH-19"]
+    },
+    {
+      "code": "DEC",
+      "name": "Decision Theory, Game Theory & Social Choice",
+      "subdisciplines": ["Non-Cooperative Games", "Network Routing Equilibria", "Social Choice Theory", "Causal vs Evidential Decision Theory", "Utility Under Risk & Ambiguity"],
+      "primary_archetypes": ["ARCH-09", "ARCH-11", "ARCH-14", "ARCH-16", "ARCH-19"]
+    }
+  ]
+}

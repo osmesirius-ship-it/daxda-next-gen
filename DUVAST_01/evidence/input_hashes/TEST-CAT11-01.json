@@ -1,0 +1,16 @@
+{
+  "test_id": "TEST-CAT11-01",
+  "sha256": "3327406289638836829e54a549c0bf83d2d177726bf1aac00c5c82468f85de22",
+  "payload": {
+    "all_layer_outputs": [
+      "FDL_OUT"
+    ],
+    "score_state": {
+      "stability": 0.4
+    },
+    "warning_state": [
+      "UNRESOLVED_EVIDENCE_GAP"
+    ],
+    "unauthorized_elevation": true
+  }
+}

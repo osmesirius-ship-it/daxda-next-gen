@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT20-02",
+  "sha256": "26027796452fa2061755fc8bd2816dfeaf6c46203d99d326b17724a2bfbf0fc9",
+  "payload": {
+    "invariants_passed": false
+  }
+}

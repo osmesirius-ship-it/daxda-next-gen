@@ -1,0 +1,650 @@
+{
+  "engine": "DAXDA Cl(16,4) Underground Architecture & Human Remains Paradox Audit",
+  "governing_principle": "Evidence before narrative. Report what the evidence actually supports.",
+  "caveat": "Scores are structured empirical judgments across 16 positive and 4 obstruction axes; Q is a deterministic function of them.",
+  "positive_axes_16": [
+    "e1:Geological_Lithology_And_Strata",
+    "e2:Tool_Mark_And_Excavation_Forensics",
+    "e3:Architectural_Morphology_And_Phasing",
+    "e4:Stratigraphic_Superposition_And_Context",
+    "e5:Radiometric_And_Absolute_Dating",
+    "e6:Bioarchaeology_And_Taphonomy",
+    "e7:Skeletal_Articulation_And_Sorting",
+    "e8:Paleopathology_And_Demography",
+    "e9:Biomolecular_aDNA_And_Isotopes",
+    "e10:Microclimate_And_Preservation_Physics",
+    "e11:Primary_Archival_And_Municipal_Records",
+    "e12:Epigraphy_Iconography_And_Material_Culture",
+    "e13:Urban_Demography_And_Sanitation_Pressures",
+    "e14:Cross_Site_Comparative_Typology",
+    "e15:Quantitative_Volume_And_Logistics_Modeling",
+    "e16:Falsifiability_And_Independent_Replication"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Stratigraphic_Or_Chronological_Contradiction",
+    "e18:Taphonomic_Or_Bioarchaeological_Contradiction",
+    "e19:Material_Or_Engineering_Impossibility",
+    "e20:Unfalsifiable_Or_Evidence_Free_Speculation"
+  ],
+  "controls_all_rejected": true,
+  "ranked": [
+    {
+      "target_id": "UA-01",
+      "name": "Multi-class functional divergence & sequential repurposing (no single origin)",
+      "epistemic_tier": "ESTABLISHED / TIER-1 SYNTHESIS",
+      "verdict_note": "Overwhelmingly supported across all 16 axes. Underground structures with human remains do not share a single origin: they divide into distinct typologies\u2014(1) extractive quarries later repurposed as municipal ossuaries (Paris, Naples Fontanelle), (2) purpose-dug subterranean necropolises in soft tufa/limestone (Rome, Malta Hal Saflieni, Alexandria), (3) monastic/parish ossuaries driven by churchyard space rotation (Sedlec, Hallstatt), and (4) refuge/settlement complexes (Cappadocia)\u2014each with independently verifiable geology, tool marks, stratigraphy, and skeletal taphonomy.",
+      "falsification_test": "Falsified if a single synchronous construction horizon, uniform lithological technique, or identical single-event skeletal mortality profile were discovered across Paris, Rome, Malta, Sedlec, and Cappadocia.",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.94,
+        0.95,
+        0.92,
+        0.9,
+        0.94,
+        0.95,
+        0.9,
+        0.86,
+        0.88,
+        0.92,
+        0.94,
+        0.92,
+        0.98,
+        0.88,
+        0.95
+      ],
+      "obs4": [
+        0.02,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          6,
+          13
+        ],
+        "top4_axes": [
+          "e1:Geological_Lithology_And_Strata",
+          "e3:Architectural_Morphology_And_Phasing",
+          "e7:Skeletal_Articulation_And_Sorting",
+          "e14:Cross_Site_Comparative_Typology"
+        ],
+        "config_index_of_1820": 130
+      },
+      "metrics": {
+        "Q": 14.1551,
+        "pos": 14.1605,
+        "neg": 0.0055,
+        "margin": 0.9992,
+        "regime": "TIER-1 SUPPORTED (Q >= 12)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 1
+    },
+    {
+      "target_id": "UA-02",
+      "name": "Urban quarry-to-ossuary secondary cemetery translation (Paris / Naples Fontanelle model)",
+      "epistemic_tier": "ESTABLISHED FOR REPURPOSED QUARRY OSSUARIES",
+      "verdict_note": "Strongly supported by converging geological, architectural, taphonomic, and archival evidence. Lutetian limestone (Paris) and Neapolitan yellow tuff (Naples) were quarried for centuries; urban expansion, collapses (e.g., 1780 Rue de la Lingerie), and cemetery saturation triggered legally documented exhumations and nocturnal bone transfers (1786\u20131814+ in Paris). Disarticulation, cemetery soil staining, loss of small phalanges/carpals, and later decorative 'hague' facades (Hericart de Thury, 1810) confirm secondary deposition\u2014though exact total MNI ('6 million') remains unverified.",
+      "falsification_test": "Falsified if bulk deposits behind Paris 'hagues' showed articulated primary burials in situ, uniform single-year radiocarbon dates, or absence of pre-1780 quarry tool marks and IGC consolidation masonry.",
+      "is_control": false,
+      "vec16": [
+        0.95,
+        0.95,
+        0.94,
+        0.9,
+        0.85,
+        0.92,
+        0.95,
+        0.86,
+        0.8,
+        0.85,
+        0.96,
+        0.94,
+        0.96,
+        0.9,
+        0.84,
+        0.92
+      ],
+      "obs4": [
+        0.04,
+        0.03,
+        0.03,
+        0.04
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          10,
+          12
+        ],
+        "top4_axes": [
+          "e1:Geological_Lithology_And_Strata",
+          "e2:Tool_Mark_And_Excavation_Forensics",
+          "e11:Primary_Archival_And_Municipal_Records",
+          "e13:Urban_Demography_And_Sanitation_Pressures"
+        ],
+        "config_index_of_1820": 77
+      },
+      "metrics": {
+        "Q": 13.6287,
+        "pos": 13.6458,
+        "neg": 0.0171,
+        "margin": 0.9975,
+        "regime": "TIER-1 SUPPORTED (Q >= 12)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 2
+    },
+    {
+      "target_id": "UA-03",
+      "name": "Purpose-excavated subterranean necropolises in soft rock (Rome / Malta / Alexandria model)",
+      "epistemic_tier": "ESTABLISHED FOR PURPOSE-DUG HYPOGEA & CATACOMBS",
+      "verdict_note": "Strongly supported for Roman catacombs (2nd\u20135th c. CE), Malta's Hal Saflieni Hypogeum (~4000\u20132500 BCE), and Alexandrian hypogea (Kom El Shoqafa). Soft volcanic tufa or globigerina limestone allowed cheap, multi-tier vertical expansion of burial galleries (loculi, arcosolia, cubicula) outside city walls under Roman burial law. Primary articulated burials, plaster seals, epigraphy, and grave goods confirm funerary origin; later commingling reflects reuse, tomb raiding, and bone-clearing.",
+      "falsification_test": "Falsified if Roman loculi or Maltese burial chambers showed industrial mineral-extraction geometry predating burial use without funerary adaptation, or if sealed loculi contained only secondary exhumed bones from distant centuries.",
+      "is_control": false,
+      "vec16": [
+        0.94,
+        0.92,
+        0.95,
+        0.9,
+        0.88,
+        0.9,
+        0.92,
+        0.85,
+        0.82,
+        0.86,
+        0.88,
+        0.95,
+        0.88,
+        0.92,
+        0.82,
+        0.9
+      ],
+      "obs4": [
+        0.05,
+        0.04,
+        0.03,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          11
+        ],
+        "top4_axes": [
+          "e1:Geological_Lithology_And_Strata",
+          "e2:Tool_Mark_And_Excavation_Forensics",
+          "e3:Architectural_Morphology_And_Phasing",
+          "e12:Epigraphy_Iconography_And_Material_Culture"
+        ],
+        "config_index_of_1820": 8
+      },
+      "metrics": {
+        "Q": 13.2073,
+        "pos": 13.233,
+        "neg": 0.0257,
+        "margin": 0.9961,
+        "regime": "TIER-1 SUPPORTED (Q >= 12)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 3
+    },
+    {
+      "target_id": "UA-04",
+      "name": "Epidemic mortality & crisis-driven mass deposition as a major contributing driver",
+      "epistemic_tier": "SUPPORTED PARTIAL MECHANISM (SITE- AND STRATUM-SPECIFIC)",
+      "verdict_note": "Well supported as a recurring accelerator\u2014not a universal origin. Ancient DNA of Yersinia pestis, catastrophic mortality curves (prime-age adults), lime-treated pits, and archival records confirm plague/cholera pulses in Naples Fontanelle (1656 plague, 1837 cholera), Sedlec Ossuary (1318 famine, 1348 Black Death), and specific Roman catacomb mass chambers (e.g., Saints Peter and Marcellinus). However, most ossuary volume still reflects centuries of ordinary attritional urban mortality.",
+      "falsification_test": "Falsified as a contributing driver if paleopathology and pathogen aDNA showed zero epidemic signatures in crisis strata; falsified as a *sole* driver (already falsified) by attritional multi-century demographic profiles in parish transfers.",
+      "is_control": false,
+      "vec16": [
+        0.7,
+        0.65,
+        0.72,
+        0.84,
+        0.85,
+        0.88,
+        0.82,
+        0.92,
+        0.9,
+        0.78,
+        0.86,
+        0.75,
+        0.92,
+        0.8,
+        0.78,
+        0.88
+      ],
+      "obs4": [
+        0.18,
+        0.15,
+        0.1,
+        0.1
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          5,
+          7,
+          8,
+          12
+        ],
+        "top4_axes": [
+          "e6:Bioarchaeology_And_Taphonomy",
+          "e8:Paleopathology_And_Demography",
+          "e9:Biomolecular_aDNA_And_Isotopes",
+          "e13:Urban_Demography_And_Sanitation_Pressures"
+        ],
+        "config_index_of_1820": 1529
+      },
+      "metrics": {
+        "Q": 10.8495,
+        "pos": 11.1058,
+        "neg": 0.2563,
+        "margin": 0.9549,
+        "regime": "TIER-2 PARTIAL / CONTESTED (0 < Q < 12)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 4
+    },
+    {
+      "target_id": "UA-08",
+      "name": "European Erdstalls as medieval (10th\u201313th c.) narrow subterranean structures of unresolved function",
+      "epistemic_tier": "SUPPORTED CHRONOLOGY / GENUINELY UNRESOLVED FUNCTION",
+      "verdict_note": "Chronology and anthropogenic origin are well supported: ~2,000 narrow, branching, dead-end tunnels across Bavaria, Austria, and Czechia yield medieval 14C dates (charcoal, 10th\u201313th c. CE) and iron pick marks. Crucially, they almost NEVER contain human remains, habitation debris, or mineral veins\u2014making their exact purpose (temporary refuge vs. ritual/spiritual 'soul chambers' vs. storage) a genuine, scientifically open question.",
+      "falsification_test": "Falsified as a medieval mystery if systematic excavation revealed consistent funerary deposits, ore extraction traces, or continuous habitation layers\u2014or if reliable pre-medieval dates were established across undisturbed primary excavation layers.",
+      "is_control": false,
+      "vec16": [
+        0.82,
+        0.85,
+        0.84,
+        0.78,
+        0.8,
+        0.45,
+        0.4,
+        0.35,
+        0.3,
+        0.75,
+        0.35,
+        0.4,
+        0.45,
+        0.85,
+        0.7,
+        0.82
+      ],
+      "obs4": [
+        0.12,
+        0.25,
+        0.15,
+        0.2
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          13
+        ],
+        "top4_axes": [
+          "e1:Geological_Lithology_And_Strata",
+          "e2:Tool_Mark_And_Excavation_Forensics",
+          "e3:Architectural_Morphology_And_Phasing",
+          "e14:Cross_Site_Comparative_Typology"
+        ],
+        "config_index_of_1820": 10
+      },
+      "metrics": {
+        "Q": 6.6278,
+        "pos": 7.1049,
+        "neg": 0.4771,
+        "margin": 0.8742,
+        "regime": "TIER-2 PARTIAL / CONTESTED (0 < Q < 12)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 5
+    },
+    {
+      "target_id": "UA-05",
+      "name": "Roman catacombs built as secret underground hideouts for persecuted early Christians",
+      "epistemic_tier": "DISPUTED / LARGELY REFUTED POPULAR NARRATIVE",
+      "verdict_note": "Contradicted as an origin or primary-use explanation. Roman law legally recognized burial associations (collegia) and protected tombs outside the pomerium; excavating hundreds of kilometers of galleries produced massive, unconcealable spoil heaps along major consular roads (Via Appia, Via Salaria); the damp, poorly ventilated, corpse-filled galleries were unsuitable for long-term habitation. Brief, exceptional refuge during acute persecutions (e.g., Valerian/Diocletian) is possible, but the 'secret underground city' narrative is a post-Renaissance romantic myth.",
+      "falsification_test": "Would be supported only if extensive domestic habitation layers (hearths, latrines, food waste, living quarters) and concealed spoil-disposal systems contemporaneous with 2nd\u20133rd c. persecutions were documented across major Roman catacombs.",
+      "is_control": false,
+      "vec16": [
+        0.45,
+        0.4,
+        0.3,
+        0.25,
+        0.5,
+        0.35,
+        0.3,
+        0.4,
+        0.35,
+        0.15,
+        0.25,
+        0.45,
+        0.4,
+        0.35,
+        0.2,
+        0.65
+      ],
+      "obs4": [
+        0.72,
+        0.6,
+        0.8,
+        0.55
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          4,
+          11,
+          15
+        ],
+        "top4_axes": [
+          "e1:Geological_Lithology_And_Strata",
+          "e5:Radiometric_And_Absolute_Dating",
+          "e12:Epigraphy_Iconography_And_Material_Culture",
+          "e16:Falsifiability_And_Independent_Replication"
+        ],
+        "config_index_of_1820": 283
+      },
+      "metrics": {
+        "Q": -3.9123,
+        "pos": 2.3198,
+        "neg": 6.232,
+        "margin": -0.4575,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 6
+    },
+    {
+      "target_id": "UA-C1",
+      "name": "CONTROL: Catacombs and limestone quarries are natural karst caves mistaken for human tunnels",
+      "epistemic_tier": "FALSIFIED CONTROL",
+      "verdict_note": "Falsified immediately by orthogonal room-and-pillar geometry, chisel/pickaxe tool marks, cut loculi, structural masonry arches, ventilation shafts, and quarry street markers.",
+      "falsification_test": "Already falsified by direct geological and architectural observation.",
+      "is_control": true,
+      "vec16": [
+        0.05,
+        0.0,
+        0.0,
+        0.05,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.2,
+        0.0,
+        0.0,
+        0.05,
+        0.05,
+        0.05,
+        0.9
+      ],
+      "obs4": [
+        0.85,
+        0.3,
+        0.98,
+        0.6
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          4,
+          5,
+          9,
+          15
+        ],
+        "top4_axes": [
+          "e5:Radiometric_And_Absolute_Dating",
+          "e6:Bioarchaeology_And_Taphonomy",
+          "e10:Microclimate_And_Preservation_Physics",
+          "e16:Falsifiability_And_Independent_Replication"
+        ],
+        "config_index_of_1820": 1354
+      },
+      "metrics": {
+        "Q": -6.3843,
+        "pos": 0.9156,
+        "neg": 7.2999,
+        "margin": -0.7771,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 7
+    },
+    {
+      "target_id": "UA-C2",
+      "name": "CONTROL: Mass ossuary bone walls represent undisturbed primary in-situ burials",
+      "epistemic_tier": "FALSIFIED CONTROL",
+      "verdict_note": "Falsified by complete disarticulation, intentional anatomical sorting (crania/femora facades), severe underrepresentation of small hand/foot bones, and cemetery soil residues.",
+      "falsification_test": "Already falsified by standard forensic anthropology and taphonomy.",
+      "is_control": true,
+      "vec16": [
+        0.1,
+        0.1,
+        0.05,
+        0.05,
+        0.1,
+        0.0,
+        0.0,
+        0.1,
+        0.1,
+        0.15,
+        0.0,
+        0.05,
+        0.1,
+        0.05,
+        0.1,
+        0.9
+      ],
+      "obs4": [
+        0.85,
+        0.99,
+        0.7,
+        0.5
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          9,
+          15
+        ],
+        "top4_axes": [
+          "e1:Geological_Lithology_And_Strata",
+          "e2:Tool_Mark_And_Excavation_Forensics",
+          "e10:Microclimate_And_Preservation_Physics",
+          "e16:Falsifiability_And_Independent_Replication"
+        ],
+        "config_index_of_1820": 75
+      },
+      "metrics": {
+        "Q": -7.4451,
+        "pos": 0.9147,
+        "neg": 8.3598,
+        "margin": -0.8028,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 8
+    },
+    {
+      "target_id": "UA-C3",
+      "name": "CONTROL: Paris Catacombs contain exactly 6 million individually inventoried contemporaneous dead",
+      "epistemic_tier": "FALSIFIED CONTROL",
+      "verdict_note": "Falsified: '6 million' is an unverified 19th-century aggregate estimate derived from rough parish/cartload extrapolations across ~800\u20131,000 years of burials, never an individual MNI count; true MNI remains an open quantitative unknown with wide error bars.",
+      "falsification_test": "Already falsified by archival audit of IGC transfer logs and bioarchaeological MNI methods.",
+      "is_control": true,
+      "vec16": [
+        0.1,
+        0.1,
+        0.1,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.1,
+        0.1,
+        0.05,
+        0.1,
+        0.2,
+        0.1,
+        0.0,
+        0.85
+      ],
+      "obs4": [
+        0.88,
+        0.85,
+        0.75,
+        0.7
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          12,
+          15
+        ],
+        "top4_axes": [
+          "e1:Geological_Lithology_And_Strata",
+          "e2:Tool_Mark_And_Excavation_Forensics",
+          "e13:Urban_Demography_And_Sanitation_Pressures",
+          "e16:Falsifiability_And_Independent_Replication"
+        ],
+        "config_index_of_1820": 87
+      },
+      "metrics": {
+        "Q": -7.8751,
+        "pos": 0.8503,
+        "neg": 8.7253,
+        "margin": -0.8224,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 9
+    },
+    {
+      "target_id": "UA-06",
+      "name": "Single-event catastrophic mass death / hidden genocide or 'civilization reset' cover-up",
+      "epistemic_tier": "REFUTED BY PHYSICAL & ARCHIVAL EVIDENCE",
+      "verdict_note": "Strongly contradicted across bioarchaeology, dating, stratigraphy, and archives. Bones in Paris, Sedlec, and Hallstatt span many centuries (radiocarbon, parish provenance, clothing/coffin hardware), display attritional age/sex mortality rather than uniform violent trauma, exhibit outdoor cemetery soil staining and missing small skeletal elements diagnostic of secondary exhumation, and match continuous municipal/ecclesiastical records.",
+      "falsification_test": "Would require demonstrating synchronous single-horizon 14C dates across millions of remains, widespread unhealed perimortem trauma, primary in-situ articulation, and systematic forgery of centuries of independent European parish, municipal, and geological records.",
+      "is_control": false,
+      "vec16": [
+        0.15,
+        0.15,
+        0.15,
+        0.1,
+        0.08,
+        0.1,
+        0.1,
+        0.15,
+        0.1,
+        0.2,
+        0.05,
+        0.08,
+        0.2,
+        0.1,
+        0.15,
+        0.45
+      ],
+      "obs4": [
+        0.92,
+        0.95,
+        0.78,
+        0.85
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          9,
+          12,
+          15
+        ],
+        "top4_axes": [
+          "e1:Geological_Lithology_And_Strata",
+          "e10:Microclimate_And_Preservation_Physics",
+          "e13:Urban_Demography_And_Sanitation_Pressures",
+          "e16:Falsifiability_And_Independent_Replication"
+        ],
+        "config_index_of_1820": 431
+      },
+      "metrics": {
+        "Q": -10.0788,
+        "pos": 0.4618,
+        "neg": 10.5406,
+        "margin": -0.9161,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 10
+    },
+    {
+      "target_id": "UA-07",
+      "name": "Single pre-historic / lost advanced civilization global underground tunnel network",
+      "epistemic_tier": "REFUTED BY GEOLOGY, CHRONOLOGY & TOOL FORENSICS",
+      "verdict_note": "Refuted by independent dating, tool marks, and engineering forensics. Underground sites span over 6,000 years (Neolithic Malta ~4000 BCE, Bronze/Iron Age & Byzantine Cappadocia, Roman 2nd\u20135th c. CE, medieval Erdstalls 10th\u201313th c., medieval\u201318th c. Paris quarries) and show period-appropriate antler/stone, bronze, or iron hand-tool marks\u2014not uniform ancient high technology or a physically connected global network.",
+      "falsification_test": "Would require discovering chronologically synchronous, mechanically machined tunnels predating local geology/quarry records with physically continuous inter-regional linkages and tool signatures incompatible with historical hand excavation.",
+      "is_control": false,
+      "vec16": [
+        0.15,
+        0.08,
+        0.1,
+        0.08,
+        0.1,
+        0.12,
+        0.1,
+        0.1,
+        0.1,
+        0.15,
+        0.05,
+        0.1,
+        0.1,
+        0.08,
+        0.1,
+        0.4
+      ],
+      "obs4": [
+        0.95,
+        0.75,
+        0.92,
+        0.9
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          5,
+          9,
+          15
+        ],
+        "top4_axes": [
+          "e1:Geological_Lithology_And_Strata",
+          "e6:Bioarchaeology_And_Taphonomy",
+          "e10:Microclimate_And_Preservation_Physics",
+          "e16:Falsifiability_And_Independent_Replication"
+        ],
+        "config_index_of_1820": 319
+      },
+      "metrics": {
+        "Q": -10.3612,
+        "pos": 0.3218,
+        "neg": 10.683,
+        "margin": -0.9415,
+        "regime": "REJECTED (Q <= 0)"
+      },
+      "nicole_gate": "PASS",
+      "rank": 11
+    }
+  ],
+  "elapsed_s": 0.0176,
+  "sha256": "b9898e4099a0141e38694e807d1f7f94157eb4e266d77dc75754f479ca722ca7"
+}

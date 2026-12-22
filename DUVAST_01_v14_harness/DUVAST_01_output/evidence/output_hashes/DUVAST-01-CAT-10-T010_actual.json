@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED",
+  "rejected": true,
+  "rejection_reason": "Grade claim 2 does not match actual blade grade 1",
+  "contradiction_detected": true
+}

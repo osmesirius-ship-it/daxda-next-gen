@@ -1,0 +1,1346 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-12T07:00:10.685807+00:00",
+  "component": {
+   "type": "application",
+   "name": "daxda-next-gen"
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "@builder.io/vite-plugin-jsx-loc",
+   "version": "^0.1.1",
+   "purl": "pkg:npm/@builder.io/vite-plugin-jsx-loc"
+  },
+  {
+   "type": "library",
+   "name": "@google/genai",
+   "version": "^1.28.0",
+   "purl": "pkg:npm/@google/genai"
+  },
+  {
+   "type": "library",
+   "name": "@hookform/resolvers",
+   "version": "^5.2.2",
+   "purl": "pkg:npm/@hookform/resolvers"
+  },
+  {
+   "type": "library",
+   "name": "@leanprover/infoview",
+   "version": "~0.11.0",
+   "purl": "pkg:npm/@leanprover/infoview"
+  },
+  {
+   "type": "library",
+   "name": "@penrose/core",
+   "version": "~3.2.0",
+   "purl": "pkg:npm/@penrose/core"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-accordion",
+   "version": "^1.2.12",
+   "purl": "pkg:npm/@radix-ui/react-accordion"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-alert-dialog",
+   "version": "^1.1.15",
+   "purl": "pkg:npm/@radix-ui/react-alert-dialog"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-aspect-ratio",
+   "version": "^1.1.7",
+   "purl": "pkg:npm/@radix-ui/react-aspect-ratio"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-avatar",
+   "version": "^1.1.10",
+   "purl": "pkg:npm/@radix-ui/react-avatar"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-checkbox",
+   "version": "^1.3.3",
+   "purl": "pkg:npm/@radix-ui/react-checkbox"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-collapsible",
+   "version": "^1.1.12",
+   "purl": "pkg:npm/@radix-ui/react-collapsible"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-context-menu",
+   "version": "^2.2.16",
+   "purl": "pkg:npm/@radix-ui/react-context-menu"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-dialog",
+   "version": "^1.1.15",
+   "purl": "pkg:npm/@radix-ui/react-dialog"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-dropdown-menu",
+   "version": "^2.1.16",
+   "purl": "pkg:npm/@radix-ui/react-dropdown-menu"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-hover-card",
+   "version": "^1.1.15",
+   "purl": "pkg:npm/@radix-ui/react-hover-card"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-label",
+   "version": "^2.1.7",
+   "purl": "pkg:npm/@radix-ui/react-label"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-menubar",
+   "version": "^1.1.16",
+   "purl": "pkg:npm/@radix-ui/react-menubar"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-navigation-menu",
+   "version": "^1.2.14",
+   "purl": "pkg:npm/@radix-ui/react-navigation-menu"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-popover",
+   "version": "^1.1.15",
+   "purl": "pkg:npm/@radix-ui/react-popover"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-progress",
+   "version": "^1.1.7",
+   "purl": "pkg:npm/@radix-ui/react-progress"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-radio-group",
+   "version": "^1.3.8",
+   "purl": "pkg:npm/@radix-ui/react-radio-group"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-scroll-area",
+   "version": "^1.2.10",
+   "purl": "pkg:npm/@radix-ui/react-scroll-area"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-select",
+   "version": "^2.2.6",
+   "purl": "pkg:npm/@radix-ui/react-select"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-separator",
+   "version": "^1.1.7",
+   "purl": "pkg:npm/@radix-ui/react-separator"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-slider",
+   "version": "^1.3.6",
+   "purl": "pkg:npm/@radix-ui/react-slider"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-slot",
+   "version": "^1.2.3",
+   "purl": "pkg:npm/@radix-ui/react-slot"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-switch",
+   "version": "^1.2.6",
+   "purl": "pkg:npm/@radix-ui/react-switch"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-tabs",
+   "version": "^1.1.13",
+   "purl": "pkg:npm/@radix-ui/react-tabs"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-toggle",
+   "version": "^1.1.10",
+   "purl": "pkg:npm/@radix-ui/react-toggle"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-toggle-group",
+   "version": "^1.1.11",
+   "purl": "pkg:npm/@radix-ui/react-toggle-group"
+  },
+  {
+   "type": "library",
+   "name": "@radix-ui/react-tooltip",
+   "version": "^1.2.8",
+   "purl": "pkg:npm/@radix-ui/react-tooltip"
+  },
+  {
+   "type": "library",
+   "name": "@react-three/drei",
+   "version": "^9.64.0",
+   "purl": "pkg:npm/@react-three/drei"
+  },
+  {
+   "type": "library",
+   "name": "@react-three/fiber",
+   "version": "^8.12.0",
+   "purl": "pkg:npm/@react-three/fiber"
+  },
+  {
+   "type": "library",
+   "name": "@rollup/plugin-commonjs",
+   "version": "^28.0.1",
+   "purl": "pkg:npm/@rollup/plugin-commonjs"
+  },
+  {
+   "type": "library",
+   "name": "@rollup/plugin-node-resolve",
+   "version": "^15.0.2",
+   "purl": "pkg:npm/@rollup/plugin-node-resolve"
+  },
+  {
+   "type": "library",
+   "name": "@rollup/plugin-replace",
+   "version": "^6.0.1",
+   "purl": "pkg:npm/@rollup/plugin-replace"
+  },
+  {
+   "type": "library",
+   "name": "@rollup/plugin-terser",
+   "version": "^0.4.0",
+   "purl": "pkg:npm/@rollup/plugin-terser"
+  },
+  {
+   "type": "library",
+   "name": "@svgdotjs/svg.js",
+   "version": "^3.2.0",
+   "purl": "pkg:npm/@svgdotjs/svg.js"
+  },
+  {
+   "type": "library",
+   "name": "@tailwindcss/typography",
+   "version": "^0.5.15",
+   "purl": "pkg:npm/@tailwindcss/typography"
+  },
+  {
+   "type": "library",
+   "name": "@tailwindcss/vite",
+   "version": "^4.1.3",
+   "purl": "pkg:npm/@tailwindcss/vite"
+  },
+  {
+   "type": "library",
+   "name": "@types/d3",
+   "version": "^7.4.3",
+   "purl": "pkg:npm/@types/d3"
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-graphviz",
+   "version": "^2.6",
+   "purl": "pkg:npm/@types/d3-graphviz"
+  },
+  {
+   "type": "library",
+   "name": "@types/deep-equal",
+   "version": "^1.0.4",
+   "purl": "pkg:npm/@types/deep-equal"
+  },
+  {
+   "type": "library",
+   "name": "@types/express",
+   "version": "4.17.21",
+   "purl": "pkg:npm/@types/express"
+  },
+  {
+   "type": "library",
+   "name": "@types/google.maps",
+   "version": "^3.58.1",
+   "purl": "pkg:npm/@types/google.maps"
+  },
+  {
+   "type": "library",
+   "name": "@types/node",
+   "version": "^22.14.0",
+   "purl": "pkg:npm/@types/node"
+  },
+  {
+   "type": "library",
+   "name": "@types/react",
+   "version": "^19.0.0",
+   "purl": "pkg:npm/@types/react"
+  },
+  {
+   "type": "library",
+   "name": "@types/react-dom",
+   "version": "^19.0.0",
+   "purl": "pkg:npm/@types/react-dom"
+  },
+  {
+   "type": "library",
+   "name": "@vitejs/plugin-react",
+   "version": "^4.3.4",
+   "purl": "pkg:npm/@vitejs/plugin-react"
+  },
+  {
+   "type": "library",
+   "name": "accelerate",
+   "version": "unspecified",
+   "purl": "pkg:pypi/accelerate"
+  },
+  {
+   "type": "library",
+   "name": "add",
+   "version": "^2.0.6",
+   "purl": "pkg:npm/add"
+  },
+  {
+   "type": "library",
+   "name": "aiodns",
+   "version": "unspecified",
+   "purl": "pkg:pypi/aiodns"
+  },
+  {
+   "type": "library",
+   "name": "anyio",
+   "version": "4.15.1",
+   "purl": "pkg:pypi/anyio@4.15.1"
+  },
+  {
+   "type": "library",
+   "name": "autoprefixer",
+   "version": "^10.4.20",
+   "purl": "pkg:npm/autoprefixer"
+  },
+  {
+   "type": "library",
+   "name": "axios",
+   "version": "^1.12.0",
+   "purl": "pkg:npm/axios"
+  },
+  {
+   "type": "library",
+   "name": "babel",
+   "version": "unspecified",
+   "purl": "pkg:pypi/babel"
+  },
+  {
+   "type": "library",
+   "name": "black",
+   "version": "22.3.0",
+   "purl": "pkg:pypi/black"
+  },
+  {
+   "type": "library",
+   "name": "build",
+   "version": "unspecified",
+   "purl": "pkg:pypi/build"
+  },
+  {
+   "type": "library",
+   "name": "catalogue",
+   "version": "unspecified",
+   "purl": "pkg:pypi/catalogue"
+  },
+  {
+   "type": "library",
+   "name": "certifi",
+   "version": "2026.10.23",
+   "purl": "pkg:pypi/certifi@2026.10.23"
+  },
+  {
+   "type": "library",
+   "name": "charset-normalizer",
+   "version": "3.5.1",
+   "purl": "pkg:pypi/charset-normalizer@3.5.1"
+  },
+  {
+   "type": "library",
+   "name": "class-variance-authority",
+   "version": "^0.7.1",
+   "purl": "pkg:npm/class-variance-authority"
+  },
+  {
+   "type": "library",
+   "name": "click",
+   "version": "8.5.0",
+   "purl": "pkg:pypi/click@8.5.0"
+  },
+  {
+   "type": "library",
+   "name": "clip-anytorch",
+   "version": "unspecified",
+   "purl": "pkg:pypi/clip-anytorch"
+  },
+  {
+   "type": "library",
+   "name": "clsx",
+   "version": "^2.1.1",
+   "purl": "pkg:npm/clsx"
+  },
+  {
+   "type": "library",
+   "name": "cmdk",
+   "version": "^1.1.1",
+   "purl": "pkg:npm/cmdk"
+  },
+  {
+   "type": "library",
+   "name": "coverage",
+   "version": "unspecified",
+   "purl": "pkg:pypi/coverage"
+  },
+  {
+   "type": "library",
+   "name": "cymem",
+   "version": "unspecified",
+   "purl": "pkg:pypi/cymem"
+  },
+  {
+   "type": "library",
+   "name": "cython",
+   "version": "unspecified",
+   "purl": "pkg:pypi/cython"
+  },
+  {
+   "type": "library",
+   "name": "cython-lint",
+   "version": "unspecified",
+   "purl": "pkg:pypi/cython-lint"
+  },
+  {
+   "type": "library",
+   "name": "d3",
+   "version": "^7.9.0",
+   "purl": "pkg:npm/d3"
+  },
+  {
+   "type": "library",
+   "name": "d3-graphviz",
+   "version": "^5.6",
+   "purl": "pkg:npm/d3-graphviz"
+  },
+  {
+   "type": "library",
+   "name": "deep-equal",
+   "version": "^2.2.3",
+   "purl": "pkg:npm/deep-equal"
+  },
+  {
+   "type": "library",
+   "name": "defusedxml",
+   "version": "0.7.1",
+   "purl": "pkg:pypi/defusedxml@0.7.1"
+  },
+  {
+   "type": "library",
+   "name": "diffusers",
+   "version": "unspecified",
+   "purl": "pkg:pypi/diffusers"
+  },
+  {
+   "type": "library",
+   "name": "dilithium-py",
+   "version": "unspecified",
+   "purl": "pkg:pypi/dilithium-py"
+  },
+  {
+   "type": "library",
+   "name": "embla-carousel-react",
+   "version": "^8.6.0",
+   "purl": "pkg:npm/embla-carousel-react"
+  },
+  {
+   "type": "library",
+   "name": "esbuild",
+   "version": "^0.25.0",
+   "purl": "pkg:npm/esbuild"
+  },
+  {
+   "type": "library",
+   "name": "express",
+   "version": "^4.21.2",
+   "purl": "pkg:npm/express"
+  },
+  {
+   "type": "library",
+   "name": "fastapi",
+   "version": "0.103.1",
+   "purl": "pkg:pypi/fastapi"
+  },
+  {
+   "type": "library",
+   "name": "faster_whisper",
+   "version": "0.9.0",
+   "purl": "pkg:pypi/faster_whisper"
+  },
+  {
+   "type": "library",
+   "name": "filelock",
+   "version": "4.0.4",
+   "purl": "pkg:pypi/filelock@4.0.4"
+  },
+  {
+   "type": "library",
+   "name": "flake8",
+   "version": "unspecified",
+   "purl": "pkg:pypi/flake8"
+  },
+  {
+   "type": "library",
+   "name": "framer-motion",
+   "version": "^12.23.22",
+   "purl": "pkg:npm/framer-motion"
+  },
+  {
+   "type": "library",
+   "name": "fsspec",
+   "version": "2026.9.0",
+   "purl": "pkg:pypi/fsspec@2026.9.0"
+  },
+  {
+   "type": "library",
+   "name": "GitPython",
+   "version": "unspecified",
+   "purl": "pkg:pypi/gitpython"
+  },
+  {
+   "type": "library",
+   "name": "glob",
+   "version": "^11.0.0",
+   "purl": "pkg:npm/glob"
+  },
+  {
+   "type": "library",
+   "name": "gradio",
+   "version": "4.7.1",
+   "purl": "pkg:pypi/gradio"
+  },
+  {
+   "type": "library",
+   "name": "h11",
+   "version": "0.16.0",
+   "purl": "pkg:pypi/h11@0.16.0"
+  },
+  {
+   "type": "library",
+   "name": "hf-xet",
+   "version": "1.6.0",
+   "purl": "pkg:pypi/hf-xet@1.6.0"
+  },
+  {
+   "type": "library",
+   "name": "horde_engine",
+   "version": "unspecified",
+   "purl": "pkg:pypi/horde_engine"
+  },
+  {
+   "type": "library",
+   "name": "horde_model_reference",
+   "version": "unspecified",
+   "purl": "pkg:pypi/horde_model_reference"
+  },
+  {
+   "type": "library",
+   "name": "horde_safety",
+   "version": "unspecified",
+   "purl": "pkg:pypi/horde_safety"
+  },
+  {
+   "type": "library",
+   "name": "horde_sdk",
+   "version": "unspecified",
+   "purl": "pkg:pypi/horde_sdk"
+  },
+  {
+   "type": "library",
+   "name": "hordelib",
+   "version": "1.6.6",
+   "purl": "pkg:pypi/hordelib"
+  },
+  {
+   "type": "library",
+   "name": "httpcore2",
+   "version": "2.13.1",
+   "purl": "pkg:pypi/httpcore2@2.13.1"
+  },
+  {
+   "type": "library",
+   "name": "httpx2",
+   "version": "2.13.1",
+   "purl": "pkg:pypi/httpx2@2.13.1"
+  },
+  {
+   "type": "library",
+   "name": "huggingface-hub",
+   "version": "0.26.2",
+   "purl": "pkg:pypi/huggingface-hub@0.26.2"
+  },
+  {
+   "type": "library",
+   "name": "hypothesis",
+   "version": "unspecified",
+   "purl": "pkg:pypi/hypothesis"
+  },
+  {
+   "type": "library",
+   "name": "idna",
+   "version": "3.20",
+   "purl": "pkg:pypi/idna@3.20"
+  },
+  {
+   "type": "library",
+   "name": "ImageIO",
+   "version": "2.37.4",
+   "purl": "pkg:pypi/imageio@2.37.4"
+  },
+  {
+   "type": "library",
+   "name": "imageio-ffmpeg",
+   "version": "0.6.0",
+   "purl": "pkg:pypi/imageio-ffmpeg@0.6.0"
+  },
+  {
+   "type": "library",
+   "name": "iniconfig",
+   "version": "2.3.0",
+   "purl": "pkg:pypi/iniconfig@2.3.0"
+  },
+  {
+   "type": "library",
+   "name": "input-otp",
+   "version": "^1.4.2",
+   "purl": "pkg:npm/input-otp"
+  },
+  {
+   "type": "library",
+   "name": "isort",
+   "version": "unspecified",
+   "purl": "pkg:pypi/isort"
+  },
+  {
+   "type": "library",
+   "name": "jinja2",
+   "version": "unspecified",
+   "purl": "pkg:pypi/jinja2"
+  },
+  {
+   "type": "library",
+   "name": "jsonschema",
+   "version": "unspecified",
+   "purl": "pkg:pypi/jsonschema"
+  },
+  {
+   "type": "library",
+   "name": "kyber-py",
+   "version": "unspecified",
+   "purl": "pkg:pypi/kyber-py"
+  },
+  {
+   "type": "library",
+   "name": "langcodes",
+   "version": "unspecified",
+   "purl": "pkg:pypi/langcodes"
+  },
+  {
+   "type": "library",
+   "name": "loguru",
+   "version": "unspecified",
+   "purl": "pkg:pypi/loguru"
+  },
+  {
+   "type": "library",
+   "name": "lucide-react",
+   "version": "^0.468.0",
+   "purl": "pkg:npm/lucide-react"
+  },
+  {
+   "type": "library",
+   "name": "mathjax-full",
+   "version": "~3.2.2",
+   "purl": "pkg:npm/mathjax-full"
+  },
+  {
+   "type": "library",
+   "name": "mediapipe",
+   "version": "0.10.21",
+   "purl": "pkg:pypi/mediapipe"
+  },
+  {
+   "type": "library",
+   "name": "mkdocs-awesome-pages-plugin",
+   "version": "unspecified",
+   "purl": "pkg:pypi/mkdocs-awesome-pages-plugin"
+  },
+  {
+   "type": "library",
+   "name": "mkdocs-material",
+   "version": "unspecified",
+   "purl": "pkg:pypi/mkdocs-material"
+  },
+  {
+   "type": "library",
+   "name": "mkdocs-material-extensions",
+   "version": "unspecified",
+   "purl": "pkg:pypi/mkdocs-material-extensions"
+  },
+  {
+   "type": "library",
+   "name": "mkdocstrings",
+   "version": "unspecified",
+   "purl": "pkg:pypi/mkdocstrings"
+  },
+  {
+   "type": "library",
+   "name": "mkdocstrings-python",
+   "version": "unspecified",
+   "purl": "pkg:pypi/mkdocstrings-python"
+  },
+  {
+   "type": "library",
+   "name": "ml_datasets",
+   "version": "unspecified",
+   "purl": "pkg:pypi/ml_datasets"
+  },
+  {
+   "type": "library",
+   "name": "mock",
+   "version": "unspecified",
+   "purl": "pkg:pypi/mock"
+  },
+  {
+   "type": "library",
+   "name": "murmurhash",
+   "version": "unspecified",
+   "purl": "pkg:pypi/murmurhash"
+  },
+  {
+   "type": "library",
+   "name": "mypy",
+   "version": "unspecified",
+   "purl": "pkg:pypi/mypy"
+  },
+  {
+   "type": "library",
+   "name": "nanoid",
+   "version": "^5.1.5",
+   "purl": "pkg:npm/nanoid"
+  },
+  {
+   "type": "library",
+   "name": "next-themes",
+   "version": "^0.4.6",
+   "purl": "pkg:npm/next-themes"
+  },
+  {
+   "type": "library",
+   "name": "numpy",
+   "version": "2.5.3",
+   "purl": "pkg:pypi/numpy@2.5.3"
+  },
+  {
+   "type": "library",
+   "name": "nvidia-ml-py3",
+   "version": "unspecified",
+   "purl": "pkg:pypi/nvidia-ml-py3"
+  },
+  {
+   "type": "library",
+   "name": "omegaconf",
+   "version": "unspecified",
+   "purl": "pkg:pypi/omegaconf"
+  },
+  {
+   "type": "library",
+   "name": "packaging",
+   "version": "26.3",
+   "purl": "pkg:pypi/packaging@26.3"
+  },
+  {
+   "type": "library",
+   "name": "pillow",
+   "version": "12.3.0",
+   "purl": "pkg:pypi/pillow@12.3.0"
+  },
+  {
+   "type": "library",
+   "name": "pip",
+   "version": "26.1.2",
+   "purl": "pkg:pypi/pip@26.1.2"
+  },
+  {
+   "type": "library",
+   "name": "pluggy",
+   "version": "1.6.0",
+   "purl": "pkg:pypi/pluggy@1.6.0"
+  },
+  {
+   "type": "library",
+   "name": "pnpm",
+   "version": "^10.15.1",
+   "purl": "pkg:npm/pnpm"
+  },
+  {
+   "type": "library",
+   "name": "postcss",
+   "version": "^8.4.47",
+   "purl": "pkg:npm/postcss"
+  },
+  {
+   "type": "library",
+   "name": "pqcrypto",
+   "version": "unspecified",
+   "purl": "pkg:pypi/pqcrypto"
+  },
+  {
+   "type": "library",
+   "name": "pre-commit",
+   "version": "unspecified",
+   "purl": "pkg:pypi/pre-commit"
+  },
+  {
+   "type": "library",
+   "name": "preshed",
+   "version": "unspecified",
+   "purl": "pkg:pypi/preshed"
+  },
+  {
+   "type": "library",
+   "name": "prettier",
+   "version": "^3.6.2",
+   "purl": "pkg:npm/prettier"
+  },
+  {
+   "type": "library",
+   "name": "psutil",
+   "version": "7.2.2",
+   "purl": "pkg:pypi/psutil@7.2.2"
+  },
+  {
+   "type": "library",
+   "name": "pydantic",
+   "version": "2.3.0",
+   "purl": "pkg:pypi/pydantic"
+  },
+  {
+   "type": "library",
+   "name": "PyGithub",
+   "version": "2.1.1",
+   "purl": "pkg:pypi/pygithub"
+  },
+  {
+   "type": "library",
+   "name": "Pygments",
+   "version": "2.21.0",
+   "purl": "pkg:pypi/pygments@2.21.0"
+  },
+  {
+   "type": "library",
+   "name": "pytest",
+   "version": "9.1.1",
+   "purl": "pkg:pypi/pytest@9.1.1"
+  },
+  {
+   "type": "library",
+   "name": "pytest-cov",
+   "version": "unspecified",
+   "purl": "pkg:pypi/pytest-cov"
+  },
+  {
+   "type": "library",
+   "name": "pytest-timeout",
+   "version": "unspecified",
+   "purl": "pkg:pypi/pytest-timeout"
+  },
+  {
+   "type": "library",
+   "name": "python-dateutil",
+   "version": "2.8.2",
+   "purl": "pkg:pypi/python-dateutil"
+  },
+  {
+   "type": "library",
+   "name": "python-dotenv",
+   "version": "unspecified",
+   "purl": "pkg:pypi/python-dotenv"
+  },
+  {
+   "type": "library",
+   "name": "python-Levenshtein",
+   "version": "unspecified",
+   "purl": "pkg:pypi/python-levenshtein"
+  },
+  {
+   "type": "library",
+   "name": "PyYAML",
+   "version": "6.0.3",
+   "purl": "pkg:pypi/pyyaml@6.0.3"
+  },
+  {
+   "type": "library",
+   "name": "qrcode",
+   "version": "7.4.2",
+   "purl": "pkg:pypi/qrcode"
+  },
+  {
+   "type": "library",
+   "name": "ray",
+   "version": "unspecified",
+   "purl": "pkg:pypi/ray"
+  },
+  {
+   "type": "library",
+   "name": "react",
+   "version": "^19.0.0",
+   "purl": "pkg:npm/react"
+  },
+  {
+   "type": "library",
+   "name": "react-d3-tree",
+   "version": "^3.5.1",
+   "purl": "pkg:npm/react-d3-tree"
+  },
+  {
+   "type": "library",
+   "name": "react-day-picker",
+   "version": "^9.11.1",
+   "purl": "pkg:npm/react-day-picker"
+  },
+  {
+   "type": "library",
+   "name": "react-dom",
+   "version": "^19.0.0",
+   "purl": "pkg:npm/react-dom"
+  },
+  {
+   "type": "library",
+   "name": "react-fast-compare",
+   "version": "^3.2.2",
+   "purl": "pkg:npm/react-fast-compare"
+  },
+  {
+   "type": "library",
+   "name": "react-hook-form",
+   "version": "^7.64.0",
+   "purl": "pkg:npm/react-hook-form"
+  },
+  {
+   "type": "library",
+   "name": "react-resizable-panels",
+   "version": "^3.0.6",
+   "purl": "pkg:npm/react-resizable-panels"
+  },
+  {
+   "type": "library",
+   "name": "recharts",
+   "version": "^2.5.0",
+   "purl": "pkg:npm/recharts"
+  },
+  {
+   "type": "library",
+   "name": "regex",
+   "version": "unspecified",
+   "purl": "pkg:pypi/regex"
+  },
+  {
+   "type": "library",
+   "name": "rembg",
+   "version": "unspecified",
+   "purl": "pkg:pypi/rembg"
+  },
+  {
+   "type": "library",
+   "name": "requests",
+   "version": "2.34.2",
+   "purl": "pkg:pypi/requests@2.34.2"
+  },
+  {
+   "type": "library",
+   "name": "rollup",
+   "version": "^4.17.2",
+   "purl": "pkg:npm/rollup"
+  },
+  {
+   "type": "library",
+   "name": "ruamel.yaml",
+   "version": "unspecified",
+   "purl": "pkg:pypi/ruamel.yaml"
+  },
+  {
+   "type": "library",
+   "name": "ruff",
+   "version": "unspecified",
+   "purl": "pkg:pypi/ruff"
+  },
+  {
+   "type": "library",
+   "name": "safetensors",
+   "version": "unspecified",
+   "purl": "pkg:pypi/safetensors"
+  },
+  {
+   "type": "library",
+   "name": "semver",
+   "version": "unspecified",
+   "purl": "pkg:pypi/semver"
+  },
+  {
+   "type": "library",
+   "name": "setuptools",
+   "version": "unspecified",
+   "purl": "pkg:pypi/setuptools"
+  },
+  {
+   "type": "library",
+   "name": "sonner",
+   "version": "^2.0.7",
+   "purl": "pkg:npm/sonner"
+  },
+  {
+   "type": "library",
+   "name": "spacy-legacy",
+   "version": "unspecified",
+   "purl": "pkg:pypi/spacy-legacy"
+  },
+  {
+   "type": "library",
+   "name": "spacy-loggers",
+   "version": "unspecified",
+   "purl": "pkg:pypi/spacy-loggers"
+  },
+  {
+   "type": "library",
+   "name": "srsly",
+   "version": "unspecified",
+   "purl": "pkg:pypi/srsly"
+  },
+  {
+   "type": "library",
+   "name": "streamdown",
+   "version": "^1.4.0",
+   "purl": "pkg:npm/streamdown"
+  },
+  {
+   "type": "library",
+   "name": "StrEnum",
+   "version": "unspecified",
+   "purl": "pkg:pypi/strenum"
+  },
+  {
+   "type": "library",
+   "name": "tailwind-merge",
+   "version": "^3.3.1",
+   "purl": "pkg:npm/tailwind-merge"
+  },
+  {
+   "type": "library",
+   "name": "tailwindcss",
+   "version": "^4.1.14",
+   "purl": "pkg:npm/tailwindcss"
+  },
+  {
+   "type": "library",
+   "name": "tailwindcss-animate",
+   "version": "^1.0.7",
+   "purl": "pkg:npm/tailwindcss-animate"
+  },
+  {
+   "type": "library",
+   "name": "thinc",
+   "version": "unspecified",
+   "purl": "pkg:pypi/thinc"
+  },
+  {
+   "type": "library",
+   "name": "torch",
+   "version": "unspecified",
+   "purl": "pkg:pypi/torch"
+  },
+  {
+   "type": "library",
+   "name": "torch-directml",
+   "version": "0.2.5.dev240914",
+   "purl": "pkg:pypi/torch-directml"
+  },
+  {
+   "type": "library",
+   "name": "tox",
+   "version": "unspecified",
+   "purl": "pkg:pypi/tox"
+  },
+  {
+   "type": "library",
+   "name": "tqdm",
+   "version": "4.70.1",
+   "purl": "pkg:pypi/tqdm@4.70.1"
+  },
+  {
+   "type": "library",
+   "name": "transformers",
+   "version": "unspecified",
+   "purl": "pkg:pypi/transformers"
+  },
+  {
+   "type": "library",
+   "name": "truststore",
+   "version": "0.10.4",
+   "purl": "pkg:pypi/truststore@0.10.4"
+  },
+  {
+   "type": "library",
+   "name": "tslib",
+   "version": "^2.5.0",
+   "purl": "pkg:npm/tslib"
+  },
+  {
+   "type": "library",
+   "name": "tsx",
+   "version": "^4.19.1",
+   "purl": "pkg:npm/tsx"
+  },
+  {
+   "type": "library",
+   "name": "tw-animate-css",
+   "version": "^1.4.0",
+   "purl": "pkg:npm/tw-animate-css"
+  },
+  {
+   "type": "library",
+   "name": "typer",
+   "version": "unspecified",
+   "purl": "pkg:pypi/typer"
+  },
+  {
+   "type": "library",
+   "name": "types-colorama",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-colorama"
+  },
+  {
+   "type": "library",
+   "name": "types-mock",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-mock"
+  },
+  {
+   "type": "library",
+   "name": "types-pillow",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-pillow"
+  },
+  {
+   "type": "library",
+   "name": "types-psutil",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-psutil"
+  },
+  {
+   "type": "library",
+   "name": "types-pygments",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-pygments"
+  },
+  {
+   "type": "library",
+   "name": "types-pytz",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-pytz"
+  },
+  {
+   "type": "library",
+   "name": "types-pywin32",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-pywin32"
+  },
+  {
+   "type": "library",
+   "name": "types-pyyaml",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-pyyaml"
+  },
+  {
+   "type": "library",
+   "name": "types-regex",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-regex"
+  },
+  {
+   "type": "library",
+   "name": "types-requests",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-requests"
+  },
+  {
+   "type": "library",
+   "name": "types-setuptools",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-setuptools"
+  },
+  {
+   "type": "library",
+   "name": "types-tabulate",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-tabulate"
+  },
+  {
+   "type": "library",
+   "name": "types-tqdm",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-tqdm"
+  },
+  {
+   "type": "library",
+   "name": "types-urllib3",
+   "version": "unspecified",
+   "purl": "pkg:pypi/types-urllib3"
+  },
+  {
+   "type": "library",
+   "name": "typescript",
+   "version": "~5.8.2",
+   "purl": "pkg:npm/typescript"
+  },
+  {
+   "type": "library",
+   "name": "typing_extensions",
+   "version": "4.16.0",
+   "purl": "pkg:pypi/typing_extensions@4.16.0"
+  },
+  {
+   "type": "library",
+   "name": "umap-learn",
+   "version": "unspecified",
+   "purl": "pkg:pypi/umap-learn"
+  },
+  {
+   "type": "library",
+   "name": "unidecode",
+   "version": "unspecified",
+   "purl": "pkg:pypi/unidecode"
+  },
+  {
+   "type": "library",
+   "name": "urllib3",
+   "version": "2.8.0",
+   "purl": "pkg:pypi/urllib3@2.8.0"
+  },
+  {
+   "type": "library",
+   "name": "use-resize-observer",
+   "version": "^9.1.0",
+   "purl": "pkg:npm/use-resize-observer"
+  },
+  {
+   "type": "library",
+   "name": "uvicorn",
+   "version": "0.23.2",
+   "purl": "pkg:pypi/uvicorn"
+  },
+  {
+   "type": "library",
+   "name": "vaul",
+   "version": "^1.1.2",
+   "purl": "pkg:npm/vaul"
+  },
+  {
+   "type": "library",
+   "name": "vite",
+   "version": "^6.2.0",
+   "purl": "pkg:npm/vite"
+  },
+  {
+   "type": "library",
+   "name": "vite-plugin-manus-runtime",
+   "version": "^0.0.57",
+   "purl": "pkg:npm/vite-plugin-manus-runtime"
+  },
+  {
+   "type": "library",
+   "name": "vitest",
+   "version": "^2.1.4",
+   "purl": "pkg:npm/vitest"
+  },
+  {
+   "type": "library",
+   "name": "vscode-languageserver-protocol",
+   "version": "^3.17.2",
+   "purl": "pkg:npm/vscode-languageserver-protocol"
+  },
+  {
+   "type": "library",
+   "name": "wasabi",
+   "version": "unspecified",
+   "purl": "pkg:pypi/wasabi"
+  },
+  {
+   "type": "library",
+   "name": "weasel",
+   "version": "unspecified",
+   "purl": "pkg:pypi/weasel"
+  },
+  {
+   "type": "library",
+   "name": "wheel",
+   "version": "unspecified",
+   "purl": "pkg:pypi/wheel"
+  },
+  {
+   "type": "library",
+   "name": "windows-curses",
+   "version": "unspecified",
+   "purl": "pkg:pypi/windows-curses"
+  },
+  {
+   "type": "library",
+   "name": "wouter",
+   "version": "^3.3.5",
+   "purl": "pkg:npm/wouter"
+  },
+  {
+   "type": "library",
+   "name": "xformers",
+   "version": "0.0.20",
+   "purl": "pkg:pypi/xformers"
+  },
+  {
+   "type": "library",
+   "name": "youtube-transcript-api",
+   "version": "1.2.5",
+   "purl": "pkg:pypi/youtube-transcript-api@1.2.5"
+  },
+  {
+   "type": "library",
+   "name": "zod",
+   "version": "^4.1.12",
+   "purl": "pkg:npm/zod"
+  },
+  {
+   "type": "library",
+   "name": "zulip",
+   "version": "0.9.1",
+   "purl": "pkg:pypi/zulip"
+  }
+ ]
+}

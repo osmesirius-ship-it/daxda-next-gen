@@ -1,0 +1,50 @@
+{
+  "project_id": "DPA-001",
+  "sprint": "Sprint 2 — Phase 1 Expansion Tranche 2 (Records 036–065)",
+  "research_owner": "Nicole Bess",
+  "historical_sprint_1_receipt_preserved": true,
+  "audit_timestamp": "2026-11-24T12:12:40Z",
+  "validation_duration_seconds": 0.1745,
+  "overall_verdict": "PASSED",
+  "test_suite_metrics": {
+    "total_tests_executed": 14,
+    "tests_passed": 14,
+    "tests_failed": 0,
+    "tests_errored": 0,
+    "pass_rate": "100.0%"
+  },
+  "corpus_integrity": {
+    "verified_corpus_count": 65,
+    "primary_sources_count": 76,
+    "quarantined_disputed_count": 2,
+    "negative_controls_rejected_count": 5,
+    "unclassified_singleton_count": 3,
+    "source_verification_coverage": "100.0%",
+    "duplicate_record_count": 0,
+    "duplicate_record_rate": "0.0%",
+    "corpus_sha256_merkle_root": "6f3bba283bab0f0abdbba8930bf8bc2f1c7496dc06cdb23eefd941599857f12f",
+    "fingerprint_sha256_merkle_root": "00318bb00279c821575201ebb918fdd7455fea03cc5ad529d22e66e6c5647f7b"
+  },
+  "equivalence_validation_metrics": {
+    "total_pairwise_comparisons": 2080,
+    "labeled_ground_truth_pairs": 100,
+    "true_positives": 16,
+    "false_positives": 1,
+    "true_negatives": 81,
+    "false_negatives": 2,
+    "precision": "94.12%",
+    "recall": "88.89%",
+    "f1_score": 0.9143,
+    "false_positive_rate_on_hard_negatives": "1.22%"
+  },
+  "sprint_2_acceptance_criteria": {
+    "target_65_verified_records_reached": true,
+    "independent_validation_gate_executed": true,
+    "primary_source_provenance_verified": true,
+    "duplicate_and_alias_detection_passed": true,
+    "independent_taxonomy_reassessment_documented": true,
+    "labeled_equivalence_precision_recall_reported": true,
+    "historical_sprint_1_receipts_untouched": true,
+    "no_universal_minimal_basis_claimed": true
+  }
+}

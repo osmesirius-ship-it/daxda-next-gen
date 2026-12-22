@@ -1,0 +1,823 @@
+{
+  "campaign_id": "DAXDA-CL16_4-UNRESTRICTED-3MIN-20261205T200710Z",
+  "epistemic_status": "COMPUTATIONAL_HYPOTHESIS_UNRESTRICTED_EXPLORATION",
+  "start_utc": "2026-12-05T20:04:10.633101+00:00",
+  "end_utc": "2026-12-05T20:07:10.660301+00:00",
+  "target_duration_sec": 180.0,
+  "actual_elapsed_sec": 180.0,
+  "total_hypotheses_evaluated": 5939325,
+  "throughput_ops_per_sec": 32996.24,
+  "governance_integration_checks": 23757,
+  "counts_by_category": {
+    "culinary": 1018170,
+    "musical": 1018170,
+    "philosophical": 1018170,
+    "geographical": 1018170,
+    "cross_domain": 1866645
+  },
+  "progress_snapshots": [
+    {
+      "elapsed_sec": 30.0,
+      "total_evaluated": 955339,
+      "ops_per_sec": 31844.6,
+      "best_by_category": {
+        "culinary": 0.909942,
+        "musical": 0.909807,
+        "philosophical": 0.909914,
+        "geographical": 0.909987,
+        "cross_domain": 1.009217
+      }
+    },
+    {
+      "elapsed_sec": 60.0,
+      "total_evaluated": 1943718,
+      "ops_per_sec": 32395.3,
+      "best_by_category": {
+        "culinary": 0.909942,
+        "musical": 0.909825,
+        "philosophical": 0.909914,
+        "geographical": 0.909987,
+        "cross_domain": 1.009217
+      }
+    },
+    {
+      "elapsed_sec": 90.0,
+      "total_evaluated": 2940338,
+      "ops_per_sec": 32670.4,
+      "best_by_category": {
+        "culinary": 0.909942,
+        "musical": 0.909974,
+        "philosophical": 0.909949,
+        "geographical": 0.909987,
+        "cross_domain": 1.009217
+      }
+    },
+    {
+      "elapsed_sec": 120.0,
+      "total_evaluated": 3941178,
+      "ops_per_sec": 32843.1,
+      "best_by_category": {
+        "culinary": 0.909942,
+        "musical": 0.909974,
+        "philosophical": 0.909949,
+        "geographical": 0.909987,
+        "cross_domain": 1.009217
+      }
+    },
+    {
+      "elapsed_sec": 150.0,
+      "total_evaluated": 4942828,
+      "ops_per_sec": 32952.2,
+      "best_by_category": {
+        "culinary": 0.909963,
+        "musical": 0.909974,
+        "philosophical": 0.909951,
+        "geographical": 0.909987,
+        "cross_domain": 1.009217
+      }
+    }
+  ],
+  "top_discoveries": {
+    "culinary": [
+      {
+        "rank": 1,
+        "id": "DISC-CULI-0888cbbe",
+        "title": "Aged Miso Caramel via Umami-Inosinate/Glutamate-Driven Synthesis",
+        "bridge_label": "Culinary Discovery",
+        "domains": [
+          "culinary"
+        ],
+        "composite_score": 0.909963,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.650058,
+        "neg_norm": 0.350068,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **aged miso caramel** with **umami-inosinate/glutamate synergy paired with bitter terpene contrast** to target **crisp-to-velvet textural phase transition at 37 C**.",
+        "falsifiable_test": "Kitchen/Sensory Test: Prepare paired control vs. treatment batches of aged miso caramel using umami-inosinate/glutamate synergy paired with bitter terpene contrast; run blinded triangle tasting (n >= 12) for 'crisp-to-velvet textural phase transition at 37 C'.",
+        "parts": [
+          {
+            "domain": "culinary",
+            "substrate": "aged miso caramel",
+            "mechanism": "umami-inosinate/glutamate synergy paired with bitter terpene contrast",
+            "target": "crisp-to-velvet textural phase transition at 37 C"
+          }
+        ],
+        "generation": 4260380
+      },
+      {
+        "rank": 2,
+        "id": "DISC-CULI-8f8c572a",
+        "title": "Salted Cherry Blossom via Umami-Inosinate/Glutamate-Driven Synthesis",
+        "bridge_label": "Culinary Discovery",
+        "domains": [
+          "culinary"
+        ],
+        "composite_score": 0.909942,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.649733,
+        "neg_norm": 0.349975,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **salted cherry blossom** with **umami-inosinate/glutamate synergy paired with bitter terpene contrast** to target **crisp-to-velvet textural phase transition at 37 C**.",
+        "falsifiable_test": "Kitchen/Sensory Test: Prepare paired control vs. treatment batches of salted cherry blossom using umami-inosinate/glutamate synergy paired with bitter terpene contrast; run blinded triangle tasting (n >= 12) for 'crisp-to-velvet textural phase transition at 37 C'.",
+        "parts": [
+          {
+            "domain": "culinary",
+            "substrate": "salted cherry blossom",
+            "mechanism": "umami-inosinate/glutamate synergy paired with bitter terpene contrast",
+            "target": "crisp-to-velvet textural phase transition at 37 C"
+          }
+        ],
+        "generation": 682580
+      },
+      {
+        "rank": 3,
+        "id": "DISC-CULI-1f30ab80",
+        "title": "Salted Cherry Blossom via Hydrocolloid-Driven Synthesis",
+        "bridge_label": "Culinary Discovery",
+        "domains": [
+          "culinary"
+        ],
+        "composite_score": 0.909935,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.650184,
+        "neg_norm": 0.349919,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **salted cherry blossom** with **hydrocolloid shear-thinning aroma release at mouth temperature** to target **lingering retronasal forest-floor finish without heavy fat**.",
+        "falsifiable_test": "Kitchen/Sensory Test: Prepare paired control vs. treatment batches of salted cherry blossom using hydrocolloid shear-thinning aroma release at mouth temperature; run blinded triangle tasting (n >= 12) for 'lingering retronasal forest-floor finish without heavy fat'.",
+        "parts": [
+          {
+            "domain": "culinary",
+            "substrate": "salted cherry blossom",
+            "mechanism": "hydrocolloid shear-thinning aroma release at mouth temperature",
+            "target": "lingering retronasal forest-floor finish without heavy fat"
+          }
+        ],
+        "generation": 5593300
+      },
+      {
+        "rank": 4,
+        "id": "DISC-CULI-1c08ad04",
+        "title": "Nixtamalized Blue Corn via Alkaline-Driven Synthesis",
+        "bridge_label": "Culinary Discovery",
+        "domains": [
+          "culinary"
+        ],
+        "composite_score": 0.909923,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.650207,
+        "neg_norm": 0.350103,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **nixtamalized blue corn** with **alkaline nixtamalization unlocking bound niacin and floral lactones** to target **crisp-to-velvet textural phase transition at 37 C**.",
+        "falsifiable_test": "Kitchen/Sensory Test: Prepare paired control vs. treatment batches of nixtamalized blue corn using alkaline nixtamalization unlocking bound niacin and floral lactones; run blinded triangle tasting (n >= 12) for 'crisp-to-velvet textural phase transition at 37 C'.",
+        "parts": [
+          {
+            "domain": "culinary",
+            "substrate": "nixtamalized blue corn",
+            "mechanism": "alkaline nixtamalization unlocking bound niacin and floral lactones",
+            "target": "crisp-to-velvet textural phase transition at 37 C"
+          }
+        ],
+        "generation": 2363420
+      },
+      {
+        "rank": 5,
+        "id": "DISC-CULI-9fc20104",
+        "title": "Salted Cherry Blossom via Reverse-Spherification-Driven Synthesis",
+        "bridge_label": "Culinary Discovery",
+        "domains": [
+          "culinary"
+        ],
+        "composite_score": 0.909916,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.649573,
+        "neg_norm": 0.349982,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **salted cherry blossom** with **reverse-spherification micro-bursts synced to chew cadence** to target **lingering retronasal forest-floor finish without heavy fat**.",
+        "falsifiable_test": "Kitchen/Sensory Test: Prepare paired control vs. treatment batches of salted cherry blossom using reverse-spherification micro-bursts synced to chew cadence; run blinded triangle tasting (n >= 12) for 'lingering retronasal forest-floor finish without heavy fat'.",
+        "parts": [
+          {
+            "domain": "culinary",
+            "substrate": "salted cherry blossom",
+            "mechanism": "reverse-spherification micro-bursts synced to chew cadence",
+            "target": "lingering retronasal forest-floor finish without heavy fat"
+          }
+        ],
+        "generation": 5637530
+      }
+    ],
+    "musical": [
+      {
+        "rank": 1,
+        "id": "DISC-MUSI-ae819b82",
+        "title": "7-Limit Just Intonation Lattice via Self-Similar-Driven Synthesis",
+        "bridge_label": "Musical Discovery",
+        "domains": [
+          "musical"
+        ],
+        "composite_score": 0.909974,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.650111,
+        "neg_norm": 0.349984,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **7-limit just intonation lattice** with **self-similar fractal meter where macro-form mirrors micro-subdivision** to target **microtonal emotional color shifts perceptible to untrained listeners**.",
+        "falsifiable_test": "Acoustic/Listening Test: Render a 90-second etude in 7-limit just intonation lattice applying self-similar fractal meter where macro-form mirrors micro-subdivision; compare blind listener ratings against a 12-TET/straight-meter control.",
+        "parts": [
+          {
+            "domain": "musical",
+            "substrate": "7-limit just intonation lattice",
+            "mechanism": "self-similar fractal meter where macro-form mirrors micro-subdivision",
+            "target": "microtonal emotional color shifts perceptible to untrained listeners"
+          }
+        ],
+        "generation": 2844451
+      },
+      {
+        "rank": 2,
+        "id": "DISC-MUSI-78c7d5d0",
+        "title": "Bohlen-Pierce Tritave Scale (3:1) via Timbral-Driven Synthesis",
+        "bridge_label": "Musical Discovery",
+        "domains": [
+          "musical"
+        ],
+        "composite_score": 0.909951,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.650207,
+        "neg_norm": 0.350029,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **Bohlen-Pierce tritave scale (3:1)** with **timbral morphing from percussive transient to sustained harmonic drone** to target **zero-fatigue polyphonic clarity across dense contrapuntal layers**.",
+        "falsifiable_test": "Acoustic/Listening Test: Render a 90-second etude in Bohlen-Pierce tritave scale (3:1) applying timbral morphing from percussive transient to sustained harmonic drone; compare blind listener ratings against a 12-TET/straight-meter control.",
+        "parts": [
+          {
+            "domain": "musical",
+            "substrate": "Bohlen-Pierce tritave scale (3:1)",
+            "mechanism": "timbral morphing from percussive transient to sustained harmonic drone",
+            "target": "zero-fatigue polyphonic clarity across dense contrapuntal layers"
+          }
+        ],
+        "generation": 5502836
+      },
+      {
+        "rank": 3,
+        "id": "DISC-MUSI-c22d97fa",
+        "title": "Baroque Meantone Comma Modulation via Spatialized-Driven Synthesis",
+        "bridge_label": "Musical Discovery",
+        "domains": [
+          "musical"
+        ],
+        "composite_score": 0.909943,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.650176,
+        "neg_norm": 0.350066,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **baroque meantone comma modulation** with **spatialized call-and-response exploiting Haas precedence delay (15-35 ms)** to target **architectural acoustics acting as a co-performing resonant instrument**.",
+        "falsifiable_test": "Acoustic/Listening Test: Render a 90-second etude in baroque meantone comma modulation applying spatialized call-and-response exploiting Haas precedence delay (15-35 ms); compare blind listener ratings against a 12-TET/straight-meter control.",
+        "parts": [
+          {
+            "domain": "musical",
+            "substrate": "baroque meantone comma modulation",
+            "mechanism": "spatialized call-and-response exploiting Haas precedence delay (15-35 ms)",
+            "target": "architectural acoustics acting as a co-performing resonant instrument"
+          }
+        ],
+        "generation": 4877826
+      },
+      {
+        "rank": 4,
+        "id": "DISC-MUSI-f4767e43",
+        "title": "Acoustic Wood-Chamber Helmholtz Resonance via Self-Similar-Driven Synthesis",
+        "bridge_label": "Musical Discovery",
+        "domains": [
+          "musical"
+        ],
+        "composite_score": 0.909909,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.649936,
+        "neg_norm": 0.349795,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **acoustic wood-chamber Helmholtz resonance** with **self-similar fractal meter where macro-form mirrors micro-subdivision** to target **simultaneous groove and meditative stillness via dual-tempo entrainment**.",
+        "falsifiable_test": "Acoustic/Listening Test: Render a 90-second etude in acoustic wood-chamber Helmholtz resonance applying self-similar fractal meter where macro-form mirrors micro-subdivision; compare blind listener ratings against a 12-TET/straight-meter control.",
+        "parts": [
+          {
+            "domain": "musical",
+            "substrate": "acoustic wood-chamber Helmholtz resonance",
+            "mechanism": "self-similar fractal meter where macro-form mirrors micro-subdivision",
+            "target": "simultaneous groove and meditative stillness via dual-tempo entrainment"
+          }
+        ],
+        "generation": 4855211
+      },
+      {
+        "rank": 5,
+        "id": "DISC-MUSI-20e83f27",
+        "title": "Acoustic Wood-Chamber Helmholtz Resonance via Interference-Beating-Driven Synthesis",
+        "bridge_label": "Musical Discovery",
+        "domains": [
+          "musical"
+        ],
+        "composite_score": 0.909888,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.650033,
+        "neg_norm": 0.350276,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **acoustic wood-chamber Helmholtz resonance** with **interference-beating binaural warmth without electronic pitch correction** to target **zero-fatigue polyphonic clarity across dense contrapuntal layers**.",
+        "falsifiable_test": "Acoustic/Listening Test: Render a 90-second etude in acoustic wood-chamber Helmholtz resonance applying interference-beating binaural warmth without electronic pitch correction; compare blind listener ratings against a 12-TET/straight-meter control.",
+        "parts": [
+          {
+            "domain": "musical",
+            "substrate": "acoustic wood-chamber Helmholtz resonance",
+            "mechanism": "interference-beating binaural warmth without electronic pitch correction",
+            "target": "zero-fatigue polyphonic clarity across dense contrapuntal layers"
+          }
+        ],
+        "generation": 3461426
+      }
+    ],
+    "philosophical": [
+      {
+        "rank": 1,
+        "id": "DISC-PHIL-fa2cc604",
+        "title": "Distinction Between Map-Coherence And Territory-Correspondence via Boundary-Condition-Driven Synthesis",
+        "bridge_label": "Philosophical Discovery",
+        "domains": [
+          "philosophical"
+        ],
+        "composite_score": 0.909951,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.649935,
+        "neg_norm": 0.350098,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **distinction between map-coherence and territory-correspondence** with **boundary-condition testing where concepts are pushed to edge-case failure** to target **criterion distinguishing genuine novelty from decorative complexity**.",
+        "falsifiable_test": "Dialectical Stress Test: Apply 'boundary-condition testing where concepts are pushed to edge-case failure' to 'distinction between map-coherence and territory-correspondence' on 3 concrete real-world dilemmas; check whether it resolves failure modes without collapsing into contradiction.",
+        "parts": [
+          {
+            "domain": "philosophical",
+            "substrate": "distinction between map-coherence and territory-correspondence",
+            "mechanism": "boundary-condition testing where concepts are pushed to edge-case failure",
+            "target": "criterion distinguishing genuine novelty from decorative complexity"
+          }
+        ],
+        "generation": 4003897
+      },
+      {
+        "rank": 2,
+        "id": "DISC-PHIL-9a84f103",
+        "title": "Epistemic Humility Under Irreducible Uncertainty via Recursive-Driven Synthesis",
+        "bridge_label": "Philosophical Discovery",
+        "domains": [
+          "philosophical"
+        ],
+        "composite_score": 0.909949,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.650251,
+        "neg_norm": 0.350014,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **epistemic humility under irreducible uncertainty** with **recursive self-reference bounded by explicit falsifiability gates** to target **dignity-preserving pluralism that still enforces shared factual reality**.",
+        "falsifiable_test": "Dialectical Stress Test: Apply 'recursive self-reference bounded by explicit falsifiability gates' to 'epistemic humility under irreducible uncertainty' on 3 concrete real-world dilemmas; check whether it resolves failure modes without collapsing into contradiction.",
+        "parts": [
+          {
+            "domain": "philosophical",
+            "substrate": "epistemic humility under irreducible uncertainty",
+            "mechanism": "recursive self-reference bounded by explicit falsifiability gates",
+            "target": "dignity-preserving pluralism that still enforces shared factual reality"
+          }
+        ],
+        "generation": 2419037
+      },
+      {
+        "rank": 3,
+        "id": "DISC-PHIL-aa8e97c5",
+        "title": "Paraconsistent Logic (Containing Contradiction Without Explosion) via Boundary-Condition-Driven Synthesis",
+        "bridge_label": "Philosophical Discovery",
+        "domains": [
+          "philosophical"
+        ],
+        "composite_score": 0.909933,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.649814,
+        "neg_norm": 0.350088,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **paraconsistent logic (containing contradiction without explosion)** with **boundary-condition testing where concepts are pushed to edge-case failure** to target **dignity-preserving pluralism that still enforces shared factual reality**.",
+        "falsifiable_test": "Dialectical Stress Test: Apply 'boundary-condition testing where concepts are pushed to edge-case failure' to 'paraconsistent logic (containing contradiction without explosion)' on 3 concrete real-world dilemmas; check whether it resolves failure modes without collapsing into contradiction.",
+        "parts": [
+          {
+            "domain": "philosophical",
+            "substrate": "paraconsistent logic (containing contradiction without explosion)",
+            "mechanism": "boundary-condition testing where concepts are pushed to edge-case failure",
+            "target": "dignity-preserving pluralism that still enforces shared factual reality"
+          }
+        ],
+        "generation": 4089287
+      },
+      {
+        "rank": 4,
+        "id": "DISC-PHIL-5589099e",
+        "title": "Aesthetic Truth As Compression Of Lived Pattern via Boundary-Condition-Driven Synthesis",
+        "bridge_label": "Philosophical Discovery",
+        "domains": [
+          "philosophical"
+        ],
+        "composite_score": 0.909923,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.650222,
+        "neg_norm": 0.349904,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **aesthetic truth as compression of lived pattern** with **boundary-condition testing where concepts are pushed to edge-case failure** to target **framework that prevents confident hallucination in human and AI institutions**.",
+        "falsifiable_test": "Dialectical Stress Test: Apply 'boundary-condition testing where concepts are pushed to edge-case failure' to 'aesthetic truth as compression of lived pattern' on 3 concrete real-world dilemmas; check whether it resolves failure modes without collapsing into contradiction.",
+        "parts": [
+          {
+            "domain": "philosophical",
+            "substrate": "aesthetic truth as compression of lived pattern",
+            "mechanism": "boundary-condition testing where concepts are pushed to edge-case failure",
+            "target": "framework that prevents confident hallucination in human and AI institutions"
+          }
+        ],
+        "generation": 3410412
+      },
+      {
+        "rank": 5,
+        "id": "DISC-PHIL-ade45787",
+        "title": "Game-Theoretic Commons Governance Without Central Leviathan via Phenomenological-Driven Synthesis",
+        "bridge_label": "Philosophical Discovery",
+        "domains": [
+          "philosophical"
+        ],
+        "composite_score": 0.909915,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.649802,
+        "neg_norm": 0.349873,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **game-theoretic commons governance without central Leviathan** with **phenomenological bracketing separating raw sensation from narrative overlay** to target **criterion distinguishing genuine novelty from decorative complexity**.",
+        "falsifiable_test": "Dialectical Stress Test: Apply 'phenomenological bracketing separating raw sensation from narrative overlay' to 'game-theoretic commons governance without central Leviathan' on 3 concrete real-world dilemmas; check whether it resolves failure modes without collapsing into contradiction.",
+        "parts": [
+          {
+            "domain": "philosophical",
+            "substrate": "game-theoretic commons governance without central Leviathan",
+            "mechanism": "phenomenological bracketing separating raw sensation from narrative overlay",
+            "target": "criterion distinguishing genuine novelty from decorative complexity"
+          }
+        ],
+        "generation": 3021827
+      }
+    ],
+    "geographical": [
+      {
+        "rank": 1,
+        "id": "DISC-GEOG-d1a9eb33",
+        "title": "Estuarine Tidal-Bore River Deltas via Orographic-Driven Synthesis",
+        "bridge_label": "Geographical Discovery",
+        "domains": [
+          "geographical"
+        ],
+        "composite_score": 0.909987,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.65003,
+        "neg_norm": 0.350021,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **estuarine tidal-bore river deltas** with **orographic condensation harvesting via passive biomimetic topography** to target **bioregional food-and-water resilience anchored to watershed boundaries**.",
+        "falsifiable_test": "Field/GIS Test: Map 3 analogous sites matching 'estuarine tidal-bore river deltas' using open elevation/climate datasets; test whether 'orographic condensation harvesting via passive biomimetic topography' predicts 'bioregional food-and-water resilience anchored to watershed boundaries' better than a latitude-only baseline.",
+        "parts": [
+          {
+            "domain": "geographical",
+            "substrate": "estuarine tidal-bore river deltas",
+            "mechanism": "orographic condensation harvesting via passive biomimetic topography",
+            "target": "bioregional food-and-water resilience anchored to watershed boundaries"
+          }
+        ],
+        "generation": 579398
+      },
+      {
+        "rank": 2,
+        "id": "DISC-GEOG-8bf47e91",
+        "title": "Estuarine Tidal-Bore River Deltas via Watershed-Scale-Driven Synthesis",
+        "bridge_label": "Geographical Discovery",
+        "domains": [
+          "geographical"
+        ],
+        "composite_score": 0.909951,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.650003,
+        "neg_norm": 0.350127,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **estuarine tidal-bore river deltas** with **watershed-scale sediment and nutrient transport shaping human settlement belts** to target **passive zero-energy vernacular architecture tuned to local wind/thermal cycles**.",
+        "falsifiable_test": "Field/GIS Test: Map 3 analogous sites matching 'estuarine tidal-bore river deltas' using open elevation/climate datasets; test whether 'watershed-scale sediment and nutrient transport shaping human settlement belts' predicts 'passive zero-energy vernacular architecture tuned to local wind/thermal cycles' better than a latitude-only baseline.",
+        "parts": [
+          {
+            "domain": "geographical",
+            "substrate": "estuarine tidal-bore river deltas",
+            "mechanism": "watershed-scale sediment and nutrient transport shaping human settlement belts",
+            "target": "passive zero-energy vernacular architecture tuned to local wind/thermal cycles"
+          }
+        ],
+        "generation": 1321238
+      },
+      {
+        "rank": 3,
+        "id": "DISC-GEOG-a11e58d1",
+        "title": "Volcanic Basalt-Soil Cloud-Forest Slopes via Diurnal-Driven Synthesis",
+        "bridge_label": "Geographical Discovery",
+        "domains": [
+          "geographical"
+        ],
+        "composite_score": 0.909935,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.649847,
+        "neg_norm": 0.349903,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **volcanic basalt-soil cloud-forest slopes** with **diurnal katabatic/anabatic valley wind coupling for passive thermal regulation** to target **cross-continent mapping of analogous microclimate twins for crop/ecology transfer**.",
+        "falsifiable_test": "Field/GIS Test: Map 3 analogous sites matching 'volcanic basalt-soil cloud-forest slopes' using open elevation/climate datasets; test whether 'diurnal katabatic/anabatic valley wind coupling for passive thermal regulation' predicts 'cross-continent mapping of analogous microclimate twins for crop/ecology transfer' better than a latitude-only baseline.",
+        "parts": [
+          {
+            "domain": "geographical",
+            "substrate": "volcanic basalt-soil cloud-forest slopes",
+            "mechanism": "diurnal katabatic/anabatic valley wind coupling for passive thermal regulation",
+            "target": "cross-continent mapping of analogous microclimate twins for crop/ecology transfer"
+          }
+        ],
+        "generation": 274023
+      },
+      {
+        "rank": 4,
+        "id": "DISC-GEOG-5ca7d3a4",
+        "title": "Archipelagic Trade-Wind Strait Choke Points via Natural-Driven Synthesis",
+        "bridge_label": "Geographical Discovery",
+        "domains": [
+          "geographical"
+        ],
+        "composite_score": 0.909878,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.650323,
+        "neg_norm": 0.350164,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **archipelagic trade-wind strait choke points** with **natural amphitheater canyon acoustics guiding ancient wayfinding and ritual** to target **passive zero-energy vernacular architecture tuned to local wind/thermal cycles**.",
+        "falsifiable_test": "Field/GIS Test: Map 3 analogous sites matching 'archipelagic trade-wind strait choke points' using open elevation/climate datasets; test whether 'natural amphitheater canyon acoustics guiding ancient wayfinding and ritual' predicts 'passive zero-energy vernacular architecture tuned to local wind/thermal cycles' better than a latitude-only baseline.",
+        "parts": [
+          {
+            "domain": "geographical",
+            "substrate": "archipelagic trade-wind strait choke points",
+            "mechanism": "natural amphitheater canyon acoustics guiding ancient wayfinding and ritual",
+            "target": "passive zero-energy vernacular architecture tuned to local wind/thermal cycles"
+          }
+        ],
+        "generation": 894903
+      },
+      {
+        "rank": 5,
+        "id": "DISC-GEOG-63fd6f97",
+        "title": "Rain-Shadow High-Desert Alluvial Fans via Diurnal-Driven Synthesis",
+        "bridge_label": "Geographical Discovery",
+        "domains": [
+          "geographical"
+        ],
+        "composite_score": 0.90987,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.64933,
+        "neg_norm": 0.350021,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Combines **rain-shadow high-desert alluvial fans** with **diurnal katabatic/anabatic valley wind coupling for passive thermal regulation** to target **corridor-based conservation linking coastal, riparian, and alpine niches**.",
+        "falsifiable_test": "Field/GIS Test: Map 3 analogous sites matching 'rain-shadow high-desert alluvial fans' using open elevation/climate datasets; test whether 'diurnal katabatic/anabatic valley wind coupling for passive thermal regulation' predicts 'corridor-based conservation linking coastal, riparian, and alpine niches' better than a latitude-only baseline.",
+        "parts": [
+          {
+            "domain": "geographical",
+            "substrate": "rain-shadow high-desert alluvial fans",
+            "mechanism": "diurnal katabatic/anabatic valley wind coupling for passive thermal regulation",
+            "target": "corridor-based conservation linking coastal, riparian, and alpine niches"
+          }
+        ],
+        "generation": 1435453
+      }
+    ],
+    "cross_domain": [
+      {
+        "rank": 1,
+        "id": "DISC-CROS-98660334",
+        "title": "4-Domain Grand Synthesis (Culinary x Musical x Philosophical x Geographical): Roasted Cacao Husk x Throat-Singing Formant Harmonics",
+        "bridge_label": "4-Domain Grand Synthesis (Culinary x Musical x Philosophical x Geographical)",
+        "domains": [
+          "culinary",
+          "musical",
+          "philosophical",
+          "geographical"
+        ],
+        "composite_score": 1.013069,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.662317,
+        "neg_norm": 0.388198,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Unrestricted 4-domain synthesis linking **Culinary (roasted cacao husk) + Musical (throat-singing formant harmonics) + Philosophical (relational ontology (entities defined by boundary interactions)) + Geographical (glacial moraine braided-river valleys)**. Mechanisms coupled: culinary: cryo-concentration of volatile esters without thermal degradation; musical: spatialized call-and-response exploiting Haas precedence delay (15-35 ms); philosophical: boundary-condition testing where concepts are pushed to edge-case failure; geographical: mineral-soil geochemistry driving endemic microbial fermentation terroir. Target emergent outcome: lingering retronasal forest-floor finish without heavy fat; suspended tonal gravity that resolves without a conventional V-I cadence; dignity-preserving pluralism that still enforces shared factual reality; corridor-based conservation linking coastal, riparian, and alpine niches.",
+        "falsifiable_test": "Cross-Domain Prototype Test: Build a small paired demonstration uniting roasted cacao husk (culinary) and throat-singing formant harmonics (musical); evaluate whether the coupled protocol outperforms isolated single-domain baselines on pre-registered sensory/structural criteria.",
+        "parts": [
+          {
+            "domain": "culinary",
+            "substrate": "roasted cacao husk",
+            "mechanism": "cryo-concentration of volatile esters without thermal degradation",
+            "target": "lingering retronasal forest-floor finish without heavy fat"
+          },
+          {
+            "domain": "musical",
+            "substrate": "throat-singing formant harmonics",
+            "mechanism": "spatialized call-and-response exploiting Haas precedence delay (15-35 ms)",
+            "target": "suspended tonal gravity that resolves without a conventional V-I cadence"
+          },
+          {
+            "domain": "philosophical",
+            "substrate": "relational ontology (entities defined by boundary interactions)",
+            "mechanism": "boundary-condition testing where concepts are pushed to edge-case failure",
+            "target": "dignity-preserving pluralism that still enforces shared factual reality"
+          },
+          {
+            "domain": "geographical",
+            "substrate": "glacial moraine braided-river valleys",
+            "mechanism": "mineral-soil geochemistry driving endemic microbial fermentation terroir",
+            "target": "corridor-based conservation linking coastal, riparian, and alpine niches"
+          }
+        ],
+        "generation": 5020001
+      },
+      {
+        "rank": 2,
+        "id": "DISC-CROS-1131c64d",
+        "title": "4-Domain Grand Synthesis (Culinary x Musical x Philosophical x Geographical): Cultured Goat Whey x Euclidean Rhythm (5,13) Against (7,16)",
+        "bridge_label": "4-Domain Grand Synthesis (Culinary x Musical x Philosophical x Geographical)",
+        "domains": [
+          "culinary",
+          "musical",
+          "philosophical",
+          "geographical"
+        ],
+        "composite_score": 1.01006,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.675857,
+        "neg_norm": 0.38962,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Unrestricted 4-domain synthesis linking **Culinary (cultured goat whey) + Musical (Euclidean rhythm (5,13) against (7,16)) + Philosophical (paraconsistent logic (containing contradiction without explosion)) + Geographical (sub-arctic permafrost peatland watersheds)**. Mechanisms coupled: culinary: reverse-spherification micro-bursts synced to chew cadence; musical: interference-beating binaural warmth without electronic pitch correction; philosophical: recursive self-reference bounded by explicit falsifiability gates; geographical: orographic condensation harvesting via passive biomimetic topography. Target emergent outcome: lingering retronasal forest-floor finish without heavy fat; suspended tonal gravity that resolves without a conventional V-I cadence; framework that prevents confident hallucination in human and AI institutions; acoustic-topographic preservation of natural quiet and resonant landscapes.",
+        "falsifiable_test": "Cross-Domain Prototype Test: Build a small paired demonstration uniting cultured goat whey (culinary) and Euclidean rhythm (5,13) against (7,16) (musical); evaluate whether the coupled protocol outperforms isolated single-domain baselines on pre-registered sensory/structural criteria.",
+        "parts": [
+          {
+            "domain": "culinary",
+            "substrate": "cultured goat whey",
+            "mechanism": "reverse-spherification micro-bursts synced to chew cadence",
+            "target": "lingering retronasal forest-floor finish without heavy fat"
+          },
+          {
+            "domain": "musical",
+            "substrate": "Euclidean rhythm (5,13) against (7,16)",
+            "mechanism": "interference-beating binaural warmth without electronic pitch correction",
+            "target": "suspended tonal gravity that resolves without a conventional V-I cadence"
+          },
+          {
+            "domain": "philosophical",
+            "substrate": "paraconsistent logic (containing contradiction without explosion)",
+            "mechanism": "recursive self-reference bounded by explicit falsifiability gates",
+            "target": "framework that prevents confident hallucination in human and AI institutions"
+          },
+          {
+            "domain": "geographical",
+            "substrate": "sub-arctic permafrost peatland watersheds",
+            "mechanism": "orographic condensation harvesting via passive biomimetic topography",
+            "target": "acoustic-topographic preservation of natural quiet and resonant landscapes"
+          }
+        ],
+        "generation": 5001909
+      },
+      {
+        "rank": 3,
+        "id": "DISC-CROS-eb6a759e",
+        "title": "4-Domain Grand Synthesis (Culinary x Musical x Philosophical x Geographical): Charred Leek Ash x Gamelan Pelog-Slendro Beating Pairs",
+        "bridge_label": "4-Domain Grand Synthesis (Culinary x Musical x Philosophical x Geographical)",
+        "domains": [
+          "culinary",
+          "musical",
+          "philosophical",
+          "geographical"
+        ],
+        "composite_score": 1.009217,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.674196,
+        "neg_norm": 0.392597,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Unrestricted 4-domain synthesis linking **Culinary (charred leek ash) + Musical (gamelan pelog-slendro beating pairs) + Philosophical (dissent preservation as an immune system against collective error) + Geographical (geothermal rift-valley oasis basins)**. Mechanisms coupled: culinary: alkaline nixtamalization unlocking bound niacin and floral lactones; musical: psychoacoustic roughness-to-consonance resolution across prime intervals; philosophical: dialectical inversion that keeps both thesis and counter-evidence live; geographical: microclimate corridor buffering biodiversity across elevation gradients. Target emergent outcome: high-satiety low-sodium savory depth via mineral-rich seaweeds; suspended tonal gravity that resolves without a conventional V-I cadence; actionable decision ethic when evidence is incomplete and stakes are high; acoustic-topographic preservation of natural quiet and resonant landscapes.",
+        "falsifiable_test": "Cross-Domain Prototype Test: Build a small paired demonstration uniting charred leek ash (culinary) and gamelan pelog-slendro beating pairs (musical); evaluate whether the coupled protocol outperforms isolated single-domain baselines on pre-registered sensory/structural criteria.",
+        "parts": [
+          {
+            "domain": "culinary",
+            "substrate": "charred leek ash",
+            "mechanism": "alkaline nixtamalization unlocking bound niacin and floral lactones",
+            "target": "high-satiety low-sodium savory depth via mineral-rich seaweeds"
+          },
+          {
+            "domain": "musical",
+            "substrate": "gamelan pelog-slendro beating pairs",
+            "mechanism": "psychoacoustic roughness-to-consonance resolution across prime intervals",
+            "target": "suspended tonal gravity that resolves without a conventional V-I cadence"
+          },
+          {
+            "domain": "philosophical",
+            "substrate": "dissent preservation as an immune system against collective error",
+            "mechanism": "dialectical inversion that keeps both thesis and counter-evidence live",
+            "target": "actionable decision ethic when evidence is incomplete and stakes are high"
+          },
+          {
+            "domain": "geographical",
+            "substrate": "geothermal rift-valley oasis basins",
+            "mechanism": "microclimate corridor buffering biodiversity across elevation gradients",
+            "target": "acoustic-topographic preservation of natural quiet and resonant landscapes"
+          }
+        ],
+        "generation": 705264
+      },
+      {
+        "rank": 4,
+        "id": "DISC-CROS-66446a0d",
+        "title": "4-Domain Grand Synthesis (Culinary x Musical x Philosophical x Geographical): Roasted Cacao Husk x 7-Limit Just Intonation Lattice",
+        "bridge_label": "4-Domain Grand Synthesis (Culinary x Musical x Philosophical x Geographical)",
+        "domains": [
+          "culinary",
+          "musical",
+          "philosophical",
+          "geographical"
+        ],
+        "composite_score": 1.007882,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.683255,
+        "neg_norm": 0.391786,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Unrestricted 4-domain synthesis linking **Culinary (roasted cacao husk) + Musical (7-limit just intonation lattice) + Philosophical (temporal asymmetry between memory, anticipation, and agency) + Geographical (sub-arctic permafrost peatland watersheds)**. Mechanisms coupled: culinary: hydrocolloid shear-thinning aroma release at mouth temperature; musical: timbral morphing from percussive transient to sustained harmonic drone; philosophical: translation across incompatible frameworks to isolate invariant structure; geographical: microclimate corridor buffering biodiversity across elevation gradients. Target emergent outcome: high-satiety low-sodium savory depth via mineral-rich seaweeds; zero-fatigue polyphonic clarity across dense contrapuntal layers; actionable decision ethic when evidence is incomplete and stakes are high; corridor-based conservation linking coastal, riparian, and alpine niches.",
+        "falsifiable_test": "Cross-Domain Prototype Test: Build a small paired demonstration uniting roasted cacao husk (culinary) and 7-limit just intonation lattice (musical); evaluate whether the coupled protocol outperforms isolated single-domain baselines on pre-registered sensory/structural criteria.",
+        "parts": [
+          {
+            "domain": "culinary",
+            "substrate": "roasted cacao husk",
+            "mechanism": "hydrocolloid shear-thinning aroma release at mouth temperature",
+            "target": "high-satiety low-sodium savory depth via mineral-rich seaweeds"
+          },
+          {
+            "domain": "musical",
+            "substrate": "7-limit just intonation lattice",
+            "mechanism": "timbral morphing from percussive transient to sustained harmonic drone",
+            "target": "zero-fatigue polyphonic clarity across dense contrapuntal layers"
+          },
+          {
+            "domain": "philosophical",
+            "substrate": "temporal asymmetry between memory, anticipation, and agency",
+            "mechanism": "translation across incompatible frameworks to isolate invariant structure",
+            "target": "actionable decision ethic when evidence is incomplete and stakes are high"
+          },
+          {
+            "domain": "geographical",
+            "substrate": "sub-arctic permafrost peatland watersheds",
+            "mechanism": "microclimate corridor buffering biodiversity across elevation gradients",
+            "target": "corridor-based conservation linking coastal, riparian, and alpine niches"
+          }
+        ],
+        "generation": 1319038
+      },
+      {
+        "rank": 5,
+        "id": "DISC-CROS-e3292f80",
+        "title": "4-Domain Grand Synthesis (Culinary x Musical x Philosophical x Geographical): Roasted Barley Koji x Sub-Bass Infrasonic Envelope Pulsing",
+        "bridge_label": "4-Domain Grand Synthesis (Culinary x Musical x Philosophical x Geographical)",
+        "domains": [
+          "culinary",
+          "musical",
+          "philosophical",
+          "geographical"
+        ],
+        "composite_score": 1.007874,
+        "cl16_4_stability": 0.8,
+        "pos_norm": 1.681386,
+        "neg_norm": 0.39269,
+        "cl16_4_coordinates": "ClConfig(0, 1, 2, 3)",
+        "summary": "Unrestricted 4-domain synthesis linking **Culinary (roasted barley koji) + Musical (sub-bass infrasonic envelope pulsing) + Philosophical (non-coercive ethics of stewardship across generations) + Geographical (karst limestone sinkhole aquifer networks)**. Mechanisms coupled: culinary: smoke-infusion into lipid micelles for delayed retronasal finish; musical: dynamic spectral filtering steered by room reverberation decay; philosophical: decoupling observation from judgment and judgment from coercion; geographical: mineral-soil geochemistry driving endemic microbial fermentation terroir. Target emergent outcome: lingering retronasal forest-floor finish without heavy fat; microtonal emotional color shifts perceptible to untrained listeners; reconciliation of individual autonomy with ecological interdependence; acoustic-topographic preservation of natural quiet and resonant landscapes.",
+        "falsifiable_test": "Cross-Domain Prototype Test: Build a small paired demonstration uniting roasted barley koji (culinary) and sub-bass infrasonic envelope pulsing (musical); evaluate whether the coupled protocol outperforms isolated single-domain baselines on pre-registered sensory/structural criteria.",
+        "parts": [
+          {
+            "domain": "culinary",
+            "substrate": "roasted barley koji",
+            "mechanism": "smoke-infusion into lipid micelles for delayed retronasal finish",
+            "target": "lingering retronasal forest-floor finish without heavy fat"
+          },
+          {
+            "domain": "musical",
+            "substrate": "sub-bass infrasonic envelope pulsing",
+            "mechanism": "dynamic spectral filtering steered by room reverberation decay",
+            "target": "microtonal emotional color shifts perceptible to untrained listeners"
+          },
+          {
+            "domain": "philosophical",
+            "substrate": "non-coercive ethics of stewardship across generations",
+            "mechanism": "decoupling observation from judgment and judgment from coercion",
+            "target": "reconciliation of individual autonomy with ecological interdependence"
+          },
+          {
+            "domain": "geographical",
+            "substrate": "karst limestone sinkhole aquifer networks",
+            "mechanism": "mineral-soil geochemistry driving endemic microbial fermentation terroir",
+            "target": "acoustic-topographic preservation of natural quiet and resonant landscapes"
+          }
+        ],
+        "generation": 4940374
+      }
+    ]
+  },
+  "sha256_receipt": "6fc7b14ab5ba1566a2625b71fd5c91d8f46fb11c95173f91d3b035ab0d0a3943"
+}

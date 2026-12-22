@@ -1,0 +1,657 @@
+{
+  "engine": "DAXDA Cl(16,4) Phonon-Laser / Acoustic Oncology Feasibility Audit (DAXDA-PLO)",
+  "clifford_signature": "Cl(16,4) [2^20 = 1,048,576 blades; C(16,4) = 1,820 HyperValidator configs]",
+  "nicole_gate": "ACTIVE",
+  "epistemic_status": "COMPUTATIONAL LITERATURE AUDIT. Evidence scores are human-assigned; Q ranks them. Confirmed vs hypothesis status is taken from the documented evidence level, not from Q. No new experimental evidence is produced. Not medical advice; not a treatment protocol.",
+  "verdict": "A phonon laser is NOT a viable cancer radiotherapy with current or foreseeable physics. Acoustic tumour destruction is real and clinical (HIFU, histotripsy) using coherent MHz piezo arrays. The DAXDA Grand Suite oncology file is not a test result.",
+  "summary": {
+    "total_evaluated": 10,
+    "strong_band_count": 1,
+    "developing_band_count": 4,
+    "obstructed_count": 5,
+    "confirmed_by_documented_evidence": [
+      "PLO-01",
+      "PLO-02"
+    ],
+    "all_controls_rejected": true,
+    "any_phonon_laser_hypothesis_established": false
+  },
+  "hypotheses_ranked": [
+    {
+      "hypothesis_id": "PLO-01",
+      "name": "HIFU thermal ablation of solid tumours (MHz focused ultrasound)",
+      "category": "Established clinical modality",
+      "evidence_level": "CONFIRMED - human clinical use, regulatory clearances",
+      "rationale": "Focused piezo-transducer ultrasound at ~0.8-3.5 MHz heats a mm-scale focus past the CEM43 necrosis threshold in seconds. FDA-cleared devices exist for prostate tissue ablation and MR-guided bone-metastasis pain palliation. Selectivity is spatial, not biological; local therapy only.",
+      "is_control": false,
+      "vec16": [
+        0.97,
+        0.9,
+        0.95,
+        0.92,
+        0.55,
+        0.95,
+        0.95,
+        0.92,
+        0.92,
+        0.93,
+        0.9,
+        0.88,
+        0.95,
+        0.99,
+        0.2,
+        0.97
+      ],
+      "obs4": [
+        0.05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          13,
+          15
+        ],
+        "config_index_of_1820": 167,
+        "bitmask": 40965
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.132145,
+        "evidence_norm": 13.140701,
+        "obstruction_norm": 0.008556,
+        "regime": "STRONG EVIDENCE BAND (Q >= 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 1
+    },
+    {
+      "hypothesis_id": "PLO-02",
+      "name": "Histotripsy mechanical (cavitation) ablation of liver tumours",
+      "category": "Established clinical modality (recent)",
+      "evidence_level": "CONFIRMED - FDA De Novo authorization 2023 (liver); long-term outcome data still maturing",
+      "rationale": "Microsecond, high-pressure focused ultrasound pulses create cavitation clouds that mechanically liquefy targeted tissue. Human trial data and FDA authorization for liver tumours exist; long-term oncologic outcomes pending.",
+      "is_control": false,
+      "vec16": [
+        0.93,
+        0.85,
+        0.92,
+        0.94,
+        0.55,
+        0.93,
+        0.93,
+        0.82,
+        0.85,
+        0.85,
+        0.88,
+        0.8,
+        0.88,
+        0.99,
+        0.2,
+        0.93
+      ],
+      "obs4": [
+        0.05,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          5,
+          13
+        ],
+        "config_index_of_1820": 187,
+        "bitmask": 8233
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 11.988112,
+        "evidence_norm": 12.005225,
+        "obstruction_norm": 0.017113,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 2
+    },
+    {
+      "hypothesis_id": "PLO-07",
+      "name": "Coherent phased-array refinement of existing HIFU/histotripsy (beam shaping, aberration correction)",
+      "category": "Open engineering hypothesis - incremental",
+      "evidence_level": "HYPOTHESIS (well-founded) - active engineering field built on established physics",
+      "rationale": "The realistic home for 'coherent acoustic' ideas: better phase control of multi-element piezo arrays to sharpen foci and correct skull/rib aberration.",
+      "is_control": false,
+      "vec16": [
+        0.85,
+        0.88,
+        0.85,
+        0.85,
+        0.55,
+        0.8,
+        0.7,
+        0.55,
+        0.4,
+        0.7,
+        0.8,
+        0.65,
+        0.75,
+        0.98,
+        0.2,
+        0.85
+      ],
+      "obs4": [
+        0.05,
+        0.05,
+        0.2,
+        0.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          13
+        ],
+        "config_index_of_1820": 10,
+        "bitmask": 8199
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 8.853629,
+        "evidence_norm": 9.007641,
+        "obstruction_norm": 0.154013,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 3
+    },
+    {
+      "hypothesis_id": "PLO-03",
+      "name": "Sonodynamic therapy (ultrasound-activated sensitizer, e.g. 5-ALA in glioma)",
+      "category": "Open hypothesis - early clinical trials",
+      "evidence_level": "HYPOTHESIS - preclinical support, early-phase human trials, not approved",
+      "rationale": "Low-intensity ultrasound activates a tumour-accumulating sensitizer to produce reactive oxygen species. Strong in vitro/animal literature; human efficacy unproven.",
+      "is_control": false,
+      "vec16": [
+        0.7,
+        0.8,
+        0.75,
+        0.8,
+        0.7,
+        0.85,
+        0.75,
+        0.35,
+        0.1,
+        0.6,
+        0.55,
+        0.5,
+        0.6,
+        0.95,
+        0.25,
+        0.8
+      ],
+      "obs4": [
+        0.1,
+        0.1,
+        0.3,
+        0.05
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          3,
+          5,
+          13
+        ],
+        "config_index_of_1820": 551,
+        "bitmask": 8234
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 6.995593,
+        "evidence_norm": 7.380624,
+        "obstruction_norm": 0.385031,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 4
+    },
+    {
+      "hypothesis_id": "PLO-04",
+      "name": "Low-intensity pulsed ultrasound selectively ablates cancer cells ('oncotripsy')",
+      "category": "Open hypothesis - in vitro stage",
+      "evidence_level": "HYPOTHESIS - theory + limited in vitro reports; no animal efficacy standard",
+      "rationale": "Proposed that differing cell mechanics let tuned pulses damage malignant cells preferentially. Theoretical work and small in vitro studies only.",
+      "is_control": false,
+      "vec16": [
+        0.45,
+        0.8,
+        0.7,
+        0.6,
+        0.55,
+        0.55,
+        0.2,
+        0.05,
+        0.02,
+        0.25,
+        0.4,
+        0.3,
+        0.4,
+        0.85,
+        0.15,
+        0.6
+      ],
+      "obs4": [
+        0.1,
+        0.1,
+        0.6,
+        0.2
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          3,
+          13
+        ],
+        "config_index_of_1820": 464,
+        "bitmask": 8206
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 2.61315,
+        "evidence_norm": 4.0506,
+        "obstruction_norm": 1.43745,
+        "regime": "DEVELOPING EVIDENCE BAND (0 < Q < 12)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 5
+    },
+    {
+      "hypothesis_id": "PLO-05",
+      "name": "MHz optomechanical phonon laser as a replacement for the HIFU piezo transducer",
+      "category": "Speculative engineering hypothesis",
+      "evidence_level": "HYPOTHESIS - no therapeutic-power device has ever been built",
+      "rationale": "Frequency is tissue-compatible, but lab phonon lasers are micro-scale devices with no demonstrated watt-level acoustic output into an external medium. Clinical piezo arrays are already coherent, narrowband and phase-steerable, so 'laser coherence' offers no identified focusing advantage at MHz.",
+      "is_control": false,
+      "vec16": [
+        0.55,
+        0.85,
+        0.05,
+        0.4,
+        0.3,
+        0.05,
+        0.02,
+        0.0,
+        0.0,
+        0.1,
+        0.2,
+        0.05,
+        0.05,
+        0.85,
+        0.1,
+        0.3
+      ],
+      "obs4": [
+        0.1,
+        0.95,
+        0.9,
+        0.2
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          3,
+          13
+        ],
+        "config_index_of_1820": 22,
+        "bitmask": 8203
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -3.79052,
+        "evidence_norm": 2.241636,
+        "obstruction_norm": 6.032156,
+        "regime": "OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 6
+    },
+    {
+      "hypothesis_id": "PLO-06",
+      "name": "GHz phonon-laser disruption of cells in a thin in vitro monolayer (micron depth)",
+      "category": "Speculative basic-research hypothesis",
+      "evidence_level": "HYPOTHESIS - untested; would only ever apply at micron depths",
+      "rationale": "At ~1 GHz the intensity penetration depth in water is ~20 um, so energy could reach a cultured cell monolayer but never a tumour in a patient. A possible bench experiment, not a therapy path.",
+      "is_control": false,
+      "vec16": [
+        0.4,
+        0.1,
+        0.15,
+        0.7,
+        0.25,
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.05,
+        0.3,
+        0.1,
+        0.1,
+        0.8,
+        0.0,
+        0.2
+      ],
+      "obs4": [
+        0.85,
+        0.8,
+        0.9,
+        0.2
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          10,
+          13
+        ],
+        "config_index_of_1820": 222,
+        "bitmask": 9225
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -5.992996,
+        "evidence_norm": 1.579285,
+        "obstruction_norm": 7.572281,
+        "regime": "OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 7
+    },
+    {
+      "hypothesis_id": "PLO-C1",
+      "name": "THz superlattice SASER non-invasively destroys deep tumours",
+      "category": "Control - physically excluded",
+      "evidence_level": "REJECTED - THz sound is absorbed within nanometres of water",
+      "rationale": "At 441 GHz-1 THz the computed water penetration depth is sub-nanometre to a few nanometres; the energy cannot cross even one cell membrane, let alone skin.",
+      "is_control": true,
+      "vec16": [
+        0.3,
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.05,
+        0.05,
+        0.0,
+        0.0
+      ],
+      "obs4": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          3,
+          12,
+          13
+        ],
+        "config_index_of_1820": 229,
+        "bitmask": 12297
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.584912,
+        "evidence_norm": 0.105088,
+        "obstruction_norm": 13.69,
+        "regime": "OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 8
+    },
+    {
+      "hypothesis_id": "PLO-C2",
+      "name": "A phonon laser eradicates all cancer, including metastatic disease, in one treatment",
+      "category": "Control - biologically excluded",
+      "evidence_level": "REJECTED - any focused acoustic method is local; metastases are disseminated",
+      "rationale": "Focused energy treats what is in the focal volume. Disseminated micrometastases are not individually imaged or targeted; no local modality achieves this.",
+      "is_control": true,
+      "vec16": [
+        0.05,
+        0.1,
+        0.05,
+        0.1,
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.05,
+        0.0,
+        0.0
+      ],
+      "obs4": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.659987,
+        "evidence_norm": 0.030013,
+        "obstruction_norm": 13.69,
+        "regime": "OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 9
+    },
+    {
+      "hypothesis_id": "PLO-C3",
+      "name": "The DAXDA V11.1 Grand Suite oncology document is an experimental test result",
+      "category": "Control - evidentiary status",
+      "evidence_level": "REJECTED AS EVIDENCE - generated text, no measurements, different modality (EM)",
+      "rationale": "grand_challenge_orchestrator.py output: repeated template paragraphs, no data, no apparatus, no samples. Proposes a phase-conjugate EM waveform, not a phonon laser. Its stated falsifier was never measured. It may be kept as a hypothesis note only.",
+      "is_control": true,
+      "vec16": [
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        0.0
+      ],
+      "obs4": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          13
+        ],
+        "config_index_of_1820": 10,
+        "bitmask": 8199
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -13.677498,
+        "evidence_norm": 0.012502,
+        "obstruction_norm": 13.69,
+        "regime": "OBSTRUCTED (Q <= 0)"
+      },
+      "nicole_gate_status": "PASS",
+      "rank": 10
+    }
+  ],
+  "first_principles_acoustics": {
+    "penetration_vs_frequency": [
+      {
+        "frequency_hz": 1000000.0,
+        "label": "Clinical HIFU (~1 MHz)",
+        "alpha_effective_np_per_m": 5.7564,
+        "intensity_1e_depth_m": 0.08686,
+        "intensity_1e_depth": "8.69 cm",
+        "wavelength_in_tissue": "1.54 mm",
+        "focal_spot_width_F1": "1.54 mm",
+        "reaches_5cm_deep_tumour": true
+      },
+      {
+        "frequency_hz": 3000000.0,
+        "label": "Clinical HIFU upper (~3 MHz)",
+        "alpha_effective_np_per_m": 17.269,
+        "intensity_1e_depth_m": 0.028953,
+        "intensity_1e_depth": "2.90 cm",
+        "wavelength_in_tissue": "513.33 um",
+        "focal_spot_width_F1": "513.33 um",
+        "reaches_5cm_deep_tumour": true
+      },
+      {
+        "frequency_hz": 21000000.0,
+        "label": "Optomechanical phonon laser (~21 MHz, Grudinin 2010)",
+        "alpha_effective_np_per_m": 120.88,
+        "intensity_1e_depth_m": 0.0041362,
+        "intensity_1e_depth": "4.14 mm",
+        "wavelength_in_tissue": "73.33 um",
+        "focal_spot_width_F1": "73.33 um",
+        "reaches_5cm_deep_tumour": false
+      },
+      {
+        "frequency_hz": 100000000.0,
+        "label": "100 MHz",
+        "alpha_effective_np_per_m": 575.64,
+        "intensity_1e_depth_m": 0.0008686,
+        "intensity_1e_depth": "868.60 um",
+        "wavelength_in_tissue": "15.40 um",
+        "focal_spot_width_F1": "15.40 um",
+        "reaches_5cm_deep_tumour": false
+      },
+      {
+        "frequency_hz": 1000000000.0,
+        "label": "1 GHz",
+        "alpha_effective_np_per_m": 25300.0,
+        "intensity_1e_depth_m": 1.9763e-05,
+        "intensity_1e_depth": "19.76 um",
+        "wavelength_in_tissue": "1.54 um",
+        "focal_spot_width_F1": "1.54 um",
+        "reaches_5cm_deep_tumour": false
+      },
+      {
+        "frequency_hz": 10000000000.0,
+        "label": "10 GHz",
+        "alpha_effective_np_per_m": 2530000.0,
+        "intensity_1e_depth_m": 1.9763e-07,
+        "intensity_1e_depth": "197.63 nm",
+        "wavelength_in_tissue": "154.00 nm",
+        "focal_spot_width_F1": "154.00 nm",
+        "reaches_5cm_deep_tumour": false
+      },
+      {
+        "frequency_hz": 441000000000.0,
+        "label": "Superlattice SASER (~441 GHz, Beardsley 2010)",
+        "alpha_effective_np_per_m": 4920400000.0,
+        "intensity_1e_depth_m": 1.0162e-10,
+        "intensity_1e_depth": "0.1016 nm (below molecular scale - continuum model invalid)",
+        "wavelength_in_tissue": "3.49 nm",
+        "focal_spot_width_F1": "3.49 nm",
+        "reaches_5cm_deep_tumour": false
+      },
+      {
+        "frequency_hz": 1000000000000.0,
+        "label": "1 THz",
+        "alpha_effective_np_per_m": 25300000000.0,
+        "intensity_1e_depth_m": 1.9763e-11,
+        "intensity_1e_depth": "0.0198 nm (below molecular scale - continuum model invalid)",
+        "wavelength_in_tissue": "1.54 nm",
+        "focal_spot_width_F1": "1.54 nm",
+        "reaches_5cm_deep_tumour": false
+      }
+    ],
+    "impedance_transmission": [
+      {
+        "source_medium": "GaAs (superlattice SASER host)",
+        "Z_MRayl": 25.2,
+        "intensity_transmission_into_tissue": 0.228248
+      },
+      {
+        "source_medium": "Fused silica (optomechanical cavity)",
+        "Z_MRayl": 13.1,
+        "intensity_transmission_into_tissue": 0.393653
+      },
+      {
+        "source_medium": "PZT piezo ceramic (clinical transducer)",
+        "Z_MRayl": 34.0,
+        "intensity_transmission_into_tissue": 0.17462
+      },
+      {
+        "source_medium": "Water",
+        "Z_MRayl": 1.48,
+        "intensity_transmission_into_tissue": 0.997674
+      },
+      {
+        "source_medium": "Air",
+        "Z_MRayl": 0.0004,
+        "intensity_transmission_into_tissue": 0.000981
+      }
+    ],
+    "thermal_dose_CEM43": [
+      {
+        "temperature_C": 50.0,
+        "seconds_to_240_CEM43": 112.5
+      },
+      {
+        "temperature_C": 56.0,
+        "seconds_to_240_CEM43": 1.76
+      },
+      {
+        "temperature_C": 60.0,
+        "seconds_to_240_CEM43": 0.11
+      }
+    ],
+    "key_finding": "Penetration collapses as f^2 above ~100 MHz: ~cm at clinical MHz, ~20 um at 1 GHz, nanometres at the 441 GHz superlattice SASER frequency. Only MHz-range sources can reach tumours in a patient, and at MHz clinical piezo arrays are already coherent and phase-steerable."
+  },
+  "literature_to_verify": [
+    "Grudinin et al., 'Phonon laser action in a tunable two-level system', Phys. Rev. Lett. 104, 083901 (2010).",
+    "Beardsley et al., 'Coherent terahertz sound amplification and spectral line narrowing in a Stark ladder superlattice', Phys. Rev. Lett. 104, 085501 (2010).",
+    "Pettit et al., 'An optical tweezer phonon laser', Nature Photonics 13, 402 (2019).",
+    "FDA De Novo authorization, HistoSonics histotripsy system for liver tumours (2023).",
+    "FDA clearances for HIFU prostate tissue ablation (2015) and MRgFUS bone-metastasis pain palliation (2012).",
+    "Sapareto & Dewey, 'Thermal dose determination in cancer therapy', IJROBP 10, 787 (1984) [CEM43]."
+  ],
+  "master_sha256": "387896dfc9970408bcf27efedaa66c55c9564dcca2620138330b4ef239fbb2e4",
+  "execution_time_s": 0.0065
+}

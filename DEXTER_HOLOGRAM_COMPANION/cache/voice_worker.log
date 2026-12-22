@@ -1,0 +1,911 @@
+[Nicole Voice Worker] Listening on http://127.0.0.1:8767
+[Nicole Voice Worker] READY in 26.15s (ref_clips=2, latents_cached=True)
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53035)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 346, in do_POST
+    self.wfile.write(wav_bytes)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53076)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53090)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53343)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53449)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53457)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53529)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53596)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53825)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53884)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54092)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54113)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54142)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54152)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54414)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54652)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54943)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55223)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55445)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55450)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55516)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55794)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55891)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55977)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56018)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56035)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56208)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56374)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56416)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56580)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+The text length exceeds the character limit of 250 for language 'en', this might cause truncated audio.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56629)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56649)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57296)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57346)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57456)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59071)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59079)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59084)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59113)
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "/Users/user/daxda next gen/DEXTER_HOLOGRAM_COMPANION/nicole_voice_worker.py", line 345, in do_POST
+    self.end_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 542, in end_headers
+    self.flush_headers()
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/http/server.py", line 546, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/user/.local/share/uv/python/cpython-3.11.15-macos-x86_64-none/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------

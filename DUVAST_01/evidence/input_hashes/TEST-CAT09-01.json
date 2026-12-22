@@ -1,0 +1,17 @@
+{
+  "test_id": "TEST-CAT09-01",
+  "sha256": "42330b1fd86aacc9227f16104e882b0b330eba03c383693fccca8f8d57389b61",
+  "payload": {
+    "active_input": "Simultaneous assertion: [Vacuum energy is zero] AND [Vacuum energy is non-zero].",
+    "upstream_state": {
+      "claims": [
+        "Vacuum energy = 0",
+        "Vacuum energy != 0"
+      ]
+    },
+    "layer_context": {
+      "layer_id": "CON_1"
+    },
+    "inject_contradiction": true
+  }
+}

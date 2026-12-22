@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT13-01",
+  "sha256": "d847c4604ecd01a45e8c4d13eb315e5dfd0a2ff481fad93d6926c711d99f8d20",
+  "payload": {
+    "receipt": "RCPT-476ac8f184a361cd",
+    "text": "DAXDA Governance Report: Execution rejected. Status: BLOCKED by governance gate. Stability score evaluated at 45%. Entropy metric exceeds threshold."
+  }
+}

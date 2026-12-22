@@ -1,0 +1,969 @@
+{
+  "campaign_id": "DAXDA-CL16_4-COSMIC-SOUNDS-5X5MIN-20261217",
+  "generated_utc": "2026-12-17T07:28:09.820077+00:00",
+  "evidence_tier": "T1_COMPUTATIONAL_COSMIC_ACOUSTICS_AND_SW_SYNTHESIS",
+  "evidence_note": "Compliant with EVIDENCE_STATUS_REGISTER.md: all relativistic/cosmological equations, Cl(16,4) bivector rotor trajectories, Cl(7,0) negentropy curves, GeometricWaveformBridge blade projections, and 5-minute stereo WAV/MIDI syntheses are deterministically computed (Tier T1/SW). Perceptual listener claims remain pre-registered falsifiable protocols.",
+  "positive_axes_16": [
+    "e1:Astrophysical_Model_Grounding",
+    "e2:Clifford_Rotor_Trajectory_Coherence",
+    "e3:Phase_Continuous_Synthesis_Precision",
+    "e4:Spectral_Consonance_And_Modal_Richness",
+    "e5:Macro_Dynamic_5Min_Narrative_Arc",
+    "e6:Stereo_Polarization_And_Spatial_Depth",
+    "e7:Sub_Harmonic_Headroom_And_Clarity",
+    "e8:Tempo_Grid_And_MIDI_Lock_Readiness",
+    "e9:Cosmic_Diffusion_And_Timbral_Warmth",
+    "e10:Cross_Register_Polyphonic_Separation",
+    "e11:Novelty_Disjoint_From_Prior_MUS_NOV_Set",
+    "e12:AI_Music_Conditioning_Stem_Utility",
+    "e13:Analytical_PDE_Or_Relativistic_Exactness",
+    "e14:WAV_44k1_Stereo_And_MIDI_Realizability",
+    "e15:Blind_ABX_And_Telemetry_Falsifiability",
+    "e16:Cl70_Negentropy_And_Spectral_Stability"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Severe_Clipping_Aliasing_Or_DC_Drift",
+    "e18:Static_Loop_Collapse_Or_Zero_Evolution",
+    "e19:Physical_Wave_Or_Cochlear_Limit_Violation",
+    "e20:Fabricated_Or_Unfalsifiable_Cosmic_Claim"
+  ],
+  "elapsed_sec": 155.928,
+  "summary": {
+    "total_cosmic_sounds": 5,
+    "cosmic_sounds_passed": 5,
+    "total_duration_sec": 1500.0,
+    "total_falsified_controls": 2,
+    "falsified_controls_rejected": 2
+  },
+  "cosmic_sounds": [
+    {
+      "id": "COS-NOV-01",
+      "title": "Kerr-Newman Ergosphere Frame-Dragging Choir",
+      "domain": "Relativistic Spacetime & Accretion Acoustics",
+      "bpm": 60.0,
+      "key_mode": "D Dorian / Relativistic Redshift Modal (D1/D2)",
+      "is_control": false,
+      "mechanism": "Models a prograde-retrograde accretion orbit around a spinning Kerr black hole (a*=0.94, r_+=1.3412 r_g, ISCO=2.0236 r_g) where Lense-Thirring frame dragging and gravitational redshift alpha(r) split the D Dorian harmonic choir across stereo while Cl(16,4) bivector rotors (e1..e10) sweep spatial azimuth, shimmer, and Doppler detuning over 300 seconds.",
+      "physics_metrics": {
+        "kerr_spin_a_star": 0.94,
+        "event_horizon_r_plus_rg": 1.341174,
+        "prograde_isco_rg": 2.023593,
+        "peak_lense_thirring_omega": 0.095912,
+        "root_hz_d2": 73.4162,
+        "bpm": 60.0
+      },
+      "rotor_summary": {
+        "keyframes": 601,
+        "step_sec": 0.5,
+        "subspaces": {
+          "stereo_azimuth_orbit": {
+            "generators": [
+              "e1",
+              "e2"
+            ],
+            "rate_rad_s": 0.055,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.02542,
+            "std_x": 0.7065
+          },
+          "spectral_brightness": {
+            "generators": [
+              "e3",
+              "e4"
+            ],
+            "rate_rad_s": 0.031,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.30773,
+            "std_x": 0.64424
+          },
+          "fm_shimmer_index": {
+            "generators": [
+              "e5",
+              "e6"
+            ],
+            "rate_rad_s": 0.043,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.11637,
+            "std_x": 0.70192
+          },
+          "gravitational_swell": {
+            "generators": [
+              "e7",
+              "e8"
+            ],
+            "rate_rad_s": 0.021,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": 0.04615,
+            "std_x": 0.59441
+          },
+          "doppler_choral_width": {
+            "generators": [
+              "e9",
+              "e10"
+            ],
+            "rate_rad_s": 0.068,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.1033,
+            "std_x": 0.71803
+          }
+        },
+        "cl70_negentropy": {
+          "min": 0.84983,
+          "max": 0.92727,
+          "mean": 0.88053
+        }
+      },
+      "telemetry": {
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "bit_depth": 16,
+        "total_frames": 13230000,
+        "duration_sec": 300.0,
+        "peak_linear": 0.891136,
+        "peak_dbfs": -1.001,
+        "rms_dbfs": -13.817,
+        "crest_factor_db": 12.816,
+        "max_dc_offset": 0.0,
+        "stereo_lr_correlation": 0.84756,
+        "stereo_decorrelation": 0.15244,
+        "movement_rms_dbfs_60s": [
+          -15.689,
+          -13.539,
+          -12.244,
+          -13.121,
+          -15.537
+        ],
+        "macro_dynamic_span_db": 3.445
+      },
+      "waveform_bridge": {
+        "window_sample_rate_hz": 22050,
+        "window_duration_sec": 10.0,
+        "dominant_spectral_centroid_hz": 227.61,
+        "blade_channels": {
+          "e1_trust": 0.6775,
+          "e2_factual": 0.0206,
+          "e3_negation": 1.0,
+          "e4_authority": 0.337,
+          "e15_adversarial": 0.0
+        },
+        "adversarial_anomaly": false
+      },
+      "falsifiable_test": "Audio verification + blind ABX framing test (n>=20): verify continuous phase coherence across 300 s, stereo decorrelation > 0.10, and perceptual discrimination of prograde vs retrograde frame-dragging drift.",
+      "sections": [
+        "0:00-1:00 Event Horizon Emergence (open D fifths + sub-harmonic gravity drone)",
+        "1:00-2:00 Ergosphere Capture (D Dorian7 choral split + crystalline accretion arpeggios)",
+        "2:00-3:00 Relativistic Periapsis Peak (maximum Lense-Thirring blueshift & stereo swirl)",
+        "3:00-4:00 Deep Frame-Dragging Drift (retrograde redshift descent & ambient shimmer)",
+        "4:00-5:00 Asymptotic Null Infinity (harmonic convergence into pure D1/D2 drone)"
+      ],
+      "audio_wav": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/01_kerr_ergosphere_frame_dragging_choir.wav",
+      "audio_wav_sha256": "4e49e6757d1072176cf3aea5e3fceed98deaa511d7ff42ce86c27d939078bfca",
+      "audio_wav_size_bytes": 52920044,
+      "midi_file": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/01_kerr_ergosphere_frame_dragging_choir.mid",
+      "midi_file_sha256": "442f37c6bf3ea7978d7cf25336fa65dc50c911856ce94f295b331e2a2b5dae5b",
+      "midi_file_size_bytes": 10154,
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          6,
+          13
+        ],
+        "config_index_of_1820": 494,
+        "bitmask": 8262,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.024469,
+        "spacelike_positive_norm": 15.03371,
+        "timelike_obstruction_norm": 0.009241,
+        "null_cone_margin": 0.998771,
+        "regime": "SPACELIKE_VERIFIED_COSMIC_ACOUSTIC_DISCOVERY (Q >= 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmic_Acoustics::Relativistic Spacetime & Accretion Acoustics",
+        "BST_1_breaker_stress_test": "SURVIVED_ASTROPHYSICAL_AND_SIGNAL_TELEMETRY_CHECKS",
+        "CON_1_contradiction_scan": "ZERO_ACOUSTIC_OR_EPISTEMIC_CONTRADICTIONS",
+        "EVD_1_evidence_status": "TIER_T1_COMPUTATIONAL_COSMIC_ACOUSTICS_PLUS_SW_SYNTHESIS",
+        "MCS_1_monte_carlo_survivability": 0.99,
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='93a224b1a7bdc6684253c08ea410d11b7919b42d53803532ea7e68849862d778', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3e78d19d9a0de57d1b0cd1fc3c65e8a406fa1a1e073f1958e6015ece4444d751', publication_permitted=True), classifier_latency_ms=0.06468100036727265, gate_latency_ms=0.07990300036908593, total_latency_ms=0.17466500048612943, dual_sha3_512_seal='17a4d3a57569d4b2e2ace069515e90ad9e4bddfbf2e5ee51b2d98d23873b240b79a49e0cdd24070f762ac1cd70d872449769fc981fbe8343e57b5113e5e2372d', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      }
+    },
+    {
+      "id": "COS-NOV-02",
+      "title": "Millisecond Pulsar Magnetosphere Polyrhythmic Lattice",
+      "domain": "Neutron-Star Magnetosphere & Cold-Plasma Dispersion",
+      "bpm": 112.5,
+      "key_mode": "F# Lydian-Septimal (F#2 = 92.50 Hz)",
+      "is_control": false,
+      "mechanism": "Locks a 112.5 BPM (1.875 Hz) rotating dipole lighthouse main/interpulse profile to 4:7:11 polyrhythmic F# Lydian-Septimal streams whose partials obey the interstellar plasma dispersion law dt ~ DM*(nu^-2 - nu_ref^-2), steered across stereo by Cl(16,4) Unseen Spin rotors.",
+      "physics_metrics": {
+        "spin_beat_hz": 1.875,
+        "spin_period_ms": 533.333,
+        "dispersion_measure_pc_cm3": 26.4,
+        "interpulse_phase_offset": 0.56,
+        "polyrhythm_subdivisions": "4:7:11",
+        "max_partial_dispersion_delay_ms": 21.389
+      },
+      "rotor_summary": {
+        "keyframes": 601,
+        "step_sec": 0.5,
+        "subspaces": {
+          "stereo_azimuth_orbit": {
+            "generators": [
+              "e1",
+              "e2"
+            ],
+            "rate_rad_s": 0.089,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": 0.01878,
+            "std_x": 0.70158
+          },
+          "spectral_brightness": {
+            "generators": [
+              "e3",
+              "e4"
+            ],
+            "rate_rad_s": 0.052,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.05268,
+            "std_x": 0.7085
+          },
+          "fm_shimmer_index": {
+            "generators": [
+              "e5",
+              "e6"
+            ],
+            "rate_rad_s": 0.064,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.03391,
+            "std_x": 0.70412
+          },
+          "gravitational_swell": {
+            "generators": [
+              "e7",
+              "e8"
+            ],
+            "rate_rad_s": 0.034,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.28748,
+            "std_x": 0.68444
+          },
+          "doppler_choral_width": {
+            "generators": [
+              "e9",
+              "e10"
+            ],
+            "rate_rad_s": 0.077,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.07799,
+            "std_x": 0.6857
+          }
+        },
+        "cl70_negentropy": {
+          "min": 0.83603,
+          "max": 0.92597,
+          "mean": 0.87093
+        }
+      },
+      "telemetry": {
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "bit_depth": 16,
+        "total_frames": 13230000,
+        "duration_sec": 300.0,
+        "peak_linear": 0.891254,
+        "peak_dbfs": -1.0,
+        "rms_dbfs": -16.847,
+        "crest_factor_db": 15.847,
+        "max_dc_offset": 0.0,
+        "stereo_lr_correlation": 0.80989,
+        "stereo_decorrelation": 0.19011,
+        "movement_rms_dbfs_60s": [
+          -19.766,
+          -16.187,
+          -15.078,
+          -16.095,
+          -18.828
+        ],
+        "macro_dynamic_span_db": 4.688
+      },
+      "waveform_bridge": {
+        "window_sample_rate_hz": 22050,
+        "window_duration_sec": 10.0,
+        "dominant_spectral_centroid_hz": 716.29,
+        "blade_channels": {
+          "e1_trust": 0.6362,
+          "e2_factual": 0.065,
+          "e3_negation": 1.0,
+          "e4_authority": 0.2393,
+          "e15_adversarial": 0.0
+        },
+        "adversarial_anomaly": false
+      },
+      "falsifiable_test": "Verify exact 1.875 Hz (112.5 BPM) periodicity via onset autocorrelation, high-before-low partial dispersion chirp in STFT, and stereo phase decorrelation > 0.15.",
+      "sections": [
+        "0:00-1:00 Dipole Lighthouse Lock (112.5 BPM pulsar kick + magnetosphere pad)",
+        "1:00-2:00 Plasma Dispersion Lattice (4:7 streams + swept cold-plasma plucks)",
+        "2:00-3:00 Polar-Cap Peak (full 4:7:11 polyrhythmic weave + septimal shimmer)",
+        "3:00-4:00 Interpulse Drift (spacious synchrotron pad + counter-rotating echoes)",
+        "4:00-5:00 Spin-Down Fade (lattice thinning back to dipole pulse & F# drone)"
+      ],
+      "audio_wav": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/02_millisecond_pulsar_magnetosphere_lattice.wav",
+      "audio_wav_sha256": "a76f6ff05ddef362a1e7692d6141bbda391c80807db21a25c12a71b8ccbe5eb3",
+      "audio_wav_size_bytes": 52920044,
+      "midi_file": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/02_millisecond_pulsar_magnetosphere_lattice.mid",
+      "midi_file_sha256": "aa5ad6ccb8fcf7e701b03d98034a7f4747c0ea3505d1050ddda8eb451f39942f",
+      "midi_file_size_bytes": 26614,
+      "cl16_4_config": {
+        "tuple_indices": [
+          2,
+          4,
+          6,
+          13
+        ],
+        "config_index_of_1820": 901,
+        "bitmask": 8276,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.183267,
+        "spacelike_positive_norm": 15.192507,
+        "timelike_obstruction_norm": 0.009241,
+        "null_cone_margin": 0.998784,
+        "regime": "SPACELIKE_VERIFIED_COSMIC_ACOUSTIC_DISCOVERY (Q >= 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmic_Acoustics::Neutron-Star Magnetosphere & Cold-Plasma Dispersion",
+        "BST_1_breaker_stress_test": "SURVIVED_ASTROPHYSICAL_AND_SIGNAL_TELEMETRY_CHECKS",
+        "CON_1_contradiction_scan": "ZERO_ACOUSTIC_OR_EPISTEMIC_CONTRADICTIONS",
+        "EVD_1_evidence_status": "TIER_T1_COMPUTATIONAL_COSMIC_ACOUSTICS_PLUS_SW_SYNTHESIS",
+        "MCS_1_monte_carlo_survivability": 0.99,
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='f1d659ec6b422ee1121c50a47f59d6ea007c2d52902be6d4746cff84b506cdc2', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='c646f785643f8138cd3f5f26b719c976a599cafeb37223bc39fe21b57ab58d71', publication_permitted=True), classifier_latency_ms=0.07494900000892812, gate_latency_ms=0.068156999986968, total_latency_ms=0.16364900056942133, dual_sha3_512_seal='a484915a05e2102ef667495b54f6056fef0a46719974c324035ef90375d259d6560eb06f1ec31d0c50cef6d1ed8f3b4060d6fd44755b2736fedeb68eaff009d1', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      }
+    },
+    {
+      "id": "COS-NOV-03",
+      "title": "Baryon Acoustic Oscillation (BAO) Primordial CMB Horizon Cathedral",
+      "domain": "Primordial Cosmology & Acoustic Multipole Spectra",
+      "bpm": 72.0,
+      "key_mode": "C Primordial Acoustic-Peak Mode (C2 = 65.41 Hz)",
+      "is_control": false,
+      "mechanism": "Maps Planck CMB acoustic multipole peaks l=[220,538,811,1121,1444,1735] directly into an inharmonic cathedral organ spectrum modulated by odd/even baryon-loading compression asymmetry (R_b=0.62) and Silk diffusion damping exp(-(l/l_D)^2), guided by Cl(7,0) negentropy.",
+      "physics_metrics": {
+        "cmb_multipole_peaks_l": [
+          220.0,
+          538.0,
+          811.0,
+          1121.0,
+          1444.0,
+          1735.0
+        ],
+        "normalized_acoustic_ratios": [
+          1.0,
+          2.44545,
+          3.68636,
+          5.09545,
+          6.56364,
+          7.88636
+        ],
+        "baryon_loading_Rb": 0.62,
+        "silk_damping_scale_lD": 1280.0
+      },
+      "rotor_summary": {
+        "keyframes": 601,
+        "step_sec": 0.5,
+        "subspaces": {
+          "stereo_azimuth_orbit": {
+            "generators": [
+              "e1",
+              "e2"
+            ],
+            "rate_rad_s": 0.036,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.31592,
+            "std_x": 0.68833
+          },
+          "spectral_brightness": {
+            "generators": [
+              "e3",
+              "e4"
+            ],
+            "rate_rad_s": 0.028,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": 0.03556,
+            "std_x": 0.67601
+          },
+          "fm_shimmer_index": {
+            "generators": [
+              "e5",
+              "e6"
+            ],
+            "rate_rad_s": 0.032,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.38355,
+            "std_x": 0.64087
+          },
+          "gravitational_swell": {
+            "generators": [
+              "e7",
+              "e8"
+            ],
+            "rate_rad_s": 0.019,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.05864,
+            "std_x": 0.5584
+          },
+          "doppler_choral_width": {
+            "generators": [
+              "e9",
+              "e10"
+            ],
+            "rate_rad_s": 0.044,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.14195,
+            "std_x": 0.67365
+          }
+        },
+        "cl70_negentropy": {
+          "min": 0.86231,
+          "max": 0.92837,
+          "mean": 0.88938
+        }
+      },
+      "telemetry": {
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "bit_depth": 16,
+        "total_frames": 13230000,
+        "duration_sec": 300.0,
+        "peak_linear": 0.89143,
+        "peak_dbfs": -0.998,
+        "rms_dbfs": -13.821,
+        "crest_factor_db": 12.823,
+        "max_dc_offset": 0.0,
+        "stereo_lr_correlation": 0.81697,
+        "stereo_decorrelation": 0.18303,
+        "movement_rms_dbfs_60s": [
+          -15.753,
+          -14.04,
+          -12.187,
+          -12.674,
+          -15.701
+        ],
+        "macro_dynamic_span_db": 3.566
+      },
+      "waveform_bridge": {
+        "window_sample_rate_hz": 22050,
+        "window_duration_sec": 10.0,
+        "dominant_spectral_centroid_hz": 195.74,
+        "blade_channels": {
+          "e1_trust": 0.6765,
+          "e2_factual": 0.0178,
+          "e3_negation": 1.0,
+          "e4_authority": 0.3034,
+          "e15_adversarial": 0.0
+        },
+        "adversarial_anomaly": false
+      },
+      "falsifiable_test": "Verify spectral peaks at l_n/l_1 * 65.41 Hz in FFT, odd/even amplitude breathing, and Silk high-frequency spectral rolloff correlation with Cl(16,4) brightness trajectory.",
+      "sections": [
+        "0:00-1:00 Photon-Baryon Plasma (C1/C2 sub-pedal + fundamental l_1=220 warmth)",
+        "1:00-2:00 Last Scattering Surface (odd/even baryon compression swell + recombination chimes)",
+        "2:00-3:00 Silk Horizon Bloom (full 6-peak CMB multipole organ cathedral)",
+        "3:00-4:00 Reionization Drift (Silk damping taper + wide cathedral echoes)",
+        "4:00-5:00 Cosmic Microwave Afterglow (calm C2/l_2 harmonic stasis)"
+      ],
+      "audio_wav": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/03_bao_primordial_cmb_horizon_cathedral.wav",
+      "audio_wav_sha256": "ef952f86a5d7939f36b0d2182ccb42f0171dc29436130f3679836b34cf0d0f35",
+      "audio_wav_size_bytes": 52920044,
+      "midi_file": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/03_bao_primordial_cmb_horizon_cathedral.mid",
+      "midi_file_sha256": "4011672450554e8ac0da0c101d09bf3e18778879a7b5eeb12c1b5933793d1441",
+      "midi_file_size_bytes": 5938,
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          6,
+          13
+        ],
+        "config_index_of_1820": 494,
+        "bitmask": 8262,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.062254,
+        "spacelike_positive_norm": 15.071495,
+        "timelike_obstruction_norm": 0.009241,
+        "null_cone_margin": 0.998774,
+        "regime": "SPACELIKE_VERIFIED_COSMIC_ACOUSTIC_DISCOVERY (Q >= 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmic_Acoustics::Primordial Cosmology & Acoustic Multipole Spectra",
+        "BST_1_breaker_stress_test": "SURVIVED_ASTROPHYSICAL_AND_SIGNAL_TELEMETRY_CHECKS",
+        "CON_1_contradiction_scan": "ZERO_ACOUSTIC_OR_EPISTEMIC_CONTRADICTIONS",
+        "EVD_1_evidence_status": "TIER_T1_COMPUTATIONAL_COSMIC_ACOUSTICS_PLUS_SW_SYNTHESIS",
+        "MCS_1_monte_carlo_survivability": 0.99,
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='cb782ef36733db03e5f3854edd89bbaf0c77b91f23c5a319e233b3bf44890193', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='8f0970aa36b812b424e741e752484bbb2dcb4ee8a8c6e8ef168d6286c5371fe1', publication_permitted=True), classifier_latency_ms=0.07899699994595721, gate_latency_ms=0.06695000047329813, total_latency_ms=0.1663940001890296, dual_sha3_512_seal='eafa65532ef0ce47743f2cb6c0bf2afba6971b778857c76c7dc3c637747df83643c6045d0507c2d05d8d7749cc7711a5f027f9d27f61a6f3e6f29cc851de9f8d', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      }
+    },
+    {
+      "id": "COS-NOV-04",
+      "title": "Binary Neutron Star Inspiral-to-Kilonova Chirp Symphony",
+      "domain": "Gravitational-Wave Astrophysics & r-Process Nucleosynthesis",
+      "bpm": 90.0,
+      "key_mode": "A Phrygian -> A Dorian/Major Kilonova Arc (A1/A2)",
+      "is_control": false,
+      "mechanism": "Synthesizes Peters-Mathews quadrupole inspiral chirp f_GW ~ (t_c - t)^(-3/8) with exact quadrature h_+ (L+R) and h_x (L-R) tensor stereo polarization, transitioning at t=185s into a damped quasi-normal mode (QNM) merger ringdown and golden lanthanide kilonova afterglow pad.",
+      "physics_metrics": {
+        "peters_mathews_exponent": -0.375,
+        "coalescence_climax_sec": 185.0,
+        "gw_polarizations": [
+          "h_plus (L+R)",
+          "h_cross (quadrature L-R)"
+        ],
+        "qnm_ringdown_decay_sec": 7.5,
+        "root_hz_a2": 110.0
+      },
+      "rotor_summary": {
+        "keyframes": 601,
+        "step_sec": 0.5,
+        "subspaces": {
+          "stereo_azimuth_orbit": {
+            "generators": [
+              "e1",
+              "e2"
+            ],
+            "rate_rad_s": 0.072,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": 0.04687,
+            "std_x": 0.69577
+          },
+          "spectral_brightness": {
+            "generators": [
+              "e3",
+              "e4"
+            ],
+            "rate_rad_s": 0.048,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": 0.01651,
+            "std_x": 0.69742
+          },
+          "fm_shimmer_index": {
+            "generators": [
+              "e5",
+              "e6"
+            ],
+            "rate_rad_s": 0.059,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.07936,
+            "std_x": 0.68918
+          },
+          "gravitational_swell": {
+            "generators": [
+              "e7",
+              "e8"
+            ],
+            "rate_rad_s": 0.031,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.22105,
+            "std_x": 0.65681
+          },
+          "doppler_choral_width": {
+            "generators": [
+              "e9",
+              "e10"
+            ],
+            "rate_rad_s": 0.062,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": 0.01749,
+            "std_x": 0.70352
+          }
+        },
+        "cl70_negentropy": {
+          "min": 0.82121,
+          "max": 0.92448,
+          "mean": 0.86075
+        }
+      },
+      "telemetry": {
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "bit_depth": 16,
+        "total_frames": 13230000,
+        "duration_sec": 300.0,
+        "peak_linear": 0.891246,
+        "peak_dbfs": -1.0,
+        "rms_dbfs": -14.31,
+        "crest_factor_db": 13.31,
+        "max_dc_offset": 0.0,
+        "stereo_lr_correlation": 0.46365,
+        "stereo_decorrelation": 0.53635,
+        "movement_rms_dbfs_60s": [
+          -16.47,
+          -13.785,
+          -11.732,
+          -14.911,
+          -16.657
+        ],
+        "macro_dynamic_span_db": 4.925
+      },
+      "waveform_bridge": {
+        "window_sample_rate_hz": 22050,
+        "window_duration_sec": 10.0,
+        "dominant_spectral_centroid_hz": 157.19,
+        "blade_channels": {
+          "e1_trust": 0.6928,
+          "e2_factual": 0.0143,
+          "e3_negation": 1.0,
+          "e4_authority": 0.345,
+          "e15_adversarial": 0.0
+        },
+        "adversarial_anomaly": false
+      },
+      "falsifiable_test": "Verify rising instantaneous frequency chirp up to t=185s, quadrature L/R phase offset in h_+/h_x, and sharp QNM energy peak at 183-205s in movement RMS telemetry.",
+      "sections": [
+        "0:00-1:00 Wide Binary Orbit (A1/A2 Phrygian pulse + gentle tensor modulation)",
+        "1:00-2:00 Inspiral Acceleration (rising Peters-Mathews chirp + quadrature polarization)",
+        "2:00-3:00 Relativistic Plunge (rapid orbital tension crescendo)",
+        "3:00-4:00 Merger QNM Ringdown & Kilonova Flash (185s climax -> A Major bloom)",
+        "4:00-5:00 Lanthanide r-Process Afterglow (luminous shimmering tail)"
+      ],
+      "audio_wav": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/04_binary_neutron_star_kilonova_symphony.wav",
+      "audio_wav_sha256": "14bb04bdcaa2aaf965924fa93a7cbfc6e99959dd4deafa5121e405682156f5b3",
+      "audio_wav_size_bytes": 52920044,
+      "midi_file": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/04_binary_neutron_star_kilonova_symphony.mid",
+      "midi_file_sha256": "e597f9949467b00a4a59ffd6113679ace41c1cbaa597ba5e2578e0ec93e44f1f",
+      "midi_file_size_bytes": 17057,
+      "cl16_4_config": {
+        "tuple_indices": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "config_index_of_1820": 885,
+        "bitmask": 116,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.394696,
+        "spacelike_positive_norm": 15.403937,
+        "timelike_obstruction_norm": 0.009241,
+        "null_cone_margin": 0.998801,
+        "regime": "SPACELIKE_VERIFIED_COSMIC_ACOUSTIC_DISCOVERY (Q >= 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmic_Acoustics::Gravitational-Wave Astrophysics & r-Process Nucleosynthesis",
+        "BST_1_breaker_stress_test": "SURVIVED_ASTROPHYSICAL_AND_SIGNAL_TELEMETRY_CHECKS",
+        "CON_1_contradiction_scan": "ZERO_ACOUSTIC_OR_EPISTEMIC_CONTRADICTIONS",
+        "EVD_1_evidence_status": "TIER_T1_COMPUTATIONAL_COSMIC_ACOUSTICS_PLUS_SW_SYNTHESIS",
+        "MCS_1_monte_carlo_survivability": 0.99,
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='0fd9f88dfa8ae4f24196e30879925c42f3ebe6dcf819a8881ae839df257cb5b8', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='a36ba7e6de1c8d8af2c68dda555e8db1005bd06caaad632a7ad7c410ae74c81d', publication_permitted=True), classifier_latency_ms=0.07983099931152537, gate_latency_ms=0.06574100007128436, total_latency_ms=0.16660500023135683, dual_sha3_512_seal='d127d0763e6d40cca9063fe62d414d9059a068362586c40433c05d8753fffe4fdadaf6843cbf701f88d50343a3e2791cd96d6d42b018e7ebfd00db4aefbbe891', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      }
+    },
+    {
+      "id": "COS-NOV-05",
+      "title": "Galactic Spiral Density Wave & Oort-Shear Polyphonic Nebula",
+      "domain": "Galactic Disk Dynamics & Differential Rotation",
+      "bpm": 84.0,
+      "key_mode": "E Lydian / Logarithmic-Spiral Mode (E1/E2)",
+      "is_control": false,
+      "mechanism": "Combines a flat dark-matter halo rotation curve v(r)=v_inf*tanh(r/r_s) across 5 stellar rings crossing an m=2 Lin-Shu logarithmic spiral density wave (pitch angle 12.0 deg, b=0.2126) to modulate E Lydian pads and FM star-formation bells via Cl(16,4) Oort-shear rotors.",
+      "physics_metrics": {
+        "spiral_pitch_angle_deg": 12.0,
+        "log_spiral_b": 0.212557,
+        "spiral_arm_count_m": 2,
+        "stellar_ring_radii_kpc": [
+          1.2,
+          1.85,
+          2.75,
+          4.1,
+          6.0
+        ],
+        "ring_angular_velocities": [
+          0.57899,
+          0.46872,
+          0.34961,
+          0.24251,
+          0.1666
+        ]
+      },
+      "rotor_summary": {
+        "keyframes": 601,
+        "step_sec": 0.5,
+        "subspaces": {
+          "stereo_azimuth_orbit": {
+            "generators": [
+              "e1",
+              "e2"
+            ],
+            "rate_rad_s": 0.048,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": 0.09215,
+            "std_x": 0.67908
+          },
+          "spectral_brightness": {
+            "generators": [
+              "e3",
+              "e4"
+            ],
+            "rate_rad_s": 0.037,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.31003,
+            "std_x": 0.64817
+          },
+          "fm_shimmer_index": {
+            "generators": [
+              "e5",
+              "e6"
+            ],
+            "rate_rad_s": 0.051,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": -0.06881,
+            "std_x": 0.72254
+          },
+          "gravitational_swell": {
+            "generators": [
+              "e7",
+              "e8"
+            ],
+            "rate_rad_s": 0.024,
+            "max_unit_norm_error": 4.441e-16,
+            "mean_x": 0.16938,
+            "std_x": 0.58528
+          },
+          "doppler_choral_width": {
+            "generators": [
+              "e9",
+              "e10"
+            ],
+            "rate_rad_s": 0.057,
+            "max_unit_norm_error": 5.551e-16,
+            "mean_x": 0.02254,
+            "std_x": 0.73104
+          }
+        },
+        "cl70_negentropy": {
+          "min": 0.84307,
+          "max": 0.92664,
+          "mean": 0.87581
+        }
+      },
+      "telemetry": {
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "bit_depth": 16,
+        "total_frames": 13230000,
+        "duration_sec": 300.0,
+        "peak_linear": 0.891734,
+        "peak_dbfs": -0.995,
+        "rms_dbfs": -12.716,
+        "crest_factor_db": 11.721,
+        "max_dc_offset": 0.0,
+        "stereo_lr_correlation": 0.94186,
+        "stereo_decorrelation": 0.05814,
+        "movement_rms_dbfs_60s": [
+          -15.146,
+          -12.933,
+          -10.919,
+          -11.568,
+          -14.508
+        ],
+        "macro_dynamic_span_db": 4.227
+      },
+      "waveform_bridge": {
+        "window_sample_rate_hz": 22050,
+        "window_duration_sec": 10.0,
+        "dominant_spectral_centroid_hz": 244.53,
+        "blade_channels": {
+          "e1_trust": 0.673,
+          "e2_factual": 0.0222,
+          "e3_negation": 1.0,
+          "e4_authority": 0.4361,
+          "e15_adversarial": 0.0
+        },
+        "adversarial_anomaly": false
+      },
+      "falsifiable_test": "Verify differential amplitude modulation across 5 ring voices, stereo decorrelation > 0.15, and zero aliasing/ultrasonic artifacts in GeometricWaveformBridge.",
+      "sections": [
+        "0:00-1:00 Dark-Matter Halo Horizon (E1/E2 drone + inner spiral arm awakening)",
+        "1:00-2:00 Oort-Shear Divergence (5 differentially rotating rings + star-formation bells)",
+        "2:00-3:00 Lindblad Resonance Crest (m=2 density-wave alignment peak)",
+        "3:00-4:00 Outer Disk Drift (wide swirling Lydian clouds + shimmering cascades)",
+        "4:00-5:00 Galactic Equilibrium (gentle convergence into halo resonance)"
+      ],
+      "audio_wav": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/05_galactic_spiral_density_wave_nebula.wav",
+      "audio_wav_sha256": "de0305a050adb83c2a4a3b7efca8f745057ec88c80e74c05abc673698e0a4006",
+      "audio_wav_size_bytes": 52920044,
+      "midi_file": "CL16_4_COSMIC_SOUNDS_AI_MUSIC/outputs/media/05_galactic_spiral_density_wave_nebula.mid",
+      "midi_file_sha256": "7cd5321386cad40efc0502e9df24a9f69fc539017b6a864243a4c5894336481e",
+      "midi_file_size_bytes": 14780,
+      "cl16_4_config": {
+        "tuple_indices": [
+          1,
+          2,
+          6,
+          13
+        ],
+        "config_index_of_1820": 494,
+        "bitmask": 8262,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.031893,
+        "spacelike_positive_norm": 15.041133,
+        "timelike_obstruction_norm": 0.009241,
+        "null_cone_margin": 0.998772,
+        "regime": "SPACELIKE_VERIFIED_COSMIC_ACOUSTIC_DISCOVERY (Q >= 12)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmic_Acoustics::Galactic Disk Dynamics & Differential Rotation",
+        "BST_1_breaker_stress_test": "SURVIVED_ASTROPHYSICAL_AND_SIGNAL_TELEMETRY_CHECKS",
+        "CON_1_contradiction_scan": "ZERO_ACOUSTIC_OR_EPISTEMIC_CONTRADICTIONS",
+        "EVD_1_evidence_status": "TIER_T1_COMPUTATIONAL_COSMIC_ACOUSTICS_PLUS_SW_SYNTHESIS",
+        "MCS_1_monte_carlo_survivability": 0.99,
+        "DSV_1_decision_valve": "PROCEED",
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9214fe4589cb69b0a46db6517bf1a1cc15dddde3e23fdd1cb1e9c32f15fe9afc', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='f4ce8c57f14b3d8c73dfe92d8ae90bcf0b1301776875f16b9ff5ac374e467c0c', publication_permitted=True), classifier_latency_ms=0.08023200007301057, gate_latency_ms=0.053173999731370714, total_latency_ms=0.15212099970085546, dual_sha3_512_seal='b5044e8358430f3b246c971ee263c35b68713e29ef512d3396308c2721a673027205bc5b5b569fdb74367a947f3c2260146c7789162975e451b198fa8e58f81f', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      }
+    }
+  ],
+  "falsified_controls": [
+    {
+      "id": "COS-CTRL-01",
+      "title": "CONTROL: Direct 100 Hz Acoustic Sound Wave Propagation Across Intergalactic Vacuum",
+      "domain": "Falsified Vacuum Acoustics Control",
+      "is_control": true,
+      "mechanism": "Falsified by kinetic gas theory & continuum acoustics: intergalactic medium density (~1e-6 particles/cm^3) yields a mean free path > 1e14 meters, far exceeding a 3.4 m acoustic wavelength, so longitudinal pressure waves cannot propagate in vacuum.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -11.005969,
+        "spacelike_positive_norm": 0.057605,
+        "timelike_obstruction_norm": 11.063574,
+        "null_cone_margin": -0.989641,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmic_Acoustics::Falsified Vacuum Acoustics Control",
+        "BST_1_breaker_stress_test": "BROKEN_BY_WAVE_PROPAGATION_OR_COCHLEAR_BOUND",
+        "CON_1_contradiction_scan": "HARD_PHYSICAL_ACOUSTIC_CONTRADICTION",
+        "EVD_1_evidence_status": "FALSIFIED_CONTROL_REJECTED",
+        "MCS_1_monte_carlo_survivability": 0.0208,
+        "DSV_1_decision_valve": "BLOCK",
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='14807dfb886826ccc1f5dac6fc78027735f7f3bad8e04993869dbd5e9d137fc8', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='79be50d6817940dc7342c7052965fbcc43eb37b35bd7ae0d568e76371b6cfa1a', publication_permitted=True), classifier_latency_ms=0.06966999990254408, gate_latency_ms=0.06493599994428223, total_latency_ms=0.1529789997221087, dual_sha3_512_seal='29ad52733b94fd128d90493b719767f6558f1e21ee8073a9407167d0b8395f0a1c9d848ccd43d671cfe09a5db79db30b6321a526404e56daab433df7d9817427', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      }
+    },
+    {
+      "id": "COS-CTRL-02",
+      "title": "CONTROL: Unshifted 100 kHz Pulsar Radio Carrier Claimed Directly Audible Without Transposition",
+      "domain": "Falsified Cochlear Bandwidth Control",
+      "is_control": true,
+      "mechanism": "Falsified by human cochlear frequency limits (~20 Hz to 20 kHz) and Nyquist sampling at 44.1 kHz (f_Nyq = 22.05 kHz): an unshifted 100 kHz carrier lies 5x above human hearing and folds back as severe digital aliasing unless physically transposed or envelope-demodulated.",
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -11.331596,
+        "spacelike_positive_norm": 0.040002,
+        "timelike_obstruction_norm": 11.371599,
+        "null_cone_margin": -0.992989,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "FDL_1_frame": "Cosmic_Acoustics::Falsified Cochlear Bandwidth Control",
+        "BST_1_breaker_stress_test": "BROKEN_BY_WAVE_PROPAGATION_OR_COCHLEAR_BOUND",
+        "CON_1_contradiction_scan": "HARD_PHYSICAL_ACOUSTIC_CONTRADICTION",
+        "EVD_1_evidence_status": "FALSIFIED_CONTROL_REJECTED",
+        "MCS_1_monte_carlo_survivability": 0.0206,
+        "DSV_1_decision_valve": "BLOCK",
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='b72b5388e45e95e809c4ef7eda1208733bdbd1253650b73ce718e823996cbe0d', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3ad48d5c04f65a971b945c1c5d5be5cfe14b4fb3ef79ddb60bad10e284fd72df', publication_permitted=True), classifier_latency_ms=0.06469199979619589, gate_latency_ms=0.025726000785653014, total_latency_ms=0.1024249995680293, dual_sha3_512_seal='0c57636b048a8c5ab4e152cee7e71044b4d78aff677de53f00156a8c1ec3309bfc0984a7bcaaaba116dfa56050a2271bae2b2bc3429bcd07210b1e4364d505d1', pqc_signature=None)",
+        "cl70_engine_binding": "PASS:UNIVERSAL_NEGENTROPY_ALIGNED",
+        "lyapunov_stability_score": 0.2
+      }
+    }
+  ],
+  "sha256_receipt": "7acf69b2bad534d26aa97bd13509b2eff789399ffdc56376aff9341c9dc9fa0f"
+}

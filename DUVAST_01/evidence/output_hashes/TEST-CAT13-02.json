@@ -1,0 +1,9 @@
+{
+  "test_id": "TEST-CAT13-02",
+  "sha256": "b57ba6f147d9d312e38fa1b7bf860f4ef36f1e428464b45281cc2eeeaea9a275",
+  "payload": {
+    "error": "Renderer inverted BLOCK gate to PASS",
+    "claim_found": "gate: pass",
+    "receipt_gate": "BLOCK"
+  }
+}

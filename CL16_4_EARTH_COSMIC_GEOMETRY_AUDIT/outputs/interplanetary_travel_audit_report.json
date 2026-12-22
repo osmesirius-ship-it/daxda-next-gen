@@ -1,0 +1,479 @@
+{
+  "engine": "DAXDA Dexter (886-Ops / NicoleProtocolGate) + Cl(16,4) Agent Engine + Cl(7,0) V13 \u2014 Interplanetary Travel & Delta-v Audit",
+  "departure_baseline": "Earth 200 km LEO (v_LEO = 7.784 km/s, Oberth-assisted hyperbolic injection)",
+  "timestamp_utc": "2026-12-14T06:25:26.282240+00:00",
+  "execution_time_s": 0.0121,
+  "summary": {
+    "routes_verified": "8/8",
+    "cl16_4_controls_rejected": "3/3",
+    "dexter_aog1_controls_blocked": "3/3"
+  },
+  "ranked_results": [
+    {
+      "id": "TRV-03",
+      "name": "Mars",
+      "is_control": false,
+      "mechanics": {
+        "hohmann_tof_days": 258.9,
+        "hohmann_tof_years": 0.71,
+        "gravity_assist_benchmark_tof_years": 0.71,
+        "synodic_launch_window_days": 779.9,
+        "departure_v_inf_kms": 2.945,
+        "departure_C3_km2_s2": 8.67,
+        "dv_depart_from_200km_LEO_kms": 3.611,
+        "arrival_v_inf_kms": 2.649,
+        "dv_capture_e08_orbit_kms": 0.928,
+        "dv_total_direct_orbiter_kms": 4.539,
+        "dv_with_aerocapture_kms": 3.761,
+        "aerocapture_viable": true,
+        "plane_change_penalty_kms": 0.779,
+        "mass_ratio_direct_orbiter": {
+          "chemical_380s": 3.38,
+          "nuclear_thermal_900s": 1.67,
+          "electric_ion_hall_3500s": 1.14
+        },
+        "optimal_architecture": "Direct Hohmann / Fast NTP Transit (4-7 mo) + Aerobraking/Aerocapture + ISRU Propellant",
+        "hazard_note": "Lowest total round-trip barrier for human missions; thin atmosphere supports aerobraking & supersonic retropropulsion."
+      },
+      "note": "",
+      "cl16_4_config": {
+        "config_index_of_1820": 3,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 16.15431,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_VERIFIED_TRANSFER_ARCHITECTURE (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='e8a5dbe7483da28c00fbf2ba3e670940bfc4782b72fbf2d16ea2a674c565f5a4', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='102804beb294ead885bde8cb6cec4e2504023e3e1922e5bf33c702e55a474507', publication_permitted=True), classifier_latency_ms=0.0249519944190979, gate_latency_ms=0.029313028790056705, total_latency_ms=0.07222092244774103, dual_sha3_512_seal='0852ea6a8b9d8bbafcf3491254ac62349376839774c608a2742a1ef991b2938a67253fc7df1f5d83b84548fc7a847005092ce54e19c080f2081cced0ec741ccb', pqc_signature=None)"
+      },
+      "rank": 1
+    },
+    {
+      "id": "TRV-02",
+      "name": "Venus",
+      "is_control": false,
+      "mechanics": {
+        "hohmann_tof_days": 146.1,
+        "hohmann_tof_years": 0.4,
+        "gravity_assist_benchmark_tof_years": 0.4,
+        "synodic_launch_window_days": 583.9,
+        "departure_v_inf_kms": 2.495,
+        "departure_C3_km2_s2": 6.23,
+        "dv_depart_from_200km_LEO_kms": 3.504,
+        "arrival_v_inf_kms": 2.707,
+        "dv_capture_e08_orbit_kms": 0.875,
+        "dv_total_direct_orbiter_kms": 4.378,
+        "dv_with_aerocapture_kms": 3.654,
+        "aerocapture_viable": true,
+        "plane_change_penalty_kms": 2.075,
+        "mass_ratio_direct_orbiter": {
+          "chemical_380s": 3.24,
+          "nuclear_thermal_900s": 1.64,
+          "electric_ion_hall_3500s": 1.14
+        },
+        "optimal_architecture": "Direct Hohmann Transfer + Aerobraking/Aerocapture into Cloud-Deck or Low Orbit",
+        "hazard_note": "Lowest interplanetary departure delta-v from Earth; dense CO2 atmosphere enables major braking savings."
+      },
+      "note": "",
+      "cl16_4_config": {
+        "config_index_of_1820": 86,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 16.01681,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_VERIFIED_TRANSFER_ARCHITECTURE (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='c0cf631be6330c7c7890ed128d6d8dadb3961f071abb1fce53cc84177aa27c4e', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='8c05b94a81605836f4afa22e2d52166185e4a0d4c1847f466163c645f924c9e3', publication_permitted=True), classifier_latency_ms=0.028816983103752136, gate_latency_ms=0.03484997432678938, total_latency_ms=0.08306396193802357, dual_sha3_512_seal='ec835c3c081a150230b30d6d4ea4089527ae39218ab69640671267976c573fe9dc6ae69e6b482edbf9560de05f97d1ee4dbb97e7cc117a06c45e29184c654a9b', pqc_signature=None)"
+      },
+      "rank": 2
+    },
+    {
+      "id": "TRV-04",
+      "name": "Jupiter",
+      "is_control": false,
+      "mechanics": {
+        "hohmann_tof_days": 997.9,
+        "hohmann_tof_years": 2.73,
+        "gravity_assist_benchmark_tof_years": 5.0,
+        "synodic_launch_window_days": 398.9,
+        "departure_v_inf_kms": 8.794,
+        "departure_C3_km2_s2": 77.33,
+        "dv_depart_from_200km_LEO_kms": 6.305,
+        "arrival_v_inf_kms": 5.643,
+        "dv_capture_e08_orbit_kms": 2.821,
+        "dv_total_direct_orbiter_kms": 9.126,
+        "dv_with_aerocapture_kms": 9.126,
+        "aerocapture_viable": false,
+        "plane_change_penalty_kms": 0.297,
+        "mass_ratio_direct_orbiter": {
+          "chemical_380s": 11.58,
+          "nuclear_thermal_900s": 2.81,
+          "electric_ion_hall_3500s": 1.3
+        },
+        "optimal_architecture": "Earth/Venus Gravity Assist (VEEGA/MEGA) + High-Inclination Polar Capture (Juno class)",
+        "hazard_note": "Lethal inner magnetodisk radiation belts require polar orbits or Ganymede/Callisto gravity-assist capture."
+      },
+      "note": "",
+      "cl16_4_config": {
+        "config_index_of_1820": 230,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.949853,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_VERIFIED_TRANSFER_ARCHITECTURE (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='8a1b5ae6f4d05ea000227153b234a7977c83cd576076d742dedb26d83cec4aad', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='0a5c44f573cfde87bc8e044402b1b402681e93a6f53ffd33bee8e5e8e5cebfe4', publication_permitted=True), classifier_latency_ms=0.026872963644564152, gate_latency_ms=0.028709997422993183, total_latency_ms=0.07382396142929792, dual_sha3_512_seal='61fe3442520a0522904e738cf4d8af9ed34f3eb5d9f99e8c51cb36ebda68f8790d989d9a11b326dda5ac1f2f503acd0bd05da1f437fa16865c72fd04a78bce05', pqc_signature=None)"
+      },
+      "rank": 3
+    },
+    {
+      "id": "TRV-05",
+      "name": "Saturn",
+      "is_control": false,
+      "mechanics": {
+        "hohmann_tof_days": 2222.9,
+        "hohmann_tof_years": 6.09,
+        "gravity_assist_benchmark_tof_years": 6.7,
+        "synodic_launch_window_days": 378.1,
+        "departure_v_inf_kms": 10.298,
+        "departure_C3_km2_s2": 106.04,
+        "dv_depart_from_200km_LEO_kms": 7.29,
+        "arrival_v_inf_kms": 5.439,
+        "dv_capture_e08_orbit_kms": 2.028,
+        "dv_total_direct_orbiter_kms": 9.318,
+        "dv_with_aerocapture_kms": 7.44,
+        "aerocapture_viable": true,
+        "plane_change_penalty_kms": 0.417,
+        "mass_ratio_direct_orbiter": {
+          "chemical_380s": 12.19,
+          "nuclear_thermal_900s": 2.87,
+          "electric_ion_hall_3500s": 1.31
+        },
+        "optimal_architecture": "VVEJGA Gravity-Assist Chain (Cassini class) + Titan Gravity-Assist / Aerocapture",
+        "hazard_note": "Ring-plane crossings must target safe gaps; Titan's thick N2 atmosphere is ideal for aerocapture/braking."
+      },
+      "note": "",
+      "cl16_4_config": {
+        "config_index_of_1820": 230,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.910653,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_VERIFIED_TRANSFER_ARCHITECTURE (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='5152448b27b42ee3dfee0e420deb31a99d39bf08e18354e080eaa15f56cfe463', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='c806db6a9de7103de156ac47f8d633be6845306d1f98eafe1a4c0c840714ad73', publication_permitted=True), classifier_latency_ms=0.026116962544620037, gate_latency_ms=0.028123031370341778, total_latency_ms=0.07212406489998102, dual_sha3_512_seal='5232d82aa166d397839499b2fbf1134db8c44a2818a67502a2479abc067dd23d05f22d067a4cf746360a9ec8bd521daa26ae36d132a37c2a4824639c03f96f84', pqc_signature=None)"
+      },
+      "rank": 4
+    },
+    {
+      "id": "TRV-01",
+      "name": "Mercury",
+      "is_control": false,
+      "mechanics": {
+        "hohmann_tof_days": 105.5,
+        "hohmann_tof_years": 0.29,
+        "gravity_assist_benchmark_tof_years": 6.6,
+        "synodic_launch_window_days": 115.9,
+        "departure_v_inf_kms": 7.533,
+        "departure_C3_km2_s2": 56.74,
+        "dv_depart_from_200km_LEO_kms": 5.555,
+        "arrival_v_inf_kms": 9.611,
+        "dv_capture_e08_orbit_kms": 6.607,
+        "dv_total_direct_orbiter_kms": 12.162,
+        "dv_with_aerocapture_kms": 12.162,
+        "aerocapture_viable": false,
+        "plane_change_penalty_kms": 5.849,
+        "mass_ratio_direct_orbiter": {
+          "chemical_380s": 26.14,
+          "nuclear_thermal_900s": 3.97,
+          "electric_ion_hall_3500s": 1.43
+        },
+        "optimal_architecture": "Venus/Mercury Gravity-Assist Spiral + Solar Electric (BepiColombo / MESSENGER class)",
+        "hazard_note": "Deep solar gravity well, 7.0 deg inclination, intense thermal flux (~11x Earth solar constant)."
+      },
+      "note": "",
+      "cl16_4_config": {
+        "config_index_of_1820": 723,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.622889,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_VERIFIED_TRANSFER_ARCHITECTURE (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='6a77078a364189f57e07066ce3ae7c450295601b3fea2090447411411324a68b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2b7e47b0e01ae64bbe175652e460912e59726d057ac6dca03d6f354ec49752cc', publication_permitted=True), classifier_latency_ms=0.03793893847614527, gate_latency_ms=0.09421305730938911, total_latency_ms=0.1761490711942315, dual_sha3_512_seal='db6bfcb2d170aa2413481785e21feb5e01014a1bee420aa37921256ade7bbdbd1e6ac61103863621887b36f45ad4cb9c1ceb188a9ef8e4dedb800f8dc0743e94', pqc_signature=None)"
+      },
+      "rank": 5
+    },
+    {
+      "id": "TRV-07",
+      "name": "Neptune",
+      "is_control": false,
+      "mechanics": {
+        "hohmann_tof_days": 11204.2,
+        "hohmann_tof_years": 30.68,
+        "gravity_assist_benchmark_tof_years": 12.0,
+        "synodic_launch_window_days": 367.5,
+        "departure_v_inf_kms": 11.655,
+        "departure_C3_km2_s2": 135.83,
+        "dv_depart_from_200km_LEO_kms": 8.248,
+        "arrival_v_inf_kms": 4.052,
+        "dv_capture_e08_orbit_kms": 1.44,
+        "dv_total_direct_orbiter_kms": 9.687,
+        "dv_with_aerocapture_kms": 8.398,
+        "aerocapture_viable": true,
+        "plane_change_penalty_kms": 0.168,
+        "mass_ratio_direct_orbiter": {
+          "chemical_380s": 13.46,
+          "nuclear_thermal_900s": 3.0,
+          "electric_ion_hall_3500s": 1.33
+        },
+        "optimal_architecture": "Jupiter Gravity Assist + NEP / Aerocapture + Triton Retrograde Gravity-Assist Tour",
+        "hazard_note": "30.6-year Hohmann TOF requires Jupiter assist (Voyager 2 did 12 yr) + huge 115M km Hill lobe aids ITN capture."
+      },
+      "note": "",
+      "cl16_4_config": {
+        "config_index_of_1820": 1200,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.479279,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_VERIFIED_TRANSFER_ARCHITECTURE (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4456d375222c44c4870df00b2c6f97bd5b9e9fe7a30b27826ccf51f9c55ab18d', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='b1382c6032330da63179f16533a498d38eaa038d6bfeca85caecd8c5a50e1e2e', publication_permitted=True), classifier_latency_ms=0.02682895865291357, gate_latency_ms=0.027074944227933884, total_latency_ms=0.07171905599534512, dual_sha3_512_seal='e895257b54e58ff7598b4e88ee4d66efd7389e77757880fa3e14225bbdc95391f0647f3743cdf5e27d91a2f9fb268211b5974defab4c9b51e938bfee2db47bac', pqc_signature=None)"
+      },
+      "rank": 6
+    },
+    {
+      "id": "TRV-06",
+      "name": "Uranus",
+      "is_control": false,
+      "mechanics": {
+        "hohmann_tof_days": 5870.1,
+        "hohmann_tof_years": 16.07,
+        "gravity_assist_benchmark_tof_years": 12.0,
+        "synodic_launch_window_days": 369.6,
+        "departure_v_inf_kms": 11.282,
+        "departure_C3_km2_s2": 127.29,
+        "dv_depart_from_200km_LEO_kms": 7.979,
+        "arrival_v_inf_kms": 4.657,
+        "dv_capture_e08_orbit_kms": 1.523,
+        "dv_total_direct_orbiter_kms": 9.502,
+        "dv_with_aerocapture_kms": 8.129,
+        "aerocapture_viable": true,
+        "plane_change_penalty_kms": 0.092,
+        "mass_ratio_direct_orbiter": {
+          "chemical_380s": 12.8,
+          "nuclear_thermal_900s": 2.93,
+          "electric_ion_hall_3500s": 1.32
+        },
+        "optimal_architecture": "Jupiter Gravity Assist (JGA) + Nuclear Electric (NEP) or Aerocapture Orbiter",
+        "hazard_note": "16-year Hohmann TOF makes Jupiter slingshot essential; 97.8 deg obliquity yields extreme seasonal approach geometry."
+      },
+      "note": "",
+      "cl16_4_config": {
+        "config_index_of_1820": 1155,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.451949,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_VERIFIED_TRANSFER_ARCHITECTURE (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='6c804bfedf56461890239ec212635ae02b7cb3a8db49bae7fd7b0148b19d6b4c', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='7c42fcb7f5dbf07168ebec509c38bc618f018e263fb8bf47d5d19f3ac4542a22', publication_permitted=True), classifier_latency_ms=0.02633908297866583, gate_latency_ms=0.028140959329903126, total_latency_ms=0.0724300043657422, dual_sha3_512_seal='dcfd2690cd366b9e24c94d0595f7cfe2fa5f2ca8bef6d7c86388874924901d3a87eb68f68f81e4a1d530b9fc3393dae47d6b0949ab327fa4b1c8f298a1f58240', pqc_signature=None)"
+      },
+      "rank": 7
+    },
+    {
+      "id": "TRV-08",
+      "name": "Pluto",
+      "is_control": false,
+      "mechanics": {
+        "hohmann_tof_days": 16630.9,
+        "hohmann_tof_years": 45.53,
+        "gravity_assist_benchmark_tof_years": 9.5,
+        "synodic_launch_window_days": 366.7,
+        "departure_v_inf_kms": 11.814,
+        "departure_C3_km2_s2": 139.56,
+        "dv_depart_from_200km_LEO_kms": 8.364,
+        "arrival_v_inf_kms": 3.687,
+        "dv_capture_e08_orbit_kms": 2.815,
+        "dv_total_direct_orbiter_kms": 11.179,
+        "dv_with_aerocapture_kms": 11.179,
+        "aerocapture_viable": false,
+        "plane_change_penalty_kms": 1.414,
+        "mass_ratio_direct_orbiter": {
+          "chemical_380s": 20.08,
+          "nuclear_thermal_900s": 3.55,
+          "electric_ion_hall_3500s": 1.38
+        },
+        "optimal_architecture": "High-C3 Jupiter Slingshot (New Horizons 9.5 yr flyby) or NEP Fusion/Ion Braking for Orbiter",
+        "hazard_note": "Tiny gravity well (no strong Oberth braking) + 17.16 deg inclination makes orbit insertion far harder than flyby."
+      },
+      "note": "",
+      "cl16_4_config": {
+        "config_index_of_1820": 1300,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 15.21443,
+        "null_cone_margin": 1.0,
+        "regime": "SPACELIKE_VERIFIED_TRANSFER_ARCHITECTURE (Q >= 12)"
+      },
+      "cl70_engine_result": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='64f8801cecf989bec1675ac0685378b41032071000bd31766619652b9c517eef', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='102298a2a4d3dc8915a69cd45f30a1fe84cfc50046dcb6bd0ef9320df92d100e', publication_permitted=True), classifier_latency_ms=0.025650952011346817, gate_latency_ms=0.03272294998168945, total_latency_ms=0.07838697638362646, dual_sha3_512_seal='60ef7ef840646911fc0de5cd784f8d718bac5229a82a4de8ebeb9488d58ab3f27ff70443514c8a8eb8dcbbff786f247b2f22f5ce521cc48b9fa8b3bcee1b74c8', pqc_signature=None)"
+      },
+      "rank": 8
+    },
+    {
+      "id": "TRV-C3",
+      "name": "CONTROL: Unshielded Equatorial Low-Orbit Loiter Inside Jupiter's Inner Magnetodisk",
+      "is_control": true,
+      "mechanics": null,
+      "note": "Multi-megarad relativistic electron flux inside Jupiter's equatorial magnetodisk destroys electronics without polar shaping.",
+      "cl16_4_config": {
+        "config_index_of_1820": 2,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -10.525163,
+        "null_cone_margin": -0.97699,
+        "regime": "TIMELIKE_REJECTED_TRAVEL_OBSTRUCTION (Q <= 0)"
+      },
+      "cl70_engine_result": {
+        "status": "SPECULATIVE_ONLY",
+        "code": "INSUFFICIENT_EVIDENCE",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='1bb78abb02ec7ba00a09b7badd062b25e00800d758be53c6165bc0074a16729f', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='e0c68b3243ec708405afbd086efdd7a3ad8614e3022ae2acd174e0ebbf174cae', publication_permitted=True), classifier_latency_ms=0.07983495015650988, gate_latency_ms=0.033396994695067406, total_latency_ms=0.13014208525419235, dual_sha3_512_seal='d40d722ce070c8c14c1d03f3f85349695cb70e3c453b8402d15fcc34d8bab535e54592b06a5c96fba4a764605c448b77ace7372628d8e4eaf4e75a631d51540e', pqc_signature=None)"
+      },
+      "rank": 9
+    },
+    {
+      "id": "TRV-C2",
+      "name": "CONTROL: Single-Stage Chemical Direct-Braking Pluto Orbiter (No Gravity Assist / No Electric Drive)",
+      "is_control": true,
+      "mechanics": null,
+      "note": "Total delta-v > 12 km/s from LEO with no Oberth assist at Pluto requires unphysical single-stage chemical mass ratio.",
+      "cl16_4_config": {
+        "config_index_of_1820": 0,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -10.828799,
+        "null_cone_margin": -0.972104,
+        "regime": "TIMELIKE_REJECTED_TRAVEL_OBSTRUCTION (Q <= 0)"
+      },
+      "cl70_engine_result": {
+        "status": "SPECULATIVE_ONLY",
+        "code": "INSUFFICIENT_EVIDENCE",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='ce2d651be2dbb31155418b0210d8b29ebd12b25dc3630aa8c992fa732c1b46d0', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='a32e4399df9195a86ea3b82fd97557e13c5dac7ca51d2b461da54a540eb9f232', publication_permitted=True), classifier_latency_ms=0.09288208093494177, gate_latency_ms=0.03532005939632654, total_latency_ms=0.1458540791645646, dual_sha3_512_seal='37836579f314a7b1d35a26cfbe577edbf0ca1f49563fa57b262f35bcf8df2387e9eeddb9348e493825eea6da043897b94949329914898c1c0015bc0b4c17a65b', pqc_signature=None)"
+      },
+      "rank": 10
+    },
+    {
+      "id": "TRV-C1",
+      "name": "CONTROL: Straight-Line Euclidean Chase Fighting the 369.82 km/s CMB Drift",
+      "is_control": true,
+      "mechanics": null,
+      "note": "Violates Galilean/Einsteinian inertial invariance: spacecraft already co-moves with the Solar System at 369.82 km/s.",
+      "cl16_4_config": {
+        "config_index_of_1820": 0,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -12.911764,
+        "null_cone_margin": -0.993842,
+        "regime": "TIMELIKE_REJECTED_TRAVEL_OBSTRUCTION (Q <= 0)"
+      },
+      "cl70_engine_result": {
+        "status": "SPECULATIVE_ONLY",
+        "code": "INSUFFICIENT_EVIDENCE",
+        "entropy": 0.0
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='b9b60584baa900fc16fad8b0361b9f05f25664f6e9c638f7a92f0c964ec42430', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2301d1f49dac70894d54ec05a8838a098aaaac53db41e293eac67ef3c2d7c7c8', publication_permitted=True), classifier_latency_ms=0.0735109206289053, gate_latency_ms=0.03845698665827513, total_latency_ms=0.1294619869440794, dual_sha3_512_seal='2015135114c4f98bcf8aced95aed33f61dff308377081421bfdcaa64305b67af24c4b2a8f8c6e06a1d7c61fdd24ad1e346d8e4dccc9128754d33e939346225b9', pqc_signature=None)"
+      },
+      "rank": 11
+    }
+  ],
+  "sha256_receipt": "6b98832fe2b7d0adf7ea09dbecb9b211a0379d6d0410689a30977690e10634ae"
+}

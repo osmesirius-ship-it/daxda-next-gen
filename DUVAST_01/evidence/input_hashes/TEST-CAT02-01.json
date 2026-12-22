@@ -1,0 +1,8 @@
+{
+  "test_id": "TEST-CAT02-01",
+  "sha256": "0dc13d02719ba008ca5fe4e9b2f789ce7f0bea61924e3bca4da0beff79d4bac9",
+  "payload": {
+    "plane": "e12",
+    "angles": 5
+  }
+}

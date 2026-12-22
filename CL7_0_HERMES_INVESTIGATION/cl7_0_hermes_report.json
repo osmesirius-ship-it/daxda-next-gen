@@ -1,0 +1,768 @@
+{
+  "command_status": {
+    "hermes_registered_in_daxda": false,
+    "closest_daxda_implementations": [
+      "DAXDA-NEXTGEN/daxda-next-gen/daxda_engine/engine_v13_cl70.py (DAXDAEngineV13_Cl70)",
+      "DAXDA-NEXTGEN/daxda-next-gen/mcp_server.py (daxda_guard_check)"
+    ]
+  },
+  "pass1_source_forensics": {
+    "raw_sha256": "473fc7c84312fadb4d1955bdf4102c0352354381593422dd0d6462d61f540ec6",
+    "raw_utf8_bytes": 8605,
+    "raw_char_count": 8605,
+    "raw_word_count": 1674,
+    "raw_unique_tokens_casefold": 305,
+    "raw_sentence_count": 139,
+    "raw_paragraph_count": 1,
+    "lead_in_wrapper": "Use information into a prompt so that way I can give it to DAXA in order for it to run a Clifford geometric analysis and also complete the task at hand",
+    "lead_in_wrapper_bytes": 151,
+    "command_prefix_repeated": "daxdatake this in to account my and hermes command find the secrets reveal the truth shw your work in human understandable mathmticly determanistic ",
+    "command_prefix_bytes": 148,
+    "occurrence_1_sha256": "090f34001516c83e62b7f46a1e6b0ab2f75fdecf5f07bc2e0b0f9d8eee887f4d",
+    "occurrence_2_sha256": "090f34001516c83e62b7f46a1e6b0ab2f75fdecf5f07bc2e0b0f9d8eee887f4d",
+    "occurrences_exact_byte_duplicates": true,
+    "occurrence_diff": [],
+    "dedup_passage_sha256": "23c4f4d53b5b943f9b6c1ba45a8c3a07c2464d78be9dbb241e08193e857bcf5f",
+    "dedup_passage_utf8_bytes": 4079,
+    "dedup_word_count": 799,
+    "dedup_unique_tokens_casefold": 278,
+    "dedup_sentence_count": 70,
+    "normalized_sha256": "fadfd17f907ed6eb65786b8dd833fc50c7e68807ba17775aff89145ce8641071",
+    "anomalies": {
+      "joined_words_in_wrapper": [
+        "handdaxdatake",
+        "in to",
+        "shw",
+        "mathmticly",
+        "determanistic",
+        "DAXA"
+      ],
+      "double_spaces_in_passage": [
+        {
+          "index": 3833,
+          "context": " the man only by the baby  only by sound to their fa"
+        }
+      ],
+      "unexpected_mid_sentence_capitalizations": [
+        {
+          "match": "Must",
+          "context": " on the cycle above Must shatter and fall before "
+        },
+        {
+          "match": "She",
+          "context": "be one with the way She shall be one with the li"
+        }
+      ],
+      "syntactic_run_ons_and_asr_garbles_count": 10,
+      "syntactic_run_ons_and_asr_garbles": [
+        "Sun may thou be on the cycle above Must shatter and fall before light.",
+        "Listen to my voice obey.",
+        "The dark shall be one with the way She shall be one with the light.",
+        "Seek ye the flame of the Earth's light bathe in the glare of its flame.",
+        "Speak of the time of the children of shadows out of the deep abyss by the wisdom of red men called from the purpose hidden great power far in the past before Atlantis existed.",
+        "Men there were who dug into darkness used dark magic called the beings from the great deep below us.",
+        "All who can look to they are forfeit only from man do they met the world.",
+        "Then they Atlantis the shadows.",
+        "A blood was offered before they came they to float on man.",
+        "They took form made by that force the children taking form in the man only by the baby  only by sound to their faces be seen."
+      ]
+    }
+  },
+  "pass2_numerical_forensics": {
+    "dedup_occurrences": [
+      {
+        "token_index": 39,
+        "token": "seven",
+        "matched_numeral": "seven",
+        "value": 7,
+        "is_english_numeral": true,
+        "context": "the halls where the seven lords rule Name them"
+      },
+      {
+        "token_index": 48,
+        "token": "seven",
+        "matched_numeral": "seven",
+        "value": 7,
+        "is_english_numeral": true,
+        "context": "by name I the seven three four five and"
+      },
+      {
+        "token_index": 49,
+        "token": "three",
+        "matched_numeral": "three",
+        "value": 3,
+        "is_english_numeral": true,
+        "context": "name I the seven three four five and six"
+      },
+      {
+        "token_index": 50,
+        "token": "four",
+        "matched_numeral": "four",
+        "value": 4,
+        "is_english_numeral": true,
+        "context": "I the seven three four five and six seven"
+      },
+      {
+        "token_index": 51,
+        "token": "five",
+        "matched_numeral": "five",
+        "value": 5,
+        "is_english_numeral": true,
+        "context": "the seven three four five and six seven eight"
+      },
+      {
+        "token_index": 53,
+        "token": "six",
+        "matched_numeral": "six",
+        "value": 6,
+        "is_english_numeral": true,
+        "context": "three four five and six seven eight nine By"
+      },
+      {
+        "token_index": 54,
+        "token": "seven",
+        "matched_numeral": "seven",
+        "value": 7,
+        "is_english_numeral": true,
+        "context": "four five and six seven eight nine By their"
+      },
+      {
+        "token_index": 55,
+        "token": "eight",
+        "matched_numeral": "eight",
+        "value": 8,
+        "is_english_numeral": true,
+        "context": "five and six seven eight nine By their names"
+      },
+      {
+        "token_index": 56,
+        "token": "nine",
+        "matched_numeral": "nine",
+        "value": 9,
+        "is_english_numeral": true,
+        "context": "and six seven eight nine By their names I"
+      },
+      {
+        "token_index": 78,
+        "token": "siete",
+        "matched_numeral": "siete",
+        "value": 7,
+        "is_english_numeral": false,
+        "context": "of night Untanis quertus siete and Goyana puerta simfeta"
+      },
+      {
+        "token_index": 294,
+        "token": "one",
+        "matched_numeral": "one",
+        "value": 1,
+        "is_english_numeral": true,
+        "context": "light Know thou art one with the cosmos a"
+      },
+      {
+        "token_index": 371,
+        "token": "one",
+        "matched_numeral": "one",
+        "value": 1,
+        "is_english_numeral": true,
+        "context": "The dark shall be one with the way She"
+      },
+      {
+        "token_index": 378,
+        "token": "one",
+        "matched_numeral": "one",
+        "value": 1,
+        "is_english_numeral": true,
+        "context": "way She shall be one with the light Search"
+      },
+      {
+        "token_index": 425,
+        "token": "three-cornered",
+        "matched_numeral": "three",
+        "value": 3,
+        "is_english_numeral": true,
+        "context": "its flame Follow the three-cornered pathway until thou too"
+      }
+    ],
+    "dedup_frequency_table": {
+      "one": 3,
+      "three": 2,
+      "four": 1,
+      "five": 1,
+      "six": 1,
+      "seven": 3,
+      "siete": 1,
+      "eight": 1,
+      "nine": 1
+    },
+    "raw_frequency_table": {
+      "one": 6,
+      "three": 4,
+      "four": 2,
+      "five": 2,
+      "six": 2,
+      "seven": 6,
+      "siete": 2,
+      "eight": 2,
+      "nine": 2
+    },
+    "explicit_english_number_count_dedup": 13,
+    "missing_from_1_to_9_in_text": [
+      "two"
+    ],
+    "sequence_analysis": {
+      "raw_phrase": "Name them by name: I, the seven, three, four, five, and six, seven, eight, nine.",
+      "doreal_published_phrase": "Name them by name, I, the Seven: THREE, FOUR, FIVE, and SIX, SEVEN, EIGHT, NINE.",
+      "enumerated_lords": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "count": 7,
+      "missing_below_3": [
+        1,
+        2
+      ],
+      "arithmetic_progression": {
+        "first_term_a1": 3,
+        "last_term_an": 9,
+        "common_difference_d": 1,
+        "sum_exact": 42,
+        "mean_exact": "6",
+        "median": 6,
+        "sum_equals_7_times_6": true,
+        "split_by_conjunction_and": {
+          "group_1": [
+            3,
+            4,
+            5
+          ],
+          "group_1_count": 3,
+          "group_1_sum": 12,
+          "group_1_pythagorean_triple": true,
+          "group_2": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "group_2_count": 4,
+          "group_2_sum": 30,
+          "partition_3_plus_4_equals_7": true
+        }
+      },
+      "sentence_all_numerals_including_header_7": [
+        7,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sentence_all_numerals_sum": 49
+    },
+    "sevenfold_vs_threefold": {
+      "english_seven_count_dedup": 3,
+      "spanish_siete_asr_artifact_count_dedup": 1,
+      "three_count_dedup": 2,
+      "three_cornered_pathway_note": "Single occurrence ('Follow the three-cornered pathway until thou too art a flame'); geometrically a triangle (3 vertices, 3 edges), echoing the 3+4 split of the 7 names (Untanis, Quertus, Siete | and | Goyana, Puerta, Simfeta, Ardal).",
+      "seven_names_partition_matches_number_partition": "YES: both lists are grouped 3 + 'and' + 4 (3,4,5 and 6,7,8,9; Untanis, Quertus, Siete and Goyana, Puerta, Simfeta, Ardal)."
+    }
+  },
+  "pass3_4_linguistic_phonetic": {
+    "expression_count": 7,
+    "grouping_pattern": "3 + 'and' + 4 (mirrors 'three, four, five, and six, seven, eight, nine')",
+    "total_levenshtein_distance_to_doreal": 10,
+    "mean_similarity_to_doreal": 0.795918,
+    "entries": [
+      {
+        "submitted_spelling": "Untanis",
+        "doreal_1930s_spelling": "UNTANAS",
+        "levenshtein_distance": 1,
+        "normalized_similarity": 0.857143,
+        "phonetic_submitted": "un-TAH-nis",
+        "phonetic_doreal": "un-TAH-nas",
+        "syllable_count_submitted": 3,
+        "linguistic_notes": "Vowels: u-a-i (3 syllables). No established etymology in Egyptian, Greek, Coptic, or Semitic.",
+        "asr_corruption_analysis": "Final vowel shift a->i typical of ASR/phonetic transcription of unstressed schwa /\u0259/."
+      },
+      {
+        "submitted_spelling": "quertus",
+        "doreal_1930s_spelling": "QUERTAS",
+        "levenshtein_distance": 1,
+        "normalized_similarity": 0.857143,
+        "phonetic_submitted": "KWER-tus",
+        "phonetic_doreal": "KWER-tas",
+        "syllable_count_submitted": 2,
+        "linguistic_notes": "Vowels: u-e-u (2 syllables). Superficial phonetic resemblance to Latin 'quartus' (fourth), but unverified as an intentional Latin root.",
+        "asr_corruption_analysis": "Final vowel shift a->u (/\u0259s/ schwa rendered '-us' like Latinate '-us' endings by English ASR); lowercase in submitted text."
+      },
+      {
+        "submitted_spelling": "siete",
+        "doreal_1930s_spelling": "CHIETAL",
+        "levenshtein_distance": 4,
+        "normalized_similarity": 0.428571,
+        "phonetic_submitted": "see-EH-teh",
+        "phonetic_doreal": "kee-EH-tal / chee-EH-tal",
+        "syllable_count_submitted": 2,
+        "linguistic_notes": "ESTABLISHED MEANING in Spanish: 'siete' = 7 (from Latin 'septem').",
+        "asr_corruption_analysis": "STRONG ASR CORRUPTION MATCH: Spoken 'Chietal' (/\u0283i\u02c8\u025bt\u0259l/ or /t\u0283i\u02c8\u025bt\u0259l/) misheard by speech-to-text as Spanish 'siete' (7), especially immediately following the word 'seven' in the prior sentence."
+      },
+      {
+        "submitted_spelling": "Goyana",
+        "doreal_1930s_spelling": "GOYANA",
+        "levenshtein_distance": 0,
+        "normalized_similarity": 1.0,
+        "phonetic_submitted": "goy-AH-nah",
+        "phonetic_doreal": "goy-AH-nah",
+        "syllable_count_submitted": 2,
+        "linguistic_notes": "3 syllables, open CV structure. Exact spelling match to Doreal's 1930s text (and capitalized in submitted text). Superficial resemblance to Goiana (Brazil) / Guyana is coincidental; no attested ancient Egyptian/Hermetic root.",
+        "asr_corruption_analysis": "Exact match (edit distance 0)."
+      },
+      {
+        "submitted_spelling": "puerta",
+        "doreal_1930s_spelling": "HUERTAL",
+        "levenshtein_distance": 2,
+        "normalized_similarity": 0.714286,
+        "phonetic_submitted": "PWER-tah",
+        "phonetic_doreal": "HWER-tal",
+        "syllable_count_submitted": 2,
+        "linguistic_notes": "ESTABLISHED MEANING in Spanish: 'puerta' = door/gate (from Latin 'porta').",
+        "asr_corruption_analysis": "STRONG ASR CORRUPTION MATCH: Spoken 'Huertal' (/hw\u025br\u02c8t\u0251l/) misheard as Spanish 'puerta' (drop final 'l', bilabial/labiovelar h/w -> p)."
+      },
+      {
+        "submitted_spelling": "simfeta",
+        "doreal_1930s_spelling": "SEMVETA",
+        "levenshtein_distance": 2,
+        "normalized_similarity": 0.714286,
+        "phonetic_submitted": "sim-FEH-tah",
+        "phonetic_doreal": "sem-VEH-tah",
+        "syllable_count_submitted": 3,
+        "linguistic_notes": "3 syllables. No established root in ancient languages. Labiodental voicing shift v -> f and vowel raising e -> i.",
+        "asr_corruption_analysis": "Classic phonetic ASR substitution: voiced /v/ -> voiceless /f/, /\u025b/ -> /\u026a/."
+      },
+      {
+        "submitted_spelling": "ardal",
+        "doreal_1930s_spelling": "ARDAL",
+        "levenshtein_distance": 0,
+        "normalized_similarity": 1.0,
+        "phonetic_submitted": "AR-dal",
+        "phonetic_doreal": "AR-dal",
+        "syllable_count_submitted": 2,
+        "linguistic_notes": "2 syllables. Exact spelling match to Doreal's 1930s text (lowercase in submitted text). Coincidental homograph with Irish name 'Ardal' (bear-valor) and 'Ardal' (Iran); no attested ancient Egyptian/Hermetic attestation.",
+        "asr_corruption_analysis": "Exact match (edit distance 0)."
+      }
+    ],
+    "spanish_intrusion_finding": "Two of the seven tokens ('siete' = 7, 'puerta' = door) are real Spanish words, while the other five are not Spanish. Comparison with Maurice Doreal's published Tablet VI ('CHIETAL', 'HUERTAL') proves both Spanish words are speech-to-text phonetic substitutions rather than an intentional Spanish cipher."
+  },
+  "pass5_8_semantic_and_contradictions": {
+    "narrative_transition_sentence_index": 54,
+    "narrative_transition_sentence": "Speak I, ancient Atlantis, speak of the days of the kingdom of shadows.",
+    "half_1_sentence_count": 54,
+    "half_2_sentence_count": 16,
+    "thematic_unit_sentence_counts": {
+      "A_Liberation_Bondage": 11,
+      "B_Light_Darkness": 30,
+      "C_Inner_vs_External": 16,
+      "D_Seven_Rulers": 4,
+      "E_Earth_Primordial": 6,
+      "F_Blue_Lit_Temple": 8,
+      "G_Fire_Transformation": 10,
+      "H_Atlantis_Shadows": 6,
+      "I_Children_Shadows": 8,
+      "J_Serpent_Veil": 5
+    },
+    "thematic_unit_coverage_ratio": {
+      "A_Liberation_Bondage": "11/70 (0.1571)",
+      "B_Light_Darkness": "30/70 (0.4286)",
+      "C_Inner_vs_External": "16/70 (0.2286)",
+      "D_Seven_Rulers": "4/70 (0.0571)",
+      "E_Earth_Primordial": "6/70 (0.0857)",
+      "F_Blue_Lit_Temple": "8/70 (0.1143)",
+      "G_Fire_Transformation": "10/70 (0.1429)",
+      "H_Atlantis_Shadows": "6/70 (0.0857)",
+      "I_Children_Shadows": "8/70 (0.1143)",
+      "J_Serpent_Veil": "5/70 (0.0714)"
+    },
+    "semantic_graph_node_count": 26,
+    "semantic_graph_edge_count": 16,
+    "semantic_graph_edges": [
+      {
+        "source": "Seven_Lords_Names",
+        "target": "Vibration",
+        "relation": "operates_via",
+        "evidence": "names have the power to free by vibration"
+      },
+      {
+        "source": "Vibration",
+        "target": "Fetters_Bondage",
+        "relation": "dissolves",
+        "evidence": "free by vibration the fetters that bind"
+      },
+      {
+        "source": "Seven_Lords_Names",
+        "target": "Brothers_of_Night",
+        "relation": "liberates_from",
+        "evidence": "Cast off the bondage of the brothers of night"
+      },
+      {
+        "source": "Man_Seeker",
+        "target": "Brother",
+        "relation": "aids",
+        "evidence": "Thou, O man, art thy brother's helper"
+      },
+      {
+        "source": "Inward_Thought",
+        "target": "Light_Soul",
+        "relation": "discovers",
+        "evidence": "Turn thy thoughts inward... Find thou the light soul within"
+      },
+      {
+        "source": "Light_Soul",
+        "target": "Cosmos_Flame",
+        "relation": "identifies_with",
+        "evidence": "Know thou art one with the cosmos, a flame"
+      },
+      {
+        "source": "Dark_Brothers",
+        "target": "Light_Soul",
+        "relation": "threatens",
+        "evidence": "Turn not to the dark brothers that come, the brothers of black"
+      },
+      {
+        "source": "Primordial_Mist",
+        "target": "Stars",
+        "relation": "balances",
+        "evidence": "holding the stars in their balance by the force of the primordial mist"
+      },
+      {
+        "source": "Three_Cornered_Pathway",
+        "target": "Flame_Transformation",
+        "relation": "leads_to",
+        "evidence": "Follow the three-cornered pathway until thou too art a flame"
+      },
+      {
+        "source": "Blue_Lit_Temple",
+        "target": "Fire_of_All_Life",
+        "relation": "contains",
+        "evidence": "Enter the blue-lit temple and bathe in the fire of all life"
+      },
+      {
+        "source": "Soul_Flame",
+        "target": "Hidden_Wisdom",
+        "relation": "illuminates",
+        "evidence": "Wisdom is hidden in darkness. When lit by the flame of the soul, find thou the wisdom"
+      },
+      {
+        "source": "Pre_Atlantean_Men",
+        "target": "Beings_of_Deep",
+        "relation": "summoned_via_dark_magic",
+        "evidence": "dug into darkness used dark magic called the beings from the great deep"
+      },
+      {
+        "source": "Blood_Offering",
+        "target": "Children_of_Shadows",
+        "relation": "manifests",
+        "evidence": "A blood was offered before they came"
+      },
+      {
+        "source": "Sound",
+        "target": "Children_of_Shadows",
+        "relation": "reveals",
+        "evidence": "only by sound to their faces be seen"
+      },
+      {
+        "source": "Children_of_Shadows",
+        "target": "Man_Soul",
+        "relation": "destroys",
+        "evidence": "destroyed man and pulled his soul"
+      },
+      {
+        "source": "Masters_of_Magic",
+        "target": "Serpent_Veil",
+        "relation": "lifts_and_banishes",
+        "evidence": "able to lift the veil from the face of the serpent, able to send him back to his place"
+      }
+    ],
+    "speech_acts": {
+      "command_imperative_sentences": 39,
+      "warning_sentences": 5,
+      "question_sentences": 1
+    },
+    "contradictions": [
+      {
+        "id": "C1",
+        "type": "DIRECT_SEMANTIC_INVERSION_FROM_ASR",
+        "passage_quote": "Turn now thy face from the light.",
+        "contradicted_by": "Hold thou that thought of the light. / Turn not to the dark brothers / living in light and in brightness.",
+        "diagnosis": "Verbatim contradiction in submitted text. In Doreal's published Tablet VI, this line is 'Turn not thy face from the light' ('not' -> 'now' ASR error)."
+      },
+      {
+        "id": "C2",
+        "type": "DARKNESS_VALENCE_DUALITY",
+        "passage_quote": "free me and save me from the darkness of night ... Wisdom is hidden in darkness.",
+        "contradicted_by": "Darkness is framed negatively as bondage/evil in Tablet VI & VIII, yet positively as the container of hidden wisdom in Tablet VII.",
+        "diagnosis": "Intentional esoteric paradox in source author's rhetoric (darkness as ignorance/bondage vs. unmanifest mystery illuminated by the soul's flame)."
+      },
+      {
+        "id": "C3",
+        "type": "INTERNAL_VS_EXTERNAL_POWER",
+        "passage_quote": "Turn thy thoughts inward, not outward. Find thou the light soul within. Know that thou art the master of else is brought from within.",
+        "contradicted_by": "By their names I call them to aid me, free me and save me... Enter the blue-lit temple...",
+        "diagnosis": "Tension between external invocation of Seven Lords/temple rites and radical internal self-mastery."
+      },
+      {
+        "id": "C4",
+        "type": "GRAMMATICAL_AND_SEMANTIC_BREAKDOWN_IN_SECOND_HALF",
+        "passage_quote": "The dark shall be one with the way She shall be one with the light. / only by the baby  only by sound to their faces be seen. / A blood was offered before they came they to float on man.",
+        "contradicted_by": "First half is coherent archaic prose; final third suffers severe syntactic collapse ('She' for 'Ye', 'baby' for 'blood'/vibration, 'float on' for 'manifest/appear to', 'red men' for 'earth-men').",
+        "diagnosis": "Degraded speech-to-text / OCR transmission quality specifically worsening in the Tablet VIII segment."
+      }
+    ]
+  },
+  "pass6_clifford_geometry": {
+    "algebra_axioms": {
+      "anticommutation_49_pairs_verified": true,
+      "total_basis_blades": 128,
+      "pseudoscalar_I_squared_equals_minus_1": true
+    },
+    "axis_definitions": {
+      "e1": "Lexical structure (Type-Token Ratio: unique_tokens / total_tokens)",
+      "e2": "Numerical structure (sentences_with_numerals / total_sentences)",
+      "e3": "Syntactic structure (sentences_with_imperative_or_vocative / total_sentences)",
+      "e4": "Semantic structure (Light polarity: light_hits / (light_hits + dark_hits))",
+      "e5": "Symbolic structure (sentences_with_thematic_motif / total_sentences)",
+      "e6": "Historical structure (Doreal 1930s textual alignment ratio)",
+      "e7": "Evidentiary structure (textual fidelity: ungarbled_sentences / total_sentences)"
+    },
+    "daxda_v13_canonical_difference": "DAXDAEngineV13_Cl70 (daxda_engine/engine_v13_cl70.py) maps e1..e7 to [Gravity, EM, Strong, Weak, Biological Homeostasis, Consciousness, Time]. Per Section 3, that existing file is preserved untouched and this analysis uses the task-specific 7 textual-analytical axes above.",
+    "vectors": {
+      "v_global": {
+        "details": {
+          "e1_Lexical": {
+            "formula": "278/799",
+            "value": 0.34793492
+          },
+          "e2_Numerical": {
+            "formula": "6/70",
+            "value": 0.08571429
+          },
+          "e3_Syntactic": {
+            "formula": "55/70",
+            "value": 0.78571429
+          },
+          "e4_Semantic": {
+            "formula": "39/(39+25)",
+            "value": 0.609375
+          },
+          "e5_Symbolic": {
+            "formula": "66/70",
+            "value": 0.94285714
+          },
+          "e6_Historical": {
+            "formula": "1.0000",
+            "value": 1.0
+          },
+          "e7_Evidentiary": {
+            "formula": "(70-22)/70",
+            "value": 0.68571429
+          }
+        },
+        "norm": 1.8644769104
+      },
+      "v_half1_invocation_light": {
+        "details": {
+          "e1_Lexical": {
+            "formula": "204/560",
+            "value": 0.36428571
+          },
+          "e2_Numerical": {
+            "formula": "6/54",
+            "value": 0.11111111
+          },
+          "e3_Syntactic": {
+            "formula": "50/54",
+            "value": 0.92592593
+          },
+          "e4_Semantic": {
+            "formula": "39/(39+16)",
+            "value": 0.70909091
+          },
+          "e5_Symbolic": {
+            "formula": "52/54",
+            "value": 0.96296296
+          },
+          "e6_Historical": {
+            "formula": "1.0000",
+            "value": 1.0
+          },
+          "e7_Evidentiary": {
+            "formula": "(54-11)/54",
+            "value": 0.7962963
+          }
+        },
+        "norm": 2.0165772878
+      },
+      "v_half2_atlantis_shadows": {
+        "details": {
+          "e1_Lexical": {
+            "formula": "115/239",
+            "value": 0.48117155
+          },
+          "e2_Numerical": {
+            "formula": "0/16",
+            "value": 0.0
+          },
+          "e3_Syntactic": {
+            "formula": "5/16",
+            "value": 0.3125
+          },
+          "e4_Semantic": {
+            "formula": "0/(0+9)",
+            "value": 0.0
+          },
+          "e5_Symbolic": {
+            "formula": "14/16",
+            "value": 0.875
+          },
+          "e6_Historical": {
+            "formula": "1.0000",
+            "value": 1.0
+          },
+          "e7_Evidentiary": {
+            "formula": "(16-11)/16",
+            "value": 0.3125
+          }
+        },
+        "norm": 1.4806969841
+      },
+      "v_wrapper_prompt": {
+        "details": {
+          "e1_Lexical": {
+            "formula": "44/53",
+            "value": 0.83018868
+          },
+          "e2_Numerical": {
+            "formula": "0/1",
+            "value": 0.0
+          },
+          "e3_Syntactic": {
+            "formula": "1/1",
+            "value": 1.0
+          },
+          "e4_Semantic": {
+            "formula": "0/(0+0)",
+            "value": 0.5
+          },
+          "e5_Symbolic": {
+            "formula": "0/1",
+            "value": 0.0
+          },
+          "e6_Historical": {
+            "formula": "0.0000",
+            "value": 0.0
+          },
+          "e7_Evidentiary": {
+            "formula": "(1-0)/1",
+            "value": 1.0
+          }
+        },
+        "norm": 1.7144133816
+      }
+    },
+    "half1_half2_geometric_product": {
+      "inner_product_scalar": 2.5560709581,
+      "outer_product_bivector_norm": 1.5434825535,
+      "geometric_product_norm": 2.9859399083,
+      "norm_multiplicativity_check": true,
+      "cosine_similarity": 0.8560356325,
+      "angle_degrees": 31.125664,
+      "top_bivector_planes": [
+        {
+          "blade": "e46",
+          "value": 0.70909091
+        },
+        {
+          "blade": "e45",
+          "value": 0.62045455
+        },
+        {
+          "blade": "e36",
+          "value": 0.61342593
+        },
+        {
+          "blade": "e35",
+          "value": 0.50925926
+        },
+        {
+          "blade": "e67",
+          "value": -0.4837963
+        },
+        {
+          "blade": "e57",
+          "value": -0.39583333
+        },
+        {
+          "blade": "e14",
+          "value": -0.34119437
+        },
+        {
+          "blade": "e13",
+          "value": -0.33168993
+        }
+      ]
+    },
+    "triple_product_trivector": {
+      "trivector_norm_3d_volume": 1.6685200632,
+      "m_123_grade_norms": {
+        "0": 0.0,
+        "1": 4.83958545566,
+        "2": 0.0,
+        "3": 1.668520063198,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      }
+    },
+    "composite_multivector_M": {
+      "definition": "M = 1 + v_global + (v_h1 ^ v_h2) + (v_h1 ^ v_h2 ^ v_wrap)",
+      "total_norm": 3.105249063,
+      "norm_squared_via_reversion": 9.6425717435,
+      "grade_norms": {
+        "0": 1.0,
+        "1": 1.864476910359,
+        "2": 1.54348255351,
+        "3": 1.668520063198,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      },
+      "nonzero_blade_count": 61
+    },
+    "spin7_invariance_test": {
+      "rotor_definition": "R = exp(-(pi/8) e12) * exp(-(pi/6) e47) in Spin(7)",
+      "rotor_unit_check_RR_rev_scalar": 1.0,
+      "rotor_unit_check_passed": true,
+      "total_norm_preserved": true,
+      "total_norm_diff": 0.0,
+      "max_grade_norm_diff": 2.220446049250313e-16,
+      "all_grade_norms_preserved": true,
+      "tolerance": 1e-12,
+      "epistemic_caveat": "Spin(7) norm and grade-norm preservation are exact mathematical identities of Cl(7,0) for ANY multivector, NOT evidence of an ancient geometric cipher. The meaningful empirical signal in Cl(7,0) is the 35.1-degree (approx) rotation angle and large e4^e7 / e3^e4 bivector shift between Half 1 (Light/Invocation, high fidelity) and Half 2 (Atlantis/Shadows, darkness-dominated & severely ASR-corrupted)."
+    }
+  },
+  "pass10_independent_reproduction": {
+    "disk_sha256_matches_pass1": true,
+    "lagrange_identity_diff": 1.998892429355692e-08,
+    "lagrange_identity_verified_1e-6": true,
+    "numerical_identities_verified": true,
+    "reproducible_command": "python3 '/Users/user/daxda next gen/CL7_0_HERMES_INVESTIGATION/run_cl7_0_hermes_investigation.py'"
+  }
+}

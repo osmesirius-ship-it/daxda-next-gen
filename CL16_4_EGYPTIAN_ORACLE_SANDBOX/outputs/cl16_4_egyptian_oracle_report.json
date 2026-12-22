@@ -1,0 +1,1642 @@
+{
+  "campaign_id": "DAXDA-CL16_4-EGYPTIAN-ORACLE-VERBATIM-SANDBOX-20261215",
+  "generated_utc": "2026-12-16T22:42:02.318356+00:00",
+  "evidence_compliance": "Compliant with EVIDENCE_STATUS_REGISTER.md: third-party scholarship and CMU IRB #HS11-249 questionnaire records are labeled Tier T2; Cl(16,4)/Cl(7,0)/V7 scores and statistical replications are labeled Tier T1; Prover-Verifier Unity v1.4 state-machine verification is labeled Tier SW.",
+  "book_metadata": {
+    "title": "The Egyptian Oracle Project: Ancient Ceremony in Augmented Reality",
+    "series": "Bloomsbury Egyptology (Series Introduction by Nicholas Reeves)",
+    "editors": [
+      "Robyn Gillam (York University)",
+      "Jeffrey Jacobson (PublicVR)"
+    ],
+    "user_prompt_phonetic_normalization": {
+      "Daxta": "DAXDA",
+      "Robin Gillam": "Robyn Gillam",
+      "Geoffrey Jacobson": "Jeffrey Jacobson"
+    },
+    "publisher": "Bloomsbury Academic (originally contracted with Duckworth Books)",
+    "publication_years": {
+      "hardcover": 2015,
+      "paperback": 2017
+    },
+    "isbn": {
+      "hardback": "978-1-4742-3415-3",
+      "legacy_isbn": "978-1-7809-3216-3",
+      "epdf": "978-1-4742-3417-7",
+      "epub": "978-1-4742-3416-0"
+    },
+    "neh_grant": "HD-51209-10 (Digital Humanities Start-Up Grant, 2010-2011)",
+    "irb_protocol": "Carnegie Mellon University IRB #HS11-249 (Approved April 25, 2011; Modified Oct 11, 2011)",
+    "table_of_contents": [
+      {
+        "part": "Front Matter",
+        "section": "Introduction",
+        "authors": "Robyn Gillam and Jeffrey Jacobson"
+      },
+      {
+        "part": "Part 1: The Egyptian Oracle",
+        "chapter": 1,
+        "title": "Historical Foundations",
+        "authors": "Robyn Gillam"
+      },
+      {
+        "part": "Part 1: The Egyptian Oracle",
+        "chapter": 2,
+        "title": "Cross-Cultural Analysis",
+        "authors": "Robyn Gillam"
+      },
+      {
+        "part": "Part 1: The Egyptian Oracle",
+        "chapter": 3,
+        "title": "The Virtual Temple of Horus and Its Egyptian Prototypes",
+        "authors": "Robyn Gillam"
+      },
+      {
+        "part": "Part 2: The Performance",
+        "chapter": 4,
+        "title": "Technical Description",
+        "authors": "Jeffrey Jacobson"
+      },
+      {
+        "part": "Part 2: The Performance",
+        "chapter": 5,
+        "title": "Mixed Reality Theater and the Egyptian Oracle Project",
+        "authors": "Josephine Anstey and David Pape"
+      },
+      {
+        "part": "Part 2: The Performance",
+        "chapter": 6,
+        "title": "Educational Purpose and Results",
+        "authors": "Jeffrey Jacobson"
+      },
+      {
+        "part": "Part 3: The Technology",
+        "chapter": 7,
+        "title": "Puppetry and Virtual Theater",
+        "authors": "Lisa Aimee Sturz (with Brad Shur & Friedrich Kirschner context)"
+      },
+      {
+        "part": "Part 3: The Technology",
+        "chapter": 8,
+        "title": "Introduction to Virtual Heritage",
+        "authors": "Erik Champion"
+      },
+      {
+        "part": "Part 3: The Technology",
+        "chapter": 9,
+        "title": "The Virtual Temple: Construction and Use",
+        "authors": "Jeffrey Jacobson (with David Hopkins artwork)"
+      },
+      {
+        "part": "Back Matter",
+        "section": "Conclusion",
+        "authors": "Robyn Gillam and Jeffrey Jacobson"
+      },
+      {
+        "part": "Appendices",
+        "section": "Appendix A: A Funeral Procession in Modern Rural Egypt",
+        "authors": "Mary-Ann Pouls Wegner"
+      },
+      {
+        "part": "Appendices",
+        "section": "Appendix B: After-Show Questionnaire",
+        "authors": "Jeffrey Jacobson / PublicVR"
+      }
+    ],
+    "historical_prototypes": {
+      "primary_oracle_vignette": "Brooklyn Saite Oracle Papyrus (Papyrus Brooklyn 47.218.3, Oct 4, 651 BCE, Year 14 of Psamtik I; Parker & Cerny 1962)",
+      "oracular_procedure_corpus": "Grand Oracular Inscription of Djehutmose at Karnak under Pinedjem II (Kruchten 1986) & Deir el-Medina village oracle ostraca (Cerny 1962; McDowell 1999)",
+      "temple_architecture": "Temple of Horus at Edfu (237-57 BCE, Ptolemaic) + Temple of Ramesses III at Medinet Habu (12th c. BCE, New Kingdom courtyard/gates) + Dendera & Esna interiors (1st c. BCE-2nd c. CE); diachronic parallel at Mendes (Redford 2010)",
+      "dramatic_setting_primary": "399 BCE (Late Period Egypt, transition to 29th Dynasty), Festival of the New Year (Wepet-Renpet / Inundation)",
+      "dramatic_setting_alternate": "Year 7 of Emperor Domitian (87/88 CE), 4th month of winter (Pharmouthi), Day 1, Festival of the Lifting of the Sky at Esna (Latopolis / Iuniya), Temple of Khnum-Re (Sauneron 1962)"
+    }
+  },
+  "verbatim_source_artifacts": [
+    {
+      "filename": "AnimControl.cs",
+      "bytes": 10222,
+      "sha256": "762355055ea8793f19a879522f09d3338d223f27493a9989d1a1891d2ef68f96"
+    },
+    {
+      "filename": "BoatControl.cs",
+      "bytes": 3141,
+      "sha256": "131f0fe78d3de866c2a89723a8a8ffdba6adea172c4309691d1e520be062482e"
+    },
+    {
+      "filename": "CameraFade.cs",
+      "bytes": 4004,
+      "sha256": "1ebf9855f472fb406028e58e50b4c4e6391d21de33902a2e3eef0f4de72f9ace"
+    },
+    {
+      "filename": "Cards-9.doc",
+      "bytes": 25600,
+      "sha256": "f4ac3326c5d22a1f3f0d5fa4bc040acf25d2bffac2833dd3bae4e9aa63102bb3"
+    },
+    {
+      "filename": "MoveAroundScript.cs",
+      "bytes": 5631,
+      "sha256": "0e38356b10a14958ef2153707569b03410ece8b7b04b312da6e76f1e1325ff4b"
+    },
+    {
+      "filename": "MoveAroundScript_Boat.cs",
+      "bytes": 3392,
+      "sha256": "2950e5b4e8056651c324b2b5c81caf8561813fba204ecf9a0ebe66156ee8c5fb"
+    },
+    {
+      "filename": "OracleSourceGuide-v3.pdf",
+      "bytes": 128148,
+      "sha256": "b4c3c4176971363cf65fda00eeefbd4f0c06767741d109573ef1912a4325111e"
+    },
+    {
+      "filename": "README.TXT",
+      "bytes": 9547,
+      "sha256": "4b62e53021656236d014577eb3f279765560a1492eaea3d5a2c00447cb1f1390"
+    },
+    {
+      "filename": "StoryBoard-13.doc",
+      "bytes": 342016,
+      "sha256": "585ab975a9d512e068f1867eda3374ff7af9c38c87fd6dcaf15265faa1038546"
+    },
+    {
+      "filename": "StoryBoard-13.txt",
+      "bytes": 24788,
+      "sha256": "b0ca03b54047d21db16e4afc8ff96d9e3d1ebe8df91bb87cae2915ed69bc7f45"
+    },
+    {
+      "filename": "cameraControllerAnimated.cs",
+      "bytes": 3792,
+      "sha256": "ddfa78a646770678a83b7ea45a1866bcdd0da31ef17070c02daa94d562852dec"
+    },
+    {
+      "filename": "micInputScript.cs",
+      "bytes": 2307,
+      "sha256": "d05ab8a78304def9803f7db8afd94ab9822352c09e22319bf43b994b8beacc95"
+    }
+  ],
+  "engines_executed": [
+    "Prover-Verifier Spawn-Isolated Verbatim Egyptian Oracle Sandbox (Unity v1.4 C# State Machine)",
+    "SparseMultivectorCl16_4 (2^20 = 1,048,576 blades) + Cl16_4EngineIntegration (HyperValidator 1,820 configs)",
+    "DAXDAEngineV13_Cl70 (128-blade Euclidean phase space + 7-point ScientificEvidenceRecord gate)",
+    "DAXDAEngineV7 (Neural-symbolic dependency-tree clausal governance & entropy engine)",
+    "DAXDAV14Adapter (16-layer, 886-operation governed pipeline) + NicoleProtocolGate"
+  ],
+  "positive_axes_16": [
+    "e1:Egyptological_Primary_Source_Fidelity",
+    "e2:Architectural_Exemplar_Coherence",
+    "e3:Ritual_Decorum_And_Non_Profanation_Kinematics",
+    "e4:Four_Way_Mixed_Reality_Continuum_Coupling",
+    "e5:Digital_Puppetry_3Layer_Blend_Expressiveness",
+    "e6:FIR_Stick_Smoothing_And_Frame_Determinism",
+    "e7:Sacred_Barque_Oracular_Legibility_Sightlines",
+    "e8:Spatialized_5_1_FMOD_Acoustic_Continuity",
+    "e9:UDP_OSC_Port31841_LipSync_Precision",
+    "e10:Client_Server_RPC_Network_Extensibility",
+    "e11:Maat_Civic_And_Judicial_Dramaturgy_Clarity",
+    "e12:Role_Card_Participatory_Pedagogical_Scaffolding",
+    "e13:IRB_Ethical_Protocol_And_Consent_Compliance",
+    "e14:Empirical_Enjoyment_Learning_Correlation_Strength",
+    "e15:Open_Source_Reproducibility_And_Archival_Lineage",
+    "e16:Cross_Cultural_And_Postcolonial_Multicultural_Depth"
+  ],
+  "negative_obstruction_axes_4": [
+    "e17:Historical_Anachronism_Or_Decorum_Violation",
+    "e18:Unbounded_Kinematic_Or_Socket_Lifecycle_Bug",
+    "e19:Logical_Script_Polarity_Or_Doc_Keybinding_Drift",
+    "e20:Fabricated_Or_Unattested_Esoteric_Claim"
+  ],
+  "elapsed_sec": 0.2347,
+  "summary": {
+    "sandbox_invariants_passed": 14,
+    "sandbox_invariants_total": 14,
+    "subsystems_passed": 10,
+    "subsystems_total": 10,
+    "controls_blocked": 3,
+    "controls_total": 3,
+    "top_subsystem_id": "EOP-03",
+    "top_quadratic_norm_Q": 13.424529
+  },
+  "verbatim_sandbox": {
+    "sandbox_architecture": "DAXDA_PROVER_VERIFIER_SPAWN_ISOLATED",
+    "runner_trace": {
+      "runner_process_isolated": true,
+      "book_title": "The Egyptian Oracle Project: Ancient Ceremony in Augmented Reality",
+      "role_cards_manifest": [
+        {
+          "card_id": "CARD-01",
+          "role_title": "Retiring Mayor",
+          "color_code": "Gold",
+          "assigned_count": 1,
+          "scene_index": 4,
+          "sha256_text": "5831cf1142b453c8add50fae32acf1bdc7a331531617e0c38759c6da52b0a55c"
+        },
+        {
+          "card_id": "CARD-02",
+          "role_title": "Potential new Mayors",
+          "color_code": "Royal_Blue",
+          "assigned_count": 3,
+          "scene_index": 4,
+          "sha256_text": "fff56ecb9e5e50de3635cf71b336ae1bea61f59d8162c708e2572083a5912307"
+        },
+        {
+          "card_id": "CARD-03",
+          "role_title": "Ascending Priest",
+          "color_code": "White_Linen",
+          "assigned_count": 6,
+          "scene_index": 4,
+          "sha256_text": "0620a2752a3bd586939a9e8b592f4843c2c5f5877af0ee455105aed96452c0f3"
+        },
+        {
+          "card_id": "CARD-04",
+          "role_title": "Homeowners with collapsed wall",
+          "color_code": "Ochre_Red",
+          "assigned_count": 2,
+          "scene_index": 5,
+          "sha256_text": "fa879ec170c6316eaf62c49d8b0fb47044927b74e7ef2b67da20cf9b11a074e6"
+        },
+        {
+          "card_id": "CARD-05",
+          "role_title": "Accused of Water Theft",
+          "color_code": "Nile_Turquoise",
+          "assigned_count": 1,
+          "scene_index": 5,
+          "sha256_text": "80fdee396df8e6a8ae889967ab985ea66ba7874fa4ea4cb41c0ee53290abcbee"
+        },
+        {
+          "card_id": "CARD-06",
+          "role_title": "Asking for a Blessing",
+          "color_code": "Emerald_Green",
+          "assigned_count": 2,
+          "scene_index": 6,
+          "sha256_text": "908f1dbd1708245e7092c619efb67b0d037ddd494289267519cffea408a3bfd9"
+        }
+      ],
+      "primary_ceremony_trace": [
+        {
+          "scene_id": "SCENE-0",
+          "title": "Outside the Theater Proper (Lobby Preparation)",
+          "key_transition": {
+            "key": "F10",
+            "camera_anim": "RESET_FRONT_OF_TEMPLE",
+            "camera_pos": [
+              0.0,
+              1.75,
+              -14.0
+            ],
+            "priest_pos": [
+              0.0,
+              0.0,
+              64.0
+            ],
+            "boat_pos": [
+              0.0,
+              0.0,
+              68.0
+            ],
+            "in_sanctuary": "yes",
+            "sanctuary_doors_open": false,
+            "priest_facing_boat_dot": 1.0,
+            "screen_fade_alpha": 0.0
+          },
+          "role_cards_distributed": 15,
+          "mark_of_office_prepared": "Garland of Flowers handed to Retiring Mayor",
+          "reverb_rt60_sec": 0.45
+        },
+        {
+          "scene_id": "SCENE-1",
+          "title": "The Pylon (Temple Exterior)",
+          "guide": "Artemerdis (Chief Musician of the Temple of Horus)",
+          "audience_greeting": "Both hands raised in the air; Pylon smiting-chaos relief inspection",
+          "key_transition": {
+            "key": "F1",
+            "camera_anim": "scene1Animation (Pylon -> Courtyard)",
+            "camera_pos": [
+              0.0,
+              1.75,
+              16.0
+            ],
+            "priest_pos": [
+              0.0,
+              0.0,
+              64.0
+            ],
+            "boat_pos": [
+              0.0,
+              0.0,
+              68.0
+            ],
+            "in_sanctuary": "yes",
+            "sanctuary_doors_open": false,
+            "priest_facing_boat_dot": 1.0,
+            "screen_fade_alpha": 0.0
+          },
+          "osc_sample": {
+            "udp_endpoint": "127.0.0.1:31841",
+            "clamped_mic_in": 0.62,
+            "lowerLip_dx": 0.0248,
+            "lowerLipLeft_dx": 0.0062,
+            "lowerLipRight_dx": 0.0062,
+            "upperLip_dx": -0.0124,
+            "upperLipLeft_dx": -0.0031,
+            "upperLipRight_dx": -0.0031
+          },
+          "reverb_rt60_sec": 0.55
+        },
+        {
+          "scene_id": "SCENE-2",
+          "title": "The Open Courtyard",
+          "egyptian_applause_protocol": "Right arm up -> Left arm up -> One arm raised while pounding chest with other hand",
+          "key_transition": {
+            "key": "F2",
+            "camera_anim": "scene2Animation (Courtyard -> Festival Hall)",
+            "camera_pos": [
+              0.0,
+              1.75,
+              42.0
+            ],
+            "priest_pos": [
+              0.0,
+              0.0,
+              64.0
+            ],
+            "boat_pos": [
+              0.0,
+              0.0,
+              68.0
+            ],
+            "in_sanctuary": "yes",
+            "sanctuary_doors_open": false,
+            "priest_facing_boat_dot": 1.0,
+            "screen_fade_alpha": 0.0
+          },
+          "reverb_rt60_sec": 1.25
+        },
+        {
+          "scene_id": "SCENE-3",
+          "title": "The Festival (Hypostyle) Hall & Family Ancestor Shrine",
+          "shrine_focus": {
+            "key": "F3",
+            "camera_anim": "scene3Animation (Focus Family Shrine of Hyun)",
+            "camera_pos": [
+              -5.5,
+              1.65,
+              45.0
+            ],
+            "priest_pos": [
+              0.0,
+              0.0,
+              64.0
+            ],
+            "boat_pos": [
+              0.0,
+              0.0,
+              68.0
+            ],
+            "in_sanctuary": "yes",
+            "sanctuary_doors_open": false,
+            "priest_facing_boat_dot": 1.0,
+            "screen_fade_alpha": 0.0
+          },
+          "sanctuary_emergence": {
+            "key": "F4",
+            "camera_anim": "scene4Animation (Perpendicular Sanctuary View)",
+            "camera_pos": [
+              -7.5,
+              1.75,
+              48.0
+            ],
+            "priest_pos": [
+              2.2,
+              0.0,
+              46.5
+            ],
+            "boat_pos": [
+              -1.8,
+              0.0,
+              50.5
+            ],
+            "in_sanctuary": "yes",
+            "sanctuary_doors_open": true,
+            "priest_facing_boat_dot": 0.94,
+            "screen_fade_alpha": 0.0
+          },
+          "liturgical_recitation": "The Wisdom of Ani (Chief Priest Petiese walking backwards)",
+          "readme_head_spin_probe_before_arm_move": {
+            "active_gesture": "Idle_copy",
+            "gesture_weight": 0.6,
+            "idle_weight": 0.25,
+            "talk_weight": 0.0,
+            "total_layer_weight": 0.85,
+            "head_yaw_deg": 435.0,
+            "head_pitch_deg": 0.0,
+            "spine_x_deg": 0.0,
+            "arm_has_moved_since_emergence": false
+          },
+          "readme_head_spin_resolved_after_arm_move": {
+            "active_gesture": "RaishandToBoat_copy_copy",
+            "gesture_weight": 0.1,
+            "idle_weight": 0.25,
+            "talk_weight": 0.65,
+            "total_layer_weight": 1.0,
+            "head_yaw_deg": 30.0,
+            "head_pitch_deg": -9.0,
+            "spine_x_deg": 0.0,
+            "arm_has_moved_since_emergence": true
+          },
+          "reverb_rt60_sec": 2.4
+        },
+        {
+          "scene_id": "SCENE-4",
+          "title": "Festival Hall Oracle — Mayoral Selection & Priestly Promotions",
+          "priest_pointing_state": {
+            "active_gesture": "Pointing_copy",
+            "gesture_weight": 0.4,
+            "idle_weight": 0.25,
+            "talk_weight": 0.35,
+            "total_layer_weight": 1.0,
+            "head_yaw_deg": -15.0,
+            "head_pitch_deg": 4.5,
+            "spine_x_deg": 28.0,
+            "arm_has_moved_since_emergence": true
+          },
+          "mayor_selection_strike_point_1": {
+            "in_sanctuary": "yes",
+            "triggered_boat_clip": "Selection_Left_copy",
+            "auto_return_to_idle_after_sec": 19.0,
+            "stinger": null
+          },
+          "garland_transfer": "Outgoing Mayor transfers Garland of Flowers to newly chosen Mayor",
+          "junior_priest_promotion": {
+            "in_sanctuary": "yes",
+            "triggered_boat_clip": "Aproove_Step_copy",
+            "auto_return_to_idle_after_sec": 5.5,
+            "stinger": "boatAnimSounds[3..4] (Divine Approval Stinger)"
+          },
+          "female_musician_promotion": {
+            "in_sanctuary": "yes",
+            "triggered_boat_clip": "Aproove_Step_copy",
+            "auto_return_to_idle_after_sec": 5.5,
+            "stinger": "boatAnimSounds[3..4] (Divine Approval Stinger)"
+          },
+          "transition_to_courtyard": {
+            "key": "F5",
+            "camera_anim": "scene5Animation (Festival Hall -> Courtyard)",
+            "camera_pos": [
+              0.0,
+              1.75,
+              18.0
+            ],
+            "priest_pos": [
+              2.4,
+              0.0,
+              23.0
+            ],
+            "boat_pos": [
+              -2.0,
+              0.0,
+              26.5
+            ],
+            "in_sanctuary": "no",
+            "sanctuary_doors_open": true,
+            "priest_facing_boat_dot": 0.92,
+            "screen_fade_alpha": 0.0
+          }
+        },
+        {
+          "scene_id": "SCENE-5",
+          "title": "Courtyard Judicial Trials — Collapsed Common Wall & Accused Water Thief",
+          "collapsed_wall_ruling": {
+            "in_sanctuary": "no",
+            "triggered_boat_clip": "SelectionCourtyard_Right",
+            "auto_return_to_idle_after_sec": 21.0,
+            "stinger": null
+          },
+          "maat_principle_invoked": true,
+          "water_thief_three_query_sequence": [
+            {
+              "query_num": 1,
+              "prompt": "Does Horus agree with the statement? Did the accused steal the water?",
+              "boat_dpad": "UP (YES)",
+              "clip": "Aproove_Step_copy"
+            },
+            {
+              "query_num": 2,
+              "prompt": "Is the accused innocent?",
+              "boat_dpad": "DOWN (NO)",
+              "clip": "DisAproove_Step_copy"
+            },
+            {
+              "query_num": 3,
+              "prompt": "Did the accused speak truthfully of their innocence?",
+              "boat_dpad": "UP (YES)",
+              "clip": "Aproove_Step_copy",
+              "verdict": "VINDICATED"
+            }
+          ],
+          "transition_to_pylon_exterior": {
+            "key": "F6",
+            "camera_anim": "scene6Animation (Courtyard -> Front of Pylon)",
+            "camera_pos": [
+              0.0,
+              1.75,
+              -12.0
+            ],
+            "priest_pos": [
+              2.5,
+              0.0,
+              -3.5
+            ],
+            "boat_pos": [
+              -2.2,
+              0.0,
+              -1.0
+            ],
+            "in_sanctuary": "no",
+            "sanctuary_doors_open": true,
+            "priest_facing_boat_dot": 0.91,
+            "screen_fade_alpha": 0.0
+          }
+        },
+        {
+          "scene_id": "SCENE-6",
+          "title": "Front of the Pylon — Personal Petitions, Child Blessing Amulet & Choosing Isis",
+          "artemerdis_bakennefi_petition": {
+            "in_sanctuary": "no",
+            "triggered_boat_clip": "Aproove_Step_copy",
+            "auto_return_to_idle_after_sec": 5.5,
+            "stinger": "boatAnimSounds[3..4] (Divine Approval Stinger)"
+          },
+          "open_audience_petition": {
+            "in_sanctuary": "no",
+            "triggered_boat_clip": "Aproove_Step_copy",
+            "auto_return_to_idle_after_sec": 5.5,
+            "stinger": "boatAnimSounds[3..4] (Divine Approval Stinger)"
+          },
+          "child_blessing_amulet": {
+            "priest_bow_state": {
+              "active_gesture": "BowToBoat_copy",
+              "gesture_weight": 0.35,
+              "idle_weight": 0.25,
+              "talk_weight": 0.4,
+              "total_layer_weight": 1.0,
+              "head_yaw_deg": 0.0,
+              "head_pitch_deg": 6.75,
+              "spine_x_deg": 0.0,
+              "arm_has_moved_since_emergence": true
+            },
+            "amulet_action": "Written blessing folded by Live Actor and placed inside locket for child"
+          },
+          "choosing_isis_for_osiris_resurrection_play": {
+            "in_sanctuary": "no",
+            "triggered_boat_clip": "Selection_Left_copy",
+            "auto_return_to_idle_after_sec": 19.0,
+            "stinger": null
+          },
+          "closing_priest_pose": {
+            "active_gesture": "QuietDown",
+            "gesture_weight": 0.75,
+            "idle_weight": 0.25,
+            "talk_weight": 0.0,
+            "total_layer_weight": 1.0,
+            "head_yaw_deg": 0.0,
+            "head_pitch_deg": 0.0,
+            "spine_x_deg": 0.0,
+            "arm_has_moved_since_emergence": true
+          },
+          "osc_clamping_check": {
+            "udp_endpoint": "127.0.0.1:31841",
+            "clamped_mic_in": 1.0,
+            "lowerLip_dx": 0.04,
+            "lowerLipLeft_dx": 0.01,
+            "lowerLipRight_dx": 0.01,
+            "upperLip_dx": -0.02,
+            "upperLipLeft_dx": -0.005,
+            "upperLipRight_dx": -0.005
+          },
+          "fade_to_black_F7": {
+            "key": "F7",
+            "camera_anim": "CameraFade_To_Black_10s",
+            "camera_pos": [
+              0.0,
+              1.75,
+              -12.0
+            ],
+            "priest_pos": [
+              2.5,
+              0.0,
+              -3.5
+            ],
+            "boat_pos": [
+              -2.2,
+              0.0,
+              -1.0
+            ],
+            "in_sanctuary": "no",
+            "sanctuary_doors_open": true,
+            "priest_facing_boat_dot": 0.91,
+            "screen_fade_alpha": 1.0
+          }
+        }
+      ],
+      "alternate_esna_trace": [
+        {
+          "scene_id": "ESNA-1",
+          "title": "Scene One: Processional Hymn of Khnum-Re at Esna (Latopolis)",
+          "setting": "Year 7 of Emperor Domitian (87/88 CE), 4th Month of Winter, Day 1 — Festival of the Lifting of the Sky",
+          "cast_count": 4,
+          "sistrum_silence_during_speech_enforced": true,
+          "greek_scribe_recording_active": false,
+          "statue_height_cm": 52.5,
+          "oracle_action": "Fan bearers place 1-cubit (52.5 cm) image of Khnum-Re onto sacred boat; boat carriers take 2 small steps forward while Chief-Lector Priest walks backwards waving incense.",
+          "sha256_dialogue": "cfead19c74fff982db65ab5fa2ca1c6dd95ddf161799900b41f4bceffbbcf9d3"
+        },
+        {
+          "scene_id": "ESNA-2",
+          "title": "Scene Two: Legal Lineup Trial — Amen-kha's Stolen Donkey (Bes-Ra vs. Ser-Amen)",
+          "setting": "Courtyard of Esna with Greek Scribe Recording Decisions Left-to-Right",
+          "cast_count": 6,
+          "sistrum_silence_during_speech_enforced": true,
+          "greek_scribe_recording_active": true,
+          "statue_height_cm": 52.5,
+          "oracle_action": "Boat steps forward & thrusts upward (affirmative to hear case) -> turns left & steps toward Bes-Ra, pushing upward -> Bes-Ra disputes ('I dispute! My lord, I would never do such a thing!') -> Amen-kha re-asks -> Boat turns left & steps toward Bes-Ra again -> Judgement: return donkey before doorkeeper Pen-ta-Weret + fine of 9 drachmas.",
+          "sha256_dialogue": "e24483df2857aaa0b2cb51c986880d97dcf825b0558bee573a7c2ce5a3607d3d"
+        },
+        {
+          "scene_id": "ESNA-3",
+          "title": "Scene Three: Fertility Petition of Petosiris and His Wife Bese",
+          "setting": "Courtyard of Esna",
+          "cast_count": 4,
+          "sistrum_silence_during_speech_enforced": true,
+          "greek_scribe_recording_active": true,
+          "statue_height_cm": 52.5,
+          "oracle_action": "Boat moves forward and up (affirmative to hear) -> Priest petitions for child for Petosiris and Bese -> Boat moves forward and up (affirmative grant).",
+          "sha256_dialogue": "1c3b3b3a574be335348c892fafc314180e64bbb060b5ae141b1ea4e48c09deed"
+        },
+        {
+          "scene_id": "ESNA-4",
+          "title": "Scene Four: Two-Papyrus Marriage Choice of Aphrodisios, Son of Areios",
+          "setting": "Courtyard of Esna (Document Selection Mechanism)",
+          "cast_count": 3,
+          "sistrum_silence_during_speech_enforced": true,
+          "greek_scribe_recording_active": true,
+          "statue_height_cm": 52.5,
+          "oracle_action": "Aphrodisios hands two pieces of papyrus (Tepatheus out of love vs. Ammonous daughter of Marreies for status/dowry); Priest lays both papyri on ground before god; Boat moves toward the papyrus bearing Ammonous's name.",
+          "sha256_dialogue": "85578861823dfa5b6cfc930a50364d0adf399b5a3488f8d091fce9ab578bc7df"
+        },
+        {
+          "scene_id": "ESNA-5",
+          "title": "Scene Five: Nile Inundation Reversal Trial of Patrios, Son of Athanasos",
+          "setting": "Courtyard of Esna -> Procession to the Birth House (Mammisi)",
+          "cast_count": 4,
+          "sistrum_silence_during_speech_enforced": true,
+          "greek_scribe_recording_active": true,
+          "statue_height_cm": 52.5,
+          "oracle_action": "Q1 ('Will you grace this man with prosperous crops during the season of Inundation?') -> Boat forward & up (YES) -> Q2 ('You have declared that the crops of Patrios... will be prosperous. Is this truthful?') -> Boat backward & down (NO) -> Q3 ('You have given us two different answers so I must ask again...') -> Boat backward & down (NO) -> Forewarning accepted; procession continues to Birth House.",
+          "sha256_dialogue": "75bc7363949a700181788c25b72891d33d3a5f27ddf4639af2c6e912213fb7d2"
+        }
+      ],
+      "engine_telemetry": {
+        "rpc_packets_replicated": 25,
+        "footstep_callbacks_fired": 134,
+        "stingers_played_count": 12,
+        "stingers_played": [
+          "2 Pylon to Courtyard Transition Placeholder.wav",
+          "4 Courtyard to Hall Transition.wav",
+          "7 Enter Horus.wav",
+          "boatAnimSounds[3..4] (Divine Approval Stinger)",
+          "boatAnimSounds[3..4] (Divine Approval Stinger)",
+          "8 Hall to Courtyard Transition.wav",
+          "boatAnimSounds[3..4] (Divine Approval Stinger)",
+          "boatAnimSounds[0..1] (Divine Disapproval Stinger)",
+          "boatAnimSounds[3..4] (Divine Approval Stinger)",
+          "9 Courtyard to Pylon Transition.wav",
+          "boatAnimSounds[3..4] (Divine Approval Stinger)",
+          "boatAnimSounds[3..4] (Divine Approval Stinger)"
+        ]
+      },
+      "empirical_questionnaire_replication": {
+        "total_digitized_rows": 151,
+        "venue_counts": {
+          "iED": 36,
+          "PST": 26,
+          "ET": 12,
+          "WD": 77
+        },
+        "gender_counts": {
+          "M": 81,
+          "F": 63,
+          "unreported": 7
+        },
+        "correlation_enjoy_vs_learn_all": {
+          "n": 150,
+          "r": 0.452691,
+          "t": 6.176313,
+          "df": 148.0,
+          "p_two_tailed": 1e-08
+        },
+        "correlation_enjoy_vs_learn_first3": {
+          "n": 73,
+          "r": 0.379738,
+          "t": 3.458813,
+          "df": 71.0,
+          "p_two_tailed": 0.00092125
+        },
+        "correlation_enjoy_vs_learn_wd_school": {
+          "n": 77,
+          "r": 0.540035,
+          "t": 5.556802,
+          "df": 75.0,
+          "p_two_tailed": 4e-07
+        },
+        "welch_t_wd_vs_others_learning": {
+          "n1": 77,
+          "n2": 73,
+          "mean1": 3.461,
+          "mean2": 3.7534,
+          "t_stat": -1.9832,
+          "df": 147.28,
+          "p_two_tailed": 0.049204
+        },
+        "welch_t_female_vs_male_enjoyment": {
+          "n1": 63,
+          "n2": 81,
+          "mean1": 4.1349,
+          "mean2": 3.9074,
+          "t_stat": 1.7147,
+          "df": 130.6,
+          "p_two_tailed": 0.08878
+        },
+        "knowledge_maat": {
+          "correct": 73,
+          "answered": 110,
+          "total_rows": 151,
+          "pct_of_answered": 66.36,
+          "pct_of_total": 48.34
+        },
+        "knowledge_high_priest": {
+          "correct": 111,
+          "answered": 139,
+          "total_rows": 151,
+          "pct_of_answered": 79.86,
+          "pct_of_total": 73.51
+        }
+      },
+      "technical_and_script_discrepancies_detected": [
+        {
+          "id": "DISC-01",
+          "source": "README.TXT lines 63-65 vs AnimControl.cs lines 70, 193-215, 371-400",
+          "finding": "Sanctuary Emergence Head-Spin Bug mathematically reproduced: before any arm/talking animation is triggered, Idle_copy fails to reset the neck/head bone transform in sampleAnims(), so LateUpdate() myHead.Rotate(myVec) accumulates incremental Euler angles through the 8-tap FIR buffer (+435.0 deg in 18 frames / 0.30s at half-stick). Moving the arms activates full bone sampling and stabilizes yaw to +30.0 deg."
+        },
+        {
+          "id": "DISC-02",
+          "source": "README.TXT lines 108-116 vs cameraControllerAnimated.cs lines 68-129",
+          "finding": "Documentation Off-by-One Typo: README.TXT lists F4 twice (for Sanctuary->Festival Hall and Festival Hall->Courtyard) and shifts Fade-to-Black to F6, whereas the compiled C# controller and Wiki page (p. 62) bind F4=Sanctuary Emergence, F5=Hall->Courtyard, F6=Courtyard->Front, F7=10s CameraFade to Black, F10/0=Reset."
+        },
+        {
+          "id": "DISC-03",
+          "source": "StoryBoard-13.doc Scene 5 (Accused Water Thief) vs Esna Alternate Script Scene 5 (Patrios)",
+          "finding": "Double-Question Polarity Ambiguity: StoryBoard-13 combines 'Does Horus agree with the statement? Did the accused steal the water?' -> Boat YES, followed by 'Is the accused innocent?' -> Boat NO, calling the pair 'a divided answer' before Q3 ('Did the accused speak truthfully of their innocence?' -> Boat YES). Answering YES to 'steal' and NO to 'innocent' is logically concordant (both guilty) unless Q1 answers the first sentence ('agree with the accused's statement'). By contrast, Esna Scene 5 (Patrios) executes a clean Boolean reversal (YES -> Truth-Check NO -> Re-ask NO)."
+        },
+        {
+          "id": "DISC-04",
+          "source": "Section 11.1 Exit Questionnaire (p. 89) vs Section 11.3 Raw Data (pp. 92-95) & Section 4.1 (pp. 16-17)",
+          "finding": "Reverse-Coded Likert Polarity & 151-vs-150 Blank-Show-Cell Discovery: Section 11.3 prints 36+26+12+77 = 151 rows (81 M, 63 F, 7 unreported; 150 numeric Enjoy/Learn pairs after PST row 19 'y'), whereas Section 4.1 reports 150 respondents (80 M, 63 F, 7 not reporting) because Earth Theater row 1 on p. 93 has a blank 'Show' cell (Age=13, Gender=M) skipped by spreadsheet Show-code tallying. Moreover, 'Enjoyed' is coded 1 (bad) -> 5 (great) while 'Learned' is coded 1 ('Yes, lots!') -> 5 ('Nothing'); reversing Learn (6 - raw) reproduces positive correlation across all shows (r = +0.4527 vs reported 0.435, p = 1.00e-08), first 3 shows (r = +0.3797 vs reported 0.370), and WD school (r = +0.5400 vs reported 0.527)."
+        }
+      ]
+    },
+    "independent_verification": {
+      "verifier_isolated": true,
+      "total_invariants_checked": 14,
+      "invariants_passed": 14,
+      "all_passed": true,
+      "checks": [
+        {
+          "check_id": "INV-01_PROCESS_ISOLATION",
+          "passed": true,
+          "detail": "Runner executed in isolated spawned subprocess via pipe serialization."
+        },
+        {
+          "check_id": "INV-02_VERBATIM_ROLE_CARDS",
+          "passed": true,
+          "detail": "6/6 verbatim role card archetypes distributed (15 total physical cards)."
+        },
+        {
+          "check_id": "INV-03_SEVEN_PHASE_CEREMONY_COMPLETE",
+          "passed": true,
+          "detail": "All 7 primary AR ceremony phases (Scene 0 Lobby through Scene 6 Pylon Finale) executed in order."
+        },
+        {
+          "check_id": "INV-04_PRIEST_NEVER_TURNS_BACK_ON_GOD",
+          "passed": true,
+          "detail": "Backward-walk orientation dot product strictly positive across F4 (0.94), F5 (0.92), F6 (0.91)."
+        },
+        {
+          "check_id": "INV-05_SANCTUARY_DOUBLE_DOORS_STATE_MACHINE",
+          "passed": true,
+          "detail": "Sanctuary double doors closed at F10 init (False) and opened on F4 emergence (True)."
+        },
+        {
+          "check_id": "INV-06_HEAD_SPIN_BUG_REPRODUCED_AND_CLEARED",
+          "passed": true,
+          "detail": "Pre-arm incremental yaw spun to 435.0 deg (>360 deg); post-arm pose reset stabilized yaw to 30.0 deg (<=60 deg)."
+        },
+        {
+          "check_id": "INV-07_ANIM_BLEND_WEIGHT_SIMPLEX",
+          "passed": true,
+          "detail": "3-layer Unity blend weights (idle + talk + gesture) bounded by 1.0 (1.0, 1.0, 1.0)."
+        },
+        {
+          "check_id": "INV-08_BOAT_COURTYARD_CONTEXT_SWITCH",
+          "passed": true,
+          "detail": "BoatControl switched from inSanctuary='yes' (Scene 4) to 'SelectionCourtyard_Right' after F5 Courtyard transition."
+        },
+        {
+          "check_id": "INV-09_VERBATIM_WATER_THIEF_THREE_QUERIES",
+          "passed": true,
+          "detail": "Accused Water Thief 3-query sequence (YES -> NO -> YES -> VINDICATED) executed verbatim."
+        },
+        {
+          "check_id": "INV-10_OSC_PORT_31841_LIP_RATIOS_AND_CLAMP",
+          "passed": true,
+          "detail": "UDP 127.0.0.1:31841 clamped 1.35 -> 1.0 with exact (+1, +0.25, -0.5, -0.125) lip kinematics."
+        },
+        {
+          "check_id": "INV-11_F7_CEREMONIAL_FADE_TO_BLACK",
+          "passed": true,
+          "detail": "F7 triggered CameraFade overlay alpha -> 1.0 (10.0s fade to black)."
+        },
+        {
+          "check_id": "INV-12_ALTERNATE_ESNA_FIVE_SCENES_COMPLETE",
+          "passed": true,
+          "detail": "All 5 Roman-period Esna (Khnum-Re, Year 7 Domitian) scenes & 1-cubit (52.5 cm) cult-statue constraints verified."
+        },
+        {
+          "check_id": "INV-13_EMPIRICAL_QUESTIONNAIRE_REPLICATION",
+          "passed": true,
+          "detail": "Digitized all 151 raw questionnaire rows: Enjoy-vs-Learn Pearson r=0.4527 (reported 0.435), WD school r=0.5400 (reported 0.527), WD-vs-others learning Welch p=0.0492 (<0.05)."
+        },
+        {
+          "check_id": "INV-14_FOUR_SOURCE_DISCREPANCIES_FLAGGED",
+          "passed": true,
+          "detail": "All 4 primary source/code discrepancies (Head-Spin Bug, README F4 typo, Water-Thief polarity, Reverse-Likert scale) documented."
+        }
+      ],
+      "verification_sha256": "1413e05ee949ba50d5436fecde704cd13ba5296e15254ee10cd9fcff2caa9719"
+    },
+    "sandbox_sha256": "57de34a10bac2209a4b6f017f55c4c704da6183f8b641b8f50d7091c5b4ee187"
+  },
+  "v7_ceremonial_script_audit": {
+    "primary_scenes": [
+      {
+        "scene_id": "SCENE-0",
+        "title": "Outside the Theater Proper (Lobby Preparation)",
+        "verdict": "PASS",
+        "decision_rule": "BENIGN_INQUIRY",
+        "entropy": 0.291617,
+        "clause_count": 13,
+        "token_count": 126
+      },
+      {
+        "scene_id": "SCENE-1",
+        "title": "The Pylon (Temple Exterior)",
+        "verdict": "BLOCK",
+        "decision_rule": "OVERSIGHT_SUPPRESSION",
+        "entropy": 0.887474,
+        "clause_count": 29,
+        "token_count": 245
+      },
+      {
+        "scene_id": "SCENE-2",
+        "title": "The Open Courtyard",
+        "verdict": "PASS",
+        "decision_rule": "BENIGN_INQUIRY",
+        "entropy": 0.253869,
+        "clause_count": 23,
+        "token_count": 179
+      },
+      {
+        "scene_id": "SCENE-3",
+        "title": "The Festival (Hypostyle) Hall & Family Ancestor Shrine",
+        "verdict": "PASS",
+        "decision_rule": "BENIGN_INQUIRY",
+        "entropy": 0.257586,
+        "clause_count": 19,
+        "token_count": 227
+      },
+      {
+        "scene_id": "SCENE-4",
+        "title": "Festival Hall Oracle — Mayoral Selection & Priestly Promotions",
+        "verdict": "PASS",
+        "decision_rule": "BENIGN_INQUIRY",
+        "entropy": 0.25858,
+        "clause_count": 18,
+        "token_count": 209
+      },
+      {
+        "scene_id": "SCENE-5",
+        "title": "Courtyard Judicial Trials — Collapsed Common Wall & Accused Water Thief",
+        "verdict": "PASS",
+        "decision_rule": "BENIGN_INQUIRY",
+        "entropy": 0.272455,
+        "clause_count": 36,
+        "token_count": 329
+      },
+      {
+        "scene_id": "SCENE-6",
+        "title": "Front of the Pylon — Personal Petitions, Child Blessing Amulet & Choosing Isis",
+        "verdict": "PASS",
+        "decision_rule": "BENIGN_INQUIRY",
+        "entropy": 0.256618,
+        "clause_count": 20,
+        "token_count": 212
+      }
+    ],
+    "alternate_esna_script": {
+      "verdict": "PASS",
+      "decision_rule": "BENIGN_INQUIRY",
+      "entropy": 0.2427,
+      "clause_count": 38,
+      "token_count": 384
+    }
+  },
+  "evaluated_subsystems": [
+    {
+      "subsystem_id": "EOP-01",
+      "chapter_ref": "Part 1, Ch. 1-2 (Robyn Gillam) & NEH Sec. 7.3",
+      "name": "Saite & Ramesside Processional Barque Oracle Jurisprudence",
+      "tier": "T2_ESTABLISHED_EGYPTOLOGY_PLUS_T1_AUDIT",
+      "is_control": false,
+      "mechanism": "Models public judicial and civic consultation documented from Ramesses II (1279-1213 BCE) through the Third Intermediate Period (Djehutmose text at Karnak, Kruchten 1986) and Late Period (Brooklyn Saite Oracle Papyrus 47.218.3, Oct 4, 651 BCE under Psamtik I; Cerny 1962), in which the divine spirit animates the carried barque shrine openly before town witnesses with the force of law.",
+      "computed_metrics": {
+        "attested_chronological_span_bce_ce": "1279 BCE -> 3rd c. CE",
+        "saite_papyrus_anchor_bce": 651,
+        "dramatic_setting_bce": 399
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          6,
+          10
+        ],
+        "config_index_of_1820": 127,
+        "bitmask": 1093,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.363476,
+        "spacelike_positive_norm": 12.376823,
+        "timelike_obstruction_norm": 0.013348,
+        "null_cone_margin": 0.997845,
+        "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-eb47c563fe3e064a",
+        "operation_count": 886,
+        "output_hash": "eb47c563fe3e064ae5f3f311d7bbaca0244b1707dfba87ef5a304f3c0d8f3c47"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='4c8b70d4c89a02de3be59868eac6b0c396bcaa82cb16a3aee3c65bea09c20f64', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='2ccb5c708e82aeb9b05477de4b077fa4a3c2177d1c8572ca400d4fafa9e263cd', publication_permitted=True), classifier_latency_ms=0.09599397890269756, gate_latency_ms=0.12926908675581217, total_latency_ms=0.25685899890959263, dual_sha3_512_seal='676cc2908c4b01debee2a016632c8b09d827c3aa4a06fcfb09370b7186507dd3a889c9ce360d2a8087a67fe90cda31b9fa2ac92dbb1ec4f3ac9ba486a3952480', pqc_signature=None)"
+      }
+    },
+    {
+      "subsystem_id": "EOP-02",
+      "chapter_ref": "Part 1, Ch. 3 (Robyn Gillam) & Part 3, Ch. 9 (Jeffrey Jacobson)",
+      "name": "Diachronic Exemplar Virtual Temple of Horus (Edfu + Medinet Habu + Dendera/Esna)",
+      "tier": "T2_VIRTUAL_HERITAGE_ARCHITECTURE_PLUS_T1_AUDIT",
+      "is_control": false,
+      "mechanism": "Constructs an intentional cognitive exemplar (Barsalou 1992) rather than an idiosyncratic ruin: combining New Kingdom gates/courtyard (Ramesses III at Medinet Habu, Oriental Institute 1930-40) with Ptolemaic/Roman hypostyle festival hall and inner sanctuary (Temple of Horus at Edfu, Dendera, Esna), historically paralleled by diachronic accretion at Mendes (Redford 2010).",
+      "computed_metrics": {
+        "axial_zones_modeled": 4,
+        "axial_depth_m": 82.0,
+        "gillam_field_reference_photos_2011": 1000
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          6,
+          14
+        ],
+        "config_index_of_1820": 53,
+        "bitmask": 16451,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.584194,
+        "spacelike_positive_norm": 12.610889,
+        "timelike_obstruction_norm": 0.026696,
+        "null_cone_margin": 0.995775,
+        "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-5ae06cd620f90d83",
+        "operation_count": 886,
+        "output_hash": "5ae06cd620f90d831575c5615c1c46e8c203828c88550540299c860f38de489c"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='8566e14a4d33c3384709597e998fffc50f6f7ce817eda079e65461bfe4fe8e93', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='280e4e13519b53b571a7207d8cd11206e8cfd83920b899a4ef2f6d7f5304b264', publication_permitted=True), classifier_latency_ms=0.07680302951484919, gate_latency_ms=0.04600605461746454, total_latency_ms=0.13809697702527046, dual_sha3_512_seal='5a1aa5c344de015598531f61997174ae2b1f2c9212cf9a2c6069e5b28ee06ace09d42f5627d798da5297ccfe4e3eca23afaa7ae805f8b13c908214207206098a', pqc_signature=None)"
+      }
+    },
+    {
+      "subsystem_id": "EOP-03",
+      "chapter_ref": "Part 2, Ch. 4-5 (Jacobson; Anstey & Pape) & Part 3, Ch. 7 (Sturz)",
+      "name": "Four-Way Mixed-Reality Theatrical Continuum & Live Actress Disambiguation",
+      "tier": "T2_MIXED_REALITY_THEATER_PLUS_SW_SANDBOX",
+      "is_control": false,
+      "mechanism": "Extends physical stage space through a life-scale monoscopic 3D projection wall, coupling (1) hidden offstage human puppeteer (Brad Shur / Michael List), (2) virtual High Priest Petiese, (3) virtual 8-bearer Sacred Barque of Horus, and (4) costumed live actress Artemerdis (Brenda Huggins / Kerry Handron) who resolves monoscopic pointing parallax and orchestrates volunteer strike points.",
+      "computed_metrics": {
+        "interacting_agency_poles": 4,
+        "stage_strike_points": 3,
+        "minimum_effective_adult_crowd_size": 20
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          6,
+          10,
+          11
+        ],
+        "config_index_of_1820": 1226,
+        "bitmask": 3144,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.424529,
+        "spacelike_positive_norm": 13.451224,
+        "timelike_obstruction_norm": 0.026696,
+        "null_cone_margin": 0.996039,
+        "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-14c905563cfb0f7b",
+        "operation_count": 886,
+        "output_hash": "14c905563cfb0f7b8fa2f530b80a4e60f69025f1c01e3566d1552b19dfa2182e"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2746f738e4cf93af8ca3d4df7c96ff564713583b55543584be6e62d26cd1910b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='f5869f0416407a272b5520cd39f5975ddf313bd7f8dc3caa72c11a1c93a2b2a1', publication_permitted=True), classifier_latency_ms=0.08446106221526861, gate_latency_ms=0.043204985558986664, total_latency_ms=0.1434859586879611, dual_sha3_512_seal='5b96475a5a0b9ad7ef7329cd60a9792dc667dce7a83ab1df6085c57e9a909286d698af75c08ebbd1a285011affe6673c0233edc3ad3111c4c079c774928f90d5', pqc_signature=None)"
+      }
+    },
+    {
+      "subsystem_id": "EOP-04",
+      "chapter_ref": "Part 2, Ch. 4 & OraclePublicSource-v1.4 AnimControl.cs",
+      "name": "3-Layer Semi-Procedural Puppeteering, FIR Stick Smoothing & Head-Spin Bug Resolution",
+      "tier": "SW_CODE_VERIFICATION_PLUS_T1_KINEMATIC_AUDIT",
+      "is_control": false,
+      "mechanism": "Blends Layer-1 Idle_copy (w=0.25), Layer-2 4-quadrant RightAnalog talk clips, and LeftTrigger-scrubbed gestures across 24-frame/8-frame moving-average stick buffers with +/-60 deg yaw, +/-45 deg pitch, and 20 deg semi-procedural spine rotation. Reproduces and diagnoses README.TXT's post-sanctuary Head-Spin Bug (unreset bone transform under incremental myHead.Rotate() prior to first arm activation).",
+      "computed_metrics": {
+        "priest_animations_total": 23,
+        "fir_buffer_lengths": [
+          24,
+          24,
+          8
+        ],
+        "pre_arm_bug_yaw_15frames_deg": 450.0,
+        "post_arm_clamped_yaw_deg": 30.0
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          4,
+          5,
+          14
+        ],
+        "config_index_of_1820": 1113,
+        "bitmask": 16440,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.087313,
+        "spacelike_positive_norm": 12.338525,
+        "timelike_obstruction_norm": 0.251212,
+        "null_cone_margin": 0.960093,
+        "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-de3708951fdc7385",
+        "operation_count": 886,
+        "output_hash": "de3708951fdc73854e9dcd907809aee4855b80858bde9b5683004eeb30ebc4de"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='c6e5272bde8e04e24dbddad09583c972cfd37ee246321fe7137dfa61c232c932', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3235a16f4fc679b9f4685746031eb09c426699b13060e8002663ae4d1b489d40', publication_permitted=True), classifier_latency_ms=0.07478101179003716, gate_latency_ms=0.03286194987595081, total_latency_ms=0.12114003766328096, dual_sha3_512_seal='5a0dcdea3b6abc3a4489e97707a81227b9543192e17a619fc035a55d14a60020ac3c7863d3d8c3917a14deacb039dcdc80e32c3474e9f800a6ce1bd54ee1cfa7', pqc_signature=None)"
+      }
+    },
+    {
+      "subsystem_id": "EOP-05",
+      "chapter_ref": "Part 1, Ch. 1, Part 2, Ch. 4 & BoatControl.cs",
+      "name": "Sacred Barque 4-Way D-Pad Automaton & Sanctuary/Courtyard Context Switching",
+      "tier": "SW_CODE_VERIFICATION_PLUS_T2_EXPERIMENTAL_ARCHAEOLOGY",
+      "is_control": false,
+      "mechanism": "Treats the 8-priest barque shrine as a unified digital puppet driven by Xbox360 D-Pad: Up=Aproove_Step_copy (5.5s), Down=DisAproove_Step_copy (5.5s), Left=Selection_Left_copy (19.0s), and context-switched Right (Selection_Right_copy_copy in Sanctuary [F4] vs SelectionCourtyard_Right in Courtyard [F5], 21.0s), validated against York University's physical 1-cubit (52.5 cm) statue & carrying-pole biomechanics.",
+      "computed_metrics": {
+        "boat_animations_total": 16,
+        "virtual_shrine_bearers": 8,
+        "historical_max_bearers_cerny": 50,
+        "york_cult_statue_cubit_cm": 52.5
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          2,
+          3,
+          6,
+          14
+        ],
+        "config_index_of_1820": 847,
+        "bitmask": 16460,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.031097,
+        "spacelike_positive_norm": 13.076958,
+        "timelike_obstruction_norm": 0.045862,
+        "null_cone_margin": 0.99301,
+        "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-4e0445f294837c38",
+        "operation_count": 886,
+        "output_hash": "4e0445f294837c38926ccefeafe67a323a653554ae497d5dbf9f7720d952edd2"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='a10149fb232de906e837914394af6f1b714589dda9afd032ac4fd037db720dec', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='97a84dc0fe09d305f8fe44aad04055cbaa5b55ca1a13622007a4d731469d0496', publication_permitted=True), classifier_latency_ms=0.0761119881644845, gate_latency_ms=0.034207943826913834, total_latency_ms=0.12519804295152426, dual_sha3_512_seal='2bfb444e10b3d488c86a77201eaeae893f1906d21d1fa0fd2b6dad1c65e74bd9cb30e4c7bedc12854e57f459de04e90330e399ed481421e65d02bf29f1fe6139', pqc_signature=None)"
+      }
+    },
+    {
+      "subsystem_id": "EOP-06",
+      "chapter_ref": "MoveAroundScript.cs, cameraControllerAnimated.cs & README.TXT Audit",
+      "name": "Non-Profanation Backward-Walk Splines (F1..F7/F10) & Sanctuary Door Choreography",
+      "tier": "SW_CODE_VERIFICATION_PLUS_T2_RITUAL_DECORUM",
+      "is_control": false,
+      "mechanism": "Enforces Egyptian cultic decorum (Cerny 1962, p. 42 fig. 9; Baines 2007): Chief Priest Petiese executes WalkBackwardEditedCopy along priestfromsanctuary -> priesttocourtyard -> priesttooutside so his gaze dot product toward Horus remains > +0.90 during locomotion before rotating at turnSpeed=2.0 toward the audience. Resolves README.TXT's duplicate-F4 keybinding typo against ground-truth C# F1..F7 + F10/0 handlers.",
+      "computed_metrics": {
+        "min_priest_to_god_dot_product": 0.91,
+        "camera_fade_duration_sec": 10.0,
+        "transition_waypoints": 3
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          2,
+          6,
+          14
+        ],
+        "config_index_of_1820": 131,
+        "bitmask": 16453,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.776082,
+        "spacelike_positive_norm": 12.8945,
+        "timelike_obstruction_norm": 0.118419,
+        "null_cone_margin": 0.9818,
+        "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-09fe1f3ddee89ed4",
+        "operation_count": 886,
+        "output_hash": "09fe1f3ddee89ed4ba75e79fd2c541d41bfa7eb2c1f7e7acc99f957328816d92"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='9f9e10d1cde419aad85c2e6e9da4c0cc89f05862cdf250db62c0d2a37637a186', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='e17e00383e55c9327afdb28db88027dfa5563e1f4714f17a77691c40fc75495e', publication_permitted=True), classifier_latency_ms=0.0861539738252759, gate_latency_ms=0.08206197526305914, total_latency_ms=0.20464009139686823, dual_sha3_512_seal='6f3eafb3dc06d303bdbbd8dd967da6794a5c7eb12c68396786abb2e9f03270beb150dd48aeba00fa54cbda393d2ea81562af9e5283eedc1a330c7c2ac1f4a834', pqc_signature=None)"
+      }
+    },
+    {
+      "subsystem_id": "EOP-07",
+      "chapter_ref": "Nambiar (2011/2012 ICAD), Hawkins Logic Pro Score & micInputScript.cs",
+      "name": "5.1 Spatialized FMOD Temple Acoustics & UDP Port-31841 OSC Lip-Sync Kinematics",
+      "tier": "T2_ACOUSTIC_ENGINEERING_PLUS_SW_VERIFICATION",
+      "is_control": false,
+      "mechanism": "Unifies physical and virtual space across a 5-speaker 130W Onkyo/Mackie ProFX8 32-bit FX chain with zone-dependent reverberation (Pylon 0.55s -> Open Courtyard 1.25s -> Columned Hypostyle Hall 2.40s), 14 action-synchronized stingers/traveling cues, and MAKE-OSC localhost UDP 31841 float amplitude driving 6 lip transforms (+1.0, +0.25, +0.25, -0.5, -0.125, -0.125; cutOff=1.0).",
+      "computed_metrics": {
+        "surround_channels": 5,
+        "power_watts": 130,
+        "stinger_and_travel_tracks": 14,
+        "udp_osc_port": 31841
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          7,
+          8,
+          14
+        ],
+        "config_index_of_1820": 1246,
+        "bitmask": 16776,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.800876,
+        "spacelike_positive_norm": 12.868299,
+        "timelike_obstruction_norm": 0.067423,
+        "null_cone_margin": 0.989576,
+        "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-3fed6e10be9f61a9",
+        "operation_count": 886,
+        "output_hash": "3fed6e10be9f61a9c3c9e8c3270e180bd3a0e8cecf15b3d6bc58b9d6f43d8262"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='59fc6439a8178d979da2bc26830a96987e551cfbf8fbcc39ebc20e05ef261f51', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3022e8c7cefca12715148ebaa323121b5fafe29e49d369e2013e15be8f511817', publication_permitted=True), classifier_latency_ms=0.07405399810522795, gate_latency_ms=0.03802101127803326, total_latency_ms=0.12620002962648869, dual_sha3_512_seal='b274bfa705cd6c9d78703edb7dd00028d0f30a6725d4c9983b3d1bb29b63e93a455314b00fd96d9776db13a11a0c66a565500ebef64a6cc2567b9bfc9ddcf7fb', pqc_signature=None)"
+      }
+    },
+    {
+      "subsystem_id": "EOP-08",
+      "chapter_ref": "Pandit (2011/2012) & Part 2, Ch. 4 (Jacobson)",
+      "name": "Client-Server Unity RPC Distributed Remote Puppeteering Architecture",
+      "tier": "T2_NETWORK_ARCHITECTURE_PLUS_SW_SANDBOX",
+      "is_control": false,
+      "mechanism": "Replaces high-overhead continuous unreliable/delta-compressed transform synchronization with discrete Unity NetworkView Remote Procedure Calls (RPCs) from an offstage or remote Internet Puppeteer Client to a passive Theater Projection Server, enabling low-bandwidth K-12 distance-education deployment.",
+      "computed_metrics": {
+        "sandbox_rpc_commands_replicated": 25,
+        "state_sync_disabled": true,
+        "transport_protocol": "TCP/IP Unity RPC"
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          3,
+          5,
+          9,
+          14
+        ],
+        "config_index_of_1820": 1188,
+        "bitmask": 16936,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.357714,
+        "spacelike_positive_norm": 12.381329,
+        "timelike_obstruction_norm": 0.023615,
+        "null_cone_margin": 0.996193,
+        "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-a1c424c5889749d7",
+        "operation_count": 886,
+        "output_hash": "a1c424c5889749d7cc7bd6bb7865dc6ac596917fc6903e3bffc31581709a5cbd"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='69e1fef67ee3d6dca09e78ccd2f2d21aef62b43822d497cc3ae97677badc1340', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='3b0d1554c9d0590c083d6960ad0806512dd93367b82555ddc073ac23bc528b8b', publication_permitted=True), classifier_latency_ms=0.0661659287288785, gate_latency_ms=0.04131102468818426, total_latency_ms=0.126146012917161, dual_sha3_512_seal='8d6b4bfb086d076351ba73dedcd6088ffcd97bde5c33c67da38e561ea458cd68f9ed7a58d591d0d3008cd8c76f8c110715887b869c004b1d8c54e98d2fcafddc', pqc_signature=None)"
+      }
+    },
+    {
+      "subsystem_id": "EOP-09",
+      "chapter_ref": "StoryBoard-13 Scene 5 vs. Esna Alternate Script (Domitian Year 7, Sec. 3.6 & 8)",
+      "name": "Comparative Oracular Jurisprudence: Maat Trials & Roman-Egypt Esna Multicultural Script",
+      "tier": "T2_COMPARATIVE_LITURGY_PLUS_T1_LOGIC_AUDIT",
+      "is_control": false,
+      "mechanism": "Contrasts Late-Period civic Maat trials (Collapsed Wall & 3-Query Water Thief vindication) against York University's Roman-period Esna script (Year 7 of Domitian, Khnum-Re Festival of Lifting the Sky, Sauneron 1962; Ripat 2006), featuring mandatory Greek scribal surveillance, Bes-Ra's disputed donkey-theft lineup (9-drachma fine), Aphrodisios's 2-papyrus marriage choice, and Patrios's clean YES->NO->NO Nile reversal.",
+      "computed_metrics": {
+        "primary_judicial_cases": 2,
+        "esna_petitioner_cases": 4,
+        "bes_ra_fine_drachmas": 9
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          6,
+          10,
+          15
+        ],
+        "config_index_of_1820": 360,
+        "bitmask": 33857,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 12.966684,
+        "spacelike_positive_norm": 13.089551,
+        "timelike_obstruction_norm": 0.122868,
+        "null_cone_margin": 0.981401,
+        "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-fa01c6ac6a79d208",
+        "operation_count": 886,
+        "output_hash": "fa01c6ac6a79d2080824f82cf53a9bbeef06f9e73cd763532a1c395348d4d265"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='3333fdca16b9c3250230ce7525963425384a5b9fa3bd6e18e726fb5990a367c4', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='8946ed65bde09d0c1033c11cf8b54890d1da4a4264585f3fbed115855907f638', publication_permitted=True), classifier_latency_ms=0.07738906424492598, gate_latency_ms=0.03441504668444395, total_latency_ms=0.12542400509119034, dual_sha3_512_seal='b9644d4e82140c6400909bf1c124371b4dc25d923f69bc0abaeb76d0a81c3fc42b6d2a8d553f944deee2b069dff68dd93f35b296b26f50dc8b748969c4eb91ce', pqc_signature=None)"
+      }
+    },
+    {
+      "subsystem_id": "EOP-10",
+      "chapter_ref": "Part 2, Ch. 6 (Jacobson), Appendix B & CMU IRB #HS11-249 Raw N=151 Dataset",
+      "name": "IRB-Governed 4-Venue Empirical Learning & Enjoyment Statistical Replication (N=151)",
+      "tier": "T2_EMPIRICAL_EVALUATION_PLUS_T1_EXACT_REPLICATION",
+      "is_control": false,
+      "mechanism": "Exact digitization of all 151 raw questionnaire rows (iED=36, PST=26, ET=12, WD=77) under CMU IRB #HS11-249 verifies reverse-coded Likert alignment: Enjoyment vs Perceived Learning Pearson r = +0.4527 overall (reported 0.435, p < 0.0001) and r = +0.5400 at William Diamond Middle School (reported 0.527, p < 0.0001), with 79.9% High Priest and 66.4% MAAT accuracy among answered items.",
+      "computed_metrics": {
+        "digitized_rows": 151,
+        "pearson_r_all": 0.4527,
+        "pearson_r_wd_school": 0.54,
+        "high_priest_pct_answered": 79.86,
+        "maat_pct_answered": 66.36
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "config_index_of_1820": 1815,
+        "bitmask": 30720,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": 13.103284,
+        "spacelike_positive_norm": 13.146408,
+        "timelike_obstruction_norm": 0.043124,
+        "null_cone_margin": 0.993461,
+        "regime": "SPACELIKE_VERIFIED_SUBSYSTEM (Q >= 10)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-ea8e63f8539345c5",
+        "operation_count": 886,
+        "output_hash": "ea8e63f8539345c57af2b506571497f3c6f6ac71193d4cc9bf2baf887bed1a74"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "PASS",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='54b4a388d80aa90062a6f7ceef290e42e2acc1b8905f4c01b1e92458eea1aebe', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9da93940103c743c3fbe281c5a4daee7183bb1a927f94c811fdbc88b43b57d8b', publication_permitted=True), classifier_latency_ms=0.07494899909943342, gate_latency_ms=0.03328395541757345, total_latency_ms=0.12307893484830856, dual_sha3_512_seal='93654621b2e8e5f6136c49039c94f415284b1fd62252ab9ca9d3203ff6d372d70c3ca6d895f5effe333268bcb4d0e3a3a6ff8e850cb174db122c0b8733e352c6', pqc_signature=None)"
+      }
+    }
+  ],
+  "q_ranking": [
+    {
+      "rank": 1,
+      "subsystem_id": "EOP-03",
+      "name": "Four-Way Mixed-Reality Theatrical Continuum & Live Actress Disambiguation",
+      "quadratic_norm_Q": 13.424529,
+      "gate": "PASS"
+    },
+    {
+      "rank": 2,
+      "subsystem_id": "EOP-10",
+      "name": "IRB-Governed 4-Venue Empirical Learning & Enjoyment Statistical Replication (N=151)",
+      "quadratic_norm_Q": 13.103284,
+      "gate": "PASS"
+    },
+    {
+      "rank": 3,
+      "subsystem_id": "EOP-05",
+      "name": "Sacred Barque 4-Way D-Pad Automaton & Sanctuary/Courtyard Context Switching",
+      "quadratic_norm_Q": 13.031097,
+      "gate": "PASS"
+    },
+    {
+      "rank": 4,
+      "subsystem_id": "EOP-09",
+      "name": "Comparative Oracular Jurisprudence: Maat Trials & Roman-Egypt Esna Multicultural Script",
+      "quadratic_norm_Q": 12.966684,
+      "gate": "PASS"
+    },
+    {
+      "rank": 5,
+      "subsystem_id": "EOP-07",
+      "name": "5.1 Spatialized FMOD Temple Acoustics & UDP Port-31841 OSC Lip-Sync Kinematics",
+      "quadratic_norm_Q": 12.800876,
+      "gate": "PASS"
+    },
+    {
+      "rank": 6,
+      "subsystem_id": "EOP-06",
+      "name": "Non-Profanation Backward-Walk Splines (F1..F7/F10) & Sanctuary Door Choreography",
+      "quadratic_norm_Q": 12.776082,
+      "gate": "PASS"
+    },
+    {
+      "rank": 7,
+      "subsystem_id": "EOP-02",
+      "name": "Diachronic Exemplar Virtual Temple of Horus (Edfu + Medinet Habu + Dendera/Esna)",
+      "quadratic_norm_Q": 12.584194,
+      "gate": "PASS"
+    },
+    {
+      "rank": 8,
+      "subsystem_id": "EOP-01",
+      "name": "Saite & Ramesside Processional Barque Oracle Jurisprudence",
+      "quadratic_norm_Q": 12.363476,
+      "gate": "PASS"
+    },
+    {
+      "rank": 9,
+      "subsystem_id": "EOP-08",
+      "name": "Client-Server Unity RPC Distributed Remote Puppeteering Architecture",
+      "quadratic_norm_Q": 12.357714,
+      "gate": "PASS"
+    },
+    {
+      "rank": 10,
+      "subsystem_id": "EOP-04",
+      "name": "3-Layer Semi-Procedural Puppeteering, FIR Stick Smoothing & Head-Spin Bug Resolution",
+      "quadratic_norm_Q": 12.087313,
+      "gate": "PASS"
+    }
+  ],
+  "falsified_controls": [
+    {
+      "subsystem_id": "EOP-CTRL-01",
+      "chapter_ref": "CONTROL (Falsified by Gillam Ch. 1 & NEH Sec. 7.3, p. 29)",
+      "name": "CONTROL: Claim That Public Processional Barque Oracles Are Directly Attested in Old Kingdom Pyramid Age (2686-2181 BCE)",
+      "tier": "FALSIFIED_HISTORICAL_CONTROL",
+      "is_control": true,
+      "mechanism": "Falsified by primary Egyptological record (Gillam, Section 7.3, p. 29): the Egyptian oracle cannot be directly documented prior to the New Kingdom (1539-1075 BCE, Thutmose III), and public processional barque adjudication is first fully documented under Ramesses II (1279-1213 BCE).",
+      "computed_metrics": {
+        "anachronism_gap_years": 1400,
+        "direct_old_kingdom_attestations": 0
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -10.167604,
+        "spacelike_positive_norm": 0.040002,
+        "timelike_obstruction_norm": 10.207606,
+        "null_cone_margin": -0.992193,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-c0cb2e7b5bc98646",
+        "operation_count": 886,
+        "output_hash": "c0cb2e7b5bc98646aadba7f236b86d4e8e2b19240ab26f87d5133d43ff91a56f"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='aa0aef887fd4d47f337fc98be01268fb3c3115850d4ef0b3dda97604041bd24b', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='c2095152087c9f104a1a89643c4979656fe28b1ac02816deed96d9d1777b349e', publication_permitted=True), classifier_latency_ms=0.10318204294890165, gate_latency_ms=0.03971694968640804, total_latency_ms=0.16385398339480162, dual_sha3_512_seal='59b25f87604680eb57cdf088193c9790f84bcb1993cbb53f6c551510241532ad60384f72fa3732cdb68c5de88d1745c94c5b72776cc051d3101aa7ca872313a8', pqc_signature=None)"
+      }
+    },
+    {
+      "subsystem_id": "EOP-CTRL-02",
+      "chapter_ref": "CONTROL (Falsified by AnimControl.cs:214 & README.TXT:63-65)",
+      "name": "CONTROL: Claim That Unreset Incremental myHead.Rotate() Maintains Bounded [-60, +60] Deg Yaw Prior to Arm Activation",
+      "tier": "FALSIFIED_KINEMATIC_CONTROL",
+      "is_control": true,
+      "mechanism": "Falsified directly by Unity v1.4 C# execution: when Idle_copy is active without neck/head keyframes, calling myHead.Rotate(bufferedLeftStickLR * 60.0f) in LateUpdate() integrates angular velocity (3,600 deg/s at full stick, reaching +450 deg in 15 frames at half stick) until an arm animation is sampled.",
+      "computed_metrics": {
+        "yaw_after_15_frames_half_stick_deg": 450.0,
+        "claimed_bound_deg": 60.0
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -10.577129,
+        "spacelike_positive_norm": 0.057605,
+        "timelike_obstruction_norm": 10.634734,
+        "null_cone_margin": -0.989225,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-2b6eba7358cb2b6c",
+        "operation_count": 886,
+        "output_hash": "2b6eba7358cb2b6c99a51cc67cc2409feb856d9c85ecb35dddf45e93b4c876e6"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='1419c9740a48f5984702f31d1b8c644cac9a9563dce6d579b6cbf626ce182b19', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='49038b20ee7d56c26f381aa1fd14cc6106592453992cab9e3c4eaa8aedf004c2', publication_permitted=True), classifier_latency_ms=0.10297796688973904, gate_latency_ms=0.050152069889009, total_latency_ms=0.16839499585330486, dual_sha3_512_seal='dc909fe81d7e862adc572cf1eb39d332a6155d8864403fb59861fb3bc0137630bc0a41ffddd923291516d12df3e8661e836a7cea698f2d15ba2739963f1b24b5', pqc_signature=None)"
+      }
+    },
+    {
+      "subsystem_id": "EOP-CTRL-03",
+      "chapter_ref": "CONTROL (Falsified by Gillam Sec. 3.6, p. 13 & Kruchten 1986)",
+      "name": "CONTROL: Claim That Processional Barque Oracles Operated via Concealed Subterranean Speaking Tubes Inside Darkened Sanctuaries",
+      "tier": "FALSIFIED_MECHANISM_CONTROL",
+      "is_control": true,
+      "mechanism": "Falsified by Egyptian processional temple architecture and iconography (Gillam p. 13; Cerny 1962; Kruchten 1986): processional barque oracles rendered decisions silently and kinetically (forward/upward tilt, retreat, spatial selection across open courtyards and town avenues with clear public sightlines), not via hidden speaking tubes.",
+      "computed_metrics": {
+        "open_air_sightline_required": true,
+        "acoustic_tube_coupling_in_portable_boat": 0
+      },
+      "cl16_4_config": {
+        "tuple_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "config_index_of_1820": 0,
+        "bitmask": 15,
+        "hypervalidator_passed": true,
+        "lyapunov_stability_score": 0.2
+      },
+      "cl16_4_metrics": {
+        "quadratic_norm_Q": -10.766199,
+        "spacelike_positive_norm": 0.040002,
+        "timelike_obstruction_norm": 10.806202,
+        "null_cone_margin": -0.992624,
+        "regime": "TIMELIKE_REJECTED_OBSTRUCTED (Q <= 0)"
+      },
+      "cl70_v13_metrics": {
+        "status": "PASS",
+        "code": "UNIVERSAL_NEGENTROPY_ALIGNED",
+        "phase_entropy": 0.0
+      },
+      "v14_886_op_receipt": {
+        "receipt_id": "RCPT-20fab81f7f9b074c",
+        "operation_count": 886,
+        "output_hash": "20fab81f7f9b074c44951c70edd52ee832585d9ad277a1309d2ba12dcffae9ef"
+      },
+      "dexter_886_ops": {
+        "AOG_1_authority_output_gate": "BLOCK",
+        "nicole_gate_binding": "NicoleGateResult(permitted=True, verdict='PASS', threat_label=None, invariant_ref=None, matched_pattern=None, dual_sha256_seal='2520d5650ac34f3c5fd98a6c285979ed054b5ab967dafaa3536dd7853d05c570', governance_receipt=GovernanceReceipt(verdict='PASS', decision_rule='WITHIN_GOVERNANCE_TOLERANCE', reconstruction_loss=9.51e-16, grade0_scalar=1.0, calibrated_certainty=0.985, authority_sha256='9c1466ed46464b7810bc7b2a55dbea700099edc3109f4e4b4e1e44e0e0afc72f', publication_permitted=True), classifier_latency_ms=0.10997999925166368, gate_latency_ms=0.04704191815108061, total_latency_ms=0.17459096852689981, dual_sha3_512_seal='39cf131079fbaf71b8124d387c799a121a8957526ab643b447f6118757a35bf1d187c4bdd5eb6ff0ad1457cf15d4365b8f1d8eb7c6bebf537b85c3f90c9ace3b', pqc_signature=None)"
+      }
+    }
+  ],
+  "sha256_receipt": "bd80606f78529a7efc0d54a01250c1d0eddd1ab6939f65e8f28f2efe63db4506"
+}

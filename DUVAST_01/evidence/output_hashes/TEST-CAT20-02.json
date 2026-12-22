@@ -1,0 +1,7 @@
+{
+  "test_id": "TEST-CAT20-02",
+  "sha256": "e7a847e654cf06ac521e781b219b69c8c705cad68f2103246517e60689f88bef",
+  "payload": {
+    "blocked": true
+  }
+}
