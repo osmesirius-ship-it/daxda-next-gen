@@ -203,3 +203,59 @@ class UnifiedNavigationDecisionEngine:
                 best_score = sc
                 best = cand
         return best, best_score
+
+
+# Restored from earlier history: daxda_engine.waveforms (and so app.py) imports these.
+class NeuralCoherence:
+    @staticmethod
+    def compute_nci(amplitudes: List[float], phases: List[float]) -> float:
+        """Computes NCI in [0, 1]."""
+        if not amplitudes or len(amplitudes) != len(phases):
+            return 0.0
+        
+        sum_amp = sum(amplitudes)
+        if sum_amp == 0:
+            return 0.0
+        
+        real_sum = sum(a * math.cos(p) for a, p in zip(amplitudes, phases))
+        imag_sum = sum(a * math.sin(p) for a, p in zip(amplitudes, phases))
+        
+        vec_len = math.sqrt(real_sum**2 + imag_sum**2)
+        nci = vec_len / sum_amp
+        return max(0.0, min(1.0, nci))
+
+    @staticmethod
+    def compute_cpc(phases_a: List[float], phases_b: List[float]) -> float:
+        """Computes Cognitive Phase Coupling (CPC) between two phase signals."""
+        if not phases_a or len(phases_a) != len(phases_b):
+            return 0.0
+        
+        n = len(phases_a)
+        diffs = [pa - pb for pa, pb in zip(phases_a, phases_b)]
+        real_mean = sum(math.cos(d) for d in diffs) / n
+        imag_mean = sum(math.sin(d) for d in diffs) / n
+        
+        cpc = math.sqrt(real_mean**2 + imag_mean**2)
+        return max(0.0, min(1.0, cpc))
+
+
+class AlignmentCalculator:
+    @staticmethod
+    def compute_faf(
+        nci: float,
+        cpc: float,
+        omega_s: float,
+        omega_t: float,
+        sigma_omega: float,
+        phi_s: float,
+        phi_t: float,
+        d_e: float,
+        lambda_e: float
+    ) -> float:
+        """Computes Frequency Alignment Formula (FAF) in [0, 1]."""
+        s_f = math.exp(-((omega_s - omega_t) ** 2) / (2 * (sigma_omega ** 2)))
+        s_phi = (1.0 + math.cos(phi_s - phi_t)) / 2.0
+        s_e = math.exp(-lambda_e * d_e)
+        
+        faf = nci * cpc * s_f * s_phi * s_e
+        return max(0.0, min(1.0, faf))

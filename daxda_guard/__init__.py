@@ -32,11 +32,6 @@ from .nasa_analog_client import (
 )
 
 from .hsm_signer import HardwareSecurityModuleSigner
-from .oi_bridge import (
-    EvidenceBoundaryState,
-    OIGovernedActuatorBridge,
-    OIGovernedDecision,
-)
 from .pqc_crypto import (
     PQCKeyPair,
     generate_signing_keypair,
@@ -86,3 +81,17 @@ __all__ = [
     "dual_pq_seal",
     "pqc_status_report",
 ]
+
+
+# oi_bridge needs the external observer-intelligence package. Load it only when one of
+# its names is requested, so billing and the rest of the guard import without it.
+# There is no fallback: if the package is missing, using the bridge raises ImportError.
+_OI_EXPORTS = {"EvidenceBoundaryState", "OIGovernedActuatorBridge", "OIGovernedDecision"}
+
+
+def __getattr__(name):
+    if name in _OI_EXPORTS:
+        from . import oi_bridge
+
+        return getattr(oi_bridge, name)
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
