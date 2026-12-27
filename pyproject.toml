@@ -18,6 +18,10 @@ requires-python = ">=3.8"
 dependencies = [
     "pqcrypto>=0.4.0",
     "dilithium-py>=1.4.0",
+    "stripe>=8.0.0",
+    "numpy>=1.24",
+    "Pillow>=10.0",
+    "imageio>=2.31",
     "kyber-py>=1.2.0",
 ]
 
