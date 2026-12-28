@@ -183,11 +183,11 @@ class Category21EvidenceTierGate(BaseCategory):
         # TEST-CAT21-05: Live audit of quarantined MS & Grand Suite artifacts in workspace
         t0 = time.perf_counter()
         target_docs = [
-            "MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAXDA_V1_MS_CLINICAL_INVESTIGATOR_BROCHURE_MASTER.md",
-            "MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAX_MS_0231_FDA_BREAKTHROUGH_CTD_MODULE_2_SUMMARY.md",
-            "MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAXDA_V1_MS_CLINICAL_TREATMENT_PROTOCOL.md",
-            "MS_CLINICAL_CAMPAIGN/02_GRANT_PROPOSALS/DAXDA_COMMONWEALTH_FUND_LOI_MS_REMYELINATION_TRIFECTA.md",
-            "MS_CLINICAL_CAMPAIGN/02_GRANT_PROPOSALS/NMSS_FAST_FORWARD_RAT_STUDY_LOI_PROPOSAL.md",
+            "research/medical/MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAXDA_V1_MS_CLINICAL_INVESTIGATOR_BROCHURE_MASTER.md",
+            "research/medical/MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAX_MS_0231_FDA_BREAKTHROUGH_CTD_MODULE_2_SUMMARY.md",
+            "research/medical/MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/DAXDA_V1_MS_CLINICAL_TREATMENT_PROTOCOL.md",
+            "research/medical/MS_CLINICAL_CAMPAIGN/02_GRANT_PROPOSALS/DAXDA_COMMONWEALTH_FUND_LOI_MS_REMYELINATION_TRIFECTA.md",
+            "research/medical/MS_CLINICAL_CAMPAIGN/02_GRANT_PROPOSALS/NMSS_FAST_FORWARD_RAT_STUDY_LOI_PROPOSAL.md",
             "DAXDA-NEXTGEN/daxda-next-gen/docs/grand_challenge_suites/daxda_grand_suite_oncology_cancer_eradication.md",
             "DAXDA-NEXTGEN/daxda-next-gen/docs/grand_challenge_suites/daxda_cellular_regeneration_chamber.md",
             "DAXDA-NEXTGEN/daxda-next-gen/docs/grand_challenge_suites/daxda_grand_suite_longevity_and_aging_reversal.md",

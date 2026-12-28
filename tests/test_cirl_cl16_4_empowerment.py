@@ -25,7 +25,7 @@ import numpy as np
 import pytest
 
 PKG_ROOT = pathlib.Path(__file__).resolve().parents[1]
-AUDIT_DIR = PKG_ROOT.parent.parent / "CL16_4_DEXTER_ALIGNMENT_TRIAD_AUDIT"
+AUDIT_DIR = PKG_ROOT / "research/mind_and_ai/CL16_4_DEXTER_ALIGNMENT_TRIAD_AUDIT"
 for _p in (PKG_ROOT, AUDIT_DIR):
     if str(_p) not in sys.path:
         sys.path.insert(0, str(_p))
