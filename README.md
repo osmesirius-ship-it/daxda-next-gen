@@ -133,6 +133,9 @@ This is not a language model. This is a **governing intelligence** — an 886-op
 
 ## ◈ Start Here: Navigation & Documentation Hub
 
+Every folder and file is indexed in the [Repository Guide](docs/REPOSITORY_GUIDE.md).
+
+
 | Audience / Goal | Entry Point |
 | :--- | :--- |
 | **Evaluators, NASA Analog Reviewers, USSA & DARPA** | [**`MASTER_NAVIGATION_INDEX.md`**](MASTER_NAVIGATION_INDEX.md) · Run `python3 tools/daxda_nav.py status` |

@@ -51,7 +51,7 @@ VOICE_WORKER_SCRIPT = HERE / "nicole_voice_worker.py"
 NICOLE_VOICE_SAMPLE_WAV = DAXDA_PKG_ROOT / "outputs" / "voice_clones" / "daxda_nicole_voice_1795247869.wav"
 DIARY_PATH = DAXDA_PKG_ROOT / "outputs" / "daxda_diary.jsonl"
 ORACLE_REPORT_PATH = (
-    WORKSPACE_ROOT / "CL16_4_EGYPTIAN_ORACLE_SANDBOX" / "outputs" / "cl16_4_egyptian_oracle_report.json"
+    WORKSPACE_ROOT / "research/history_and_treasure/CL16_4_EGYPTIAN_ORACLE_SANDBOX" / "outputs" / "cl16_4_egyptian_oracle_report.json"
 )
 UI_HTML_PATH = HERE / "dexter_hologram_ui.html"
 

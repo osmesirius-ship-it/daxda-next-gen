@@ -261,13 +261,13 @@ def audit_workspace_evidence(workspace_root: Path, daxda_root: Path) -> Dict[str
         "manifold_RAID": count_lines_in_dir(
             workspace_root / "DAXDA_SOLAR_ARK_2026" / "manifold-RAID"
         ),
-        "DAXDA_PARADOX_ATLAS": count_lines_in_dir(workspace_root / "DAXDA_PARADOX_ATLAS"),
-        "CL16_4_COASTAL_PROTECTION": count_lines_in_dir(workspace_root / "CL16_4_COASTAL_PROTECTION"),
-        "CL16_4_TRANSMUTATION_ANALYSIS": count_lines_in_dir(
-            workspace_root / "CL16_4_TRANSMUTATION_ANALYSIS"
+        "research/mind_and_ai/DAXDA_PARADOX_ATLAS": count_lines_in_dir(workspace_root / "research/mind_and_ai/DAXDA_PARADOX_ATLAS"),
+        "research/physics_and_math/CL16_4_COASTAL_PROTECTION": count_lines_in_dir(workspace_root / "research/physics_and_math/CL16_4_COASTAL_PROTECTION"),
+        "research/physics_and_math/CL16_4_TRANSMUTATION_ANALYSIS": count_lines_in_dir(
+            workspace_root / "research/physics_and_math/CL16_4_TRANSMUTATION_ANALYSIS"
         ),
-        "CL16_4_DA13_SYMBOLIC_OVERLAY_ANALYSIS": count_lines_in_dir(
-            workspace_root / "CL16_4_DA13_SYMBOLIC_OVERLAY_ANALYSIS"
+        "research/history_and_treasure/CL16_4_DA13_SYMBOLIC_OVERLAY_ANALYSIS": count_lines_in_dir(
+            workspace_root / "research/history_and_treasure/CL16_4_DA13_SYMBOLIC_OVERLAY_ANALYSIS"
         ),
     }
 

@@ -14,10 +14,10 @@ BANNER = (MARK + "\n> **COMPUTATIONAL HYPOTHESIS / GENERATED CONCEPT — NOT CLI
  "> Not reviewed by FDA, an IRB, or a clinician. Not a submitted or accepted regulatory document. "
  "No efficacy or safety claim herein is established. See EVIDENCE_STATUS_REGISTER.md (tiers T0/T1).\n\n")
 FILES = [
- "MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/*.md",
- "MS_CLINICAL_CAMPAIGN/02_GRANT_PROPOSALS/*.md",
- "MS_CLINICAL_CAMPAIGN/03_CAMPAIGN_REPORTS_AND_NOTES/*.md",
- "ROBOTIC_MEDICAL_DISCOVERY_LABS/*.md",
+ "research/medical/MS_CLINICAL_CAMPAIGN/01_CLINICAL_PROTOCOLS/*.md",
+ "research/medical/MS_CLINICAL_CAMPAIGN/02_GRANT_PROPOSALS/*.md",
+ "research/medical/MS_CLINICAL_CAMPAIGN/03_CAMPAIGN_REPORTS_AND_NOTES/*.md",
+ "research/medical/ROBOTIC_MEDICAL_DISCOVERY_LABS/*.md",
 ]
 n = 0
 for pat in FILES:
